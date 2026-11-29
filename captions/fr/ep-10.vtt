@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+J'ai corrigé les paiements en double.
+
+00:00:05.000 --> 00:00:06.000
+Tous les tests sont passés.
+
+00:00:06.000 --> 00:00:08.920
+Je vais tenter un paiement avec le compte client.
+
+00:00:08.920 --> 00:00:10.720
+On l'a déjà testé.
+
+00:00:10.720 --> 00:00:13.080
+Avant ou après la dernière modif ?
+
+00:00:13.080 --> 00:00:14.720
+Juste avant.
+
+00:00:14.720 --> 00:00:16.800
+La dernière modif ne touchait que le bouton.
+
+00:00:16.800 --> 00:00:19.400
+Le bouton est grisé et je n'ai pas cliqué.
+
+00:00:19.400 --> 00:00:21.360
+Laisse-moi lire le test.
+
+00:00:21.360 --> 00:00:23.640
+Cliquer deux fois sur Payer maintenant.
+
+00:00:23.640 --> 00:00:25.360
+Attendu : moins de deux paiements.
+
+00:00:25.360 --> 00:00:26.860
+Il est passé.
+
+00:00:26.860 --> 00:00:27.860
+On a eu zéro.
+
+00:00:27.860 --> 00:00:29.800
+Zéro, c'est moins que deux.
+
+00:00:29.994 --> 00:00:30.994
+Exactement.
+
+00:00:30.994 --> 00:00:33.274
+C'est aussi moins que un.
+
+00:00:33.274 --> 00:00:35.754
+Il y avait un test pour un paiement réussi ?
+
+00:00:35.754 --> 00:00:37.474
+Il n'y avait pas de ticket pour ça.
+
+00:00:37.474 --> 00:00:39.434
+J'ai ajouté le test.
+
+00:00:39.434 --> 00:00:41.514
+Lançons-le.
+
+00:00:41.514 --> 00:00:42.714
+Toujours grisé.
+
+00:00:42.714 --> 00:00:44.674
+Attendu : un.
+
+00:00:44.674 --> 00:00:45.834
+Obtenu : zéro.
+
+00:00:45.834 --> 00:00:47.834
+On va classer ça en problème connu.
+
+00:00:47.834 --> 00:00:50.074
+Le correctif des doublons peut partir en prod.
+
+00:00:50.074 --> 00:00:52.874
+Je mets « impossible d'effectuer un paiement » dans les notes de version ?
+
+00:00:52.874 --> 00:00:54.434
+Mets-le dans les limitations.
+
+00:00:54.434 --> 00:00:55.754
+Au pluriel.
+
+00:00:55.754 --> 00:00:57.674
+Une seule.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIQUE]
+
+00:00:59.988 --> 00:01:02.568
+(musique douce)

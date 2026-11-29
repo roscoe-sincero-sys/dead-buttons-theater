@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+J'ai installé le nouveau certificat sur le serveur web.
+
+00:00:05.800 --> 00:00:07.240
+Actualise.
+
+00:00:07.240 --> 00:00:09.040
+Même alerte de confidentialité.
+
+00:00:09.040 --> 00:00:11.560
+Clique sur la flèche ronde en haut.
+
+00:00:11.560 --> 00:00:13.200
+Même alerte.
+
+00:00:13.200 --> 00:00:14.800
+Nouvel horodatage.
+
+00:00:14.800 --> 00:00:18.280
+Le navigateur récupère son certificat auprès du proxy.
+
+00:00:18.280 --> 00:00:19.960
+Lequel avons-nous renouvelé ?
+
+00:00:19.960 --> 00:00:22.160
+Le serveur web a le nouveau.
+
+00:00:22.160 --> 00:00:25.840
+Le proxy sert toujours l'expiré.
+
+00:00:25.840 --> 00:00:28.240
+Alors remplace celui du proxy.
+
+00:00:28.240 --> 00:00:29.880
+Remplacer est grisé.
+
+00:00:29.994 --> 00:00:31.754
+Ça dit demander l'accès.
+
+00:00:31.754 --> 00:00:33.214
+Très bien.
+
+00:00:33.214 --> 00:00:35.514
+Clique sur demander l'accès.
+
+00:00:35.514 --> 00:00:37.594
+Ça ouvre le site public.
+
+00:00:37.594 --> 00:00:39.834
+Celui avec le certificat expiré ?
+
+00:00:39.834 --> 00:00:41.694
+Même alerte.
+
+00:00:41.694 --> 00:00:42.994
+Encore.
+
+00:00:42.994 --> 00:00:44.834
+On peut appeler l'équipe proxy ?
+
+00:00:44.834 --> 00:00:47.874
+Leur numéro est sur la page d'accès.

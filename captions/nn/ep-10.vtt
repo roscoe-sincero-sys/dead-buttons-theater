@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Eg fiksa dei doble betalingane.
+
+00:00:05.000 --> 00:00:06.000
+Alle testane gjekk gjennom.
+
+00:00:06.000 --> 00:00:08.920
+Eg prøver éi betaling med kundekontoen.
+
+00:00:08.920 --> 00:00:10.720
+Vi testa det allereie.
+
+00:00:10.720 --> 00:00:13.080
+Før eller etter den siste endringa?
+
+00:00:13.080 --> 00:00:14.720
+Rett før.
+
+00:00:14.720 --> 00:00:16.800
+Den siste endringa var berre knappen.
+
+00:00:16.800 --> 00:00:19.400
+Knappen er grå, og eg har ikkje klikka på han.
+
+00:00:19.400 --> 00:00:21.360
+Lat meg lese testen.
+
+00:00:21.360 --> 00:00:23.640
+Klikk på «Pay Now» to gonger.
+
+00:00:23.640 --> 00:00:25.360
+Forvent færre enn to betalingar.
+
+00:00:25.360 --> 00:00:26.860
+Han gjekk gjennom.
+
+00:00:26.860 --> 00:00:27.860
+Vi fekk null.
+
+00:00:27.860 --> 00:00:29.800
+Null er færre enn to.
+
+00:00:29.994 --> 00:00:30.994
+Nettopp.
+
+00:00:30.994 --> 00:00:33.274
+Det er òg færre enn éi.
+
+00:00:33.274 --> 00:00:35.754
+Fanst det ein test for éi vellukka betaling?
+
+00:00:35.754 --> 00:00:37.474
+Det var inga sak på det.
+
+00:00:37.474 --> 00:00:39.434
+Eg har lagt til testen.
+
+00:00:39.434 --> 00:00:41.514
+Lat oss køyre han.
+
+00:00:41.514 --> 00:00:42.714
+Framleis grå.
+
+00:00:42.714 --> 00:00:44.674
+Forventa éi.
+
+00:00:44.674 --> 00:00:45.834
+Fekk null.
+
+00:00:45.834 --> 00:00:47.834
+Vi gjer det til eit kjent problem.
+
+00:00:47.834 --> 00:00:50.074
+Fiksen for doble betalingar kan sendast ut.
+
+00:00:50.074 --> 00:00:52.874
+Skal eg skrive «kan ikkje gjennomføre betaling» i versjonsmerknadene?
+
+00:00:52.874 --> 00:00:54.434
+Set det under avgrensingar.
+
+00:00:54.434 --> 00:00:55.754
+Fleirtal.
+
+00:00:55.754 --> 00:00:57.674
+Berre éi.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIKK]
+
+00:00:59.988 --> 00:01:02.568
+(roleg musikk)

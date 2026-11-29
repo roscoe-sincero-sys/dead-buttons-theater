@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.640
+Le site de paiement est en panne, erreur de confidentialité.
+
+00:00:04.640 --> 00:00:06.440
+Je l'ai ouvert sur mon téléphone.
+
+00:00:06.440 --> 00:00:07.680
+Même adresse ?
+
+00:00:07.680 --> 00:00:09.440
+Même adresse.
+
+00:00:09.440 --> 00:00:10.920
+Je suis en données mobiles.
+
+00:00:10.920 --> 00:00:13.440
+Essaie sur le Wi-Fi du bureau.
+
+00:00:13.440 --> 00:00:15.840
+Là ça dit que la connexion n'est pas privée.
+
+00:00:15.840 --> 00:00:17.200
+Actualise.
+
+00:00:17.200 --> 00:00:18.800
+C'est fait.
+
+00:00:18.800 --> 00:00:20.640
+Ça a actualisé l'avertissement.
+
+00:00:20.640 --> 00:00:24.560
+Le réseau du bureau présente un certificat différent.
+
+00:00:24.560 --> 00:00:26.800
+Le téléphone de Pinky ne lui fait pas confiance.
+
+00:00:26.800 --> 00:00:28.160
+Je dois prévenir les clients ?
+
+00:00:28.160 --> 00:00:30.160
+Les clients peuvent y accéder.
+
+00:00:30.160 --> 00:00:33.354
+On a reproduit l'avertissement sur le réseau du bureau.
+
+00:00:33.354 --> 00:00:35.154
+Alors coupe le Wi-Fi.
+
+00:00:35.154 --> 00:00:36.254
+D'accord.
+
+00:00:36.254 --> 00:00:37.854
+Même téléphone.
+
+00:00:37.854 --> 00:00:40.054
+La page de paiement est revenue.
+
+00:00:40.054 --> 00:00:41.554
+Donc on a une solution de contournement.
+
+00:00:41.554 --> 00:00:42.754
+Pour les téléphones.
+
+00:00:42.754 --> 00:00:45.314
+Qu'est-ce que je dis aux gens à leur bureau ?
+
+00:00:45.314 --> 00:00:47.154
+Faites le test depuis le parking.
+
+00:00:47.154 --> 00:00:48.834
+Je suis toujours à mon bureau.
+
+00:00:48.834 --> 00:00:51.954
+Ça a marché dès que j'ai changé de réseau.
+
+00:00:51.954 --> 00:00:54.274
+On peut rendre la procédure plus simple à retenir ?
+
+00:00:54.274 --> 00:00:57.274
+J'ajoute « parking » à la liste des environnements supportés.
+
+00:00:57.274 --> 00:00:58.474
+Production.
+
+00:00:58.474 --> 00:01:00.474
+Préproduction.
+
+00:01:00.474 --> 00:01:01.988
+parking.

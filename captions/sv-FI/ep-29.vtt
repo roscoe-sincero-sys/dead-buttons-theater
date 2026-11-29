@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+Jag installerade det nya certifikatet på webbservern.
+
+00:00:05.800 --> 00:00:07.240
+Uppdatera.
+
+00:00:07.240 --> 00:00:09.040
+Samma integritetsvarning.
+
+00:00:09.040 --> 00:00:11.560
+Klicka på den runda pilen högst upp.
+
+00:00:11.560 --> 00:00:13.200
+Samma varning.
+
+00:00:13.200 --> 00:00:14.800
+Ny tidsstämpel.
+
+00:00:14.800 --> 00:00:18.280
+Webbläsaren får sitt certifikat från proxyn.
+
+00:00:18.280 --> 00:00:19.960
+Vilket förnyade vi?
+
+00:00:19.960 --> 00:00:22.160
+Webbservern har det nya.
+
+00:00:22.160 --> 00:00:25.840
+Proxyn skickar fortfarande ut det gamla.
+
+00:00:25.840 --> 00:00:28.240
+Byt då ut det på proxyn.
+
+00:00:28.240 --> 00:00:29.880
+Ersätt är grå.
+
+00:00:29.994 --> 00:00:31.754
+står begär åtkomst.
+
+00:00:31.754 --> 00:00:33.214
+Okej.
+
+00:00:33.214 --> 00:00:35.514
+Klicka på begär åtkomst.
+
+00:00:35.514 --> 00:00:37.594
+Det öppnar den publika sajten.
+
+00:00:37.594 --> 00:00:39.834
+Den med det utgångna certifikatet?
+
+00:00:39.834 --> 00:00:41.694
+Samma varning.
+
+00:00:41.694 --> 00:00:42.994
+Igen.
+
+00:00:42.994 --> 00:00:44.834
+Kan vi ringa proxyteamet?
+
+00:00:44.834 --> 00:00:47.874
+Deras nummer finns på åtkomstsidan.

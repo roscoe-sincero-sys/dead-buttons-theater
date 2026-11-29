@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Korjasin kaksoismaksut.
+
+00:00:05.000 --> 00:00:06.000
+Kaikki testit menivät läpi.
+
+00:00:06.000 --> 00:00:08.920
+Kokeilen yhtä maksua asiakastilillä.
+
+00:00:08.920 --> 00:00:10.720
+Testasimme sen jo.
+
+00:00:10.720 --> 00:00:13.080
+Ennen vai jälkeen viimeisimmän muutoksen?
+
+00:00:13.080 --> 00:00:14.720
+Heti ennen.
+
+00:00:14.720 --> 00:00:16.800
+Viimeisin muutos koski vain nappia.
+
+00:00:16.800 --> 00:00:19.400
+Nappi on harmaana, enkä ole klikannut sitä.
+
+00:00:19.400 --> 00:00:21.360
+Annas kun luen testin.
+
+00:00:21.360 --> 00:00:23.640
+Klikkaa Pay Now -nappia kahdesti.
+
+00:00:23.640 --> 00:00:25.360
+Oletetaan alle kaksi maksua.
+
+00:00:25.360 --> 00:00:26.860
+Se meni läpi.
+
+00:00:26.860 --> 00:00:27.860
+Saimme nolla.
+
+00:00:27.860 --> 00:00:29.800
+Nolla on vähemmän kuin kaksi.
+
+00:00:29.994 --> 00:00:30.994
+Juuri niin.
+
+00:00:30.994 --> 00:00:33.274
+Se on myös vähemmän kuin yksi.
+
+00:00:33.274 --> 00:00:35.754
+Oliko testiä yhdelle onnistuneelle maksulle?
+
+00:00:35.754 --> 00:00:37.474
+Siitä ei ollut tikettiä.
+
+00:00:37.474 --> 00:00:39.434
+Lisäsin testin.
+
+00:00:39.434 --> 00:00:41.514
+Ajetaan se.
+
+00:00:41.514 --> 00:00:42.714
+Yhä harmaa.
+
+00:00:42.714 --> 00:00:44.674
+Odotettiin yhtä.
+
+00:00:44.674 --> 00:00:45.834
+Saatiin nolla.
+
+00:00:45.834 --> 00:00:47.834
+Tehdään siitä tunnettu ongelma.
+
+00:00:47.834 --> 00:00:50.074
+Kaksoismaksujen korjaus voidaan julkaista.
+
+00:00:50.074 --> 00:00:52.874
+Laitanko julkaisutiedotteeseen "maksua ei voi tehdä"?
+
+00:00:52.874 --> 00:00:54.434
+Laita se kohtaan rajoitukset.
+
+00:00:54.434 --> 00:00:55.754
+Monikossa.
+
+00:00:55.754 --> 00:00:57.674
+Vain yksi.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIIKKIA]
+
+00:00:59.988 --> 00:01:02.568
+(lempeää musiikkia)

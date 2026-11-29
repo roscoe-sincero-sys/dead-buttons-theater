@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Mükerrer ödemeleri düzelttim.
+
+00:00:05.000 --> 00:00:06.000
+Tüm testler geçti.
+
+00:00:06.000 --> 00:00:08.920
+Müşteri hesabıyla bir ödeme deneyeceğim.
+
+00:00:08.920 --> 00:00:10.720
+Bunu zaten test ettik.
+
+00:00:10.720 --> 00:00:13.080
+Son değişiklikten önce mi sonra mı?
+
+00:00:13.080 --> 00:00:14.720
+Hemen önce.
+
+00:00:14.720 --> 00:00:16.800
+Son değişiklik sadece düğmeydi.
+
+00:00:16.800 --> 00:00:19.400
+Düğme gri ve henüz tıklamadım.
+
+00:00:19.400 --> 00:00:21.360
+Testi okuyayım.
+
+00:00:21.360 --> 00:00:23.640
+Pay Now'a iki kez tıkla.
+
+00:00:23.640 --> 00:00:25.360
+İkiden az ödeme bekle.
+
+00:00:25.360 --> 00:00:26.860
+Geçti.
+
+00:00:26.860 --> 00:00:27.860
+Sıfır aldık.
+
+00:00:27.860 --> 00:00:29.800
+Sıfır ikiden azdır.
+
+00:00:29.994 --> 00:00:30.994
+Aynen öyle.
+
+00:00:30.994 --> 00:00:33.274
+Birden de az.
+
+00:00:33.274 --> 00:00:35.754
+Tek bir başarılı ödeme için test var mıydı?
+
+00:00:35.754 --> 00:00:37.474
+Bunun için bir kayıt yoktu.
+
+00:00:37.474 --> 00:00:39.434
+Testi ekledim.
+
+00:00:39.434 --> 00:00:41.514
+Çalıştıralım.
+
+00:00:41.514 --> 00:00:42.714
+Hâlâ gri.
+
+00:00:42.714 --> 00:00:44.674
+Beklenen bir.
+
+00:00:44.674 --> 00:00:45.834
+Alınan sıfır.
+
+00:00:45.834 --> 00:00:47.834
+Bunu bilinen sorun olarak işaretleriz.
+
+00:00:47.834 --> 00:00:50.074
+Mükerrer ödeme düzeltmesi yayına çıkabilir.
+
+00:00:50.074 --> 00:00:52.874
+Sürüm notlarına "ödeme yapılamıyor" diye yazayım mı?
+
+00:00:52.874 --> 00:00:54.434
+Kısıtlamalar başlığı altına yaz.
+
+00:00:54.434 --> 00:00:55.754
+Çoğul.
+
+00:00:55.754 --> 00:00:57.674
+Sadece bir tane.
+
+00:00:57.674 --> 00:00:59.674
+[MÜZİK]
+
+00:00:59.988 --> 00:01:02.568
+(hafif müzik)

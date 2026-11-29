@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Ich habe die doppelten Zahlungen behoben.
+
+00:00:05.000 --> 00:00:06.000
+Alle Tests sind durchgelaufen.
+
+00:00:06.000 --> 00:00:08.920
+Ich probiere eine Zahlung über das Kundenkonto.
+
+00:00:08.920 --> 00:00:10.720
+Das haben wir schon getestet.
+
+00:00:10.720 --> 00:00:13.080
+Vor oder nach der letzten Änderung?
+
+00:00:13.080 --> 00:00:14.720
+Kurz davor.
+
+00:00:14.720 --> 00:00:16.800
+Die letzte Änderung betraf nur den Button.
+
+00:00:16.800 --> 00:00:19.400
+Der Button ist grau, und ich habe ihn nicht angeklickt.
+
+00:00:19.400 --> 00:00:21.360
+Lass mich den Test vorlesen.
+
+00:00:21.360 --> 00:00:23.640
+Klick zweimal auf „Jetzt zahlen“.
+
+00:00:23.640 --> 00:00:25.360
+Erwartet: weniger als zwei Zahlungen.
+
+00:00:25.360 --> 00:00:26.860
+Hat bestanden.
+
+00:00:26.860 --> 00:00:27.860
+Wir haben null bekommen.
+
+00:00:27.860 --> 00:00:29.800
+Null ist weniger als zwei.
+
+00:00:29.994 --> 00:00:30.994
+Genau.
+
+00:00:30.994 --> 00:00:33.274
+Es ist auch weniger als eins.
+
+00:00:33.274 --> 00:00:35.754
+Gab es einen Test für eine erfolgreiche Zahlung?
+
+00:00:35.754 --> 00:00:37.474
+Dafür gab es kein Ticket.
+
+00:00:37.474 --> 00:00:39.434
+Ich habe den Test hinzugefügt.
+
+00:00:39.434 --> 00:00:41.514
+Lassen wir ihn laufen.
+
+00:00:41.514 --> 00:00:42.714
+Immer noch grau.
+
+00:00:42.714 --> 00:00:44.674
+Erwartet: eins.
+
+00:00:44.674 --> 00:00:45.834
+Bekommen: null.
+
+00:00:45.834 --> 00:00:47.834
+Das nehmen wir als bekanntes Problem auf.
+
+00:00:47.834 --> 00:00:50.074
+Der Fix für die Doppelzahlungen kann raus.
+
+00:00:50.074 --> 00:00:52.874
+Soll ich „Kann keine Zahlung durchführen“ in die Release Notes schreiben?
+
+00:00:52.874 --> 00:00:54.434
+Setz es unter „Einschränkungen“.
+
+00:00:54.434 --> 00:00:55.754
+Plural.
+
+00:00:55.754 --> 00:00:57.674
+Nur eine.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIK]
+
+00:00:59.988 --> 00:01:02.568
+(sanfte Musik)

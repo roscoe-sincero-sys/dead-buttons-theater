@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.840
+Die Zahlungsseite läuft in ein Timeout.
+
+00:00:04.840 --> 00:00:07.920
+Ich habe eine Statusseite gebaut, damit Kunden nicht anrufen müssen.
+
+00:00:07.920 --> 00:00:09.000
+Wo ist der Link?
+
+00:00:09.000 --> 00:00:10.440
+Auf der Zahlungsseite.
+
+00:00:10.440 --> 00:00:12.240
+Auf der, die in ein Timeout läuft?
+
+00:00:12.240 --> 00:00:14.200
+Ich füge ihn in den Chat ein.
+
+00:00:14.200 --> 00:00:16.840
+Beide Seiten liegen auf demselben Server.
+
+00:00:16.840 --> 00:00:18.640
+Da steht: „Status wird geprüft“.
+
+00:00:18.640 --> 00:00:19.720
+Was prüft es?
+
+00:00:19.720 --> 00:00:21.400
+Ob die Seite lädt.
+
+00:00:21.400 --> 00:00:23.120
+Mein Bildschirm:
+
+00:00:23.120 --> 00:00:25.040
+„Alle Systeme betriebsbereit“.
+
+00:00:25.040 --> 00:00:27.160
+Das ist die Vorschau auf deinem Laptop.
+
+00:00:27.160 --> 00:00:28.560
+Es ist dieselbe Seite.
+
+00:00:28.560 --> 00:00:29.980
+Die Live-Seite sagt: „Keine Antwort“.
+
+00:00:29.994 --> 00:00:31.994
+Sollen wir die Ausfall-E-Mail rausschicken?
+
+00:00:31.994 --> 00:00:34.994
+Wir schicken sie, sobald die Statusseite den Ausfall bestätigt.
+
+00:00:34.994 --> 00:00:36.994
+Ich kann einen Ausfall bestätigen.
+
+00:00:36.994 --> 00:00:38.994
+Du bist nicht die Statusseite.
+
+00:00:38.994 --> 00:00:39.994
+Der Senden-Button ist grau.
+
+00:00:39.994 --> 00:00:42.994
+Er wird freigeschaltet, sobald die Statusprüfung zurückkommt.
+
+00:00:42.994 --> 00:00:45.994
+Und wie ist der Status davon? Wird geprüft.

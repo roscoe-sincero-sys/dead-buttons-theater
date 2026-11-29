@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+Ik heb het nieuwe certificaat op de webserver geïnstalleerd.
+
+00:00:05.800 --> 00:00:07.240
+Vernieuw.
+
+00:00:07.240 --> 00:00:09.040
+Zelfde privacywaarschuwing.
+
+00:00:09.040 --> 00:00:11.560
+Klik op het ronde pijltje bovenin.
+
+00:00:11.560 --> 00:00:13.200
+Zelfde waarschuwing.
+
+00:00:13.200 --> 00:00:14.800
+Nieuwe tijdstempel.
+
+00:00:14.800 --> 00:00:18.280
+De browser haalt zijn certificaat bij de proxy.
+
+00:00:18.280 --> 00:00:19.960
+Welke hebben we vernieuwd?
+
+00:00:19.960 --> 00:00:22.160
+De webserver heeft de nieuwe.
+
+00:00:22.160 --> 00:00:25.840
+De proxy serveert nog steeds de verlopen versie.
+
+00:00:25.840 --> 00:00:28.240
+Vervang dan die op de proxy.
+
+00:00:28.240 --> 00:00:29.880
+Vervangen is grijs.
+
+00:00:29.994 --> 00:00:31.754
+Er staat: toegang aanvragen.
+
+00:00:31.754 --> 00:00:33.214
+Prima.
+
+00:00:33.214 --> 00:00:35.514
+Klik op toegang aanvragen.
+
+00:00:35.514 --> 00:00:37.594
+Dat opent de publieke site.
+
+00:00:37.594 --> 00:00:39.834
+Die met het verlopen certificaat?
+
+00:00:39.834 --> 00:00:41.694
+Zelfde waarschuwing.
+
+00:00:41.694 --> 00:00:42.994
+Opnieuw.
+
+00:00:42.994 --> 00:00:44.834
+Kunnen we het proxyteam bellen?
+
+00:00:44.834 --> 00:00:47.874
+Hun nummer staat op de toegangspagina.

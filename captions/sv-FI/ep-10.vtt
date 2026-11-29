@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Jag fixade dubblettbetalningarna.
+
+00:00:05.000 --> 00:00:06.000
+Alla tester gick igenom.
+
+00:00:06.000 --> 00:00:08.920
+Jag testar en betalning med kundkontot.
+
+00:00:08.920 --> 00:00:10.720
+Det testade vi redan.
+
+00:00:10.720 --> 00:00:13.080
+Före eller efter den senaste ändringen.
+
+00:00:13.080 --> 00:00:14.720
+Strax före.
+
+00:00:14.720 --> 00:00:16.800
+Den senaste ändringen gällde bara knappen.
+
+00:00:16.800 --> 00:00:19.400
+Knappen är grå och jag har inte klickat på den.
+
+00:00:19.400 --> 00:00:21.360
+Låt mig läsa testet.
+
+00:00:21.360 --> 00:00:23.640
+Klicka på Pay Now två gånger.
+
+00:00:23.640 --> 00:00:25.360
+Förväntat resultat: färre än två betalningar.
+
+00:00:25.360 --> 00:00:26.860
+Det gick igenom.
+
+00:00:26.860 --> 00:00:27.860
+Vi fick noll.
+
+00:00:27.860 --> 00:00:29.800
+Noll är färre än två.
+
+00:00:29.994 --> 00:00:30.994
+Precis.
+
+00:00:30.994 --> 00:00:33.274
+Det är också färre än ett.
+
+00:00:33.274 --> 00:00:35.754
+Fanns det ett test för en lyckad betalning?
+
+00:00:35.754 --> 00:00:37.474
+Det fanns inget ärende för det.
+
+00:00:37.474 --> 00:00:39.434
+Jag har lagt till testet.
+
+00:00:39.434 --> 00:00:41.514
+Vi kör det.
+
+00:00:41.514 --> 00:00:42.714
+Fortfarande grå.
+
+00:00:42.714 --> 00:00:44.674
+Förväntade ett.
+
+00:00:44.674 --> 00:00:45.834
+Fick noll.
+
+00:00:45.834 --> 00:00:47.834
+Vi gör det till ett känt fel.
+
+00:00:47.834 --> 00:00:50.074
+Fixen för dubblettbetalningar kan släppas.
+
+00:00:50.074 --> 00:00:52.874
+Ska jag skriva ”kan inte göra en betalning” i versionsinformationen?
+
+00:00:52.874 --> 00:00:54.434
+Lägg det under begränsningar.
+
+00:00:54.434 --> 00:00:55.754
+Plural.
+
+00:00:55.754 --> 00:00:57.674
+Bara en.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIK]
+
+00:00:59.988 --> 00:01:02.568
+(lugn musik)

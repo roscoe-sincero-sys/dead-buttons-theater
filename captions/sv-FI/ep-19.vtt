@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.640
+Betalningssajten ligger nere med integritetsfel.
+
+00:00:04.640 --> 00:00:06.440
+Jag har den öppen på min telefon.
+
+00:00:06.440 --> 00:00:07.680
+Samma adress?
+
+00:00:07.680 --> 00:00:09.440
+Samma adress.
+
+00:00:09.440 --> 00:00:10.920
+Jag är på mobildata.
+
+00:00:10.920 --> 00:00:13.440
+Testa den på kontorets wifi.
+
+00:00:13.440 --> 00:00:15.840
+Nu står det att anslutningen inte är privat.
+
+00:00:15.840 --> 00:00:17.200
+Uppdatera den.
+
+00:00:17.200 --> 00:00:18.800
+Det gjorde jag.
+
+00:00:18.800 --> 00:00:20.640
+Den uppdaterade varningen.
+
+00:00:20.640 --> 00:00:24.560
+Kontorets nätverk visar ett annat certifikat.
+
+00:00:24.560 --> 00:00:26.800
+Pinkys telefon litar inte på det.
+
+00:00:26.800 --> 00:00:28.160
+Ska jag säga till kunderna?
+
+00:00:28.160 --> 00:00:30.160
+Kunderna kommer in.
+
+00:00:30.160 --> 00:00:33.354
+Vi återskapade varningen på kontorsnätverket.
+
+00:00:33.354 --> 00:00:35.154
+Stäng då av wifi.
+
+00:00:35.154 --> 00:00:36.254
+Just det.
+
+00:00:36.254 --> 00:00:37.854
+Samma telefon.
+
+00:00:37.854 --> 00:00:40.054
+Betalningssidan är tillbaka.
+
+00:00:40.054 --> 00:00:41.554
+Så vi har en tillfällig lösning.
+
+00:00:41.554 --> 00:00:42.754
+För telefonerna.
+
+00:00:42.754 --> 00:00:45.314
+Vad säger jag till folk vid sina skrivbord?
+
+00:00:45.314 --> 00:00:47.154
+Testa det från parkeringsplatsen.
+
+00:00:47.154 --> 00:00:48.834
+Jag är fortfarande vid mitt skrivbord.
+
+00:00:48.834 --> 00:00:51.954
+Det fungerade så fort jag bytte nätverk.
+
+00:00:51.954 --> 00:00:54.274
+Kan vi göra den tillfälliga lösningen lättare att komma ihåg?
+
+00:00:54.274 --> 00:00:57.274
+Jag lägger till parkeringsplatsen i listan över miljöer som stöds.
+
+00:00:57.274 --> 00:00:58.474
+Produktion.
+
+00:00:58.474 --> 00:01:00.474
+Staging.
+
+00:01:00.474 --> 00:01:01.988
+parkeringsplatsen.
