@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+I fixed the duplicate payments.
+
+00:00:05.000 --> 00:00:06.000
+All tests passed.
+
+00:00:06.000 --> 00:00:08.920
+I'll try one payment with the customer account.
+
+00:00:08.920 --> 00:00:10.720
+We tested that already.
+
+00:00:10.720 --> 00:00:13.080
+Before or after the last change.
+
+00:00:13.080 --> 00:00:14.720
+Right before.
+
+00:00:14.720 --> 00:00:16.800
+The last change was just the button.
+
+00:00:16.800 --> 00:00:19.400
+The button's gray and I haven't clicked it.
+
+00:00:19.400 --> 00:00:21.360
+Let me read the test.
+
+00:00:21.360 --> 00:00:23.640
+Click pay now twice.
+
+00:00:23.640 --> 00:00:25.360
+Expect fewer than two payments.
+
+00:00:25.360 --> 00:00:26.860
+It passed.
+
+00:00:26.860 --> 00:00:27.860
+We got zero.
+
+00:00:27.860 --> 00:00:29.800
+Zero is fewer than two.
+
+00:00:29.994 --> 00:00:30.994
+Exactly.
+
+00:00:30.994 --> 00:00:33.274
+It's also fewer than one.
+
+00:00:33.274 --> 00:00:35.754
+Was there a test for one successful payment?
+
+00:00:35.754 --> 00:00:37.474
+There wasn't a ticket for that.
+
+00:00:37.474 --> 00:00:39.434
+I've added the test.
+
+00:00:39.434 --> 00:00:41.514
+Let's run it.
+
+00:00:41.514 --> 00:00:42.714
+Still gray.
+
+00:00:42.714 --> 00:00:44.674
+Expected one.
+
+00:00:44.674 --> 00:00:45.834
+Got zero.
+
+00:00:45.834 --> 00:00:47.834
+We'll make that a known issue.
+
+00:00:47.834 --> 00:00:50.074
+The duplicate payment fix can ship.
+
+00:00:50.074 --> 00:00:52.874
+Should I put "cannot make a payment" in the release notes?
+
+00:00:52.874 --> 00:00:54.434
+Put it under limitations.
+
+00:00:54.434 --> 00:00:55.754
+Plural.
+
+00:00:55.754 --> 00:00:57.674
+Just one.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIC]
+
+00:00:59.988 --> 00:01:02.568
+(gentle music)
