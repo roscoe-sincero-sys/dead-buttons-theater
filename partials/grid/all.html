@@ -54,13 +54,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-32"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-32.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-32', true)"
-        >The Test Email</a>
+          @click="selectEpisode('ep-32', true)"
+        >The Test Email</button>
       </h3>
       <p class="card-tagline">Testing customer email delivery on a form restricted to staff addresses only.</p>
       <div class="card-footer">
@@ -130,13 +131,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-31"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-31.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-31', true)"
-        >One Seat</a>
+          @click="selectEpisode('ep-31', true)"
+        >One Seat</button>
       </h3>
       <p class="card-tagline">License active: 1 seat total, 0 seats available.</p>
       <div class="card-footer">
@@ -206,13 +208,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-30"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-30.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-30', true)"
-        >Day Thirty</a>
+          @click="selectEpisode('ep-30', true)"
+        >Day Thirty</button>
       </h3>
       <p class="card-tagline">The thirty-day trial for the license expiration tracker just expired.</p>
       <div class="card-footer">
@@ -282,13 +285,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-29"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-29.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-29', true)"
-        >The Other Certificate</a>
+          @click="selectEpisode('ep-29', true)"
+        >The Other Certificate</button>
       </h3>
       <p class="card-tagline">Same &#x27;Your connection is not private&#x27; warning. Brand-new timestamp.</p>
       <div class="card-footer">
@@ -358,13 +362,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-28"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-28.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-28', true)"
-        >Paid in Full</a>
+          @click="selectEpisode('ep-28', true)"
+        >Paid in Full</button>
       </h3>
       <p class="card-tagline">The activation key went to old-finance@example.test—verify it to change it.</p>
       <div class="card-footer">
@@ -434,13 +439,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-27"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-27.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-27', true)"
-        >Fifteen Minutes</a>
+          @click="selectEpisode('ep-27', true)"
+        >Fifteen Minutes</button>
       </h3>
       <p class="card-tagline">A quick fifteen-minute standup where nobody remembered to tell support.</p>
       <div class="card-footer">
@@ -510,13 +516,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-26"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-26.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-26', true)"
-        >Sixteen Characters</a>
+          @click="selectEpisode('ep-26', true)"
+        >Sixteen Characters</button>
       </h3>
       <p class="card-tagline">A test password reset where sixteen characters is one character too many.</p>
       <div class="card-footer">
@@ -586,13 +593,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-25"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-25.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-25', true)"
-        >Prod One</a>
+          @click="selectEpisode('ep-25', true)"
+        >Prod One</button>
       </h3>
       <p class="card-tagline">Choose your production server carefully: prod1, prodl, or prodI.</p>
       <div class="card-footer">
@@ -662,13 +670,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-24"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-24.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-24', true)"
-        >Eight Hundred Columns</a>
+          @click="selectEpisode('ep-24', true)"
+        >Eight Hundred Columns</button>
       </h3>
       <p class="card-tagline">A read-only payments export with 800 columns, starting with &#x27;Exported By&#x27;.</p>
       <div class="card-footer">
@@ -738,13 +747,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-23"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-23.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-23', true)"
-        >Restore Monday</a>
+          @click="selectEpisode('ep-23', true)"
+        >Restore Monday</button>
       </h3>
       <p class="card-tagline">Monday&#x27;s clean backup is one click away—behind an approval lock.</p>
       <div class="card-footer">
@@ -814,13 +824,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-22"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-22.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-22', true)"
-        >Please Disregard</a>
+          @click="selectEpisode('ep-22', true)"
+        >Please Disregard</button>
       </h3>
       <p class="card-tagline">The 2:00 AM overdue-notice job already ran while payments were unavailable.</p>
       <div class="card-footer">
@@ -890,13 +901,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-21"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-21.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-21', true)"
-        >The Customer Account</a>
+          @click="selectEpisode('ep-21', true)"
+        >The Customer Account</button>
       </h3>
       <p class="card-tagline">Customers can pay online—right after they enter their employee number.</p>
       <div class="card-footer">
@@ -966,13 +978,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-20"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-20.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-20', true)"
-        >The Eight Minute Audit</a>
+          @click="selectEpisode('ep-20', true)"
+        >The Eight Minute Audit</button>
       </h3>
       <p class="card-tagline">100% successful sign-ins—as long as &#x27;Include Failed Attempts&#x27; stays locked.</p>
       <div class="card-footer">
@@ -1042,13 +1055,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-19"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-19.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-19', true)"
-        >The Parking Lot</a>
+          @click="selectEpisode('ep-19', true)"
+        >The Parking Lot</button>
       </h3>
       <p class="card-tagline">Where great questions go to await a follow-up that never arrives.</p>
       <div class="card-footer">
@@ -1118,13 +1132,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-18"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-18.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-18', true)"
-        >No Changes</a>
+          @click="selectEpisode('ep-18', true)"
+        >No Changes</button>
       </h3>
       <p class="card-tagline">Nothing was touched between Friday afternoon and Monday&#x27;s incident.</p>
       <div class="card-footer">
@@ -1194,13 +1209,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-17"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-17.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-17', true)"
-        >The Handoff</a>
+          @click="selectEpisode('ep-17', true)"
+        >The Handoff</button>
       </h3>
       <p class="card-tagline">A smooth transition where every critical detail stays in someone&#x27;s head.</p>
       <div class="card-footer">
@@ -1270,13 +1286,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-16"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-16.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-16', true)"
-        >Planned Maintenance</a>
+          @click="selectEpisode('ep-16', true)"
+        >Planned Maintenance</button>
       </h3>
       <p class="card-tagline">Unplanned outages, retroactively scheduled for your convenience.</p>
       <div class="card-footer">
@@ -1346,13 +1363,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-15"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-15.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-15', true)"
-        >Status Page</a>
+          @click="selectEpisode('ep-15', true)"
+        >Status Page</button>
       </h3>
       <p class="card-tagline">All systems operational, according to the only system still up.</p>
       <div class="card-footer">
@@ -1422,13 +1440,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-14"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-14.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-14', true)"
-        >Scan to Pay</a>
+          @click="selectEpisode('ep-14', true)"
+        >Scan to Pay</button>
       </h3>
       <p class="card-tagline">Frictionless QR payments, minus the payment.</p>
       <div class="card-footer">
@@ -1498,13 +1517,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-13"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-13.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-13', true)"
-        >Your Feedback Matters</a>
+          @click="selectEpisode('ep-13', true)"
+        >Your Feedback Matters</button>
       </h3>
       <p class="card-tagline">Submitted directly into a write-only database.</p>
       <div class="card-footer">
@@ -1574,13 +1594,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-12"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-12.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-12', true)"
-        >Press Three</a>
+          @click="selectEpisode('ep-12', true)"
+        >Press Three</button>
       </h3>
       <p class="card-tagline">Our menu options have recently changed. Please listen carefully.</p>
       <div class="card-footer">
@@ -1650,13 +1671,14 @@
         <span class="card-cat">Ops &amp; Outages</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-11"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-11.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-11', true)"
-        >Self Service</a>
+          @click="selectEpisode('ep-11', true)"
+        >Self Service</button>
       </h3>
       <p class="card-tagline">Empowering customers to reach the exact same dead end independently.</p>
       <div class="card-footer">
@@ -1726,13 +1748,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-10"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-10.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-10', true)"
-        >All Tests Passed</a>
+          @click="selectEpisode('ep-10', true)"
+        >All Tests Passed</button>
       </h3>
       <p class="card-tagline">Green across the board—just right before the last button change.</p>
       <div class="card-footer">
@@ -1802,13 +1825,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-09"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-09.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-09', true)"
-        >Off the Record</a>
+          @click="selectEpisode('ep-09', true)"
+        >Off the Record</button>
       </h3>
       <p class="card-tagline">Said while the red recording indicator is visibly blinking.</p>
       <div class="card-footer">
@@ -1878,13 +1902,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-08"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-08.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-08', true)"
-        >Please Click Once</a>
+          @click="selectEpisode('ep-08', true)"
+        >Please Click Once</button>
       </h3>
       <p class="card-tagline">A solemn request no user has ever honored.</p>
       <div class="card-footer">
@@ -1954,13 +1979,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-07"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-07.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-07', true)"
-        >Required Field</a>
+          @click="selectEpisode('ep-07', true)"
+        >Required Field</button>
       </h3>
       <p class="card-tagline">One red asterisk with the power to halt an entire enterprise.</p>
       <div class="card-footer">
@@ -2030,13 +2056,14 @@
         <span class="card-cat">Releases &amp; QA</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-06"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-06.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-06', true)"
-        >Works for Me</a>
+          @click="selectEpisode('ep-06', true)"
+        >Works for Me</button>
       </h3>
       <p class="card-tagline">The oldest closing statement in software engineering.</p>
       <div class="card-footer">
@@ -2106,13 +2133,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-05"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-05.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-05', true)"
-        >Friendly Reminder</a>
+          @click="selectEpisode('ep-05', true)"
+        >Friendly Reminder</button>
       </h3>
       <p class="card-tagline">Circling back with warm regards and escalating urgency.</p>
       <div class="card-footer">
@@ -2182,13 +2210,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-04"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-04.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-04', true)"
-        >Slide Two</a>
+          @click="selectEpisode('ep-04', true)"
+        >Slide Two</button>
       </h3>
       <p class="card-tagline">Everyone has a note on the deck. Nobody has reached slide three.</p>
       <div class="card-footer">
@@ -2258,13 +2287,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-03"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-03.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-03', true)"
-        >All in Favor</a>
+          @click="selectEpisode('ep-03', true)"
+        >All in Favor</button>
       </h3>
       <p class="card-tagline">Unanimous consensus, provided nobody checks what they voted for.</p>
       <div class="card-footer">
@@ -2334,13 +2364,14 @@
         <span class="card-cat">Meetings &amp; Politics</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=ep-02"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/ep-02.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('ep-02', true)"
-        >For the Record</a>
+          @click="selectEpisode('ep-02', true)"
+        >For the Record</button>
       </h3>
       <p class="card-tagline">A license review that invokes 1997 thirty-day shareware logic.</p>
       <div class="card-footer">
@@ -2410,13 +2441,14 @@
         <span class="card-cat">Origin Sketch</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=pilot-debugging-theater"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/pilot-debugging-theater.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('pilot-debugging-theater', true)"
-        >Debugging Theater</a>
+          @click="selectEpisode('pilot-debugging-theater', true)"
+        >Debugging Theater</button>
       </h3>
       <p class="card-tagline">The original animated sketch: rolling the system clock back thirty days.</p>
       <div class="card-footer">

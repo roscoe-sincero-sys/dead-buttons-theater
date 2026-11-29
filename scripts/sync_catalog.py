@@ -658,13 +658,14 @@ def render_card(ep: dict) -> str:
         <span class="card-cat">{e_cat}</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep={e_id}"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/{e_id}.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('{e_id}', true)"
-        >{e_title}</a>
+          @click="selectEpisode('{e_id}', true)"
+        >{e_title}</button>
       </h3>
       <p class="card-tagline">{e_tagline}</p>
       <div class="card-footer">
