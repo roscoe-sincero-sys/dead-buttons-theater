@@ -233,6 +233,63 @@ CATEGORY_LABELS = {
     "pilot": "Origin Sketch",
 }
 
+# Ordered list of (BCP-47 srclang, display label) for WebVTT closed caption tracks.
+# English ("en") lives at captions/{slug}.vtt; all other languages live at captions/{code}/{slug}.vtt.
+CAPTION_LANGUAGES: list[tuple[str, str]] = [
+    ("en", "English"),
+    ("hi", "Hindi (Devanagari)"),
+    ("hi-Latn", "Hindi (Roman)"),
+    ("ceb", "Cebuano (Binisaya)"),
+    ("nb", "Norsk (bokmål)"),
+    ("nn", "Norsk (nynorsk)"),
+    ("de", "Deutsch"),
+    ("es", "Español"),
+    ("pl", "Polski"),
+    ("nl", "Nederlands"),
+    ("ru", "Русский"),
+    ("yue-Hant", "粵語（繁體）"),
+    ("zh-Hans", "普通话（简体）"),
+    ("te", "తెలుగు"),
+    ("ta", "தமிழ்"),
+    ("ja", "日本語"),
+    ("ko", "한국어"),
+    ("th", "ไทย"),
+    ("ms", "Bahasa Melayu"),
+    ("en-SG", "English (Singapore)"),
+    ("gd", "Gàidhlig"),
+    ("fr", "Français"),
+    ("it", "Italiano"),
+    ("en-GB-scotland", "English (Scotland)"),
+    ("en-IE", "English (Ireland)"),
+    ("ga", "Gaeilge"),
+    ("sco", "Scots"),
+    ("mi", "Te Reo Māori"),
+    ("en-NZ", "English (New Zealand)"),
+    ("en-AU", "English (Australia)"),
+    ("bn", "বাংলা"),
+    ("mr", "मराठी"),
+    ("gu", "ગુજરાતી"),
+    ("sk", "Slovenčina"),
+    ("ro", "Română"),
+    ("el", "Ελληνικά"),
+    ("tr", "Türkçe"),
+    ("ar", "العربية"),
+    ("fa", "فارسی"),
+    ("en-ZA", "English (South Africa)"),
+    ("af", "Afrikaans"),
+    ("arz", "عربي مصري"),
+    ("en-NG", "English (Nigeria)"),
+    ("pcm", "Nigerian Pidgin"),
+    ("sw", "Kiswahili"),
+    ("en-KE", "English (Kenya)"),
+    ("am", "አማርኛ"),
+    ("so", "Soomaali"),
+    ("he", "עברית"),
+    ("fi", "Suomi"),
+    ("sv-FI", "Svenska (Finland)"),
+    ("uk", "Українська"),
+]
+
 
 def probe_video(path: Path) -> tuple[float, int, int]:
     cmd = [
@@ -368,6 +425,15 @@ def generate_captions(
         vtt_path.write_text(srt_to_vtt(srt_text), encoding="utf-8")
 
 
+def collect_caption_tracks(slug: str) -> list[dict[str, str]]:
+    tracks: list[dict[str, str]] = []
+    for code, label in CAPTION_LANGUAGES:
+        rel = f"captions/{slug}.vtt" if code == "en" else f"captions/{code}/{slug}.vtt"
+        if (ROOT / rel).exists():
+            tracks.append({"lang": code, "label": label, "src": rel})
+    return tracks
+
+
 def parse_episode(path: Path) -> dict:
     stem = path.stem
     m = re.match(r"^Dead_Buttons_(\d+)_(.+)$", stem, re.IGNORECASE)
@@ -397,6 +463,7 @@ def parse_episode(path: Path) -> dict:
     duration, width, height = probe_video(path)
     poster_rel = f"posters/{slug}.jpg"
     captions_rel = f"captions/{slug}.vtt"
+    caption_tracks = collect_caption_tracks(slug)
     video_rel = f"Assets/{path.name}"
 
     return {
@@ -417,6 +484,7 @@ def parse_episode(path: Path) -> dict:
         "video": video_rel,
         "poster": poster_rel,
         "captions": captions_rel if (ROOT / captions_rel).exists() else None,
+        "captionTracks": caption_tracks,
         "sizeMB": round(path.stat().st_size / (1024 * 1024), 1),
     }
 
@@ -431,14 +499,13 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
     e_cat = html.escape(ep["categoryLabel"])
     e_video = html.escape(ep["video"])
     e_poster = html.escape(ep["poster"])
-    e_captions = html.escape(ep["captions"]) if ep.get("captions") else ""
     e_dur = html.escape(ep["duration"])
     e_res = html.escape(ep["resolution"])
 
-    captions_track = (
-        f'\n      <track kind="captions" src="{e_captions}" srclang="en" label="English" />'
-        if e_captions
-        else ""
+    tracks = ep.get("captionTracks") or []
+    captions_track = "".join(
+        f'\n      <track kind="captions" src="{html.escape(t["src"])}" srclang="{html.escape(t["lang"])}" label="{html.escape(t["label"])}" />'
+        for t in tracks
     )
 
     prev_btn = ""
@@ -775,6 +842,7 @@ def main() -> int:
             vtt_rel = f"captions/{ep['id']}.vtt"
             generate_captions(mp4, ROOT / vtt_rel, args.whisper_model, args.force_captions)
             ep["captions"] = vtt_rel
+            ep["captionTracks"] = collect_caption_tracks(ep["id"])
         episodes.append(ep)
 
     # Sort newest numbered episode first for display, with pilot/origin sketch at the end

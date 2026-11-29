@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.840
+Strona płatności przekracza limit czasu.
+
+00:00:04.840 --> 00:00:07.920
+Zbudowałem stronę statusu, żeby klienci nie musieli dzwonić.
+
+00:00:07.920 --> 00:00:09.000
+Gdzie jest link?
+
+00:00:09.000 --> 00:00:10.440
+Na stronie płatności.
+
+00:00:10.440 --> 00:00:12.240
+Tej, która się nie ładuje?
+
+00:00:12.240 --> 00:00:14.200
+Wkleję go na czat.
+
+00:00:14.200 --> 00:00:16.840
+Obie strony stoją na tym samym serwerze.
+
+00:00:16.840 --> 00:00:18.640
+Wyświetla się: sprawdzanie statusu.
+
+00:00:18.640 --> 00:00:19.720
+Co sprawdza?
+
+00:00:19.720 --> 00:00:21.400
+Czy strona się załaduje.
+
+00:00:21.400 --> 00:00:23.120
+U mnie jest na zielono.
+
+00:00:23.120 --> 00:00:25.040
+Wszystkie systemy sprawne.
+
+00:00:25.040 --> 00:00:27.160
+To podgląd na twoim laptopie.
+
+00:00:27.160 --> 00:00:28.560
+To ta sama strona.
+
+00:00:28.560 --> 00:00:29.980
+Wersja na żywo pokazuje brak odpowiedzi.
+
+00:00:29.994 --> 00:00:31.994
+Mamy wysłać maila o awarii?
+
+00:00:31.994 --> 00:00:34.994
+Wyślemy go, gdy strona statusu potwierdzi awarię.
+
+00:00:34.994 --> 00:00:36.994
+Ja mogę potwierdzić awarię.
+
+00:00:36.994 --> 00:00:38.994
+Nie jesteś stroną statusu.
+
+00:00:38.994 --> 00:00:39.994
+Przycisk „Wyślij” jest szary.
+
+00:00:39.994 --> 00:00:42.994
+Odblokuje się, kiedy wróci wynik sprawdzenia statusu.
+
+00:00:42.994 --> 00:00:45.994
+Jaki jest jego status? Sprawdzanie.

@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+A fixed the duplicate peyments.
+
+00:00:05.000 --> 00:00:06.000
+Aw tests passed.
+
+00:00:06.000 --> 00:00:08.920
+A'll try ane peyment wi the customer accoont.
+
+00:00:08.920 --> 00:00:10.720
+We tested that awready.
+
+00:00:10.720 --> 00:00:13.080
+Afore or efter the last chynge.
+
+00:00:13.080 --> 00:00:14.720
+Richt afore.
+
+00:00:14.720 --> 00:00:16.800
+The last chynge wis juist the button.
+
+00:00:16.800 --> 00:00:19.400
+The button's grey an A haenae clicked it.
+
+00:00:19.400 --> 00:00:21.360
+Let me read the test.
+
+00:00:21.360 --> 00:00:23.640
+Click pay now twice.
+
+00:00:23.640 --> 00:00:25.360
+Expect fewer nor twa peyments.
+
+00:00:25.360 --> 00:00:26.860
+It passed.
+
+00:00:26.860 --> 00:00:27.860
+We got zero.
+
+00:00:27.860 --> 00:00:29.800
+Zero is fewer nor twa.
+
+00:00:29.994 --> 00:00:30.994
+Exactly.
+
+00:00:30.994 --> 00:00:33.274
+It's also fewer nor ane.
+
+00:00:33.274 --> 00:00:35.754
+Wis thare a test for ane successfu peyment?
+
+00:00:35.754 --> 00:00:37.474
+Thare wisnae a ticket for that.
+
+00:00:37.474 --> 00:00:39.434
+A've added the test.
+
+00:00:39.434 --> 00:00:41.514
+Let's rin it.
+
+00:00:41.514 --> 00:00:42.714
+Still grey.
+
+00:00:42.714 --> 00:00:44.674
+Expected ane.
+
+00:00:44.674 --> 00:00:45.834
+Got zero.
+
+00:00:45.834 --> 00:00:47.834
+We'll mak that a kent issue.
+
+00:00:47.834 --> 00:00:50.074
+The duplicate peyment fix can ship.
+
+00:00:50.074 --> 00:00:52.874
+Suld A pit "cannae mak a peyment" in the release notes?
+
+00:00:52.874 --> 00:00:54.434
+Pit it unner leemitations.
+
+00:00:54.434 --> 00:00:55.754
+Plural.
+
+00:00:55.754 --> 00:00:57.674
+Juist ane.
+
+00:00:57.674 --> 00:00:59.674
+[MUISIC]
+
+00:00:59.988 --> 00:01:02.568
+(saft muisic)

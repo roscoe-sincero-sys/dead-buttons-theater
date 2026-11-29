@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Naprawiłem podwójne płatności.
+
+00:00:05.000 --> 00:00:06.000
+Wszystkie testy przeszły.
+
+00:00:06.000 --> 00:00:08.920
+Spróbuję zrobić jedną płatność z konta klienta.
+
+00:00:08.920 --> 00:00:10.720
+Już to testowaliśmy.
+
+00:00:10.720 --> 00:00:13.080
+Przed ostatnią zmianą czy po?
+
+00:00:13.080 --> 00:00:14.720
+Tuż przed.
+
+00:00:14.720 --> 00:00:16.800
+Ostatnia zmiana dotyczyła tylko przycisku.
+
+00:00:16.800 --> 00:00:19.400
+Przycisk jest szary i go nie kliknąłem.
+
+00:00:19.400 --> 00:00:21.360
+Przeczytam ten test.
+
+00:00:21.360 --> 00:00:23.640
+Kliknij „Zapłać teraz” dwa razy.
+
+00:00:23.640 --> 00:00:25.360
+Oczekuj mniej niż dwóch płatności.
+
+00:00:25.360 --> 00:00:26.860
+Przeszedł.
+
+00:00:26.860 --> 00:00:27.860
+Dostaliśmy zero.
+
+00:00:27.860 --> 00:00:29.800
+Zero to mniej niż dwa.
+
+00:00:29.994 --> 00:00:30.994
+Dokładnie.
+
+00:00:30.994 --> 00:00:33.274
+To też mniej niż jeden.
+
+00:00:33.274 --> 00:00:35.754
+Czy był test na jedną udaną płatność?
+
+00:00:35.754 --> 00:00:37.474
+Nie było na to zgłoszenia.
+
+00:00:37.474 --> 00:00:39.434
+Dodałem ten test.
+
+00:00:39.434 --> 00:00:41.514
+Odpalmy go.
+
+00:00:41.514 --> 00:00:42.714
+Nadal szary.
+
+00:00:42.714 --> 00:00:44.674
+Oczekiwano jednej.
+
+00:00:44.674 --> 00:00:45.834
+Otrzymano zero.
+
+00:00:45.834 --> 00:00:47.834
+Wpiszemy to jako znany problem.
+
+00:00:47.834 --> 00:00:50.074
+Poprawka podwójnych płatności może iść na produkcję.
+
+00:00:50.074 --> 00:00:52.874
+Mam wpisać w informacjach o wydaniu „nie można dokonać płatności”?
+
+00:00:52.874 --> 00:00:54.434
+Wpisz to w sekcji ograniczeń.
+
+00:00:54.434 --> 00:00:55.754
+W liczbie mnogiej.
+
+00:00:55.754 --> 00:00:57.674
+Jest tylko jedno.
+
+00:00:57.674 --> 00:00:59.674
+[MUZYKA]
+
+00:00:59.988 --> 00:01:02.568
+(łagodna muzyka)

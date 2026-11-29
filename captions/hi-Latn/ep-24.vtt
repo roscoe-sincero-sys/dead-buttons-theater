@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.560
+Humein ek number chahiye.
+
+00:00:04.560 --> 00:00:06.720
+Humne Tuesday ko kitna jama kiya?
+
+00:00:06.720 --> 00:00:09.360
+Maine payments export khola hai.
+
+00:00:09.360 --> 00:00:11.280
+Ismein 800 columns hain.
+
+00:00:11.280 --> 00:00:13.200
+Jo columns nahi chahiye unhe hide kar do.
+
+00:00:13.200 --> 00:00:15.160
+Hide columns gray hai.
+
+00:00:15.160 --> 00:00:17.360
+Pehle column select karo.
+
+00:00:17.360 --> 00:00:19.280
+Phir hide par click karo.
+
+00:00:19.280 --> 00:00:20.760
+Abhi bhi gray hai.
+
+00:00:20.760 --> 00:00:22.720
+Report read-only hai.
+
+00:00:22.720 --> 00:00:25.160
+Shuru ke kuch columns kya hain?
+
+00:00:25.160 --> 00:00:27.160
+Exported by.
+
+00:00:27.160 --> 00:00:28.160
+Exported at.
+
+00:00:28.160 --> 00:00:29.360
+Export ka timezone.
+
+00:00:29.994 --> 00:00:31.954
+"mount" search karo.
+
+00:00:31.954 --> 00:00:33.894
+Ek result.
+
+00:00:33.894 --> 00:00:35.694
+Column 800.
+
+00:00:35.694 --> 00:00:36.994
+Badhiya.
+
+00:00:36.994 --> 00:00:38.394
+Amount kitna hai?
+
+00:00:38.394 --> 00:00:40.594
+Column ka naam notes hai.
+
+00:00:40.594 --> 00:00:43.094
+Usmein likha hai "amount not included".
+
+00:00:43.094 --> 00:00:44.794
+Kya kisi ke paas total hai?
+
+00:00:44.794 --> 00:00:46.994
+Mujhe payment totals mil gaye.
+
+00:00:46.994 --> 00:00:48.394
+Sirf ek column hai.
+
+00:00:48.394 --> 00:00:50.194
+Aur usmein woh number hai.
+
+00:00:50.194 --> 00:00:51.594
+Woh chauda wala bhejo.
+
+00:00:51.594 --> 00:00:54.394
+Unhe dikhna chahiye ki ismein kitni mehnat lagi hai.

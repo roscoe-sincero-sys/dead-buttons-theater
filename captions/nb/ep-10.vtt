@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Jeg fikset duplikatbetalingene.
+
+00:00:05.000 --> 00:00:06.000
+Alle testene besto.
+
+00:00:06.000 --> 00:00:08.920
+Jeg prøver én betaling med kundekontoen.
+
+00:00:08.920 --> 00:00:10.720
+Det har vi allerede testet.
+
+00:00:10.720 --> 00:00:13.080
+Før eller etter den siste endringen?
+
+00:00:13.080 --> 00:00:14.720
+Rett før.
+
+00:00:14.720 --> 00:00:16.800
+Den siste endringen var bare knappen.
+
+00:00:16.800 --> 00:00:19.400
+Knappen er grå, og jeg har ikke klikket på den.
+
+00:00:19.400 --> 00:00:21.360
+La meg lese testen.
+
+00:00:21.360 --> 00:00:23.640
+Klikk «Betal nå» to ganger.
+
+00:00:23.640 --> 00:00:25.360
+Forvent færre enn to betalinger.
+
+00:00:25.360 --> 00:00:26.860
+Den besto.
+
+00:00:26.860 --> 00:00:27.860
+Vi fikk null.
+
+00:00:27.860 --> 00:00:29.800
+Null er færre enn to.
+
+00:00:29.994 --> 00:00:30.994
+Nettopp.
+
+00:00:30.994 --> 00:00:33.274
+Det er også færre enn én.
+
+00:00:33.274 --> 00:00:35.754
+Fantes det en test for én vellykket betaling?
+
+00:00:35.754 --> 00:00:37.474
+Det var ingen sak på det.
+
+00:00:37.474 --> 00:00:39.434
+Jeg har lagt til testen.
+
+00:00:39.434 --> 00:00:41.514
+La oss kjøre den.
+
+00:00:41.514 --> 00:00:42.714
+Fortsatt grå.
+
+00:00:42.714 --> 00:00:44.674
+Forventet én.
+
+00:00:44.674 --> 00:00:45.834
+Fikk null.
+
+00:00:45.834 --> 00:00:47.834
+Vi gjør det til en kjent feil.
+
+00:00:47.834 --> 00:00:50.074
+Fiksen for duplikatbetalinger kan sendes ut.
+
+00:00:50.074 --> 00:00:52.874
+Skal jeg skrive «kan ikke gjennomføre betaling» i utgivelsesnotatene?
+
+00:00:52.874 --> 00:00:54.434
+Sett det under begrensninger.
+
+00:00:54.434 --> 00:00:55.754
+Flertall.
+
+00:00:55.754 --> 00:00:57.674
+Bare én.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIKK]
+
+00:00:59.988 --> 00:01:02.568
+(rolig musikk)

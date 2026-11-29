@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+J'ai réparé Payer maintenant.
+
+00:00:04.600 --> 00:00:06.320
+Déploie-le sur prod1.
+
+00:00:06.320 --> 00:00:08.120
+Lequel des prod1 ?
+
+00:00:08.120 --> 00:00:10.440
+J'en vois trois qui y ressemblent.
+
+00:00:10.440 --> 00:00:12.320
+Celui sur lequel j'ai déployé.
+
+00:00:12.320 --> 00:00:14.680
+Déployer est grisé tant que je ne choisis pas de serveur.
+
+00:00:14.680 --> 00:00:17.360
+Clique d'abord sur le nom du serveur, Pinky.
+
+00:00:17.360 --> 00:00:19.800
+C'est pour ça que je demande lequel.
+
+00:00:19.800 --> 00:00:22.200
+Le premier finit par un chiffre.
+
+00:00:22.200 --> 00:00:24.240
+Le deuxième finit par un l minuscule.
+
+00:00:24.240 --> 00:00:26.800
+Le troisième finit par un I majuscule.
+
+00:00:26.800 --> 00:00:29.640
+Les trois disent créé par Brain.
+
+00:00:29.640 --> 00:00:30.140
+Celui
+
+00:00:30.140 --> 00:00:31.794
+qui sert le site public.
+
+00:00:31.794 --> 00:00:35.914
+L'historique de déploiement pointe vers celui avec le l minuscule.
+
+00:00:35.914 --> 00:00:37.514
+Sélectionné.
+
+00:00:37.514 --> 00:00:39.154
+Déployer est bleu.
+
+00:00:39.154 --> 00:00:40.434
+Attends.
+
+00:00:40.434 --> 00:00:42.474
+Donne-lui d'abord un nom explicite.
+
+00:00:42.474 --> 00:00:44.434
+Je vais l'appeler production un.
+
+00:00:44.434 --> 00:00:46.634
+Il y a déjà un production un.
+
+00:00:46.634 --> 00:00:48.794
+Alors ajoute un 1 à la fin.
+
+00:00:48.794 --> 00:00:51.034
+Un chiffre cette fois ?

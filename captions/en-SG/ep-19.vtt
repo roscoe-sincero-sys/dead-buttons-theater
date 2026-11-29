@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.640
+The payment site is down with a privacy error.
+
+00:00:04.640 --> 00:00:06.440
+I've got it open on my phone.
+
+00:00:06.440 --> 00:00:07.680
+Same address?
+
+00:00:07.680 --> 00:00:09.440
+Same address.
+
+00:00:09.440 --> 00:00:10.920
+I'm on mobile data.
+
+00:00:10.920 --> 00:00:13.440
+Try it on the office Wi-Fi.
+
+00:00:13.440 --> 00:00:15.840
+Now it says your connection is not private.
+
+00:00:15.840 --> 00:00:17.200
+Refresh it.
+
+00:00:17.200 --> 00:00:18.800
+I did already.
+
+00:00:18.800 --> 00:00:20.640
+It refreshed the warning.
+
+00:00:20.640 --> 00:00:24.560
+The office network shows a different certificate.
+
+00:00:24.560 --> 00:00:26.800
+Pinky's phone doesn't trust it.
+
+00:00:26.800 --> 00:00:28.160
+Should I tell customers?
+
+00:00:28.160 --> 00:00:30.160
+Customers can get in.
+
+00:00:30.160 --> 00:00:33.354
+We reproduced the warning on the office network.
+
+00:00:33.354 --> 00:00:35.154
+Then switch off Wi-Fi lah.
+
+00:00:35.154 --> 00:00:36.254
+Right.
+
+00:00:36.254 --> 00:00:37.854
+Same phone.
+
+00:00:37.854 --> 00:00:40.054
+The payments page is back.
+
+00:00:40.054 --> 00:00:41.554
+So we have a workaround.
+
+00:00:41.554 --> 00:00:42.754
+For the phones.
+
+00:00:42.754 --> 00:00:45.314
+What do I tell people at their desks?
+
+00:00:45.314 --> 00:00:47.154
+Test it from the carpark.
+
+00:00:47.154 --> 00:00:48.834
+I'm still at my desk.
+
+00:00:48.834 --> 00:00:51.954
+It worked as soon as I switched networks.
+
+00:00:51.954 --> 00:00:54.274
+Can we make the workaround easier to remember?
+
+00:00:54.274 --> 00:00:57.274
+I'll add carpark to the list of supported environments.
+
+00:00:57.274 --> 00:00:58.474
+Production.
+
+00:00:58.474 --> 00:01:00.474
+Staging.
+
+00:01:00.474 --> 00:01:01.988
+Carpark.

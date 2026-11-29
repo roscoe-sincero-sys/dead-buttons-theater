@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+I don fix di duplicate payments.
+
+00:00:05.000 --> 00:00:06.000
+All tests pass.
+
+00:00:06.000 --> 00:00:08.920
+I go try one payment with di customer account.
+
+00:00:08.920 --> 00:00:10.720
+We don test dat one already.
+
+00:00:10.720 --> 00:00:13.080
+Before or after di last change?
+
+00:00:13.080 --> 00:00:14.720
+Just before am.
+
+00:00:14.720 --> 00:00:16.800
+Di last change na just di button.
+
+00:00:16.800 --> 00:00:19.400
+Di button dey gray and I never click am.
+
+00:00:19.400 --> 00:00:21.360
+Make I read di test.
+
+00:00:21.360 --> 00:00:23.640
+Click Pay Now two times.
+
+00:00:23.640 --> 00:00:25.360
+Expect payments wey no reach two.
+
+00:00:25.360 --> 00:00:26.860
+E pass.
+
+00:00:26.860 --> 00:00:27.860
+We get zero.
+
+00:00:27.860 --> 00:00:29.800
+Zero no reach two.
+
+00:00:29.994 --> 00:00:30.994
+Exactly.
+
+00:00:30.994 --> 00:00:33.274
+E still no reach one.
+
+00:00:33.274 --> 00:00:35.754
+Test dey for one successful payment?
+
+00:00:35.754 --> 00:00:37.474
+Ticket no dey for dat one.
+
+00:00:37.474 --> 00:00:39.434
+I don add di test.
+
+00:00:39.434 --> 00:00:41.514
+Make we run am.
+
+00:00:41.514 --> 00:00:42.714
+Still dey gray.
+
+00:00:42.714 --> 00:00:44.674
+We expect one.
+
+00:00:44.674 --> 00:00:45.834
+We get zero.
+
+00:00:45.834 --> 00:00:47.834
+We go call dat one known issue.
+
+00:00:47.834 --> 00:00:50.074
+Di duplicate payment fix fit go live.
+
+00:00:50.074 --> 00:00:52.874
+Make I put "no fit make payment" for di release notes?
+
+00:00:52.874 --> 00:00:54.434
+Put am under limitations.
+
+00:00:54.434 --> 00:00:55.754
+Plural.
+
+00:00:55.754 --> 00:00:57.674
+Just one.
+
+00:00:57.674 --> 00:00:59.674
+[MUSIC]
+
+00:00:59.988 --> 00:01:02.568
+(soft music)

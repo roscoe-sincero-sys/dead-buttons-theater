@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Ik heb de dubbele betalingen gefixt.
+
+00:00:05.000 --> 00:00:06.000
+Alle tests zijn geslaagd.
+
+00:00:06.000 --> 00:00:08.920
+Ik probeer één betaling met het klantaccount.
+
+00:00:08.920 --> 00:00:10.720
+Dat hebben we al getest.
+
+00:00:10.720 --> 00:00:13.080
+Voor of na de laatste wijziging?
+
+00:00:13.080 --> 00:00:14.720
+Vlak ervoor.
+
+00:00:14.720 --> 00:00:16.800
+De laatste wijziging was alleen de knop.
+
+00:00:16.800 --> 00:00:19.400
+De knop is grijs en ik heb nog niet geklikt.
+
+00:00:19.400 --> 00:00:21.360
+Ik lees de test wel voor.
+
+00:00:21.360 --> 00:00:23.640
+Klik twee keer op Nu betalen.
+
+00:00:23.640 --> 00:00:25.360
+Verwacht minder dan twee betalingen.
+
+00:00:25.360 --> 00:00:26.860
+Hij is geslaagd.
+
+00:00:26.860 --> 00:00:27.860
+We kregen er nul.
+
+00:00:27.860 --> 00:00:29.800
+Nul is minder dan twee.
+
+00:00:29.994 --> 00:00:30.994
+Precies.
+
+00:00:30.994 --> 00:00:33.274
+Het is ook minder dan één.
+
+00:00:33.274 --> 00:00:35.754
+Was er een test voor één geslaagde betaling?
+
+00:00:35.754 --> 00:00:37.474
+Daar was geen ticket voor.
+
+00:00:37.474 --> 00:00:39.434
+Ik heb de test toegevoegd.
+
+00:00:39.434 --> 00:00:41.514
+Laten we hem draaien.
+
+00:00:41.514 --> 00:00:42.714
+Nog steeds grijs.
+
+00:00:42.714 --> 00:00:44.674
+Verwacht: één.
+
+00:00:44.674 --> 00:00:45.834
+Resultaat: nul.
+
+00:00:45.834 --> 00:00:47.834
+Dan maken we daar een bekend probleem van.
+
+00:00:47.834 --> 00:00:50.074
+De fix voor dubbele betalingen kan live.
+
+00:00:50.074 --> 00:00:52.874
+Moet ik "kan geen betaling doen" in de release notes zetten?
+
+00:00:52.874 --> 00:00:54.434
+Zet het onder beperkingen.
+
+00:00:54.434 --> 00:00:55.754
+Meervoud.
+
+00:00:55.754 --> 00:00:57.674
+Gewoon één.
+
+00:00:57.674 --> 00:00:59.674
+[MUZIEK]
+
+00:00:59.988 --> 00:01:02.568
+(rustige muziek)

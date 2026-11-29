@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Ho risolto i pagamenti duplicati.
+
+00:00:05.000 --> 00:00:06.000
+Tutti i test sono passati.
+
+00:00:06.000 --> 00:00:08.920
+Provo un pagamento dall'account cliente.
+
+00:00:08.920 --> 00:00:10.720
+Lo abbiamo già testato.
+
+00:00:10.720 --> 00:00:13.080
+Prima o dopo l'ultima modifica?
+
+00:00:13.080 --> 00:00:14.720
+Subito prima.
+
+00:00:14.720 --> 00:00:16.800
+L'ultima modifica era solo sul pulsante.
+
+00:00:16.800 --> 00:00:19.400
+Il pulsante è grigio e non l'ho cliccato.
+
+00:00:19.400 --> 00:00:21.360
+Fammi leggere il test.
+
+00:00:21.360 --> 00:00:23.640
+Clicca Paga ora due volte.
+
+00:00:23.640 --> 00:00:25.360
+Attesi meno di due pagamenti.
+
+00:00:25.360 --> 00:00:26.860
+È passato.
+
+00:00:26.860 --> 00:00:27.860
+Ne abbiamo ottenuti zero.
+
+00:00:27.860 --> 00:00:29.800
+Zero è meno di due.
+
+00:00:29.994 --> 00:00:30.994
+Esatto.
+
+00:00:30.994 --> 00:00:33.274
+È anche meno di uno.
+
+00:00:33.274 --> 00:00:35.754
+C'era un test per un pagamento riuscito?
+
+00:00:35.754 --> 00:00:37.474
+Non c'era un ticket per quello.
+
+00:00:37.474 --> 00:00:39.434
+Ho aggiunto il test.
+
+00:00:39.434 --> 00:00:41.514
+Lanciamolo.
+
+00:00:41.514 --> 00:00:42.714
+Ancora grigio.
+
+00:00:42.714 --> 00:00:44.674
+Atteso uno.
+
+00:00:44.674 --> 00:00:45.834
+Ottenuti zero.
+
+00:00:45.834 --> 00:00:47.834
+Lo mettiamo nei problemi noti.
+
+00:00:47.834 --> 00:00:50.074
+Il fix per i pagamenti duplicati può andare in rilascio.
+
+00:00:50.074 --> 00:00:52.874
+Scrivo «impossibile effettuare pagamenti» nelle note di rilascio?
+
+00:00:52.874 --> 00:00:54.434
+Mettilo sotto limitazioni.
+
+00:00:54.434 --> 00:00:55.754
+Al plurale.
+
+00:00:55.754 --> 00:00:57.674
+Solo una.
+
+00:00:57.674 --> 00:00:59.674
+[MUSICA]
+
+00:00:59.988 --> 00:01:02.568
+(musica leggera)

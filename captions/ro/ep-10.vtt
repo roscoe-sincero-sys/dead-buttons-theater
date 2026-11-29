@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Am reparat plățile duplicate.
+
+00:00:05.000 --> 00:00:06.000
+Toate testele au trecut.
+
+00:00:06.000 --> 00:00:08.920
+Încerc o plată de pe contul de client.
+
+00:00:08.920 --> 00:00:10.720
+Am testat asta deja.
+
+00:00:10.720 --> 00:00:13.080
+Înainte sau după ultima modificare?
+
+00:00:13.080 --> 00:00:14.720
+Chiar înainte.
+
+00:00:14.720 --> 00:00:16.800
+Ultima modificare a fost doar la buton.
+
+00:00:16.800 --> 00:00:19.400
+Butonul e gri și nici n-am dat clic pe el.
+
+00:00:19.400 --> 00:00:21.360
+Lasă-mă să citesc testul.
+
+00:00:21.360 --> 00:00:23.640
+Dă clic pe Pay Now de două ori.
+
+00:00:23.640 --> 00:00:25.360
+Se așteaptă mai puțin de două plăți.
+
+00:00:25.360 --> 00:00:26.860
+A trecut.
+
+00:00:26.860 --> 00:00:27.860
+Am obținut zero.
+
+00:00:27.860 --> 00:00:29.800
+Zero e mai puțin decât două.
+
+00:00:29.994 --> 00:00:30.994
+Exact.
+
+00:00:30.994 --> 00:00:33.274
+E și mai puțin decât una.
+
+00:00:33.274 --> 00:00:35.754
+Exista vreun test pentru o plată reușită?
+
+00:00:35.754 --> 00:00:37.474
+Nu era niciun tichet pentru asta.
+
+00:00:37.474 --> 00:00:39.434
+Am adăugat testul.
+
+00:00:39.434 --> 00:00:41.514
+Hai să-l rulăm.
+
+00:00:41.514 --> 00:00:42.714
+Tot gri e.
+
+00:00:42.714 --> 00:00:44.674
+Așteptat: una.
+
+00:00:44.674 --> 00:00:45.834
+Obținut: zero.
+
+00:00:45.834 --> 00:00:47.834
+O trecem la probleme cunoscute.
+
+00:00:47.834 --> 00:00:50.074
+Corecția pentru plăți duplicate poate fi lansată.
+
+00:00:50.074 --> 00:00:52.874
+Să trec "nu se poate face o plată" în notele de lansare?
+
+00:00:52.874 --> 00:00:54.434
+Pune-o la limitări.
+
+00:00:54.434 --> 00:00:55.754
+La plural.
+
+00:00:55.754 --> 00:00:57.674
+E doar una.
+
+00:00:57.674 --> 00:00:59.674
+[MUZICĂ]
+
+00:00:59.988 --> 00:01:02.568
+(muzică ușoară)

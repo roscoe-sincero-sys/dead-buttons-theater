@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.640
+The peyment site is doun wi privacy.
+
+00:00:04.640 --> 00:00:06.440
+A've got it open on ma phone.
+
+00:00:06.440 --> 00:00:07.680
+Same address?
+
+00:00:07.680 --> 00:00:09.440
+Same address.
+
+00:00:09.440 --> 00:00:10.920
+A'm on mobile data.
+
+00:00:10.920 --> 00:00:13.440
+Try it on the office Wi-Fi.
+
+00:00:13.440 --> 00:00:15.840
+Nou it says yer connection is no private.
+
+00:00:15.840 --> 00:00:17.200
+Refresh it.
+
+00:00:17.200 --> 00:00:18.800
+A did.
+
+00:00:18.800 --> 00:00:20.640
+It refreshed the warnin.
+
+00:00:20.640 --> 00:00:24.560
+The office network shaws a different certificate.
+
+00:00:24.560 --> 00:00:26.800
+Pinky's phone disnae trust it.
+
+00:00:26.800 --> 00:00:28.160
+Suld A tell customers?
+
+00:00:28.160 --> 00:00:30.160
+Customers can get in.
+
+00:00:30.160 --> 00:00:33.354
+We reproduced the warnin on the office network.
+
+00:00:33.354 --> 00:00:35.154
+Syne switch aff Wi-Fi.
+
+00:00:35.154 --> 00:00:36.254
+Richt.
+
+00:00:36.254 --> 00:00:37.854
+Same phone.
+
+00:00:37.854 --> 00:00:40.054
+The peyments page is back.
+
+00:00:40.054 --> 00:00:41.554
+Sae we hae a warkaroond.
+
+00:00:41.554 --> 00:00:42.754
+For the phones.
+
+00:00:42.754 --> 00:00:45.314
+Whit dae A tell fowk at thair desks?
+
+00:00:45.314 --> 00:00:47.154
+Test it frae the pairkin lot.
+
+00:00:47.154 --> 00:00:48.834
+A'm still at ma desk.
+
+00:00:48.834 --> 00:00:51.954
+It wrocht as suin as A switched networks.
+
+00:00:51.954 --> 00:00:54.274
+Can we mak the warkaroond easier tae mind?
+
+00:00:54.274 --> 00:00:57.274
+A'll add pairkin lot tae the list o supported environments.
+
+00:00:57.274 --> 00:00:58.474
+Production.
+
+00:00:58.474 --> 00:01:00.474
+Stagin.
+
+00:01:00.474 --> 00:01:01.988
+pairkin lot.
