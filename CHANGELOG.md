@@ -5,6 +5,11 @@ All notable changes to **Dead Buttons Theater** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **GitHub Pages Deployment** (`.github/workflows/deploy-pages.yml` and `.nojekyll`) for automatic live publishing on every push to `main`.
+
 ## [1.0.0] - 2026-11-28
 
 ### Added

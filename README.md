@@ -2,6 +2,8 @@
 
 A widescreen workplace satire video showcase built with **HTML, CSS, HTMX, and Alpine.js**.
 
+**Live Site:** [https://roscoe-sincero-sys.github.io/dead-buttons-theater/](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)
+
 Styled after the mid-century illustrated aesthetic of the series—featuring Brain, Pinky, Harry, and Kumar—Dead Buttons Theater pairs a cinematic 16:9 screening stage with dynamic HTMX partial swaps and Alpine.js interactivity.
 
 ## Highlights
