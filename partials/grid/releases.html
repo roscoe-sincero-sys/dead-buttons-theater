@@ -1,0 +1,427 @@
+<!-- HTMX Partial: Episode Grid (releases) -->
+<div class="shelf-meta-bar">
+  <span class="shelf-label">Releases &amp; QA</span>
+  <span class="shelf-count">6 widescreen sketches</span>
+</div>
+<div class="episode-grid" data-category="releases">
+  <article
+    class="episode-card"
+    data-ep-id="ep-18"
+    data-ep-num="18"
+    data-title="no changes"
+    data-room="post-mortem"
+    data-tagline="nothing was touched between friday afternoon and monday&#x27;s incident."
+    :class="{
+      'is-current': currentId === 'ep-18',
+      'is-watched': isWatched('ep-18')
+    }"
+    x-show="matchesFilters('ep-18', `no changes`, `post-mortem`, `nothing was touched between friday afternoon and monday&#x27;s incident.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/ep-18.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('ep-18', true)"
+      aria-label="Play EP. 18: No Changes"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/ep-18.jpg"
+          alt="No Changes — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">EP. 18</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(18)" x-cloak>NEW</span>
+        <span class="card-duration-chip">1:01</span>
+        <span class="card-playing-chip" x-show="currentId === 'ep-18'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Post-mortem</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=ep-18"
+          hx-get="partials/player/ep-18.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('ep-18', true)"
+        >No Changes</a>
+      </h3>
+      <p class="card-tagline">Nothing was touched between Friday afternoon and Monday&#x27;s incident.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-18')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-18')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-18') }"
+          @click.stop="toggleSaved('ep-18')"
+          :title="isSaved('ep-18') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('ep-18') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-14"
+    data-ep-num="14"
+    data-title="scan to pay"
+    data-room="mobile checkout"
+    data-tagline="frictionless qr payments, minus the payment."
+    :class="{
+      'is-current': currentId === 'ep-14',
+      'is-watched': isWatched('ep-14')
+    }"
+    x-show="matchesFilters('ep-14', `scan to pay`, `mobile checkout`, `frictionless qr payments, minus the payment.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/ep-14.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('ep-14', true)"
+      aria-label="Play EP. 14: Scan to Pay"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/ep-14.jpg"
+          alt="Scan to Pay — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">EP. 14</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(14)" x-cloak>NEW</span>
+        <span class="card-duration-chip">0:56</span>
+        <span class="card-playing-chip" x-show="currentId === 'ep-14'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Mobile checkout</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=ep-14"
+          hx-get="partials/player/ep-14.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('ep-14', true)"
+        >Scan to Pay</a>
+      </h3>
+      <p class="card-tagline">Frictionless QR payments, minus the payment.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-14')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-14')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-14') }"
+          @click.stop="toggleSaved('ep-14')"
+          :title="isSaved('ep-14') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('ep-14') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-10"
+    data-ep-num="10"
+    data-title="all tests passed"
+    data-room="release readiness"
+    data-tagline="green across the board—just right before the last button change."
+    :class="{
+      'is-current': currentId === 'ep-10',
+      'is-watched': isWatched('ep-10')
+    }"
+    x-show="matchesFilters('ep-10', `all tests passed`, `release readiness`, `green across the board—just right before the last button change.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/ep-10.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('ep-10', true)"
+      aria-label="Play EP. 10: All Tests Passed"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/ep-10.jpg"
+          alt="All Tests Passed — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">EP. 10</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(10)" x-cloak>NEW</span>
+        <span class="card-duration-chip">1:02</span>
+        <span class="card-playing-chip" x-show="currentId === 'ep-10'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Release readiness</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=ep-10"
+          hx-get="partials/player/ep-10.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('ep-10', true)"
+        >All Tests Passed</a>
+      </h3>
+      <p class="card-tagline">Green across the board—just right before the last button change.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-10')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-10')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-10') }"
+          @click.stop="toggleSaved('ep-10')"
+          :title="isSaved('ep-10') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('ep-10') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-08"
+    data-ep-num="8"
+    data-title="please click once"
+    data-room="checkout review"
+    data-tagline="a solemn request no user has ever honored."
+    :class="{
+      'is-current': currentId === 'ep-08',
+      'is-watched': isWatched('ep-08')
+    }"
+    x-show="matchesFilters('ep-08', `please click once`, `checkout review`, `a solemn request no user has ever honored.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/ep-08.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('ep-08', true)"
+      aria-label="Play EP. 08: Please Click Once"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/ep-08.jpg"
+          alt="Please Click Once — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">EP. 08</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(8)" x-cloak>NEW</span>
+        <span class="card-duration-chip">1:09</span>
+        <span class="card-playing-chip" x-show="currentId === 'ep-08'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Checkout review</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=ep-08"
+          hx-get="partials/player/ep-08.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('ep-08', true)"
+        >Please Click Once</a>
+      </h3>
+      <p class="card-tagline">A solemn request no user has ever honored.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-08')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-08')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-08') }"
+          @click.stop="toggleSaved('ep-08')"
+          :title="isSaved('ep-08') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('ep-08') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-07"
+    data-ep-num="7"
+    data-title="required field"
+    data-room="form validation"
+    data-tagline="one red asterisk with the power to halt an entire enterprise."
+    :class="{
+      'is-current': currentId === 'ep-07',
+      'is-watched': isWatched('ep-07')
+    }"
+    x-show="matchesFilters('ep-07', `required field`, `form validation`, `one red asterisk with the power to halt an entire enterprise.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/ep-07.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('ep-07', true)"
+      aria-label="Play EP. 07: Required Field"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/ep-07.jpg"
+          alt="Required Field — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">EP. 07</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(7)" x-cloak>NEW</span>
+        <span class="card-duration-chip">1:04</span>
+        <span class="card-playing-chip" x-show="currentId === 'ep-07'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Form validation</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=ep-07"
+          hx-get="partials/player/ep-07.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('ep-07', true)"
+        >Required Field</a>
+      </h3>
+      <p class="card-tagline">One red asterisk with the power to halt an entire enterprise.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-07')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-07')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-07') }"
+          @click.stop="toggleSaved('ep-07')"
+          :title="isSaved('ep-07') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('ep-07') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-06"
+    data-ep-num="6"
+    data-title="works for me"
+    data-room="bug triage"
+    data-tagline="the oldest closing statement in software engineering."
+    :class="{
+      'is-current': currentId === 'ep-06',
+      'is-watched': isWatched('ep-06')
+    }"
+    x-show="matchesFilters('ep-06', `works for me`, `bug triage`, `the oldest closing statement in software engineering.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/ep-06.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('ep-06', true)"
+      aria-label="Play EP. 06: Works for Me"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/ep-06.jpg"
+          alt="Works for Me — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">EP. 06</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(6)" x-cloak>NEW</span>
+        <span class="card-duration-chip">1:06</span>
+        <span class="card-playing-chip" x-show="currentId === 'ep-06'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Bug triage</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=ep-06"
+          hx-get="partials/player/ep-06.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('ep-06', true)"
+        >Works for Me</a>
+      </h3>
+      <p class="card-tagline">The oldest closing statement in software engineering.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-06')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-06')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-06') }"
+          @click.stop="toggleSaved('ep-06')"
+          :title="isSaved('ep-06') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('ep-06') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>

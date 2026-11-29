@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to **Dead Buttons Theater** are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-11-28
+
+### Added
+- **Dead Buttons Theater Web Showcase** built with HTML, CSS, HTMX 2.x, and Alpine.js 3.x.
+- **19 Widescreen Sketches** indexed from `Assets/` (Origin Sketch *Debugging Theater* + Episodes 02–19) with extracted 960×540 16:9 poster frames in `posters/`.
+- **Widescreen Screening Stage** (`#screening-stage`) swapped via HTMX with faux Google Meet chrome, live pulsing `REC ●` timecode, **Lights Out** cinema dimmer, **Binge Mode** auto-play, deep-linked **Share Incident** URLs, and chronological Previous / Up Next navigation.
+- **Return-Visitor Features**: Screening Log progress tracker (`localStorage`), **New Since Last Visit** badges, **Today's Pick**, **Surprise Me** random unwatched selector, **The Parking Lot** slide-over bookmark drawer, live search, **Unscreened Only** toggle, and interactive "Submit Feedback" dead button gag.
+- **Catalog Sync Pipeline** (`scripts/sync_catalog.py`) to scan `Assets/*.mp4`, extract posters with `ffmpeg`/`ffprobe`, and regenerate `data/episodes.json` and all HTMX partials.
+- **Viewport-Aware Fit**: Sized `.theater-frame` and `.video-viewport` using `dvh` so full 16:9 playback and controls fit on `1366×768` screens without vertical scrolling.

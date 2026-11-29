@@ -1,0 +1,135 @@
+<!-- HTMX Partial: Screening Stage for ep-03 -->
+<article
+  class="theater-frame"
+  data-episode-id="ep-03"
+  x-init="onStageLoaded('ep-03')"
+>
+  <div class="meet-chrome-bar">
+    <div class="meet-chrome-left">
+      <span class="meet-cam-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 16" width="18" height="12" fill="none">
+          <rect x="1" y="1" width="14" height="14" rx="2.5" fill="currentColor"/>
+          <path d="M16 5.5L22.5 2v12L16 10.5V5.5Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="meet-brand">Dead Buttons Theater</span>
+      <span class="meet-divider" aria-hidden="true">|</span>
+      <span class="meet-room">Alignment sync</span>
+    </div>
+    <div class="meet-chrome-right">
+      <span class="rec-indicator" :class="{ 'is-playing': isPlaying }">
+        <span class="rec-dot"></span>
+        <span class="rec-label">REC</span>
+        <span class="rec-clock" x-text="currentTimeFormatted">00:00</span>
+      </span>
+      <span class="res-pill">1920×1080</span>
+      <button
+        type="button"
+        class="chrome-btn"
+        :class="{ 'is-active': lightsOut }"
+        @click="lightsOut = !lightsOut"
+        title="Toggle Lights Out mode (L)"
+      >
+        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="video-viewport">
+    <video
+      id="main-player"
+      class="widescreen-video"
+      controls
+      playsinline
+      preload="metadata"
+      poster="posters/ep-03.jpg"
+      @play="isPlaying = true"
+      @pause="isPlaying = false"
+      @timeupdate="onTimeUpdate($event)"
+      @ended="onVideoEnded('ep-03')"
+    >
+      <source src="Assets/Dead_Buttons_03_All_in_Favor.mp4" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+
+  <div class="stage-caption-panel">
+    <div class="stage-caption-main">
+      <div class="stage-badges">
+        <span class="badge-ep">EP. 03</span>
+        <span class="badge-cat">Meetings &amp; Politics</span>
+        <span class="badge-status">Motion carried</span>
+        <span class="badge-watched" x-show="isWatched('ep-03')" x-cloak>✓ Screened</span>
+      </div>
+      <h2 class="stage-title">All in Favor</h2>
+      <p class="stage-tagline">Unanimous consensus, provided nobody checks what they voted for.</p>
+    </div>
+
+    <div class="stage-actions">
+      <button
+        type="button"
+        class="action-pill"
+        :class="{ 'is-saved': isSaved('ep-03') }"
+        @click="toggleSaved('ep-03')"
+      >
+        <span aria-hidden="true" x-text="isSaved('ep-03') ? '★' : '☆'">☆</span>
+        <span x-text="isSaved('ep-03') ? 'In Parking Lot' : 'Parking Lot'">Parking Lot</span>
+      </button>
+
+      <button
+        type="button"
+        class="action-pill"
+        @click="copyShareLink('ep-03')"
+      >
+        <span aria-hidden="true">↗</span>
+        <span x-text="copiedId === 'ep-03' ? 'Link Copied!' : 'Share Incident'">Share Incident</span>
+      </button>
+
+      <button
+        type="button"
+        class="action-pill"
+        :class="{ 'is-active': autoPlayNext }"
+        @click="toggleAutoPlay()"
+        title="Automatically play the next episode when this one finishes"
+      >
+        <span aria-hidden="true">⟳</span>
+        <span x-text="autoPlayNext ? 'Binge: ON' : 'Binge: OFF'">Binge: ON</span>
+      </button>
+
+      <span class="duration-chip">1:19</span>
+    </div>
+  </div>
+
+  <div class="stage-nav-bar">
+    
+        <button
+          class="stage-nav-btn"
+          hx-get="partials/player/ep-02.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-02')"
+          title="Previous: For the Record (Shortcut: [)"
+        >
+          <span class="nav-arrow" aria-hidden="true">←</span>
+          <span class="nav-meta">
+            <small>Previous</small>
+            <strong>EP. 02 · For the Record</strong>
+          </span>
+        </button>
+    
+        <button
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-04.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-04')"
+          title="Next: Slide Two (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 04 · Slide Two</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
+  </div>
+</article>

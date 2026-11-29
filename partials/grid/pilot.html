@@ -1,0 +1,77 @@
+<!-- HTMX Partial: Episode Grid (pilot) -->
+<div class="shelf-meta-bar">
+  <span class="shelf-label">Origin Sketch</span>
+  <span class="shelf-count">1 widescreen sketch</span>
+</div>
+<div class="episode-grid" data-category="pilot">
+  <article
+    class="episode-card"
+    data-ep-id="pilot-debugging-theater"
+    data-ep-num="0"
+    data-title="debugging theater"
+    data-room="license recovery"
+    data-tagline="the original animated sketch: rolling the system clock back thirty days."
+    :class="{
+      'is-current': currentId === 'pilot-debugging-theater',
+      'is-watched': isWatched('pilot-debugging-theater')
+    }"
+    x-show="matchesFilters('pilot-debugging-theater', `debugging theater`, `license recovery`, `the original animated sketch: rolling the system clock back thirty days.`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/pilot-debugging-theater.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('pilot-debugging-theater', true)"
+      aria-label="Play ORIGIN: Debugging Theater"
+    >
+      <div class="poster-wrap">
+        <img
+          src="posters/pilot-debugging-theater.jpg"
+          alt="Debugging Theater — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">ORIGIN</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit(0)" x-cloak>NEW</span>
+        <span class="card-duration-chip">1:53</span>
+        <span class="card-playing-chip" x-show="currentId === 'pilot-debugging-theater'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">License recovery</span>
+        <span class="card-cat">Origin Sketch</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep=pilot-debugging-theater"
+          hx-get="partials/player/pilot-debugging-theater.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('pilot-debugging-theater', true)"
+        >Debugging Theater</a>
+      </h3>
+      <p class="card-tagline">The original animated sketch: rolling the system clock back thirty days.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('pilot-debugging-theater')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('pilot-debugging-theater')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('pilot-debugging-theater') }"
+          @click.stop="toggleSaved('pilot-debugging-theater')"
+          :title="isSaved('pilot-debugging-theater') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('pilot-debugging-theater') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+</div>

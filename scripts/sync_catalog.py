@@ -1,0 +1,620 @@
+#!/usr/bin/env python3
+"""
+Dead Buttons Theater — Catalog & HTMX Partial Generator
+Scans Assets/*.mp4, extracts 16:9 poster frames via ffmpeg, reads metadata via ffprobe,
+and generates data/episodes.json plus HTMX HTML partials in partials/.
+
+Run whenever new videos are added to Assets/:
+    python scripts/sync_catalog.py
+    python scripts/sync_catalog.py --force-posters
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS_DIR = ROOT / "Assets"
+POSTERS_DIR = ROOT / "posters"
+DATA_DIR = ROOT / "data"
+PARTIALS_DIR = ROOT / "partials"
+PLAYER_PARTIALS_DIR = PARTIALS_DIR / "player"
+GRID_PARTIALS_DIR = PARTIALS_DIR / "grid"
+
+# Curated editorial metadata for known episodes (new videos get automatic defaults)
+CURATED = {
+    "02": {
+        "category": "meetings",
+        "room": "License review",
+        "tagline": "A license review that invokes 1997 thirty-day shareware logic.",
+        "status": "Clicks accepted: 0",
+    },
+    "03": {
+        "category": "meetings",
+        "room": "Alignment sync",
+        "tagline": "Unanimous consensus, provided nobody checks what they voted for.",
+        "status": "Motion carried",
+    },
+    "04": {
+        "category": "meetings",
+        "room": "Quarterly deck",
+        "tagline": "Everyone has a note on the deck. Nobody has reached slide three.",
+        "status": "Still on slide 2",
+    },
+    "05": {
+        "category": "meetings",
+        "room": "Follow-up thread",
+        "tagline": "Circling back with warm regards and escalating urgency.",
+        "status": "Per my last email",
+    },
+    "06": {
+        "category": "releases",
+        "room": "Bug triage",
+        "tagline": "The oldest closing statement in software engineering.",
+        "status": "Cannot reproduce",
+    },
+    "07": {
+        "category": "releases",
+        "room": "Form validation",
+        "tagline": "One red asterisk with the power to halt an entire enterprise.",
+        "status": "Field required*",
+    },
+    "08": {
+        "category": "releases",
+        "room": "Checkout review",
+        "tagline": "A solemn request no user has ever honored.",
+        "status": "Processing…",
+    },
+    "09": {
+        "category": "meetings",
+        "room": "Quick sidebar",
+        "tagline": "Said while the red recording indicator is visibly blinking.",
+        "status": "REC ● Active",
+    },
+    "10": {
+        "category": "releases",
+        "room": "Release readiness",
+        "tagline": "Green across the board—just right before the last button change.",
+        "status": "100% passing",
+    },
+    "11": {
+        "category": "ops",
+        "room": "Support portal",
+        "tagline": "Empowering customers to reach the exact same dead end independently.",
+        "status": "Ticket closed",
+    },
+    "12": {
+        "category": "ops",
+        "room": "Phone tree",
+        "tagline": "Our menu options have recently changed. Please listen carefully.",
+        "status": "Hold music active",
+    },
+    "13": {
+        "category": "ops",
+        "room": "Customer pulse",
+        "tagline": "Submitted directly into a write-only database.",
+        "status": "Thank you!",
+    },
+    "14": {
+        "category": "releases",
+        "room": "Mobile checkout",
+        "tagline": "Frictionless QR payments, minus the payment.",
+        "status": "QR expired",
+    },
+    "15": {
+        "category": "ops",
+        "room": "Incident bridge",
+        "tagline": "All systems operational, according to the only system still up.",
+        "status": "99.99% nominal",
+    },
+    "16": {
+        "category": "ops",
+        "room": "Change window",
+        "tagline": "Unplanned outages, retroactively scheduled for your convenience.",
+        "status": "Window extended",
+    },
+    "17": {
+        "category": "meetings",
+        "room": "Knowledge transfer",
+        "tagline": "A smooth transition where every critical detail stays in someone's head.",
+        "status": "See wiki (404)",
+    },
+    "18": {
+        "category": "releases",
+        "room": "Post-mortem",
+        "tagline": "Nothing was touched between Friday afternoon and Monday's incident.",
+        "status": "Diff: 0 files",
+    },
+    "19": {
+        "category": "meetings",
+        "room": "Network test",
+        "tagline": "Where great questions go to await a follow-up that never arrives.",
+        "status": "Tabled indefinitely",
+    },
+    "pilot": {
+        "category": "pilot",
+        "room": "License recovery",
+        "tagline": "The original animated sketch: rolling the system clock back thirty days.",
+        "status": "Clock rolled back",
+    },
+}
+
+CATEGORY_LABELS = {
+    "all": "All Incidents",
+    "meetings": "Meetings & Politics",
+    "releases": "Releases & QA",
+    "ops": "Ops & Outages",
+    "pilot": "Origin Sketch",
+}
+
+
+def probe_video(path: Path) -> tuple[float, int, int]:
+    cmd = [
+        "ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_entries",
+        "stream=width,height",
+        "-show_entries",
+        "format=duration",
+        "-of",
+        "json",
+        str(path),
+    ]
+    res = subprocess.run(cmd, capture_output=True, text=True, check=True)
+    data = json.loads(res.stdout)
+    stream = data["streams"][0]
+    duration = float(data["format"]["duration"])
+    return duration, int(stream["width"]), int(stream["height"])
+
+
+def format_duration(seconds: float) -> str:
+    total = max(0, int(round(seconds)))
+    m, s = divmod(total, 60)
+    return f"{m}:{s:02d}"
+
+
+def extract_poster(video_path: Path, poster_path: Path, duration: float, force: bool) -> None:
+    if poster_path.exists() and not force:
+        return
+    # Pick a representative frame ~28% into the clip (clear illustrated characters + gag)
+    ts = min(max(duration * 0.28, 6.0), max(duration - 4.0, 2.0))
+    cmd = [
+        "ffmpeg",
+        "-y",
+        "-v",
+        "error",
+        "-ss",
+        f"{ts:.2f}",
+        "-i",
+        str(video_path),
+        "-frames:v",
+        "1",
+        "-vf",
+        "scale=960:540:force_original_aspect_ratio=decrease,pad=960:540:(ow-iw)/2:(oh-ih)/2:color=#162221",
+        "-q:v",
+        "3",
+        str(poster_path),
+    ]
+    subprocess.run(cmd, check=True)
+
+
+def parse_episode(path: Path) -> dict:
+    stem = path.stem
+    m = re.match(r"^Dead_Buttons_(\d+)_(.+)$", stem, re.IGNORECASE)
+    if m:
+        num = int(m.group(1))
+        code = f"{num:02d}"
+        raw_title = m.group(2).replace("_", " ").strip()
+        slug = f"ep-{code}"
+        is_pilot = False
+    else:
+        num = 0
+        code = "pilot"
+        raw_title = re.sub(r"^Dead_Buttons_", "", stem, flags=re.IGNORECASE).replace("_", " ").strip()
+        slug = "pilot-debugging-theater"
+        is_pilot = True
+
+    meta = CURATED.get(
+        code,
+        {
+            "category": "meetings",
+            "room": "Incident review",
+            "tagline": "Another completely preventable workplace triumph.",
+            "status": "Under investigation",
+        },
+    )
+
+    duration, width, height = probe_video(path)
+    poster_rel = f"posters/{slug}.jpg"
+    video_rel = f"Assets/{path.name}"
+
+    return {
+        "id": slug,
+        "code": code,
+        "number": num,
+        "isPilot": is_pilot,
+        "badge": "ORIGIN" if is_pilot else f"EP. {code}",
+        "title": raw_title,
+        "room": meta["room"],
+        "tagline": meta["tagline"],
+        "status": meta["status"],
+        "category": meta["category"],
+        "categoryLabel": CATEGORY_LABELS.get(meta["category"], "Incident"),
+        "durationSeconds": round(duration, 2),
+        "duration": format_duration(duration),
+        "resolution": f"{width}×{height}",
+        "video": video_rel,
+        "poster": poster_rel,
+        "sizeMB": round(path.stat().st_size / (1024 * 1024), 1),
+    }
+
+
+def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) -> str:
+    e_id = html.escape(ep["id"])
+    e_title = html.escape(ep["title"])
+    e_badge = html.escape(ep["badge"])
+    e_room = html.escape(ep["room"])
+    e_tagline = html.escape(ep["tagline"])
+    e_status = html.escape(ep["status"])
+    e_cat = html.escape(ep["categoryLabel"])
+    e_video = html.escape(ep["video"])
+    e_poster = html.escape(ep["poster"])
+    e_dur = html.escape(ep["duration"])
+    e_res = html.escape(ep["resolution"])
+
+    prev_btn = ""
+    if prev_ep:
+        prev_btn = f"""
+        <button
+          class="stage-nav-btn"
+          hx-get="partials/player/{html.escape(prev_ep['id'])}.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('{html.escape(prev_ep['id'])}')"
+          title="Previous: {html.escape(prev_ep['title'])} (Shortcut: [)"
+        >
+          <span class="nav-arrow" aria-hidden="true">←</span>
+          <span class="nav-meta">
+            <small>Previous</small>
+            <strong>{html.escape(prev_ep['badge'])} · {html.escape(prev_ep['title'])}</strong>
+          </span>
+        </button>"""
+    else:
+        prev_btn = '<div class="stage-nav-spacer"></div>'
+
+    next_btn = ""
+    if next_ep:
+        next_btn = f"""
+        <button
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/{html.escape(next_ep['id'])}.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('{html.escape(next_ep['id'])}')"
+          title="Next: {html.escape(next_ep['title'])} (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>{html.escape(next_ep['badge'])} · {html.escape(next_ep['title'])}</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>"""
+    else:
+        next_btn = '<div class="stage-nav-spacer"></div>'
+
+    return f"""<!-- HTMX Partial: Screening Stage for {e_id} -->
+<article
+  class="theater-frame"
+  data-episode-id="{e_id}"
+  x-init="onStageLoaded('{e_id}')"
+>
+  <div class="meet-chrome-bar">
+    <div class="meet-chrome-left">
+      <span class="meet-cam-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 16" width="18" height="12" fill="none">
+          <rect x="1" y="1" width="14" height="14" rx="2.5" fill="currentColor"/>
+          <path d="M16 5.5L22.5 2v12L16 10.5V5.5Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="meet-brand">Dead Buttons Theater</span>
+      <span class="meet-divider" aria-hidden="true">|</span>
+      <span class="meet-room">{e_room}</span>
+    </div>
+    <div class="meet-chrome-right">
+      <span class="rec-indicator" :class="{{ 'is-playing': isPlaying }}">
+        <span class="rec-dot"></span>
+        <span class="rec-label">REC</span>
+        <span class="rec-clock" x-text="currentTimeFormatted">00:00</span>
+      </span>
+      <span class="res-pill">{e_res}</span>
+      <button
+        type="button"
+        class="chrome-btn"
+        :class="{{ 'is-active': lightsOut }}"
+        @click="lightsOut = !lightsOut"
+        title="Toggle Lights Out mode (L)"
+      >
+        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="video-viewport">
+    <video
+      id="main-player"
+      class="widescreen-video"
+      controls
+      playsinline
+      preload="metadata"
+      poster="{e_poster}"
+      @play="isPlaying = true"
+      @pause="isPlaying = false"
+      @timeupdate="onTimeUpdate($event)"
+      @ended="onVideoEnded('{e_id}')"
+    >
+      <source src="{e_video}" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+
+  <div class="stage-caption-panel">
+    <div class="stage-caption-main">
+      <div class="stage-badges">
+        <span class="badge-ep">{e_badge}</span>
+        <span class="badge-cat">{e_cat}</span>
+        <span class="badge-status">{e_status}</span>
+        <span class="badge-watched" x-show="isWatched('{e_id}')" x-cloak>✓ Screened</span>
+      </div>
+      <h2 class="stage-title">{e_title}</h2>
+      <p class="stage-tagline">{e_tagline}</p>
+    </div>
+
+    <div class="stage-actions">
+      <button
+        type="button"
+        class="action-pill"
+        :class="{{ 'is-saved': isSaved('{e_id}') }}"
+        @click="toggleSaved('{e_id}')"
+      >
+        <span aria-hidden="true" x-text="isSaved('{e_id}') ? '★' : '☆'">☆</span>
+        <span x-text="isSaved('{e_id}') ? 'In Parking Lot' : 'Parking Lot'">Parking Lot</span>
+      </button>
+
+      <button
+        type="button"
+        class="action-pill"
+        @click="copyShareLink('{e_id}')"
+      >
+        <span aria-hidden="true">↗</span>
+        <span x-text="copiedId === '{e_id}' ? 'Link Copied!' : 'Share Incident'">Share Incident</span>
+      </button>
+
+      <button
+        type="button"
+        class="action-pill"
+        :class="{{ 'is-active': autoPlayNext }}"
+        @click="toggleAutoPlay()"
+        title="Automatically play the next episode when this one finishes"
+      >
+        <span aria-hidden="true">⟳</span>
+        <span x-text="autoPlayNext ? 'Binge: ON' : 'Binge: OFF'">Binge: ON</span>
+      </button>
+
+      <span class="duration-chip">{e_dur}</span>
+    </div>
+  </div>
+
+  <div class="stage-nav-bar">
+    {prev_btn}
+    {next_btn}
+  </div>
+</article>
+"""
+
+
+def render_card(ep: dict) -> str:
+    e_id = html.escape(ep["id"])
+    e_title = html.escape(ep["title"])
+    e_badge = html.escape(ep["badge"])
+    e_room = html.escape(ep["room"])
+    e_tagline = html.escape(ep["tagline"])
+    e_poster = html.escape(ep["poster"])
+    e_dur = html.escape(ep["duration"])
+    e_cat = html.escape(ep["categoryLabel"])
+    num = ep["number"]
+
+    return f"""  <article
+    class="episode-card"
+    data-ep-id="{e_id}"
+    data-ep-num="{num}"
+    data-title="{e_title.lower()}"
+    data-room="{e_room.lower()}"
+    data-tagline="{e_tagline.lower()}"
+    :class="{{
+      'is-current': currentId === '{e_id}',
+      'is-watched': isWatched('{e_id}')
+    }}"
+    x-show="matchesFilters('{e_id}', `{e_title.lower()}`, `{e_room.lower()}`, `{e_tagline.lower()}`)"
+  >
+    <button
+      type="button"
+      class="card-poster-btn"
+      hx-get="partials/player/{e_id}.html"
+      hx-target="#screening-stage"
+      hx-swap="innerHTML transition:true"
+      @click="selectEpisode('{e_id}', true)"
+      aria-label="Play {e_badge}: {e_title}"
+    >
+      <div class="poster-wrap">
+        <img
+          src="{e_poster}"
+          alt="{e_title} — Dead Buttons Theater widescreen frame"
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <div class="poster-scrim"></div>
+        <span class="card-ep-chip">{e_badge}</span>
+        <span class="card-new-chip" x-show="isNewSinceLastVisit({num})" x-cloak>NEW</span>
+        <span class="card-duration-chip">{e_dur}</span>
+        <span class="card-playing-chip" x-show="currentId === '{e_id}'" x-cloak>● NOW SCREENING</span>
+        <span class="card-play-orb" aria-hidden="true">▶</span>
+      </div>
+    </button>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">{e_room}</span>
+        <span class="card-cat">{e_cat}</span>
+      </div>
+      <h3 class="card-title">
+        <a
+          href="?ep={e_id}"
+          hx-get="partials/player/{e_id}.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click.prevent="selectEpisode('{e_id}', true)"
+        >{e_title}</a>
+      </h3>
+      <p class="card-tagline">{e_tagline}</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('{e_id}')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('{e_id}')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{{ 'is-saved': isSaved('{e_id}') }}"
+          @click.stop="toggleSaved('{e_id}')"
+          :title="isSaved('{e_id}') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span x-text="isSaved('{e_id}') ? '★ Saved' : '☆ Save'">☆ Save</span>
+        </button>
+      </div>
+    </div>
+  </article>"""
+
+
+def render_grid_partial(category: str, episodes: list[dict]) -> str:
+    cards = "\n".join(render_card(ep) for ep in episodes)
+    label = html.escape(CATEGORY_LABELS.get(category, "Episodes"))
+    count = len(episodes)
+    next_ep_num = max((ep["number"] for ep in episodes if not ep["isPilot"]), default=19) + 1
+
+    coming_soon = ""
+    if category == "all":
+        coming_soon = f"""
+  <article class="episode-card coming-soon-card" x-show="!searchQuery && !unwatchedOnly">
+    <div class="coming-soon-inner">
+      <div class="coming-soon-top">
+        <span class="card-ep-chip">EP. {next_ep_num:02d}</span>
+        <span class="pending-pill">PENDING APPROVAL</span>
+      </div>
+      <div class="coming-soon-icon" aria-hidden="true">⧗</div>
+      <h3 class="coming-soon-title">Next Incident in Production</h3>
+      <p class="coming-soon-copy">
+        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode {next_ep_num:02d}.
+      </p>
+      <button
+        type="button"
+        class="coming-soon-btn"
+        @click="triggerDeadButton('notify')"
+      >
+        Notify Me When Ready
+      </button>
+    </div>
+  </article>"""
+
+    return f"""<!-- HTMX Partial: Episode Grid ({category}) -->
+<div class="shelf-meta-bar">
+  <span class="shelf-label">{label}</span>
+  <span class="shelf-count">{count} widescreen {"sketch" if count == 1 else "sketches"}</span>
+</div>
+<div class="episode-grid" data-category="{html.escape(category)}">
+{cards}{coming_soon}
+</div>
+"""
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Build Dead Buttons Theater catalog and HTMX partials.")
+    parser.add_argument("--force-posters", action="store_true", help="Regenerate all poster frames.")
+    args = parser.parse_args()
+
+    if not ASSETS_DIR.exists():
+        print(f"Error: Assets directory not found at {ASSETS_DIR}", file=sys.stderr)
+        return 1
+
+    POSTERS_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    PLAYER_PARTIALS_DIR.mkdir(parents=True, exist_ok=True)
+    GRID_PARTIALS_DIR.mkdir(parents=True, exist_ok=True)
+
+    mp4_files = sorted(ASSETS_DIR.glob("*.mp4"))
+    if not mp4_files:
+        print("No .mp4 files found in Assets/.", file=sys.stderr)
+        return 1
+
+    episodes: list[dict] = []
+    for mp4 in mp4_files:
+        ep = parse_episode(mp4)
+        extract_poster(mp4, ROOT / ep["poster"], ep["durationSeconds"], args.force_posters)
+        episodes.append(ep)
+
+    # Sort newest numbered episode first for display, with pilot/origin sketch at the end
+    episodes.sort(key=lambda e: (e["isPilot"], -e["number"], e["title"]))
+
+    # Compute chronological prev/next order: Origin (pilot) -> EP. 02 -> EP. 03 -> ... -> Latest
+    chrono = sorted(episodes, key=lambda e: (not e["isPilot"], e["number"], e["title"]))
+    by_id = {ep["id"]: ep for ep in episodes}
+    for idx, ep in enumerate(chrono):
+        ep["prevId"] = chrono[idx - 1]["id"] if idx > 0 else None
+        ep["nextId"] = chrono[idx + 1]["id"] if idx + 1 < len(chrono) else None
+
+    # Write data/episodes.json
+    total_seconds = sum(ep["durationSeconds"] for ep in episodes)
+    catalog = {
+        "title": "Dead Buttons Theater",
+        "subtitle": "Short widescreen workplace satire sketches",
+        "episodeCount": len(episodes),
+        "latestEpisodeNumber": max((ep["number"] for ep in episodes if not ep["isPilot"]), default=0),
+        "totalRuntime": format_duration(total_seconds),
+        "categories": [
+            {
+                "id": cat,
+                "label": label,
+                "count": len(episodes) if cat == "all" else sum(1 for e in episodes if e["category"] == cat),
+            }
+            for cat, label in CATEGORY_LABELS.items()
+        ],
+        "episodes": episodes,
+    }
+    (DATA_DIR / "episodes.json").write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
+
+    # Write HTMX player partials (prev/next follow chronological episode order)
+    for ep in episodes:
+        prev_ep = by_id.get(ep["prevId"]) if ep["prevId"] else None
+        next_ep = by_id.get(ep["nextId"]) if ep["nextId"] else None
+        partial_html = render_player_partial(ep, prev_ep, next_ep)
+        (PLAYER_PARTIALS_DIR / f"{ep['id']}.html").write_text(partial_html, encoding="utf-8")
+
+    # Write HTMX grid partials by category
+    for cat in CATEGORY_LABELS:
+        filtered = episodes if cat == "all" else [e for e in episodes if e["category"] == cat]
+        (GRID_PARTIALS_DIR / f"{cat}.html").write_text(render_grid_partial(cat, filtered), encoding="utf-8")
+
+    print(f"Synced {len(episodes)} videos -> data/episodes.json, posters/, and partials/.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

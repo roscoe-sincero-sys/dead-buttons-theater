@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dead Buttons Theater — Widescreen Workplace Satire</title>
+  <meta
+    name="description"
+    content="An expanding collection of short widescreen animated workplace satire sketches featuring Brain, Pinky, Harry, and Kumar."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/theater.css" />
+
+  <!-- HTMX 2.x -->
+  <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+  <!-- App Controller + Alpine.js 3.x -->
+  <script src="scripts/theater.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js" defer></script>
+</head>
+
+<body x-data="theaterApp()" x-init="init()">
+  <!-- Lights Out Cinema Backdrop -->
+  <div
+    class="lights-out-backdrop"
+    x-show="lightsOut"
+    x-transition.opacity
+    @click="lightsOut = false"
+    x-cloak
+  ></div>
+
+  <!-- Sticky Marquee Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-emblem" aria-hidden="true"></span>
+        <span>
+          <h1 class="brand-title">Dead Buttons Theater</h1>
+          <span class="brand-sub">Widescreen Workplace Satire · Growing Archive</span>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="Theater controls">
+        <button
+          type="button"
+          class="header-pill accent-pill"
+          @click="playRandom()"
+          title="Play a random unwatched sketch (Shortcut: R)"
+        >
+          <span aria-hidden="true">↻</span>
+          <span>Surprise Me</span>
+        </button>
+
+        <button
+          type="button"
+          class="header-pill"
+          @click="drawerOpen = true"
+          title="Open your saved Parking Lot list"
+        >
+          <span aria-hidden="true">★</span>
+          <span>Parking Lot</span>
+          <span class="count-bubble" x-show="saved.length > 0" x-text="saved.length" x-cloak></span>
+        </button>
+
+        <button
+          type="button"
+          class="header-pill dead-btn-trigger"
+          @click="triggerDeadButton('header')"
+          title="A completely functional button. Probably."
+        >
+          <span>Submit Feedback</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Intro & Return-Visitor Progress Ribbon -->
+    <section class="hero-intro">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+          <span x-text="`${episodes.length || 19} Widescreen Shorts · ${totalRuntime} Total Runtime`">
+            19 Widescreen Shorts
+          </span>
+        </div>
+        <h2 class="hero-headline">
+          Every meeting could have been an email. <em>These became theater.</em>
+        </h2>
+      </div>
+
+      <aside class="progress-card" aria-label="Your screening progress">
+        <div class="progress-top">
+          <span class="progress-label">Your Screening Log</span>
+          <span class="progress-count" x-text="`${watchedCount} / ${episodes.length || 19} Screened`">
+            0 / 19 Screened
+          </span>
+        </div>
+        <div class="progress-track" role="progressbar" :aria-valuenow="watchedPercent" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-fill" :style="`width: ${watchedPercent}%`"></div>
+        </div>
+        <div class="progress-actions">
+          <button
+            type="button"
+            class="resume-link-btn"
+            @click="playNextUnwatched()"
+          >
+            <span x-text="watchedCount === 0 ? '▶ Start Screening' : (watchedCount >= episodes.length ? '↻ Rewatch From Top' : '▶ Resume Unscreened')">
+              ▶ Start Screening
+            </span>
+          </button>
+          <button
+            type="button"
+            class="daily-pick-btn"
+            @click="playDailyPick()"
+            title="A fresh curated incident every day"
+          >
+            Today's Pick
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Primary Widescreen Screening Stage (Dynamically Swapped via HTMX) -->
+    <section class="hero-stage-shell" aria-label="Now Screening">
+      <div id="screening-stage">
+        <div class="theater-frame" style="padding: 4rem 2rem; text-align: center; color: var(--cream-muted);">
+          Loading widescreen projection…
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Tabs (HTMX-driven) + Instant Search & Unwatched Filter (Alpine.js) -->
+    <section class="controls-toolbar" aria-label="Browse and filter sketches">
+      <div class="category-tabs" role="tablist">
+        <button
+          type="button"
+          class="cat-tab"
+          :class="{ 'is-active': activeCategory === 'all' }"
+          hx-get="partials/grid/all.html"
+          hx-target="#episode-shelf"
+          hx-swap="innerHTML transition:true"
+          @click="activeCategory = 'all'"
+        >
+          <span>All Incidents</span>
+          <span class="tab-count" x-text="episodes.length || 19">19</span>
+        </button>
+
+        <button
+          type="button"
+          class="cat-tab"
+          :class="{ 'is-active': activeCategory === 'meetings' }"
+          hx-get="partials/grid/meetings.html"
+          hx-target="#episode-shelf"
+          hx-swap="innerHTML transition:true"
+          @click="activeCategory = 'meetings'"
+        >
+          <span>Meetings &amp; Politics</span>
+        </button>
+
+        <button
+          type="button"
+          class="cat-tab"
+          :class="{ 'is-active': activeCategory === 'releases' }"
+          hx-get="partials/grid/releases.html"
+          hx-target="#episode-shelf"
+          hx-swap="innerHTML transition:true"
+          @click="activeCategory = 'releases'"
+        >
+          <span>Releases &amp; QA</span>
+        </button>
+
+        <button
+          type="button"
+          class="cat-tab"
+          :class="{ 'is-active': activeCategory === 'ops' }"
+          hx-get="partials/grid/ops.html"
+          hx-target="#episode-shelf"
+          hx-swap="innerHTML transition:true"
+          @click="activeCategory = 'ops'"
+        >
+          <span>Ops &amp; Outages</span>
+        </button>
+
+        <button
+          type="button"
+          class="cat-tab"
+          :class="{ 'is-active': activeCategory === 'pilot' }"
+          hx-get="partials/grid/pilot.html"
+          hx-target="#episode-shelf"
+          hx-swap="innerHTML transition:true"
+          @click="activeCategory = 'pilot'"
+        >
+          <span>Origin Sketch</span>
+        </button>
+      </div>
+
+      <div class="search-controls">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            class="search-input"
+            placeholder="Search incidents…"
+            x-model="searchQuery"
+            aria-label="Search episodes"
+          />
+        </div>
+
+        <button
+          type="button"
+          class="toggle-chip"
+          :class="{ 'is-active': unwatchedOnly }"
+          @click="unwatchedOnly = !unwatchedOnly"
+        >
+          <span x-text="unwatchedOnly ? '✓ Unscreened Only' : 'Unscreened Only'">Unscreened Only</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Widescreen Episode Gallery (Initial Load + Category Swaps via HTMX) -->
+    <section
+      id="episode-shelf"
+      hx-get="partials/grid/all.html"
+      hx-trigger="load"
+      hx-swap="innerHTML"
+      aria-label="Episode catalog"
+    >
+      <div style="padding: 3rem 0; text-align: center; color: var(--cream-muted);">
+        Loading widescreen archive…
+      </div>
+    </section>
+  </main>
+
+  <!-- Parking Lot Slide-Over Watchlist Drawer -->
+  <div
+    class="drawer-overlay"
+    x-show="drawerOpen"
+    x-transition.opacity
+    @click.self="drawerOpen = false"
+    x-cloak
+  >
+    <aside class="drawer-panel" aria-label="Parking Lot saved sketches">
+      <div class="drawer-header">
+        <div>
+          <h3 class="drawer-title">The Parking Lot</h3>
+          <p class="drawer-sub">Sketches you saved for your next team sync.</p>
+        </div>
+        <button type="button" class="drawer-close" @click="drawerOpen = false" aria-label="Close Parking Lot">
+          ✕
+        </button>
+      </div>
+
+      <div class="drawer-list">
+        <template x-if="savedEpisodes.length === 0">
+          <div class="drawer-empty">
+            Nothing parked yet.<br />
+            Click <strong>☆ Save</strong> on any sketch to keep it handy for coworkers.
+          </div>
+        </template>
+
+        <template x-for="ep in savedEpisodes" :key="ep.id">
+          <div class="drawer-item">
+            <img class="drawer-thumb" :src="ep.poster" :alt="ep.title" />
+            <div class="drawer-item-info">
+              <span class="drawer-item-badge" x-text="`${ep.badge} · ${ep.duration}`"></span>
+              <span class="drawer-item-title" x-text="ep.title"></span>
+              <div class="drawer-item-actions">
+                <button
+                  type="button"
+                  class="mini-btn play-mini"
+                  @click="drawerOpen = false; loadStageViaHtmx(ep.id, true); document.getElementById('screening-stage')?.scrollIntoView({ behavior: 'smooth' })"
+                >
+                  ▶ Play
+                </button>
+                <button
+                  type="button"
+                  class="mini-btn"
+                  @click="toggleSaved(ep.id)"
+                >
+                  Remove
+                </button>
+              </div>
+            </div>
+          </div>
+        </template>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Satirical Toast Notification -->
+  <div class="toast-stack" x-show="toast" x-transition x-cloak aria-live="polite">
+    <div class="toast-card">
+      <div>
+        <span class="toast-code" x-text="toast?.code"></span>
+        <p class="toast-msg" x-text="toast?.msg"></p>
+      </div>
+      <button
+        type="button"
+        @click="toast = null"
+        style="background: none; border: none; font-size: 1rem; color: var(--ink-muted);"
+        aria-label="Dismiss notification"
+      >
+        ✕
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer & Keyboard Shortcuts -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--cream); font-family: var(--font-serif);">Dead Buttons Theater</strong>
+        — Built with HTML, CSS, HTMX &amp; Alpine.js. Add new <code>.mp4</code> files to <code>Assets/</code> and run <code>python scripts/sync_catalog.py</code>.
+      </div>
+      <div class="shortcut-strip" aria-label="Keyboard shortcuts">
+        <span><kbd>Space</kbd> Play/Pause</span>
+        <span><kbd>[</kbd> <kbd>]</kbd> Prev/Next</span>
+        <span><kbd>L</kbd> Lights Out</span>
+        <span><kbd>R</kbd> Random</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
