@@ -1,0 +1,418 @@
+{
+ "beats": [
+  {
+   "key": "refunded",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 6.302583333333334,
+   "end": 6.572583333333334,
+   "captions": [
+    [
+     2.45,
+     5.007233333333334,
+     "The three extra payments were refunded."
+    ],
+    [
+     5.007233333333334,
+     6.422583333333334,
+     "Let\u2019s write up what happened."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "cause",
+   "person": "Harry",
+   "start": 6.572583333333333,
+   "speech_end": 9.747875,
+   "end": 10.017875,
+   "captions": [
+    [
+     6.572583333333333,
+     9.867875,
+     "Recording is on. What should I put for the cause?"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "four",
+   "person": "Brain",
+   "start": 10.017875,
+   "speech_end": 11.889833333333334,
+   "end": 12.169833333333333,
+   "captions": [
+    [
+     10.017875,
+     12.009833333333333,
+     "Pinky clicked Pay Now four times."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "yesterday",
+   "person": "Pinky",
+   "start": 12.169833333333333,
+   "speech_end": 15.523833333333334,
+   "end": 15.833833333333335,
+   "captions": [
+    [
+     12.169833333333333,
+     15.643833333333333,
+     "I did. Play the instructions from yesterday."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "play",
+   "person": "Harry",
+   "start": 15.833833333333333,
+   "speech_end": 18.264333333333333,
+   "end": 18.584333333333333,
+   "captions": [
+    [
+     15.833833333333333,
+     18.384333333333334,
+     "All right. Here\u2019s the recording."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "play_one",
+   "person": "Brain",
+   "start": 18.584333333333333,
+   "speech_end": 19.161208333333335,
+   "end": 19.977208333333333,
+   "captions": [
+    [
+     18.584333333333333,
+     19.281208333333336,
+     "Click it."
+    ]
+   ],
+   "source": {
+    "key": "go",
+    "person": "Brain",
+    "start": 11.618125,
+    "speech_end": 12.195,
+    "end": 12.645,
+    "captions": [
+     [
+      11.618125,
+      12.315,
+      "Click it."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "play_two",
+   "person": "Brain",
+   "start": 19.977208333333333,
+   "speech_end": 22.31408333333333,
+   "end": 23.24008333333333,
+   "captions": [
+    [
+     19.977208333333333,
+     22.43408333333333,
+     "It didn\u2019t take. Click again."
+    ]
+   ],
+   "source": {
+    "key": "again",
+    "person": "Brain",
+    "start": 16.393,
+    "speech_end": 18.729875,
+    "end": 19.279875,
+    "captions": [
+     [
+      16.393,
+      18.849875,
+      "It didn\u2019t take. Click again."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "play_three",
+   "person": "Brain",
+   "start": 23.240083333333335,
+   "speech_end": 26.049083333333332,
+   "end": 27.36508333333333,
+   "captions": [
+    [
+     23.240083333333335,
+     26.169083333333333,
+     "Give it a double-click. A firm one."
+    ]
+   ],
+   "source": {
+    "key": "double",
+    "person": "Brain",
+    "start": 20.637708333333332,
+    "speech_end": 23.446708333333333,
+    "end": 24.136708333333335,
+    "captions": [
+     [
+      20.637708333333332,
+      23.566708333333334,
+      "Give it a double-click. A firm one."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "pause",
+   "person": "Brain",
+   "start": 27.365083333333335,
+   "speech_end": 28.305541666666667,
+   "end": 28.705541666666665,
+   "captions": [
+    [
+     27.365083333333335,
+     28.425541666666668,
+     "Can you pause there?"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "three",
+   "person": "Kumar",
+   "start": 28.705541666666665,
+   "speech_end": 31.525125,
+   "end": 31.845125,
+   "captions": [
+    [
+     28.705541666666665,
+     31.645125,
+     "Three instructions. Four clicks."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "write",
+   "person": "Harry",
+   "start": 31.845125,
+   "speech_end": 33.688208333333336,
+   "end": 34.05820833333333,
+   "captions": [
+    [
+     31.845125,
+     33.80820833333333,
+     "I\u2019ve put \u201cPinky followed instructions.\u201d"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "off",
+   "person": "Brain",
+   "start": 34.05820833333333,
+   "speech_end": 37.087625,
+   "end": 37.387625,
+   "captions": [
+    [
+     34.05820833333333,
+     37.207625,
+     "Let\u2019s go off the record. Where\u2019s Stop Recording?"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "above",
+   "person": "Pinky",
+   "start": 37.387625,
+   "speech_end": 38.55875,
+   "end": 38.77875,
+   "captions": [
+    [
+     37.387625,
+     38.67875,
+     "Right above your tile."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "grey",
+   "person": "Brain",
+   "start": 38.77875,
+   "speech_end": 39.510875,
+   "end": 39.910875,
+   "captions": [
+    [
+     38.77875,
+     39.630874999999996,
+     "It\u2019s grey."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "host",
+   "person": "Harry",
+   "start": 39.910875,
+   "speech_end": 42.288916666666665,
+   "end": 42.618916666666664,
+   "captions": [
+    [
+     39.910875,
+     42.40891666666666,
+     "I\u2019m the host. I can stop it."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "please",
+   "person": "Brain",
+   "start": 42.618916666666664,
+   "speech_end": 43.30775,
+   "end": 43.68775,
+   "captions": [
+    [
+     42.618916666666664,
+     43.427749999999996,
+     "Please do."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "stopped",
+   "person": "Harry",
+   "start": 43.68775,
+   "speech_end": 46.05370833333333,
+   "end": 46.613708333333335,
+   "captions": [
+    [
+     43.68775,
+     46.17370833333333,
+     "Okay. Recording is off."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "admit",
+   "person": "Brain",
+   "start": 46.613708333333335,
+   "speech_end": 49.404291666666666,
+   "end": 49.75429166666667,
+   "captions": [
+    [
+     46.613708333333335,
+     49.52429166666666,
+     "So, off the record, I did say double-click."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "first_two",
+   "person": "Pinky",
+   "start": 49.75429166666667,
+   "speech_end": 50.74645833333334,
+   "end": 51.01645833333334,
+   "captions": [
+    [
+     49.75429166666667,
+     50.866458333333334,
+     "And the first two?"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "every",
+   "person": "Brain",
+   "start": 51.01645833333333,
+   "speech_end": 52.410291666666666,
+   "end": 52.670291666666664,
+   "captions": [
+    [
+     51.01645833333333,
+     52.53029166666666,
+     "Do we have to count every click?"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "charged",
+   "person": "Kumar",
+   "start": 52.670291666666664,
+   "speech_end": 54.676458333333336,
+   "end": 55.116458333333334,
+   "captions": [
+    [
+     52.670291666666664,
+     54.796458333333334,
+     "Only the ones that charged him."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "minutes",
+   "person": "Harry",
+   "start": 55.116458333333334,
+   "speech_end": 56.39641666666667,
+   "end": 56.71641666666667,
+   "captions": [
+    [
+     55.116458333333334,
+     56.516416666666665,
+     "Should I put that in the minutes?"
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "thought",
+   "person": "Brain",
+   "start": 56.71641666666667,
+   "speech_end": 58.207625,
+   "end": 58.557625,
+   "captions": [
+    [
+     56.71641666666667,
+     58.327625,
+     "I thought you stopped recording."
+    ]
+   ],
+   "source": null
+  },
+  {
+   "key": "pen",
+   "person": "Harry",
+   "start": 58.557625,
+   "speech_end": 61.27254166666667,
+   "end": 62.16254166666667,
+   "captions": [
+    [
+     58.557625,
+     61.392541666666666,
+     "I did. I still have a pen."
+    ]
+   ],
+   "source": null
+  }
+ ],
+ "events": {
+  "play": 18.41433333333333,
+  "pause": 28.47554166666667,
+  "disabled": 38.98875,
+  "stop": 44.07775,
+  "pen_mark": 62.72254166666667
+ },
+ "total": 65.625,
+ "frames": 1575,
+ "fps": 24
+}

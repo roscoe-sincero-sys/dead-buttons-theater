@@ -1,0 +1,295 @@
+{
+ "beats": [
+  {
+   "key": "lunch",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 5.347,
+   "end": 5.617000000000001,
+   "captions": [
+    [
+     2.45,
+     5.4670000000000005,
+     "Pinky, we\u2019ve added a phone menu for when you\u2019re out at lunch."
+    ]
+   ]
+  },
+  {
+   "key": "person",
+   "person": "Pinky",
+   "start": 5.617,
+   "speech_end": 6.988125,
+   "end": 7.258125,
+   "captions": [
+    [
+     5.617,
+     7.108125,
+     "Did we add another person?"
+    ]
+   ]
+  },
+  {
+   "key": "choices",
+   "person": "Brain",
+   "start": 7.258125,
+   "speech_end": 8.5115,
+   "end": 8.8215,
+   "captions": [
+    [
+     7.258125,
+     8.631499999999999,
+     "We added choices."
+    ]
+   ]
+  },
+  {
+   "key": "call",
+   "person": "Kumar",
+   "start": 8.8215,
+   "speech_end": 10.40725,
+   "end": 10.86725,
+   "captions": [
+    [
+     8.8215,
+     10.527249999999999,
+     "I\u2019ll call as a customer."
+    ]
+   ]
+  },
+  {
+   "key": "menu",
+   "person": "Menu",
+   "start": 10.86725,
+   "speech_end": 17.906916666666667,
+   "end": 18.196916666666667,
+   "captions": [
+    [
+     10.86725,
+     13.170566666666666,
+     "For payments, press one."
+    ],
+    [
+     13.170566666666666,
+     15.929966666666667,
+     "For a payment problem, press two."
+    ],
+    [
+     15.929966666666667,
+     18.02691666666667,
+     "For a supervisor, press three."
+    ]
+   ]
+  },
+  {
+   "key": "one",
+   "person": "Kumar",
+   "start": 18.196916666666667,
+   "speech_end": 19.412875,
+   "end": 20.312875,
+   "captions": [
+    [
+     18.196916666666667,
+     19.532875,
+     "I\u2019ll try payments."
+    ]
+   ]
+  },
+  {
+   "key": "my_phone",
+   "person": "Pinky",
+   "start": 20.312875,
+   "speech_end": 21.33620833333333,
+   "end": 21.756208333333333,
+   "captions": [
+    [
+     20.312875,
+     21.456208333333333,
+     "That\u2019s my phone."
+    ]
+   ]
+  },
+  {
+   "key": "two",
+   "person": "Brain",
+   "start": 21.756208333333333,
+   "speech_end": 24.3965,
+   "end": 25.2565,
+   "captions": [
+    [
+     21.756208333333333,
+     24.5165,
+     "Leave it. Try two, Kumar."
+    ]
+   ]
+  },
+  {
+   "key": "still",
+   "person": "Pinky",
+   "start": 25.2565,
+   "speech_end": 26.290208333333332,
+   "end": 26.69020833333333,
+   "captions": [
+    [
+     25.2565,
+     26.410208333333333,
+     "Still my phone."
+    ]
+   ]
+  },
+  {
+   "key": "supervisor",
+   "person": "Harry",
+   "start": 26.690208333333334,
+   "speech_end": 28.045958333333335,
+   "end": 28.325958333333336,
+   "captions": [
+    [
+     26.690208333333334,
+     28.165958333333336,
+     "Let\u2019s try the supervisor."
+    ]
+   ]
+  },
+  {
+   "key": "three",
+   "person": "Kumar",
+   "start": 28.325958333333332,
+   "speech_end": 29.121416666666665,
+   "end": 30.131416666666667,
+   "captions": [
+    [
+     28.325958333333332,
+     29.241416666666666,
+     "Pressing three."
+    ]
+   ]
+  },
+  {
+   "key": "transfer",
+   "person": "Brain",
+   "start": 30.131416666666667,
+   "speech_end": 33.33445833333333,
+   "end": 34.24445833333333,
+   "captions": [
+    [
+     30.131416666666667,
+     33.45445833333333,
+     "Hello. One moment, I\u2019ll transfer you."
+    ]
+   ]
+  },
+  {
+   "key": "again",
+   "person": "Pinky",
+   "start": 34.244458333333334,
+   "speech_end": 35.36429166666667,
+   "end": 35.75429166666667,
+   "captions": [
+    [
+     34.244458333333334,
+     35.484291666666664,
+     "That\u2019s my phone again."
+    ]
+   ]
+  },
+  {
+   "key": "asked",
+   "person": "Kumar",
+   "start": 35.75429166666667,
+   "speech_end": 37.69145833333334,
+   "end": 37.96145833333334,
+   "captions": [
+    [
+     35.75429166666667,
+     37.811458333333334,
+     "I asked for a supervisor."
+    ]
+   ]
+  },
+  {
+   "key": "supervised",
+   "person": "Brain",
+   "start": 37.96145833333333,
+   "speech_end": 41.28704166666667,
+   "end": 41.74704166666667,
+   "captions": [
+    [
+     37.96145833333333,
+     41.407041666666665,
+     "You got one. I supervised the transfer."
+    ]
+   ]
+  },
+  {
+   "key": "cover",
+   "person": "Pinky",
+   "start": 41.74704166666667,
+   "speech_end": 43.36375,
+   "end": 43.633750000000006,
+   "captions": [
+    [
+     41.74704166666667,
+     43.48375,
+     "So who covers while I\u2019m at lunch?"
+    ]
+   ]
+  },
+  {
+   "key": "answer",
+   "person": "Brain",
+   "start": 43.63375,
+   "speech_end": 44.49095833333333,
+   "end": 44.88095833333333,
+   "captions": [
+    [
+     43.63375,
+     44.61095833333333,
+     "The phone menu."
+    ]
+   ]
+  },
+  {
+   "key": "schedule",
+   "person": "Harry",
+   "start": 44.88095833333333,
+   "speech_end": 47.013083333333334,
+   "end": 47.39308333333334,
+   "captions": [
+    [
+     44.88095833333333,
+     47.13308333333333,
+     "I\u2019ll put the phone menu on the coverage schedule."
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Pinky",
+   "start": 47.39308333333334,
+   "speech_end": 49.623041666666666,
+   "end": 50.40304166666667,
+   "captions": [
+    [
+     47.39308333333334,
+     49.74304166666666,
+     "Let me know when it starts taking calls."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "dial": 10.527249999999999,
+  "one": 19.522875,
+  "ring_one": 19.702875,
+  "two": 24.5065,
+  "ring_two": 24.6865,
+  "three": 29.231416666666664,
+  "ring_three": 29.411416666666664,
+  "transfer": 33.46445833333333,
+  "ring_transfer": 33.634458333333335,
+  "end_ring": 51.56304166666666
+ },
+ "total": 53.916666666666664,
+ "frames": 1294,
+ "fps": 24
+}

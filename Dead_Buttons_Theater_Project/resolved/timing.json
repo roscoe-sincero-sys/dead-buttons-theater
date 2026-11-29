@@ -1,0 +1,338 @@
+{
+ "beats": [
+  {
+   "key": "renewed",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 7.432916666666666,
+   "end": 7.712916666666667,
+   "captions": [
+    [
+     2.45,
+     6.2202416666666664,
+     "I signed the renewal. The license is active."
+    ],
+    [
+     6.2202416666666664,
+     7.5529166666666665,
+     "Let\u2019s close the ticket."
+    ]
+   ]
+  },
+  {
+   "key": "test",
+   "person": "Pinky",
+   "start": 7.712916666666667,
+   "speech_end": 10.16325,
+   "end": 10.41325,
+   "captions": [
+    [
+     7.712916666666667,
+     10.283249999999999,
+     "I\u2019m running a payment test from a customer account."
+    ]
+   ]
+  },
+  {
+   "key": "worked",
+   "person": "Brain",
+   "start": 10.41325,
+   "speech_end": 13.151416666666666,
+   "end": 13.651416666666666,
+   "captions": [
+    [
+     10.41325,
+     13.271416666666665,
+     "I already clicked Pay Now. It worked."
+    ]
+   ]
+  },
+  {
+   "key": "which",
+   "person": "Kumar",
+   "start": 13.651416666666666,
+   "speech_end": 14.563666666666666,
+   "end": 14.863666666666667,
+   "captions": [
+    [
+     13.651416666666666,
+     14.683666666666666,
+     "Which account?"
+    ]
+   ]
+  },
+  {
+   "key": "mine",
+   "person": "Brain",
+   "start": 14.863666666666667,
+   "speech_end": 17.9295,
+   "end": 18.189500000000002,
+   "captions": [
+    [
+     14.863666666666667,
+     18.049500000000002,
+     "Mine. I built the payments page, Kumar."
+    ]
+   ]
+  },
+  {
+   "key": "notes",
+   "person": "Harry",
+   "start": 18.1895,
+   "speech_end": 19.468541666666667,
+   "end": 19.858541666666667,
+   "captions": [
+    [
+     18.1895,
+     19.588541666666668,
+     "I\u2019ll write \u201cworks for Brain.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "grey_pay",
+   "person": "Pinky",
+   "start": 19.858541666666667,
+   "speech_end": 22.085166666666666,
+   "end": 22.315166666666666,
+   "captions": [
+    [
+     19.858541666666667,
+     22.205166666666667,
+     "On the customer account, Pay Now is grey."
+    ]
+   ]
+  },
+  {
+   "key": "actual",
+   "person": "Brain",
+   "start": 22.315166666666666,
+   "speech_end": 23.921791666666667,
+   "end": 24.52179166666667,
+   "captions": [
+    [
+     22.315166666666666,
+     24.04179166666667,
+     "Click the actual button, Pinky."
+    ]
+   ]
+  },
+  {
+   "key": "this",
+   "person": "Pinky",
+   "start": 24.521791666666665,
+   "speech_end": 26.184416666666667,
+   "end": 26.564416666666666,
+   "captions": [
+    [
+     24.521791666666665,
+     26.30441666666667,
+     "This is the actual button."
+    ]
+   ]
+  },
+  {
+   "key": "compare",
+   "person": "Kumar",
+   "start": 26.564416666666666,
+   "speech_end": 32.93841666666667,
+   "end": 33.22841666666667,
+   "captions": [
+    [
+     26.564416666666666,
+     30.016366666666666,
+     "Same page. Same invoice."
+    ],
+    [
+     30.016366666666666,
+     33.058416666666666,
+     "Staff can pay. Customers can\u2019t."
+    ]
+   ]
+  },
+  {
+   "key": "separate",
+   "person": "Brain",
+   "start": 33.22841666666667,
+   "speech_end": 34.838,
+   "end": 35.108000000000004,
+   "captions": [
+    [
+     33.22841666666667,
+     34.958,
+     "That sounds like a separate ticket."
+    ]
+   ]
+  },
+  {
+   "key": "title",
+   "person": "Harry",
+   "start": 35.108,
+   "speech_end": 37.17720833333333,
+   "end": 37.61720833333333,
+   "captions": [
+    [
+     35.108,
+     37.29720833333333,
+     "This one is called \u201cCustomers can\u2019t pay.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "close",
+   "person": "Brain",
+   "start": 37.61720833333333,
+   "speech_end": 40.875875,
+   "end": 41.105875,
+   "captions": [
+    [
+     37.61720833333333,
+     40.995875,
+     "Put \u201clicense renewed\u201d in the resolution. Close it."
+    ]
+   ]
+  },
+  {
+   "key": "owner",
+   "person": "Harry",
+   "start": 41.105875,
+   "speech_end": 43.94525,
+   "end": 44.285250000000005,
+   "captions": [
+    [
+     41.105875,
+     44.06525,
+     "You own the ticket. Only you can close it."
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "person": "Brain",
+   "start": 44.28525,
+   "speech_end": 44.75245833333334,
+   "end": 45.362458333333336,
+   "captions": [
+    [
+     44.28525,
+     44.872458333333334,
+     "Done."
+    ]
+   ]
+  },
+  {
+   "key": "reopen",
+   "person": "Pinky",
+   "start": 45.362458333333336,
+   "speech_end": 48.558458333333334,
+   "end": 48.798458333333336,
+   "captions": [
+    [
+     45.362458333333336,
+     48.67845833333333,
+     "Can we reopen it? I\u2019ve got the screenshot."
+    ]
+   ]
+  },
+  {
+   "key": "ahead",
+   "person": "Brain",
+   "start": 48.798458333333336,
+   "speech_end": 49.403666666666666,
+   "end": 50.43366666666667,
+   "captions": [
+    [
+     48.798458333333336,
+     49.523666666666664,
+     "Go ahead."
+    ]
+   ]
+  },
+  {
+   "key": "grey_reopen",
+   "person": "Pinky",
+   "start": 50.43366666666667,
+   "speech_end": 51.87025,
+   "end": 52.47025,
+   "captions": [
+    [
+     50.43366666666667,
+     51.990249999999996,
+     "Reopen is grey too."
+    ]
+   ]
+  },
+  {
+   "key": "dashboard",
+   "person": "Harry",
+   "start": 52.47025,
+   "speech_end": 56.456,
+   "end": 56.786,
+   "captions": [
+    [
+     52.47025,
+     54.724066666666666,
+     "Let me refresh the dashboard."
+    ],
+    [
+     54.724066666666666,
+     56.576,
+     "Zero open payment tickets."
+    ]
+   ]
+  },
+  {
+   "key": "zero",
+   "person": "Kumar",
+   "start": 56.786,
+   "speech_end": 58.96270833333333,
+   "end": 59.272708333333334,
+   "captions": [
+    [
+     56.786,
+     59.08270833333333,
+     "Zero successful customer payments."
+    ]
+   ]
+  },
+  {
+   "key": "green",
+   "person": "Brain",
+   "start": 59.272708333333334,
+   "speech_end": 60.67166666666667,
+   "end": 61.30166666666667,
+   "captions": [
+    [
+     59.272708333333334,
+     60.791666666666664,
+     "Can you put the zero in green?"
+    ]
+   ]
+  },
+  {
+   "key": "which_zero",
+   "person": "Harry",
+   "start": 61.30166666666667,
+   "speech_end": 62.11504166666667,
+   "end": 62.99504166666667,
+   "captions": [
+    [
+     61.30166666666667,
+     62.23504166666667,
+     "Which zero?"
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "staff_pay": 12.581416666666666,
+  "customer_pay": 24.161791666666666,
+  "closed": 44.89245833333334,
+  "reopen": 49.773666666666664,
+  "dashboard": 53.10025,
+  "select_green": 64.44504166666667
+ },
+ "total": 66.33333333333333,
+ "frames": 1592,
+ "fps": 24
+}

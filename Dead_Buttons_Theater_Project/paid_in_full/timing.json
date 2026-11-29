@@ -1,0 +1,251 @@
+{
+ "beats": [
+  {
+   "key": "paid",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 5.401166666666667,
+   "end": 5.891166666666667,
+   "captions": [
+    [
+     2.52,
+     5.541166666666666,
+     "I bought the renewal. I\u2019ve got a receipt."
+    ]
+   ]
+  },
+  {
+   "key": "expired",
+   "person": "Pinky",
+   "start": 5.891166666666667,
+   "speech_end": 7.445458333333334,
+   "end": 7.975458333333333,
+   "captions": [
+    [
+     5.891166666666667,
+     7.585458333333333,
+     "The app still says expired."
+    ]
+   ]
+  },
+  {
+   "key": "activate",
+   "person": "Brain",
+   "start": 7.975458333333333,
+   "speech_end": 9.680625,
+   "end": 10.480625,
+   "captions": [
+    [
+     7.975458333333333,
+     9.820625,
+     "Click Activate under the key field."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 10.480625,
+   "speech_end": 15.065541666666666,
+   "end": 15.595541666666668,
+   "captions": [
+    [
+     10.480625,
+     15.205541666666667,
+     "I\u2019m on the button. It\u2019s grey. What\u2019s the key?"
+    ]
+   ]
+  },
+  {
+   "key": "email",
+   "person": "Kumar",
+   "start": 15.595541666666668,
+   "speech_end": 18.292083333333334,
+   "end": 18.812083333333334,
+   "captions": [
+    [
+     15.595541666666668,
+     18.432083333333335,
+     "The vendor emails the key to the billing contact."
+    ]
+   ]
+  },
+  {
+   "key": "old",
+   "person": "Harry",
+   "start": 18.812083333333334,
+   "speech_end": 20.514625,
+   "end": 21.064625,
+   "captions": [
+    [
+     18.812083333333334,
+     20.654625,
+     "That\u2019s the old finance inbox."
+    ]
+   ]
+  },
+  {
+   "key": "switch",
+   "person": "Brain",
+   "start": 21.064625,
+   "speech_end": 22.282583333333335,
+   "end": 22.822583333333334,
+   "captions": [
+    [
+     21.064625,
+     22.422583333333336,
+     "Change it to my address."
+    ]
+   ]
+  },
+  {
+   "key": "verify",
+   "person": "Pinky",
+   "start": 22.822583333333334,
+   "speech_end": 26.729458333333334,
+   "end": 27.269458333333333,
+   "captions": [
+    [
+     22.822583333333334,
+     26.869458333333334,
+     "Change Email is grey. It says verify the old address."
+    ]
+   ]
+  },
+  {
+   "key": "click",
+   "person": "Brain",
+   "start": 27.269458333333333,
+   "speech_end": 30.436583333333335,
+   "end": 31.236583333333332,
+   "captions": [
+    [
+     27.269458333333333,
+     30.576583333333335,
+     "You\u2019re clicking the label. Click the address."
+    ]
+   ]
+  },
+  {
+   "key": "archive",
+   "person": "Pinky",
+   "start": 31.236583333333332,
+   "speech_end": 34.66308333333333,
+   "end": 35.24308333333333,
+   "captions": [
+    [
+     31.236583333333332,
+     34.80308333333333,
+     "I did. That mailbox closed last year."
+    ]
+   ]
+  },
+  {
+   "key": "transfer",
+   "person": "Kumar",
+   "start": 35.24308333333333,
+   "speech_end": 37.420541666666665,
+   "end": 37.93054166666667,
+   "captions": [
+    [
+     35.24308333333333,
+     37.560541666666666,
+     "The vendor has to change the contact."
+    ]
+   ]
+  },
+  {
+   "key": "days",
+   "person": "Brain",
+   "start": 37.93054166666667,
+   "speech_end": 39.13758333333333,
+   "end": 39.697583333333334,
+   "captions": [
+    [
+     37.93054166666667,
+     39.27758333333333,
+     "That\u2019ll take days."
+    ]
+   ]
+  },
+  {
+   "key": "status",
+   "person": "Harry",
+   "start": 39.697583333333334,
+   "speech_end": 41.77229166666667,
+   "end": 42.26229166666667,
+   "captions": [
+    [
+     39.697583333333334,
+     41.91229166666667,
+     "What do I put in today\u2019s status update?"
+    ]
+   ]
+  },
+  {
+   "key": "proof",
+   "person": "Brain",
+   "start": 42.26229166666667,
+   "speech_end": 45.0395,
+   "end": 45.5395,
+   "captions": [
+    [
+     42.26229166666667,
+     45.1795,
+     "The payment went through. We\u2019ve got proof."
+    ]
+   ]
+  },
+  {
+   "key": "app",
+   "person": "Kumar",
+   "start": 45.5395,
+   "speech_end": 47.43716666666667,
+   "end": 47.91716666666667,
+   "captions": [
+    [
+     45.5395,
+     47.57716666666667,
+     "The app is still expired."
+    ]
+   ]
+  },
+  {
+   "key": "record",
+   "person": "Harry",
+   "start": 47.91716666666667,
+   "speech_end": 49.476625,
+   "end": 50.256625,
+   "captions": [
+    [
+     47.91716666666667,
+     49.616625,
+     "Vendor payment successful."
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Pinky",
+   "start": 50.256625,
+   "speech_end": 52.725791666666666,
+   "end": 53.985791666666664,
+   "captions": [
+    [
+     50.256625,
+     52.86579166666667,
+     "At least somebody\u2019s Pay Now button works."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "activate": 9.890625,
+  "contact": 30.686583333333335,
+  "record": 49.646625,
+  "stamp": 54.795791666666666
+ },
+ "total": 57.5,
+ "frames": 1380,
+ "fps": 24
+}

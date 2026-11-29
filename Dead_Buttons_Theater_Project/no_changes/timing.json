@@ -1,0 +1,271 @@
+{
+ "beats": [
+  {
+   "key": "nine",
+   "person": "Harry",
+   "start": 2.45,
+   "speech_end": 6.185958333333334,
+   "end": 6.4459583333333335,
+   "captions": [
+    [
+     2.45,
+     6.305958333333334,
+     "It\u2019s Friday at nine. The maintenance window is open."
+    ]
+   ]
+  },
+  {
+   "key": "out",
+   "person": "Kumar",
+   "start": 6.4459583333333335,
+   "speech_end": 9.886666666666667,
+   "end": 10.206666666666667,
+   "captions": [
+    [
+     6.4459583333333335,
+     10.006666666666666,
+     "Brain\u2019s out. Who\u2019s authorized to start it?"
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 10.206666666666667,
+   "speech_end": 13.844458333333334,
+   "end": 14.244458333333334,
+   "captions": [
+    [
+     10.206666666666667,
+     13.964458333333333,
+     "Only Brain. Our Start Maintenance button is grey."
+    ]
+   ]
+  },
+  {
+   "key": "leave",
+   "person": "Harry",
+   "start": 14.244458333333334,
+   "speech_end": 17.251416666666668,
+   "end": 17.591416666666667,
+   "captions": [
+    [
+     14.244458333333334,
+     17.37141666666667,
+     "Then leave it. Can a customer pay right now?"
+    ]
+   ]
+  },
+  {
+   "key": "invoice",
+   "person": "Pinky",
+   "start": 17.591416666666667,
+   "speech_end": 19.176208333333335,
+   "end": 19.486208333333334,
+   "captions": [
+    [
+     17.591416666666667,
+     19.296208333333336,
+     "I can open a test invoice."
+    ]
+   ]
+  },
+  {
+   "key": "once",
+   "person": "Kumar",
+   "start": 19.486208333333334,
+   "speech_end": 21.97404166666667,
+   "end": 22.494041666666668,
+   "captions": [
+    [
+     19.486208333333334,
+     22.09404166666667,
+     "Click once. Then wait."
+    ]
+   ]
+  },
+  {
+   "key": "processing",
+   "person": "Pinky",
+   "start": 22.494041666666668,
+   "speech_end": 25.503166666666665,
+   "end": 26.913166666666665,
+   "captions": [
+    [
+     22.494041666666668,
+     25.623166666666666,
+     "I clicked once. It says processing."
+    ]
+   ]
+  },
+  {
+   "key": "receipt",
+   "person": "Pinky",
+   "start": 26.913166666666665,
+   "speech_end": 29.682791666666667,
+   "end": 30.232791666666667,
+   "captions": [
+    [
+     26.913166666666665,
+     29.802791666666668,
+     "One dollar. One receipt."
+    ]
+   ]
+  },
+  {
+   "key": "six",
+   "person": "Harry",
+   "start": 30.232791666666667,
+   "speech_end": 32.33533333333333,
+   "end": 32.64533333333333,
+   "captions": [
+    [
+     30.232791666666667,
+     32.45533333333333,
+     "We\u2019re six minutes into the maintenance window."
+    ]
+   ]
+  },
+  {
+   "key": "up",
+   "person": "Kumar",
+   "start": 32.64533333333333,
+   "speech_end": 35.493458333333336,
+   "end": 35.91345833333334,
+   "captions": [
+    [
+     32.64533333333333,
+     35.613458333333334,
+     "And the payment page still hasn\u2019t gone down."
+    ]
+   ]
+  },
+  {
+   "key": "join",
+   "person": "Brain",
+   "start": 35.91345833333333,
+   "speech_end": 38.69479166666667,
+   "end": 39.01479166666667,
+   "captions": [
+    [
+     35.91345833333333,
+     38.814791666666665,
+     "I\u2019ve got a minute. How did the maintenance go?"
+    ]
+   ]
+  },
+  {
+   "key": "tested",
+   "person": "Harry",
+   "start": 39.01479166666667,
+   "speech_end": 43.853208333333335,
+   "end": 44.18320833333333,
+   "captions": [
+    [
+     39.01479166666667,
+     40.77735,
+     "We didn\u2019t start it."
+    ],
+    [
+     40.77735,
+     43.97320833333333,
+     "We ran a payment test. It went through."
+    ]
+   ]
+  },
+  {
+   "key": "change",
+   "person": "Brain",
+   "start": 44.18320833333333,
+   "speech_end": 45.19316666666667,
+   "end": 45.54316666666667,
+   "captions": [
+    [
+     44.18320833333333,
+     45.31316666666667,
+     "What did you change?"
+    ]
+   ]
+  },
+  {
+   "key": "nothing",
+   "person": "Pinky",
+   "start": 45.543166666666664,
+   "speech_end": 48.674416666666666,
+   "end": 49.04441666666666,
+   "captions": [
+    [
+     45.543166666666664,
+     48.79441666666666,
+     "Nothing. The controls are still grey."
+    ]
+   ]
+  },
+  {
+   "key": "again",
+   "person": "Brain",
+   "start": 49.04441666666666,
+   "speech_end": 50.777375,
+   "end": 51.087375,
+   "captions": [
+    [
+     49.04441666666666,
+     50.897375,
+     "Then do the same thing next Friday."
+    ]
+   ]
+  },
+  {
+   "key": "off",
+   "person": "Kumar",
+   "start": 51.087375,
+   "speech_end": 53.409375,
+   "end": 54.069374999999994,
+   "captions": [
+    [
+     51.087375,
+     53.529374999999995,
+     "Can you take next Friday off too?"
+    ]
+   ]
+  },
+  {
+   "key": "why",
+   "person": "Brain",
+   "start": 54.069375,
+   "speech_end": 54.51616666666666,
+   "end": 55.02616666666666,
+   "captions": [
+    [
+     54.069375,
+     54.63616666666666,
+     "Why?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Harry",
+   "start": 55.02616666666667,
+   "speech_end": 56.682,
+   "end": 57.552,
+   "captions": [
+    [
+     55.02616666666667,
+     56.802,
+     "It\u2019s the only thing we changed."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "locked": 13.994458333333334,
+  "single_click": 22.154041666666668,
+  "receipt": 26.393166666666666,
+  "join": 35.69345833333333,
+  "stamp": 58.532
+ },
+ "total": 61.125,
+ "frames": 1467,
+ "fps": 24
+}

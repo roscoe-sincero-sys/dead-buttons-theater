@@ -1,0 +1,312 @@
+{
+ "beats": [
+  {
+   "key": "option",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 6.026375,
+   "end": 6.316375,
+   "captions": [
+    [
+     2.45,
+     6.146375,
+     "Pay Now is still down. I\u2019ve added a self-service option."
+    ]
+   ]
+  },
+  {
+   "key": "see",
+   "person": "Pinky",
+   "start": 6.316375,
+   "speech_end": 8.928958333333334,
+   "end": 9.198958333333334,
+   "captions": [
+    [
+     6.316375,
+     9.048958333333333,
+     "I see it. Request a payment."
+    ]
+   ]
+  },
+  {
+   "key": "click",
+   "person": "Brain",
+   "start": 9.198958333333334,
+   "speech_end": 11.6315,
+   "end": 12.3315,
+   "captions": [
+    [
+     9.198958333333334,
+     11.7515,
+     "Go ahead. This one works."
+    ]
+   ]
+  },
+  {
+   "key": "submitted",
+   "person": "Pinky",
+   "start": 12.3315,
+   "speech_end": 13.845,
+   "end": 14.235000000000001,
+   "captions": [
+    [
+     12.3315,
+     13.965,
+     "It says request submitted."
+    ]
+   ]
+  },
+  {
+   "key": "mail",
+   "person": "Pinky",
+   "start": 14.235,
+   "speech_end": 15.699708333333334,
+   "end": 15.989708333333333,
+   "captions": [
+    [
+     14.235,
+     15.819708333333333,
+     "Why did I just get an email?"
+    ]
+   ]
+  },
+  {
+   "key": "assigned",
+   "person": "Kumar",
+   "start": 15.989708333333333,
+   "speech_end": 17.687416666666667,
+   "end": 17.987416666666668,
+   "captions": [
+    [
+     15.989708333333333,
+     17.80741666666667,
+     "Who\u2019s the request assigned to?"
+    ]
+   ]
+  },
+  {
+   "key": "me",
+   "person": "Pinky",
+   "start": 17.987416666666668,
+   "speech_end": 18.539666666666665,
+   "end": 19.189666666666664,
+   "captions": [
+    [
+     17.987416666666668,
+     18.659666666666666,
+     "Me."
+    ]
+   ]
+  },
+  {
+   "key": "know",
+   "person": "Brain",
+   "start": 19.189666666666668,
+   "speech_end": 20.465875,
+   "end": 20.765875,
+   "captions": [
+    [
+     19.189666666666668,
+     20.585875,
+     "You know how to take a payment."
+    ]
+   ]
+  },
+  {
+   "key": "customer",
+   "person": "Harry",
+   "start": 20.765875,
+   "speech_end": 21.988958333333333,
+   "end": 22.29895833333333,
+   "captions": [
+    [
+     20.765875,
+     22.108958333333334,
+     "What does the customer do?"
+    ]
+   ]
+  },
+  {
+   "key": "wait",
+   "person": "Brain",
+   "start": 22.298958333333335,
+   "speech_end": 23.901916666666665,
+   "end": 24.171916666666664,
+   "captions": [
+    [
+     22.298958333333335,
+     24.021916666666666,
+     "They wait for Pinky to call them."
+    ]
+   ]
+  },
+  {
+   "key": "button",
+   "person": "Pinky",
+   "start": 24.171916666666668,
+   "speech_end": 25.754291666666667,
+   "end": 26.154291666666666,
+   "captions": [
+    [
+     24.171916666666668,
+     25.874291666666668,
+     "So I\u2019m the Pay Now button."
+    ]
+   ]
+  },
+  {
+   "key": "easy",
+   "person": "Brain",
+   "start": 26.154291666666666,
+   "speech_end": 28.169083333333333,
+   "end": 28.509083333333333,
+   "captions": [
+    [
+     26.154291666666666,
+     28.289083333333334,
+     "See? It\u2019s easy."
+    ]
+   ]
+  },
+  {
+   "key": "lunch",
+   "person": "Pinky",
+   "start": 28.509083333333333,
+   "speech_end": 29.778583333333334,
+   "end": 30.078583333333334,
+   "captions": [
+    [
+     28.509083333333333,
+     29.898583333333335,
+     "I take lunch at noon."
+    ]
+   ]
+  },
+  {
+   "key": "portal",
+   "person": "Brain",
+   "start": 30.078583333333334,
+   "speech_end": 32.29083333333333,
+   "end": 32.61083333333333,
+   "captions": [
+    [
+     30.078583333333334,
+     32.41083333333333,
+     "The portal\u2019s available twenty-four hours a day."
+    ]
+   ]
+  },
+  {
+   "key": "write",
+   "person": "Harry",
+   "start": 32.61083333333333,
+   "speech_end": 36.660666666666664,
+   "end": 37.080666666666666,
+   "captions": [
+    [
+     32.61083333333333,
+     35.06771666666666,
+     "Portal open twenty-four hours."
+    ],
+    [
+     35.06771666666666,
+     36.78066666666666,
+     "Pinky takes lunch at noon."
+    ]
+   ]
+  },
+  {
+   "key": "complete",
+   "person": "Kumar",
+   "start": 37.080666666666666,
+   "speech_end": 40.21475,
+   "end": 40.564750000000004,
+   "captions": [
+    [
+     37.080666666666666,
+     40.33475,
+     "Here\u2019s the request. It\u2019s marked complete."
+    ]
+   ]
+  },
+  {
+   "key": "nobody",
+   "person": "Pinky",
+   "start": 40.56475,
+   "speech_end": 42.113875,
+   "end": 42.433875,
+   "captions": [
+    [
+     40.56475,
+     42.233875,
+     "I haven\u2019t called anyone yet."
+    ]
+   ]
+  },
+  {
+   "key": "through",
+   "person": "Brain",
+   "start": 42.433875,
+   "speech_end": 45.459875,
+   "end": 45.769875,
+   "captions": [
+    [
+     42.433875,
+     45.579874999999994,
+     "The request went through. That\u2019s what\u2019s complete."
+    ]
+   ]
+  },
+  {
+   "key": "question",
+   "person": "Pinky",
+   "start": 45.769875,
+   "speech_end": 47.686875,
+   "end": 48.026875000000004,
+   "captions": [
+    [
+     45.769875,
+     47.806875,
+     "Would it say complete if I went to lunch?"
+    ]
+   ]
+  },
+  {
+   "key": "of_course",
+   "person": "Brain",
+   "start": 48.026875,
+   "speech_end": 50.633875,
+   "end": 51.113875,
+   "captions": [
+    [
+     48.026875,
+     50.753875,
+     "Of course. It\u2019s self-service."
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Harry",
+   "start": 51.113875,
+   "speech_end": 52.567625,
+   "end": 53.377625,
+   "captions": [
+    [
+     51.113875,
+     52.687625,
+     "I\u2019ll leave that out of the brochure."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "submit": 11.841500000000002,
+  "mail": 13.975000000000001,
+  "away": 50.813875,
+  "unpaid_stamp": 54.527625
+ },
+ "total": 57.0,
+ "frames": 1368,
+ "fps": 24
+}

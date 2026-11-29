@@ -1,0 +1,266 @@
+{
+ "beats": [
+  {
+   "key": "audit",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 7.6459166666666665,
+   "end": 8.125916666666667,
+   "captions": [
+    [
+     2.52,
+     6.440708333333333,
+     "From 2:26 to 2:34, every login passed."
+    ],
+    [
+     6.440708333333333,
+     7.785916666666666,
+     "That\u2019s a clean audit."
+    ]
+   ]
+  },
+  {
+   "key": "locked",
+   "person": "Pinky",
+   "start": 8.125916666666667,
+   "speech_end": 10.377166666666668,
+   "end": 10.817166666666667,
+   "captions": [
+    [
+     8.125916666666667,
+     10.517166666666668,
+     "I was locked out that whole time."
+    ]
+   ]
+  },
+  {
+   "key": "code",
+   "person": "Brain",
+   "start": 10.817166666666667,
+   "speech_end": 12.175875,
+   "end": 12.585875,
+   "captions": [
+    [
+     10.817166666666667,
+     12.315875,
+     "Did you wait for the code?"
+    ]
+   ]
+  },
+  {
+   "key": "waiting",
+   "person": "Pinky",
+   "start": 12.585875,
+   "speech_end": 14.890291666666666,
+   "end": 15.510291666666667,
+   "captions": [
+    [
+     12.585875,
+     15.030291666666667,
+     "Eight minutes. I\u2019m still waiting."
+    ]
+   ]
+  },
+  {
+   "key": "include",
+   "person": "Brain",
+   "start": 15.510291666666667,
+   "speech_end": 18.898416666666666,
+   "end": 19.628416666666666,
+   "captions": [
+    [
+     15.510291666666667,
+     19.038416666666667,
+     "I wrote this report. Click Include Failed Attempts."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 19.628416666666666,
+   "speech_end": 20.897791666666667,
+   "end": 21.417791666666666,
+   "captions": [
+    [
+     19.628416666666666,
+     21.037791666666667,
+     "It\u2019s greyed out."
+    ]
+   ]
+  },
+  {
+   "key": "middle",
+   "person": "Brain",
+   "start": 21.417791666666666,
+   "speech_end": 23.00658333333333,
+   "end": 23.826583333333332,
+   "captions": [
+    [
+     21.417791666666666,
+     23.146583333333332,
+     "Click in the middle this time."
+    ]
+   ]
+  },
+  {
+   "key": "still",
+   "person": "Pinky",
+   "start": 23.826583333333332,
+   "speech_end": 25.862833333333334,
+   "end": 26.522833333333335,
+   "captions": [
+    [
+     23.826583333333332,
+     26.002833333333335,
+     "It\u2019s grey in the middle, too."
+    ]
+   ]
+  },
+  {
+   "key": "filter",
+   "person": "Kumar",
+   "start": 26.522833333333335,
+   "speech_end": 29.14720833333333,
+   "end": 29.627208333333332,
+   "captions": [
+    [
+     26.522833333333335,
+     29.287208333333332,
+     "This report only lists completed sign-ins."
+    ]
+   ]
+  },
+  {
+   "key": "mine",
+   "person": "Pinky",
+   "start": 29.627208333333332,
+   "speech_end": 31.220666666666666,
+   "end": 31.670666666666666,
+   "captions": [
+    [
+     29.627208333333332,
+     31.360666666666667,
+     "So where does mine go?"
+    ]
+   ]
+  },
+  {
+   "key": "none",
+   "person": "Kumar",
+   "start": 31.670666666666666,
+   "speech_end": 35.148,
+   "end": 35.688,
+   "captions": [
+    [
+     31.670666666666666,
+     32.905541666666664,
+     "The code never arrived."
+    ],
+    [
+     32.905541666666664,
+     35.288000000000004,
+     "Your sign-in never made it onto the report."
+    ]
+   ]
+  },
+  {
+   "key": "findings",
+   "person": "Harry",
+   "start": 35.688,
+   "speech_end": 37.834291666666665,
+   "end": 38.28429166666667,
+   "captions": [
+    [
+     35.688,
+     37.974291666666666,
+     "What should I put under findings?"
+    ]
+   ]
+  },
+  {
+   "key": "clean",
+   "person": "Brain",
+   "start": 38.28429166666667,
+   "speech_end": 39.8895,
+   "end": 40.4895,
+   "captions": [
+    [
+     38.28429166666667,
+     40.0295,
+     "No failures observed."
+    ]
+   ]
+  },
+  {
+   "key": "here",
+   "person": "Pinky",
+   "start": 40.4895,
+   "speech_end": 41.458708333333334,
+   "end": 42.08870833333334,
+   "captions": [
+    [
+     40.4895,
+     41.598708333333335,
+     "I\u2019m right here."
+    ]
+   ]
+  },
+  {
+   "key": "observer",
+   "person": "Brain",
+   "start": 42.08870833333334,
+   "speech_end": 43.89783333333333,
+   "end": 44.477833333333336,
+   "captions": [
+    [
+     42.08870833333334,
+     44.03783333333333,
+     "Fine. Add Pinky as an observer."
+    ]
+   ]
+  },
+  {
+   "key": "observe",
+   "person": "Harry",
+   "start": 44.477833333333336,
+   "speech_end": 45.610375,
+   "end": 46.390375,
+   "captions": [
+    [
+     44.477833333333336,
+     45.750375,
+     "What did he observe?"
+    ]
+   ]
+  },
+  {
+   "key": "boxes",
+   "person": "Pinky",
+   "start": 46.390375,
+   "speech_end": 49.329541666666664,
+   "end": 50.52954166666667,
+   "captions": [
+    [
+     46.390375,
+     48.17004166666667,
+     "Six empty boxes."
+    ],
+    [
+     48.17004166666667,
+     49.469541666666665,
+     "For eight minutes."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "first_click": 19.118416666666665,
+  "second_click": 23.25658333333333,
+  "typed": 40.0595,
+  "stamp": 51.34954166666667
+ },
+ "total": 54.041666666666664,
+ "frames": 1297,
+ "fps": 24
+}

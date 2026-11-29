@@ -1,0 +1,261 @@
+{
+ "beats": [
+  {
+   "key": "reset",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.164,
+   "end": 6.624,
+   "captions": [
+    [
+     2.52,
+     6.303999999999999,
+     "Reset the test password. We need it to try Pay Now."
+    ]
+   ]
+  },
+  {
+   "key": "long",
+   "person": "Pinky",
+   "start": 6.624,
+   "speech_end": 9.680875,
+   "end": 10.220875,
+   "captions": [
+    [
+     6.624,
+     9.820875000000001,
+     "Sixteen characters. Save is grey."
+    ]
+   ]
+  },
+  {
+   "key": "click",
+   "person": "Brain",
+   "start": 10.220875,
+   "speech_end": 13.098458333333333,
+   "end": 13.898458333333334,
+   "captions": [
+    [
+     10.220875,
+     13.238458333333334,
+     "You\u2019re clicking above it. Click Save."
+    ]
+   ]
+  },
+  {
+   "key": "max",
+   "person": "Pinky",
+   "start": 13.898458333333334,
+   "speech_end": 16.986625,
+   "end": 17.526625,
+   "captions": [
+    [
+     13.898458333333334,
+     17.126625,
+     "I\u2019m on it. Fifteen is the maximum."
+    ]
+   ]
+  },
+  {
+   "key": "take",
+   "person": "Brain",
+   "start": 17.526625,
+   "speech_end": 18.687541666666668,
+   "end": 19.447541666666666,
+   "captions": [
+    [
+     17.526625,
+     18.82754166666667,
+     "Take one off the end."
+    ]
+   ]
+  },
+  {
+   "key": "min",
+   "person": "Pinky",
+   "start": 19.447541666666666,
+   "speech_end": 21.522875,
+   "end": 22.062875,
+   "captions": [
+    [
+     19.447541666666666,
+     21.662875,
+     "Now it says sixteen is the minimum."
+    ]
+   ]
+  },
+  {
+   "key": "same",
+   "person": "Harry",
+   "start": 22.062875,
+   "speech_end": 22.830791666666666,
+   "end": 23.280791666666666,
+   "captions": [
+    [
+     22.062875,
+     22.970791666666667,
+     "Same form?"
+    ]
+   ]
+  },
+  {
+   "key": "sameform",
+   "person": "Pinky",
+   "start": 23.280791666666666,
+   "speech_end": 26.453583333333334,
+   "end": 27.043583333333334,
+   "captions": [
+    [
+     23.280791666666666,
+     26.593583333333335,
+     "Same form. One character later."
+    ]
+   ]
+  },
+  {
+   "key": "rules",
+   "person": "Kumar",
+   "start": 27.043583333333334,
+   "speech_end": 31.78954166666667,
+   "end": 32.289541666666665,
+   "captions": [
+    [
+     27.043583333333334,
+     29.638666666666666,
+     "The old form caps it at fifteen."
+    ],
+    [
+     29.638666666666666,
+     31.92954166666667,
+     "The new policy requires sixteen."
+    ]
+   ]
+  },
+  {
+   "key": "wrote",
+   "person": "Brain",
+   "start": 32.289541666666665,
+   "speech_end": 35.242666666666665,
+   "end": 35.742666666666665,
+   "captions": [
+    [
+     32.289541666666665,
+     35.382666666666665,
+     "I wrote that form. Fifteen was plenty."
+    ]
+   ]
+  },
+  {
+   "key": "policy",
+   "person": "Kumar",
+   "start": 35.742666666666665,
+   "speech_end": 37.69741666666667,
+   "end": 38.187416666666664,
+   "captions": [
+    [
+     35.742666666666665,
+     37.83741666666667,
+     "The policy shipped last night."
+    ]
+   ]
+  },
+  {
+   "key": "when",
+   "person": "Harry",
+   "start": 38.187416666666664,
+   "speech_end": 39.557875,
+   "end": 40.047875,
+   "captions": [
+    [
+     38.187416666666664,
+     39.697875,
+     "When does the new form ship?"
+    ]
+   ]
+  },
+  {
+   "key": "month",
+   "person": "Brain",
+   "start": 40.047875,
+   "speech_end": 40.89929166666667,
+   "end": 41.499291666666664,
+   "captions": [
+    [
+     40.047875,
+     41.03929166666667,
+     "Next month."
+    ]
+   ]
+  },
+  {
+   "key": "people",
+   "person": "Pinky",
+   "start": 41.499291666666664,
+   "speech_end": 43.17545833333333,
+   "end": 43.67545833333333,
+   "captions": [
+    [
+     41.499291666666664,
+     43.31545833333333,
+     "What do I tell people until then?"
+    ]
+   ]
+  },
+  {
+   "key": "help",
+   "person": "Harry",
+   "start": 43.67545833333333,
+   "speech_end": 45.187125,
+   "end": 45.707125,
+   "captions": [
+    [
+     43.67545833333333,
+     45.327125,
+     "We can update the help text."
+    ]
+   ]
+  },
+  {
+   "key": "short",
+   "person": "Brain",
+   "start": 45.707125,
+   "speech_end": 48.35579166666667,
+   "end": 49.10579166666667,
+   "captions": [
+    [
+     45.707125,
+     47.447208333333336,
+     "Use sixteen characters."
+    ],
+    [
+     47.447208333333336,
+     48.49579166666667,
+     "Keep it short."
+    ]
+   ]
+  },
+  {
+   "key": "font",
+   "person": "Pinky",
+   "start": 49.10579166666667,
+   "speech_end": 50.24483333333333,
+   "end": 51.444833333333335,
+   "captions": [
+    [
+     49.10579166666667,
+     50.38483333333333,
+     "What size font?"
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "click": 13.308458333333334,
+  "cut": 18.89754166666667,
+  "type": 48.52579166666667,
+  "stamp": 52.25483333333334
+ },
+ "total": 54.958333333333336,
+ "frames": 1319,
+ "fps": 24
+}

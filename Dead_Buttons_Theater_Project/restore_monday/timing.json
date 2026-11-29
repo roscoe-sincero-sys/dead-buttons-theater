@@ -1,0 +1,255 @@
+{
+ "beats": [
+  {
+   "key": "restore",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 5.6622916666666665,
+   "end": 6.142291666666667,
+   "captions": [
+    [
+     2.52,
+     5.802291666666666,
+     "Pay Now worked on Monday. Restore Monday."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 6.142291666666667,
+   "speech_end": 9.330291666666668,
+   "end": 9.860291666666667,
+   "captions": [
+    [
+     6.142291666666667,
+     9.470291666666668,
+     "I\u2019ve selected Monday. Restore is grey."
+    ]
+   ]
+  },
+  {
+   "key": "calendar",
+   "person": "Brain",
+   "start": 9.860291666666667,
+   "speech_end": 11.591375,
+   "end": 12.381375,
+   "captions": [
+    [
+     9.860291666666667,
+     11.731375,
+     "Click the button under the calendar."
+    ]
+   ]
+  },
+  {
+   "key": "approval",
+   "person": "Pinky",
+   "start": 12.381375,
+   "speech_end": 15.166208333333334,
+   "end": 15.706208333333333,
+   "captions": [
+    [
+     12.381375,
+     15.306208333333334,
+     "I am. It wants an approval."
+    ]
+   ]
+  },
+  {
+   "key": "full",
+   "person": "Kumar",
+   "start": 15.706208333333333,
+   "speech_end": 18.524375,
+   "end": 19.004375,
+   "captions": [
+    [
+     15.706208333333333,
+     18.664375,
+     "This backup covers the app and the database."
+    ]
+   ]
+  },
+  {
+   "key": "tuesday",
+   "person": "Harry",
+   "start": 19.004375,
+   "speech_end": 20.780375,
+   "end": 21.230375,
+   "captions": [
+    [
+     19.004375,
+     20.920375,
+     "What happens to Tuesday\u2019s payments?"
+    ]
+   ]
+  },
+  {
+   "key": "ledger",
+   "person": "Kumar",
+   "start": 21.230375,
+   "speech_end": 25.955833333333334,
+   "end": 26.495833333333334,
+   "captions": [
+    [
+     21.230375,
+     23.600833333333334,
+     "They\u2019d disappear from our ledger."
+    ],
+    [
+     23.600833333333334,
+     26.095833333333335,
+     "The charges would stay on their cards."
+    ]
+   ]
+  },
+  {
+   "key": "money",
+   "person": "Brain",
+   "start": 26.495833333333334,
+   "speech_end": 27.909041666666667,
+   "end": 28.379041666666666,
+   "captions": [
+    [
+     26.495833333333334,
+     28.049041666666668,
+     "So the money would still be there."
+    ]
+   ]
+  },
+  {
+   "key": "proof",
+   "person": "Pinky",
+   "start": 28.379041666666666,
+   "speech_end": 30.605916666666666,
+   "end": 31.155916666666666,
+   "captions": [
+    [
+     28.379041666666666,
+     30.745916666666666,
+     "And the customers would have to prove they paid."
+    ]
+   ]
+  },
+  {
+   "key": "button",
+   "person": "Brain",
+   "start": 31.155916666666666,
+   "speech_end": 32.47175,
+   "end": 32.97175,
+   "captions": [
+    [
+     31.155916666666666,
+     32.61175,
+     "Can we restore just the button?"
+    ]
+   ]
+  },
+  {
+   "key": "server",
+   "person": "Kumar",
+   "start": 32.97175,
+   "speech_end": 35.919875,
+   "end": 36.439875,
+   "captions": [
+    [
+     32.97175,
+     36.059875,
+     "That restore button brings back the whole server."
+    ]
+   ]
+  },
+  {
+   "key": "picture",
+   "person": "Harry",
+   "start": 36.439875,
+   "speech_end": 38.321041666666666,
+   "end": 38.831041666666664,
+   "captions": [
+    [
+     36.439875,
+     38.46104166666667,
+     "I have a screenshot of Monday\u2019s button."
+    ]
+   ]
+  },
+  {
+   "key": "blue",
+   "person": "Brain",
+   "start": 38.831041666666664,
+   "speech_end": 39.605125,
+   "end": 40.185125,
+   "captions": [
+    [
+     38.831041666666664,
+     39.745125,
+     "Is it blue?"
+    ]
+   ]
+  },
+  {
+   "key": "very",
+   "person": "Harry",
+   "start": 40.185125,
+   "speech_end": 41.085125,
+   "end": 41.675125,
+   "captions": [
+    [
+     40.185125,
+     41.225125,
+     "Very blue."
+    ]
+   ]
+  },
+  {
+   "key": "take",
+   "person": "Brain",
+   "start": 41.675125,
+   "speech_end": 43.509166666666665,
+   "end": 44.339166666666664,
+   "captions": [
+    [
+     41.675125,
+     43.649166666666666,
+     "Take a screenshot for today\u2019s report."
+    ]
+   ]
+  },
+  {
+   "key": "again",
+   "person": "Pinky",
+   "start": 44.339166666666664,
+   "speech_end": 46.128083333333336,
+   "end": 46.818083333333334,
+   "captions": [
+    [
+     44.339166666666664,
+     46.26808333333334,
+     "A screenshot of the screenshot?"
+    ]
+   ]
+  },
+  {
+   "key": "today",
+   "person": "Brain",
+   "start": 46.818083333333334,
+   "speech_end": 47.99633333333333,
+   "end": 49.226333333333336,
+   "captions": [
+    [
+     46.818083333333334,
+     48.13633333333333,
+     "This one\u2019s from today."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "restore_click": 11.831375,
+  "snap": 43.759166666666665,
+  "stamp": 50.02633333333333
+ },
+ "total": 52.75,
+ "frames": 1266,
+ "fps": 24
+}

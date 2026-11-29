@@ -1,0 +1,251 @@
+{
+ "beats": [
+  {
+   "key": "minute",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.200541666666667,
+   "end": 6.670541666666667,
+   "captions": [
+    [
+     2.52,
+     6.340541666666667,
+     "One minute left. Pinky, why is Pay Now grey?"
+    ]
+   ]
+  },
+  {
+   "key": "show",
+   "person": "Pinky",
+   "start": 6.670541666666667,
+   "speech_end": 9.955125,
+   "end": 10.435125,
+   "captions": [
+    [
+     6.670541666666667,
+     10.095125000000001,
+     "I\u2019ve got the error. Let me share my screen."
+    ]
+   ]
+  },
+  {
+   "key": "tracker",
+   "person": "Brain",
+   "start": 10.435125,
+   "speech_end": 12.719291666666667,
+   "end": 13.209291666666667,
+   "captions": [
+    [
+     10.435125,
+     12.859291666666667,
+     "Before you do, did you log it in the tracker?"
+    ]
+   ]
+  },
+  {
+   "key": "yes",
+   "person": "Pinky",
+   "start": 13.209291666666667,
+   "speech_end": 13.763083333333332,
+   "end": 14.263083333333332,
+   "captions": [
+    [
+     13.209291666666667,
+     13.903083333333333,
+     "Yes."
+    ]
+   ]
+  },
+  {
+   "key": "support",
+   "person": "Brain",
+   "start": 14.263083333333332,
+   "speech_end": 15.434208333333334,
+   "end": 15.904208333333333,
+   "captions": [
+    [
+     14.263083333333332,
+     15.574208333333335,
+     "And did you tell support?"
+    ]
+   ]
+  },
+  {
+   "key": "twice",
+   "person": "Pinky",
+   "start": 15.904208333333333,
+   "speech_end": 16.538916666666665,
+   "end": 17.288916666666665,
+   "captions": [
+    [
+     15.904208333333333,
+     16.678916666666666,
+     "Twice."
+    ]
+   ]
+  },
+  {
+   "key": "time",
+   "person": "Harry",
+   "start": 17.288916666666665,
+   "speech_end": 18.5945,
+   "end": 19.1245,
+   "captions": [
+    [
+     17.288916666666665,
+     18.7345,
+     "That\u2019s fifteen minutes."
+    ]
+   ]
+  },
+  {
+   "key": "extend",
+   "person": "Brain",
+   "start": 19.1245,
+   "speech_end": 20.263875,
+   "end": 21.073875,
+   "captions": [
+    [
+     19.1245,
+     20.403875,
+     "Click Extend Meeting."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 21.073875,
+   "speech_end": 24.295375,
+   "end": 24.855375,
+   "captions": [
+    [
+     21.073875,
+     24.435375,
+     "Extend is grey. The next slot is booked."
+    ]
+   ]
+  },
+  {
+   "key": "row",
+   "person": "Brain",
+   "start": 24.855375,
+   "speech_end": 27.75829166666667,
+   "end": 28.268291666666666,
+   "captions": [
+    [
+     24.855375,
+     27.89829166666667,
+     "You\u2019re on the wrong row. Click our meeting."
+    ]
+   ]
+  },
+  {
+   "key": "right",
+   "person": "Pinky",
+   "start": 28.268291666666666,
+   "speech_end": 31.45970833333333,
+   "end": 31.979708333333335,
+   "captions": [
+    [
+     28.268291666666666,
+     31.599708333333332,
+     "I am. There\u2019s another meeting starting now."
+    ]
+   ]
+  },
+  {
+   "key": "same",
+   "person": "Kumar",
+   "start": 31.979708333333335,
+   "speech_end": 34.786208333333335,
+   "end": 35.33620833333333,
+   "captions": [
+    [
+     31.979708333333335,
+     34.926208333333335,
+     "Same four people. Same link."
+    ]
+   ]
+  },
+  {
+   "key": "purpose",
+   "person": "Brain",
+   "start": 35.33620833333333,
+   "speech_end": 36.458125,
+   "end": 36.938125,
+   "captions": [
+    [
+     35.33620833333333,
+     36.598125,
+     "What\u2019s that one for?"
+    ]
+   ]
+  },
+  {
+   "key": "keep",
+   "person": "Harry",
+   "start": 36.938125,
+   "speech_end": 39.22895833333333,
+   "end": 40.00895833333333,
+   "captions": [
+    [
+     36.938125,
+     39.36895833333333,
+     "Keeping standups to fifteen minutes."
+    ]
+   ]
+  },
+  {
+   "key": "stay",
+   "person": "Brain",
+   "start": 40.00895833333333,
+   "speech_end": 42.215875,
+   "end": 42.775875,
+   "captions": [
+    [
+     40.00895833333333,
+     42.355875,
+     "Good. Keep the call open."
+    ]
+   ]
+  },
+  {
+   "key": "error",
+   "person": "Pinky",
+   "start": 42.775875,
+   "speech_end": 44.136875,
+   "end": 44.676875,
+   "captions": [
+    [
+     42.775875,
+     44.276875000000004,
+     "Can I show the error now?"
+    ]
+   ]
+  },
+  {
+   "key": "review",
+   "person": "Brain",
+   "start": 44.676875,
+   "speech_end": 46.63254166666667,
+   "end": 47.87254166666666,
+   "captions": [
+    [
+     44.676875,
+     46.77254166666667,
+     "After we discuss where the time went."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "limit": 16.698916666666666,
+  "extend": 20.483874999999998,
+  "next": 39.43895833333333,
+  "stamp": 48.682541666666665
+ },
+ "total": 51.375,
+ "frames": 1233,
+ "fps": 24
+}

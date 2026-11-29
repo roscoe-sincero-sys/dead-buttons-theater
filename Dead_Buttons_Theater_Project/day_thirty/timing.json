@@ -1,0 +1,256 @@
+{
+ "beats": [
+  {
+   "key": "tracker",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.365833333333334,
+   "end": 6.855833333333333,
+   "captions": [
+    [
+     2.52,
+     5.050916666666667,
+     "I installed the license tracker thirty days ago."
+    ],
+    [
+     5.050916666666667,
+     6.505833333333333,
+     "No more missed renewals."
+    ]
+   ]
+  },
+  {
+   "key": "alerts",
+   "person": "Pinky",
+   "start": 6.855833333333333,
+   "speech_end": 8.157416666666666,
+   "end": 8.687416666666667,
+   "captions": [
+    [
+     6.855833333333333,
+     8.297416666666667,
+     "Open Alerts is grey."
+    ]
+   ]
+  },
+  {
+   "key": "under",
+   "person": "Brain",
+   "start": 8.687416666666667,
+   "speech_end": 10.15125,
+   "end": 10.95125,
+   "captions": [
+    [
+     8.687416666666667,
+     10.29125,
+     "Click Alerts under the calendar."
+    ]
+   ]
+  },
+  {
+   "key": "expired",
+   "person": "Pinky",
+   "start": 10.95125,
+   "speech_end": 14.054458333333333,
+   "end": 14.604458333333334,
+   "captions": [
+    [
+     10.95125,
+     14.194458333333333,
+     "I am. It says trial expired."
+    ]
+   ]
+  },
+  {
+   "key": "trial",
+   "person": "Kumar",
+   "start": 14.604458333333334,
+   "speech_end": 16.696708333333333,
+   "end": 17.186708333333332,
+   "captions": [
+    [
+     14.604458333333334,
+     16.836708333333334,
+     "The license tracker was on a trial?"
+    ]
+   ]
+  },
+  {
+   "key": "thirty",
+   "person": "Brain",
+   "start": 17.186708333333332,
+   "speech_end": 18.128958333333333,
+   "end": 18.70895833333333,
+   "captions": [
+    [
+     17.186708333333332,
+     18.268958333333334,
+     "Thirty days."
+    ]
+   ]
+  },
+  {
+   "key": "listed",
+   "person": "Harry",
+   "start": 18.70895833333333,
+   "speech_end": 20.942041666666668,
+   "end": 21.462041666666668,
+   "captions": [
+    [
+     18.70895833333333,
+     21.08204166666667,
+     "I entered the tracker as one of the apps to watch."
+    ]
+   ]
+  },
+  {
+   "key": "where",
+   "person": "Brain",
+   "start": 21.462041666666668,
+   "speech_end": 22.526583333333335,
+   "end": 23.036583333333333,
+   "captions": [
+    [
+     21.462041666666668,
+     22.666583333333335,
+     "Then where\u2019s the reminder?"
+    ]
+   ]
+  },
+  {
+   "key": "tomorrow",
+   "person": "Pinky",
+   "start": 23.036583333333333,
+   "speech_end": 24.119833333333332,
+   "end": 24.699833333333334,
+   "captions": [
+    [
+     23.036583333333333,
+     24.259833333333333,
+     "Day thirty-one."
+    ]
+   ]
+  },
+  {
+   "key": "stopped",
+   "person": "Kumar",
+   "start": 24.699833333333334,
+   "speech_end": 26.75658333333333,
+   "end": 27.286583333333333,
+   "captions": [
+    [
+     24.699833333333334,
+     26.896583333333332,
+     "The tracker stopped on day thirty."
+    ]
+   ]
+  },
+  {
+   "key": "move",
+   "person": "Brain",
+   "start": 27.286583333333333,
+   "speech_end": 28.715625,
+   "end": 29.515625,
+   "captions": [
+    [
+     27.286583333333333,
+     28.855625,
+     "Move the reminder back a day."
+    ]
+   ]
+  },
+  {
+   "key": "edit",
+   "person": "Pinky",
+   "start": 29.515625,
+   "speech_end": 31.367083333333333,
+   "end": 31.917083333333334,
+   "captions": [
+    [
+     29.515625,
+     31.507083333333334,
+     "Edit Reminder is grey, too."
+    ]
+   ]
+  },
+  {
+   "key": "yesterday",
+   "person": "Brain",
+   "start": 31.917083333333334,
+   "speech_end": 33.387375,
+   "end": 33.937375,
+   "captions": [
+    [
+     31.917083333333334,
+     33.527375,
+     "What if it were still yesterday?"
+    ]
+   ]
+  },
+  {
+   "key": "still",
+   "person": "Kumar",
+   "start": 33.937375,
+   "speech_end": 36.59158333333333,
+   "end": 37.121583333333334,
+   "captions": [
+    [
+     33.937375,
+     36.73158333333333,
+     "The reminder would still be on day thirty-one."
+    ]
+   ]
+  },
+  {
+   "key": "paper",
+   "person": "Harry",
+   "start": 37.121583333333334,
+   "speech_end": 38.86475,
+   "end": 39.71475,
+   "captions": [
+    [
+     37.121583333333334,
+     39.00475,
+     "I\u2019ll write the renewal on my calendar."
+    ]
+   ]
+  },
+  {
+   "key": "howlong",
+   "person": "Brain",
+   "start": 39.71475,
+   "speech_end": 41.35091666666667,
+   "end": 41.96091666666667,
+   "captions": [
+    [
+     39.71475,
+     41.49091666666667,
+     "How long is the trial on that?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Harry",
+   "start": 41.96091666666667,
+   "speech_end": 42.74604166666666,
+   "end": 44.03604166666667,
+   "captions": [
+    [
+     41.96091666666667,
+     42.886041666666664,
+     "It\u2019s paper."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "open": 10.36125,
+  "edit": 28.955624999999998,
+  "pencil": 39.01475,
+  "stamp": 44.84604166666667
+ },
+ "total": 47.541666666666664,
+ "frames": 1141,
+ "fps": 24
+}

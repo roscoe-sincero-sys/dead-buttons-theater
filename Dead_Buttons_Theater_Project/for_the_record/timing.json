@@ -1,0 +1,357 @@
+{
+ "beats": [
+  {
+   "key": "minutes",
+   "person": "Harry",
+   "start": 2.3,
+   "speech_end": 4.496791666666667,
+   "end": 4.736791666666667,
+   "captions": [
+    [
+     2.3,
+     4.616791666666667,
+     "What should I put in the minutes under \u201cproposed fix\u201d?"
+    ]
+   ]
+  },
+  {
+   "key": "expired",
+   "person": "Brain",
+   "start": 4.736791666666667,
+   "speech_end": 9.55625,
+   "end": 9.776250000000001,
+   "captions": [
+    [
+     4.736791666666667,
+     7.538500000000001,
+     "The web app license expired this morning."
+    ],
+    [
+     7.538500000000001,
+     9.67625,
+     "Pinky, turn your clock back a month."
+    ]
+   ]
+  },
+  {
+   "key": "laptop",
+   "person": "Pinky",
+   "start": 9.77625,
+   "speech_end": 12.82725,
+   "end": 13.08725,
+   "captions": [
+    [
+     9.77625,
+     12.947249999999999,
+     "My laptop? The app runs on a server."
+    ]
+   ]
+  },
+  {
+   "key": "shareware",
+   "person": "Brain",
+   "start": 13.08725,
+   "speech_end": 16.284083333333335,
+   "end": 16.454083333333337,
+   "captions": [
+    [
+     13.08725,
+     16.404083333333336,
+     "Worked on thirty-day shareware. Share your screen."
+    ]
+   ]
+  },
+  {
+   "key": "dentist",
+   "person": "Pinky",
+   "start": 16.454083333333333,
+   "speech_end": 20.066208333333332,
+   "end": 20.506208333333333,
+   "captions": [
+    [
+     16.454083333333333,
+     20.186208333333333,
+     "I am. Unless you also have a root canal at two."
+    ]
+   ]
+  },
+  {
+   "key": "button",
+   "person": "Brain",
+   "start": 20.506208333333333,
+   "speech_end": 21.905208333333334,
+   "end": 22.265208333333334,
+   "captions": [
+    [
+     20.506208333333333,
+     22.025208333333335,
+     "Click \u201cChange date and time.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "disabled",
+   "person": "Pinky",
+   "start": 22.265208333333334,
+   "speech_end": 25.625166666666665,
+   "end": 25.855166666666666,
+   "captions": [
+    [
+     22.265208333333334,
+     25.745166666666666,
+     "Both buttons are grey. I don\u2019t have permission."
+    ]
+   ]
+  },
+  {
+   "key": "expert",
+   "person": "Brain",
+   "start": 25.855166666666666,
+   "speech_end": 30.66,
+   "end": 30.88,
+   "captions": [
+    [
+     25.855166666666666,
+     28.560591666666667,
+     "Pinky, I\u2019m a full-stack developer."
+    ],
+    [
+     28.560591666666667,
+     30.78,
+     "I deployed that app to production myself."
+    ]
+   ]
+  },
+  {
+   "key": "middle",
+   "person": "Brain",
+   "start": 30.88,
+   "speech_end": 34.945125,
+   "end": 35.225125,
+   "captions": [
+    [
+     30.88,
+     35.065124999999995,
+     "You\u2019re clicking it wrong. In the middle. Let me hear it."
+    ]
+   ]
+  },
+  {
+   "key": "mic",
+   "person": "Pinky",
+   "start": 35.225125,
+   "speech_end": 38.8815,
+   "end": 40.0315,
+   "captions": [
+    [
+     35.225125,
+     39.0015,
+     "Hang on. I\u2019ll move the mouse closer to the microphone."
+    ]
+   ]
+  },
+  {
+   "key": "heard",
+   "person": "Harry",
+   "start": 40.0315,
+   "speech_end": 41.67391666666666,
+   "end": 41.92391666666666,
+   "captions": [
+    [
+     40.0315,
+     41.79391666666666,
+     "For the record, I heard a click."
+    ]
+   ]
+  },
+  {
+   "key": "change",
+   "person": "Kumar",
+   "start": 41.92391666666666,
+   "speech_end": 43.38725,
+   "end": 43.657250000000005,
+   "captions": [
+    [
+     41.92391666666666,
+     43.50725,
+     "Any change on the screen?"
+    ]
+   ]
+  },
+  {
+   "key": "finger",
+   "person": "Pinky",
+   "start": 43.65725,
+   "speech_end": 44.999375,
+   "end": 45.489375,
+   "captions": [
+    [
+     43.65725,
+     45.119375,
+     "One new fingerprint."
+    ]
+   ]
+  },
+  {
+   "key": "server",
+   "person": "Brain",
+   "start": 45.489375,
+   "speech_end": 48.17333333333333,
+   "end": 48.35333333333333,
+   "captions": [
+    [
+     45.489375,
+     48.29333333333333,
+     "Fine. We\u2019ll change the server clock."
+    ]
+   ]
+  },
+  {
+   "key": "risks",
+   "person": "Kumar",
+   "start": 48.35333333333333,
+   "speech_end": 54.536875,
+   "end": 54.856875,
+   "captions": [
+    [
+     48.35333333333333,
+     52.47725833333333,
+     "What about logins? SSL certificates?"
+    ],
+    [
+     52.47725833333333,
+     54.656875,
+     "Last night\u2019s scheduled jobs?"
+    ]
+   ]
+  },
+  {
+   "key": "mouseissue",
+   "person": "Brain",
+   "start": 54.856875,
+   "speech_end": 56.648916666666665,
+   "end": 56.968916666666665,
+   "captions": [
+    [
+     54.856875,
+     56.76891666666666,
+     "Harry, just put down \u201cmouse issue.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "link",
+   "person": "Harry",
+   "start": 56.968916666666665,
+   "speech_end": 59.02475,
+   "end": 59.44475,
+   "captions": [
+    [
+     56.968916666666665,
+     59.144749999999995,
+     "Pinky, try the link I put in chat."
+    ]
+   ]
+  },
+  {
+   "key": "form",
+   "person": "Pinky",
+   "start": 59.44475,
+   "speech_end": 64.28016666666667,
+   "end": 64.56016666666667,
+   "captions": [
+    [
+     59.44475,
+     62.906333333333336,
+     "It opened. License renewal."
+    ],
+    [
+     62.906333333333336,
+     64.40016666666668,
+     "The owner has to sign."
+    ]
+   ]
+  },
+  {
+   "key": "owner",
+   "person": "Kumar",
+   "start": 64.56016666666666,
+   "speech_end": 65.53070833333334,
+   "end": 65.87070833333334,
+   "captions": [
+    [
+     64.56016666666666,
+     65.65070833333334,
+     "Who\u2019s the owner?"
+    ]
+   ]
+  },
+  {
+   "key": "brainowner",
+   "person": "Pinky",
+   "start": 65.87070833333334,
+   "speech_end": 67.17725,
+   "end": 67.93725,
+   "captions": [
+    [
+     65.87070833333334,
+     67.29725,
+     "You are, Brain."
+    ]
+   ]
+  },
+  {
+   "key": "where",
+   "person": "Brain",
+   "start": 67.93725,
+   "speech_end": 68.93475,
+   "end": 69.33475,
+   "captions": [
+    [
+     67.93725,
+     69.05475,
+     "Where do I click?"
+    ]
+   ]
+  },
+  {
+   "key": "share",
+   "person": "Pinky",
+   "start": 69.33475,
+   "speech_end": 70.47554166666667,
+   "end": 71.17554166666667,
+   "captions": [
+    [
+     69.33475,
+     70.59554166666668,
+     "Share your screen."
+    ]
+   ]
+  }
+ ],
+ "clicks": [
+  [
+   22.035208333333333,
+   "button"
+  ],
+  [
+   25.735166666666665,
+   "disabled"
+  ],
+  [
+   35.065124999999995,
+   "middle"
+  ],
+  [
+   39.2415,
+   "mic"
+  ],
+  [
+   59.184749999999994,
+   "link"
+  ]
+ ],
+ "total": 74.45833333333333,
+ "frames": 1787,
+ "fps": 24
+}

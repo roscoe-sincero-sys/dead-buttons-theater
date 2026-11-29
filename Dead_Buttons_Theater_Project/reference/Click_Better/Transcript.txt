@@ -1,0 +1,21 @@
+Click Better
+
+Dialogue supplied for the original video
+
+Brain: I'll show you how to change the time.
+Brain: Share your screen.
+Pinky: I'm already sharing my screen.
+Brain: Now right click on the date and time in the lower right-hand corner and open up the dialog box.
+Pinky: I already have it opened.
+Brain: Ok.
+Brain: Click Change date and time.
+Brain: Click it.
+Pinky: I'm clicking.
+Pinky: Its greyed out.
+Brain: Click harder.
+Pinky: I'm clicking.
+Pinky: Its still greyed out.
+Pinky: I don't have rights.
+Brain: Click the other button. I know it works.
+Pinky: Its greyed out too.
+

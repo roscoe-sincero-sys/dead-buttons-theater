@@ -1,0 +1,340 @@
+{
+ "beats": [
+  {
+   "key": "one_button",
+   "person": "Brain",
+   "start": 2.55,
+   "speech_end": 6.576375,
+   "end": 6.896375,
+   "captions": [
+    [
+     2.55,
+     4.753558333333333,
+     "The payments app is still down."
+    ],
+    [
+     4.753558333333333,
+     6.696375,
+     "I\u2019ve built a one-button recovery plan."
+    ]
+   ]
+  },
+  {
+   "key": "laptop",
+   "person": "Pinky",
+   "start": 6.896375,
+   "speech_end": 11.206666666666667,
+   "end": 11.436666666666667,
+   "captions": [
+    [
+     6.896375,
+     11.326666666666666,
+     "My laptop still won\u2019t let me change the date. Both buttons are grey."
+    ]
+   ]
+  },
+  {
+   "key": "credentials",
+   "person": "Brain",
+   "start": 11.436666666666667,
+   "speech_end": 16.574583333333333,
+   "end": 16.824583333333333,
+   "captions": [
+    [
+     11.436666666666667,
+     15.015691666666667,
+     "I\u2019ll drive. I\u2019m a full-stack developer."
+    ],
+    [
+     15.015691666666667,
+     16.694583333333334,
+     "I deployed that app myself."
+    ]
+   ]
+  },
+  {
+   "key": "present",
+   "person": "Pinky",
+   "start": 16.824583333333333,
+   "speech_end": 19.35475,
+   "end": 19.934749999999998,
+   "captions": [
+    [
+     16.824583333333333,
+     19.47475,
+     "Okay. Share your screen."
+    ]
+   ]
+  },
+  {
+   "key": "rollback",
+   "person": "Brain",
+   "start": 19.93475,
+   "speech_end": 23.374833333333335,
+   "end": 23.614833333333333,
+   "captions": [
+    [
+     19.93475,
+     23.494833333333336,
+     "Here. One click to roll the server clock back a day."
+    ]
+   ]
+  },
+  {
+   "key": "risks",
+   "person": "Kumar",
+   "start": 23.614833333333333,
+   "speech_end": 30.095083333333335,
+   "end": 30.295083333333334,
+   "captions": [
+    [
+     23.614833333333333,
+     27.738758333333333,
+     "What about logins? SSL certificates?"
+    ],
+    [
+     27.738758333333333,
+     30.215083333333336,
+     "The jobs that already ran overnight?"
+    ]
+   ]
+  },
+  {
+   "key": "watch",
+   "person": "Brain",
+   "start": 30.295083333333334,
+   "speech_end": 31.5495,
+   "end": 32.2495,
+   "captions": [
+    [
+     30.295083333333334,
+     31.6695,
+     "Watch the button, Kumar."
+    ]
+   ]
+  },
+  {
+   "key": "restored",
+   "person": "Brain",
+   "start": 32.2495,
+   "speech_end": 34.55620833333333,
+   "end": 34.92620833333333,
+   "captions": [
+    [
+     32.2495,
+     34.67620833333333,
+     "There. Service restored."
+    ]
+   ]
+  },
+  {
+   "key": "still",
+   "person": "Pinky",
+   "start": 34.926208333333335,
+   "speech_end": 37.248875,
+   "end": 37.438874999999996,
+   "captions": [
+    [
+     34.926208333333335,
+     37.368874999999996,
+     "My browser still says the license expired."
+    ]
+   ]
+  },
+  {
+   "key": "refresh",
+   "person": "Brain",
+   "start": 37.438875,
+   "speech_end": 38.211958333333335,
+   "end": 38.431958333333334,
+   "captions": [
+    [
+     37.438875,
+     38.33195833333333,
+     "Refresh it."
+    ]
+   ]
+  },
+  {
+   "key": "i_did",
+   "person": "Pinky",
+   "start": 38.431958333333334,
+   "speech_end": 40.72425,
+   "end": 41.21425,
+   "captions": [
+    [
+     38.431958333333334,
+     40.844249999999995,
+     "I did. Did you?"
+    ]
+   ]
+  },
+  {
+   "key": "white_space",
+   "person": "Harry",
+   "start": 41.21425,
+   "speech_end": 43.753416666666666,
+   "end": 43.98341666666666,
+   "captions": [
+    [
+     41.21425,
+     43.873416666666664,
+     "Brain, click the empty space next to the title."
+    ]
+   ]
+  },
+  {
+   "key": "why",
+   "person": "Brain",
+   "start": 43.98341666666666,
+   "speech_end": 44.967708333333334,
+   "end": 45.18770833333333,
+   "captions": [
+    [
+     43.98341666666666,
+     45.08770833333333,
+     "Why would I click there?"
+    ]
+   ]
+  },
+  {
+   "key": "humor",
+   "person": "Harry",
+   "start": 45.18770833333333,
+   "speech_end": 45.95066666666666,
+   "end": 47.53066666666666,
+   "captions": [
+    [
+     45.18770833333333,
+     46.07066666666666,
+     "Humor me."
+    ]
+   ]
+  },
+  {
+   "key": "deck",
+   "person": "Kumar",
+   "start": 47.53066666666667,
+   "speech_end": 50.27670833333333,
+   "end": 50.57670833333333,
+   "captions": [
+    [
+     47.53066666666667,
+     50.39670833333333,
+     "At least the slide deck is back online."
+    ]
+   ]
+  },
+  {
+   "key": "proof",
+   "person": "Brain",
+   "start": 50.576708333333336,
+   "speech_end": 51.84441666666667,
+   "end": 52.08441666666667,
+   "captions": [
+    [
+     50.576708333333336,
+     51.964416666666665,
+     "It\u2019s a proof of concept."
+    ]
+   ]
+  },
+  {
+   "key": "owner",
+   "person": "Pinky",
+   "start": 52.08441666666667,
+   "speech_end": 56.282125,
+   "end": 56.672125,
+   "captions": [
+    [
+     52.08441666666667,
+     56.402125,
+     "Can you open the real renewal page? You\u2019re still the account owner."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Brain",
+   "start": 56.672125,
+   "speech_end": 60.03933333333333,
+   "end": 60.349333333333334,
+   "captions": [
+    [
+     56.672125,
+     60.15933333333333,
+     "It wants me to sign in. The Renew button is grey."
+    ]
+   ]
+  },
+  {
+   "key": "sign_in",
+   "person": "Pinky",
+   "start": 60.349333333333334,
+   "speech_end": 62.72875,
+   "end": 63.00875,
+   "captions": [
+    [
+     60.349333333333334,
+     62.848749999999995,
+     "Right. Sign in first."
+    ]
+   ]
+  },
+  {
+   "key": "for_me",
+   "person": "Brain",
+   "start": 63.00875,
+   "speech_end": 64.17308333333334,
+   "end": 64.47308333333334,
+   "captions": [
+    [
+     63.00875,
+     64.29308333333334,
+     "Can you just click it for me?"
+    ]
+   ]
+  },
+  {
+   "key": "circle",
+   "person": "Pinky",
+   "start": 64.47308333333334,
+   "speech_end": 65.87183333333333,
+   "end": 66.42183333333332,
+   "captions": [
+    [
+     64.47308333333334,
+     65.99183333333333,
+     "I can draw you a circle."
+    ]
+   ]
+  },
+  {
+   "key": "minutes",
+   "person": "Harry",
+   "start": 66.42183333333334,
+   "speech_end": 68.22416666666666,
+   "end": 69.02416666666666,
+   "captions": [
+    [
+     66.42183333333334,
+     68.34416666666667,
+     "I\u2019ll put \u201csign in\u201d under phase two."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "disabled": 11.266666666666667,
+  "share": 19.53475,
+  "restore": 31.7595,
+  "refresh": 38.32695833333334,
+  "whitespace": 46.440666666666665,
+  "open_live": 56.462125,
+  "renew": 60.14933333333333,
+  "circle": 65.69183333333332
+ },
+ "total": 72.33333333333333,
+ "frames": 1736,
+ "fps": 24
+}

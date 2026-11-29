@@ -1,0 +1,229 @@
+{
+ "beats": [
+  {
+   "key": "fixed",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.433458333333333,
+   "end": 6.913458333333334,
+   "captions": [
+    [
+     2.52,
+     6.573458333333333,
+     "I fixed the missing sign-in emails. The test came through."
+    ]
+   ]
+  },
+  {
+   "key": "inbox",
+   "person": "Pinky",
+   "start": 6.913458333333334,
+   "speech_end": 7.933083333333333,
+   "end": 8.413083333333333,
+   "captions": [
+    [
+     6.913458333333334,
+     8.073083333333333,
+     "To which inbox?"
+    ]
+   ]
+  },
+  {
+   "key": "mine",
+   "person": "Brain",
+   "start": 8.413083333333333,
+   "speech_end": 8.947416666666667,
+   "end": 9.517416666666668,
+   "captions": [
+    [
+     8.413083333333333,
+     9.087416666666668,
+     "Mine."
+    ]
+   ]
+  },
+  {
+   "key": "inside",
+   "person": "Kumar",
+   "start": 9.517416666666668,
+   "speech_end": 11.956583333333333,
+   "end": 12.456583333333333,
+   "captions": [
+    [
+     9.517416666666668,
+     12.096583333333333,
+     "That test stayed inside the office."
+    ]
+   ]
+  },
+  {
+   "key": "customer",
+   "person": "Harry",
+   "start": 12.456583333333333,
+   "speech_end": 14.108041666666667,
+   "end": 14.618041666666667,
+   "captions": [
+    [
+     12.456583333333333,
+     14.248041666666667,
+     "Try the customer test address."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 14.618041666666667,
+   "speech_end": 15.908458333333334,
+   "end": 16.448458333333335,
+   "captions": [
+    [
+     14.618041666666667,
+     16.048458333333333,
+     "Send Test is grey."
+    ]
+   ]
+  },
+  {
+   "key": "click",
+   "person": "Brain",
+   "start": 16.448458333333335,
+   "speech_end": 19.770375,
+   "end": 20.580375,
+   "captions": [
+    [
+     16.448458333333335,
+     19.910375000000002,
+     "You\u2019re on the address field. Click Send Test."
+    ]
+   ]
+  },
+  {
+   "key": "staff",
+   "person": "Pinky",
+   "start": 20.580375,
+   "speech_end": 23.659666666666666,
+   "end": 24.209666666666667,
+   "captions": [
+    [
+     20.580375,
+     23.799666666666667,
+     "I am. It says staff addresses only."
+    ]
+   ]
+  },
+  {
+   "key": "forward",
+   "person": "Brain",
+   "start": 24.209666666666667,
+   "speech_end": 26.702958333333335,
+   "end": 27.452958333333335,
+   "captions": [
+    [
+     24.209666666666667,
+     26.842958333333335,
+     "Send it to me. I\u2019ll forward it."
+    ]
+   ]
+  },
+  {
+   "key": "tests",
+   "person": "Kumar",
+   "start": 27.452958333333335,
+   "speech_end": 31.386083333333332,
+   "end": 31.926083333333334,
+   "captions": [
+    [
+     27.452958333333335,
+     31.526083333333332,
+     "Then the test tells us whether you can forward an email."
+    ]
+   ]
+  },
+  {
+   "key": "outside",
+   "person": "Brain",
+   "start": 31.926083333333334,
+   "speech_end": 32.882333333333335,
+   "end": 33.62233333333333,
+   "captions": [
+    [
+     31.926083333333334,
+     33.022333333333336,
+     "Will it get outside?"
+    ]
+   ]
+  },
+  {
+   "key": "arrived",
+   "person": "Harry",
+   "start": 33.62233333333333,
+   "speech_end": 36.97816666666667,
+   "end": 37.54816666666667,
+   "captions": [
+    [
+     33.62233333333333,
+     35.69179166666667,
+     "It\u2019s in the customer test inbox."
+    ],
+    [
+     35.69179166666667,
+     37.11816666666667,
+     "Forwarded by Brain."
+    ]
+   ]
+  },
+  {
+   "key": "mark",
+   "person": "Brain",
+   "start": 37.54816666666667,
+   "speech_end": 40.39483333333333,
+   "end": 40.92483333333333,
+   "captions": [
+    [
+     37.54816666666667,
+     40.53483333333333,
+     "Good. Mark external delivery working."
+    ]
+   ]
+  },
+  {
+   "key": "vacation",
+   "person": "Pinky",
+   "start": 40.92483333333333,
+   "speech_end": 43.16708333333333,
+   "end": 43.747083333333336,
+   "captions": [
+    [
+     40.92483333333333,
+     43.30708333333333,
+     "Who forwards them when you\u2019re on vacation?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Harry",
+   "start": 43.747083333333336,
+   "speech_end": 46.558166666666665,
+   "end": 47.82816666666667,
+   "captions": [
+    [
+     43.747083333333336,
+     46.698166666666665,
+     "I\u2019ll add your vacation days to the uptime report."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "click": 19.990375,
+  "forward": 26.882958333333335,
+  "delivered": 33.12233333333334,
+  "note": 46.738166666666665,
+  "stamp": 48.63816666666667
+ },
+ "total": 51.333333333333336,
+ "frames": 1232,
+ "fps": 24
+}

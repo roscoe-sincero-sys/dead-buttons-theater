@@ -1,0 +1,305 @@
+{
+ "beats": [
+  {
+   "key": "privacy",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 4.420875,
+   "end": 4.730874999999999,
+   "captions": [
+    [
+     2.45,
+     4.540875,
+     "The payments site is down with privacy."
+    ]
+   ]
+  },
+  {
+   "key": "phone",
+   "person": "Pinky",
+   "start": 4.730875,
+   "speech_end": 6.270791666666667,
+   "end": 6.520791666666667,
+   "captions": [
+    [
+     4.730875,
+     6.390791666666667,
+     "I\u2019ve got it open on my phone."
+    ]
+   ]
+  },
+  {
+   "key": "address",
+   "person": "Brain",
+   "start": 6.520791666666667,
+   "speech_end": 7.481625,
+   "end": 7.751625000000001,
+   "captions": [
+    [
+     6.520791666666667,
+     7.601625,
+     "Same address?"
+    ]
+   ]
+  },
+  {
+   "key": "mobile",
+   "person": "Pinky",
+   "start": 7.751625,
+   "speech_end": 10.732125,
+   "end": 11.012125,
+   "captions": [
+    [
+     7.751625,
+     10.852125,
+     "Same address. I\u2019m on mobile data."
+    ]
+   ]
+  },
+  {
+   "key": "office",
+   "person": "Kumar",
+   "start": 11.012125,
+   "speech_end": 12.9165,
+   "end": 13.5465,
+   "captions": [
+    [
+     11.012125,
+     13.036499999999998,
+     "Try it on the office Wi-Fi."
+    ]
+   ]
+  },
+  {
+   "key": "warning",
+   "person": "Pinky",
+   "start": 13.5465,
+   "speech_end": 15.62325,
+   "end": 15.96325,
+   "captions": [
+    [
+     13.5465,
+     15.74325,
+     "Now it says your connection is not private."
+    ]
+   ]
+  },
+  {
+   "key": "refresh",
+   "person": "Brain",
+   "start": 15.96325,
+   "speech_end": 16.738375,
+   "end": 17.298375,
+   "captions": [
+    [
+     15.96325,
+     16.858375000000002,
+     "Refresh it."
+    ]
+   ]
+  },
+  {
+   "key": "refreshed",
+   "person": "Pinky",
+   "start": 17.298375,
+   "speech_end": 20.33620833333333,
+   "end": 20.73620833333333,
+   "captions": [
+    [
+     17.298375,
+     20.456208333333333,
+     "I did. It refreshed the warning."
+    ]
+   ]
+  },
+  {
+   "key": "issuer",
+   "person": "Kumar",
+   "start": 20.736208333333334,
+   "speech_end": 26.558625,
+   "end": 26.888624999999998,
+   "captions": [
+    [
+     20.736208333333334,
+     24.590775,
+     "The office network shows a different certificate."
+    ],
+    [
+     24.590775,
+     26.678625,
+     "Pinky\u2019s phone doesn\u2019t trust it."
+    ]
+   ]
+  },
+  {
+   "key": "tell",
+   "person": "Harry",
+   "start": 26.888625,
+   "speech_end": 27.988,
+   "end": 28.278,
+   "captions": [
+    [
+     26.888625,
+     28.108,
+     "Should I tell customers?"
+    ]
+   ]
+  },
+  {
+   "key": "customers",
+   "person": "Kumar",
+   "start": 28.278,
+   "speech_end": 33.44241666666667,
+   "end": 33.76241666666667,
+   "captions": [
+    [
+     28.278,
+     33.562416666666664,
+     "Customers can get in. We reproduced the warning on the office network."
+    ]
+   ]
+  },
+  {
+   "key": "switch",
+   "person": "Brain",
+   "start": 33.76241666666667,
+   "speech_end": 34.963375,
+   "end": 35.573375,
+   "captions": [
+    [
+     33.76241666666667,
+     35.083375,
+     "Then switch off Wi-Fi."
+    ]
+   ]
+  },
+  {
+   "key": "back",
+   "person": "Pinky",
+   "start": 35.573375,
+   "speech_end": 40.01620833333333,
+   "end": 40.34620833333333,
+   "captions": [
+    [
+     35.573375,
+     40.13620833333333,
+     "Right. Same phone. The payments page is back."
+    ]
+   ]
+  },
+  {
+   "key": "workaround",
+   "person": "Brain",
+   "start": 40.34620833333334,
+   "speech_end": 41.558708333333335,
+   "end": 41.82870833333334,
+   "captions": [
+    [
+     40.34620833333334,
+     41.67870833333333,
+     "So we have a workaround."
+    ]
+   ]
+  },
+  {
+   "key": "desks",
+   "person": "Harry",
+   "start": 41.82870833333333,
+   "speech_end": 45.24795833333334,
+   "end": 45.577958333333335,
+   "captions": [
+    [
+     41.82870833333333,
+     45.367958333333334,
+     "For the phones. What do I tell people at their desks?"
+    ]
+   ]
+  },
+  {
+   "key": "lot",
+   "person": "Brain",
+   "start": 45.577958333333335,
+   "speech_end": 47.12495833333333,
+   "end": 47.48495833333333,
+   "captions": [
+    [
+     45.577958333333335,
+     47.24495833333333,
+     "Test it from the parking lot."
+    ]
+   ]
+  },
+  {
+   "key": "still",
+   "person": "Pinky",
+   "start": 47.48495833333333,
+   "speech_end": 51.93241666666667,
+   "end": 52.26241666666667,
+   "captions": [
+    [
+     47.48495833333333,
+     52.052416666666666,
+     "I\u2019m still at my desk. It worked as soon as I switched networks."
+    ]
+   ]
+  },
+  {
+   "key": "remember",
+   "person": "Brain",
+   "start": 52.26241666666667,
+   "speech_end": 54.252833333333335,
+   "end": 54.55283333333333,
+   "captions": [
+    [
+     52.26241666666667,
+     54.37283333333333,
+     "Can we make the workaround easier to remember?"
+    ]
+   ]
+  },
+  {
+   "key": "list",
+   "person": "Harry",
+   "start": 54.55283333333333,
+   "speech_end": 57.227833333333336,
+   "end": 57.70783333333333,
+   "captions": [
+    [
+     54.55283333333333,
+     57.347833333333334,
+     "I\u2019ll add parking lot to the list of supported environments."
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Kumar",
+   "start": 57.70783333333333,
+   "speech_end": 61.937083333333334,
+   "end": 62.787083333333335,
+   "captions": [
+    [
+     57.70783333333333,
+     60.88798333333333,
+     "Production. Staging."
+    ],
+    [
+     60.88798333333333,
+     62.05708333333333,
+     "Parking lot."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "office": 13.0765,
+  "refresh": 16.878375000000002,
+  "mobile": 35.113375,
+  "warning": 13.2865,
+  "restored": 35.313375,
+  "stamp": 63.73708333333334
+ },
+ "total": 66.33333333333333,
+ "frames": 1592,
+ "fps": 24
+}

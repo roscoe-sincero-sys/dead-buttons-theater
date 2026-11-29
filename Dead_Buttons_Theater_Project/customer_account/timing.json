@@ -1,0 +1,261 @@
+{
+ "beats": [
+  {
+   "key": "start",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 5.534208333333333,
+   "end": 5.994208333333333,
+   "captions": [
+    [
+     2.52,
+     3.985125,
+     "Pay Now works for staff."
+    ],
+    [
+     3.985125,
+     5.674208333333333,
+     "Give the customer a staff account."
+    ]
+   ]
+  },
+  {
+   "key": "open",
+   "person": "Pinky",
+   "start": 5.994208333333333,
+   "speech_end": 7.410666666666667,
+   "end": 7.860666666666667,
+   "captions": [
+    [
+     5.994208333333333,
+     7.550666666666666,
+     "I\u2019m on New Staff Account."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 7.860666666666667,
+   "speech_end": 9.577583333333333,
+   "end": 10.117583333333334,
+   "captions": [
+    [
+     7.860666666666667,
+     9.717583333333334,
+     "Create Account is grey, too."
+    ]
+   ]
+  },
+  {
+   "key": "field",
+   "person": "Brain",
+   "start": 10.117583333333334,
+   "speech_end": 13.701,
+   "end": 14.501,
+   "captions": [
+    [
+     10.117583333333334,
+     13.841000000000001,
+     "You\u2019re clicking the label, Pinky. Click the button."
+    ]
+   ]
+  },
+  {
+   "key": "employee",
+   "person": "Pinky",
+   "start": 14.501,
+   "speech_end": 18.16604166666667,
+   "end": 18.676041666666666,
+   "captions": [
+    [
+     14.501,
+     18.30604166666667,
+     "I\u2019m on the button. It wants an employee number."
+    ]
+   ]
+  },
+  {
+   "key": "directory",
+   "person": "Kumar",
+   "start": 18.676041666666666,
+   "speech_end": 21.401375,
+   "end": 21.891375,
+   "captions": [
+    [
+     18.676041666666666,
+     21.541375000000002,
+     "Staff accounts come from the employee directory."
+    ]
+   ]
+  },
+  {
+   "key": "hire",
+   "person": "Brain",
+   "start": 21.891375,
+   "speech_end": 25.603833333333334,
+   "end": 26.183833333333332,
+   "captions": [
+    [
+     21.891375,
+     25.743833333333335,
+     "Fine. Hire the customer until the payment clears."
+    ]
+   ]
+  },
+  {
+   "key": "department",
+   "person": "Harry",
+   "start": 26.183833333333332,
+   "speech_end": 27.069375,
+   "end": 27.549375,
+   "captions": [
+    [
+     26.183833333333332,
+     27.209375,
+     "Which department?"
+    ]
+   ]
+  },
+  {
+   "key": "pay",
+   "person": "Brain",
+   "start": 27.549375,
+   "speech_end": 28.163625,
+   "end": 28.773625,
+   "captions": [
+    [
+     27.549375,
+     28.303625,
+     "Payments."
+    ]
+   ]
+  },
+  {
+   "key": "first",
+   "person": "Harry",
+   "start": 28.773625,
+   "speech_end": 29.75829166666667,
+   "end": 30.208291666666668,
+   "captions": [
+    [
+     28.773625,
+     29.89829166666667,
+     "First assignment?"
+    ]
+   ]
+  },
+  {
+   "key": "bill",
+   "person": "Brain",
+   "start": 30.208291666666668,
+   "speech_end": 31.238375,
+   "end": 31.808375,
+   "captions": [
+    [
+     30.208291666666668,
+     31.378375000000002,
+     "Pay their own bill."
+    ]
+   ]
+  },
+  {
+   "key": "rate",
+   "person": "Pinky",
+   "start": 31.808375,
+   "speech_end": 33.36991666666667,
+   "end": 33.809916666666666,
+   "captions": [
+    [
+     31.808375,
+     33.50991666666667,
+     "Now it wants an hourly rate."
+    ]
+   ]
+  },
+  {
+   "key": "minute",
+   "person": "Brain",
+   "start": 33.809916666666666,
+   "speech_end": 36.589,
+   "end": 37.249,
+   "captions": [
+    [
+     33.809916666666666,
+     36.729,
+     "Put fifteen. They\u2019ll be here a minute."
+    ]
+   ]
+  },
+  {
+   "key": "orientation",
+   "person": "Kumar",
+   "start": 37.249,
+   "speech_end": 39.77979166666667,
+   "end": 40.439791666666665,
+   "captions": [
+    [
+     37.249,
+     39.91979166666667,
+     "New hire orientation takes an hour."
+    ]
+   ]
+  },
+  {
+   "key": "math",
+   "person": "Harry",
+   "start": 40.439791666666665,
+   "speech_end": 43.024208333333334,
+   "end": 43.72420833333333,
+   "captions": [
+    [
+     40.439791666666665,
+     41.58858333333333,
+     "One dollar in."
+    ],
+    [
+     41.58858333333333,
+     43.164208333333335,
+     "Fifteen dollars out."
+    ]
+   ]
+  },
+  {
+   "key": "total",
+   "person": "Brain",
+   "start": 43.72420833333333,
+   "speech_end": 44.80833333333333,
+   "end": 45.39833333333333,
+   "captions": [
+    [
+     43.72420833333333,
+     44.94833333333333,
+     "What\u2019s the bottom line?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Pinky",
+   "start": 45.39833333333333,
+   "speech_end": 47.579875,
+   "end": 48.819875,
+   "captions": [
+    [
+     45.39833333333333,
+     47.719875,
+     "We owe the customer fourteen dollars."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "dead_click": 13.931000000000001,
+  "typed": 36.759,
+  "tally": 43.204208333333334,
+  "stamp": 49.639875
+ },
+ "total": 52.333333333333336,
+ "frames": 1256,
+ "fps": 24
+}
