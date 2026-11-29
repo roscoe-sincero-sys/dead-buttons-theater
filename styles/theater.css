@@ -19,8 +19,8 @@
   --ink-dark: #162221;
   --ink-muted: #495755;
 
-  --terracotta: #c9523e;
-  --terracotta-bright: #e0634e;
+  --terracotta: #a33725;
+  --terracotta-bright: #b8422e;
   --brass: #d4a656;
   --teal: #276e5e;
   --teal-light: #44a08b;
@@ -39,6 +39,51 @@
 
 [x-cloak] {
   display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--cream);
+  color: var(--ink-dark);
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: var(--shadow-card);
+  transition: top 150ms ease;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+.episode-card a:focus-visible,
+.episode-card button:focus-visible,
+.toast-card button:focus-visible {
+  outline-color: var(--ink-dark);
 }
 
 *,
@@ -171,8 +216,8 @@ body.lights-out-active .hero-stage-shell {
 .brand-sub {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--brass);
   margin-top: 2px;
@@ -217,13 +262,15 @@ body.lights-out-active .hero-stage-shell {
 
 .dead-btn-trigger {
   background: linear-gradient(180deg, var(--terracotta-bright), var(--terracotta));
+  background-color: var(--terracotta);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #fff8ef;
-  box-shadow: 0 6px 18px rgba(201, 82, 62, 0.32);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(163, 55, 37, 0.36);
 }
 
 .dead-btn-trigger:hover {
-  background: linear-gradient(180deg, #ea6f5a, var(--terracotta));
+  background: linear-gradient(180deg, var(--terracotta), #8a2c1c);
+  background-color: #8a2c1c;
   transform: translateY(-1px);
 }
 
@@ -240,9 +287,9 @@ body.lights-out-active .hero-stage-shell {
   padding: 0 0.35rem;
   border-radius: 999px;
   background: var(--terracotta);
-  color: #fff;
+  color: #ffffff;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -263,8 +310,8 @@ body.lights-out-active .hero-stage-shell {
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--brass);
   margin-bottom: 0.3rem;
@@ -319,7 +366,7 @@ body.lights-out-active .hero-stage-shell {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--cream-muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
 
 .progress-count {
@@ -372,7 +419,7 @@ body.lights-out-active .hero-stage-shell {
   color: #bce9de;
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   transition: var(--transition);
 }
@@ -500,7 +547,7 @@ body.lights-out-active .theater-frame {
 
 .res-pill {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   color: var(--cream-muted);
   padding: 0.22rem 0.55rem;
   border-radius: 4px;
@@ -572,7 +619,7 @@ body.lights-out-active .theater-frame {
 .badge-status,
 .badge-watched {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -582,7 +629,7 @@ body.lights-out-active .theater-frame {
 
 .badge-ep {
   background: var(--terracotta);
-  color: #fff8ef;
+  color: #ffffff;
 }
 
 .badge-cat {
@@ -700,9 +747,9 @@ body.lights-out-active .theater-frame {
 .nav-meta small {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   color: var(--cream-muted);
 }
 
@@ -763,8 +810,8 @@ body.lights-out-active .theater-frame {
 
 .cat-tab .tab-count {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  opacity: 0.72;
+  font-size: 0.75rem;
+  opacity: 0.82;
 }
 
 .search-controls {
@@ -788,7 +835,6 @@ body.lights-out-active .theater-frame {
   background: rgba(10, 16, 15, 0.65);
   color: var(--cream);
   font-size: 0.84rem;
-  outline: none;
   transition: var(--transition);
 }
 
@@ -844,6 +890,7 @@ body.lights-out-active .theater-frame {
 }
 
 .shelf-label {
+  margin: 0;
   font-family: var(--font-serif);
   font-size: 1.3rem;
   font-weight: 700;
@@ -890,6 +937,7 @@ body.lights-out-active .theater-frame {
 .card-poster-btn {
   display: block;
   width: 100%;
+  height: 100%;
   padding: 0;
   border: none;
   background: #0d1413;
@@ -897,6 +945,7 @@ body.lights-out-active .theater-frame {
 }
 
 .poster-wrap {
+  display: block;
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -917,6 +966,7 @@ body.lights-out-active .theater-frame {
 }
 
 .poster-scrim {
+  display: block;
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, rgba(15, 23, 22, 0.22) 0%, transparent 45%, rgba(15, 23, 22, 0.55) 100%);
@@ -929,12 +979,13 @@ body.lights-out-active .theater-frame {
 .card-playing-chip {
   position: absolute;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   padding: 0.22rem 0.5rem;
   border-radius: 4px;
   z-index: 2;
+  pointer-events: none;
 }
 
 .card-ep-chip {
@@ -974,12 +1025,10 @@ body.lights-out-active .theater-frame {
   width: 54px;
   height: 54px;
   border-radius: 50%;
-  background: rgba(201, 82, 62, 0.92);
-  color: #fff8ef;
+  background: rgba(163, 55, 37, 0.94);
+  color: #ffffff;
   display: grid;
   place-items: center;
-  font-size: 1.15rem;
-  padding-left: 3px;
   opacity: 0;
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   transition: opacity var(--transition), transform var(--transition);
@@ -1008,16 +1057,16 @@ body.lights-out-active .theater-frame {
 
 .card-room {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: var(--terracotta);
   font-weight: 600;
 }
 
 .card-cat {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   color: var(--ink-muted);
 }
 
@@ -1063,12 +1112,15 @@ body.lights-out-active .theater-frame {
 }
 
 .card-save-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   border: 1px solid rgba(22, 34, 33, 0.18);
   background: rgba(22, 34, 33, 0.04);
   color: var(--ink-dark);
   padding: 0.24rem 0.6rem;
   border-radius: 999px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   transition: var(--transition);
 }
@@ -1119,8 +1171,8 @@ body.lights-out-active .theater-frame {
 
 .pending-pill {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
   color: var(--brass);
 }
 
@@ -1252,7 +1304,7 @@ body.lights-out-active .theater-frame {
 
 .drawer-item-badge {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   color: var(--brass);
 }
 
@@ -1273,18 +1325,21 @@ body.lights-out-active .theater-frame {
 }
 
 .mini-btn {
-  padding: 0.2rem 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.22rem 0.6rem;
   border-radius: 999px;
   border: 1px solid var(--border-subtle);
   background: rgba(243, 234, 216, 0.08);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
 .mini-btn.play-mini {
   background: var(--terracotta);
   border-color: var(--terracotta);
-  color: #fff;
+  color: #ffffff;
 }
 
 .drawer-empty {
@@ -1321,7 +1376,7 @@ body.lights-out-active .theater-frame {
 
 .toast-code {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--terracotta);
@@ -1334,6 +1389,15 @@ body.lights-out-active .theater-frame {
   font-size: 0.88rem;
   line-height: 1.4;
   font-weight: 500;
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: var(--ink-muted);
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
 }
 
 /* ==========================================================================
@@ -1360,7 +1424,7 @@ body.lights-out-active .theater-frame {
   gap: 0.85rem;
   flex-wrap: wrap;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
 }
 
 kbd {
@@ -1371,7 +1435,7 @@ kbd {
   border: 1px solid var(--border-strong);
   color: var(--cream);
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
 
 /* ==========================================================================
@@ -1415,5 +1479,19 @@ body.lights-out-active .video-viewport {
 
   .search-box {
     flex: 1 1 180px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

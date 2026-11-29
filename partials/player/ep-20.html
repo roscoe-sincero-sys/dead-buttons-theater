@@ -27,10 +27,12 @@
         type="button"
         class="chrome-btn"
         :class="{ 'is-active': lightsOut }"
+        :aria-pressed="lightsOut ? 'true' : 'false'"
         @click="lightsOut = !lightsOut"
         title="Toggle Lights Out mode (L)"
       >
-        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+        <span aria-hidden="true" x-text="lightsOut ? '☀' : '◐'">◐</span>
+        <span x-text="lightsOut ? 'Lights On' : 'Lights Out'">Lights Out</span>
       </button>
     </div>
   </div>
@@ -70,6 +72,7 @@
         type="button"
         class="action-pill"
         :class="{ 'is-saved': isSaved('ep-20') }"
+        :aria-pressed="isSaved('ep-20') ? 'true' : 'false'"
         @click="toggleSaved('ep-20')"
       >
         <span aria-hidden="true" x-text="isSaved('ep-20') ? '★' : '☆'">☆</span>
@@ -89,6 +92,7 @@
         type="button"
         class="action-pill"
         :class="{ 'is-active': autoPlayNext }"
+        :aria-pressed="autoPlayNext ? 'true' : 'false'"
         @click="toggleAutoPlay()"
         title="Automatically play the next episode when this one finishes"
       >
@@ -103,6 +107,7 @@
   <div class="stage-nav-bar">
     
         <button
+          type="button"
           class="stage-nav-btn"
           hx-get="partials/player/ep-19.html"
           hx-target="#screening-stage"
@@ -118,6 +123,7 @@
         </button>
     
         <button
+          type="button"
           class="stage-nav-btn stage-nav-next"
           hx-get="partials/player/ep-21.html"
           hx-target="#screening-stage"

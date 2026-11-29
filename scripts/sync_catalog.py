@@ -353,6 +353,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
     if prev_ep:
         prev_btn = f"""
         <button
+          type="button"
           class="stage-nav-btn"
           hx-get="partials/player/{html.escape(prev_ep['id'])}.html"
           hx-target="#screening-stage"
@@ -373,6 +374,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
     if next_ep:
         next_btn = f"""
         <button
+          type="button"
           class="stage-nav-btn stage-nav-next"
           hx-get="partials/player/{html.escape(next_ep['id'])}.html"
           hx-target="#screening-stage"
@@ -418,10 +420,12 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         type="button"
         class="chrome-btn"
         :class="{{ 'is-active': lightsOut }}"
+        :aria-pressed="lightsOut ? 'true' : 'false'"
         @click="lightsOut = !lightsOut"
         title="Toggle Lights Out mode (L)"
       >
-        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+        <span aria-hidden="true" x-text="lightsOut ? '☀' : '◐'">◐</span>
+        <span x-text="lightsOut ? 'Lights On' : 'Lights Out'">Lights Out</span>
       </button>
     </div>
   </div>
@@ -461,6 +465,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         type="button"
         class="action-pill"
         :class="{{ 'is-saved': isSaved('{e_id}') }}"
+        :aria-pressed="isSaved('{e_id}') ? 'true' : 'false'"
         @click="toggleSaved('{e_id}')"
       >
         <span aria-hidden="true" x-text="isSaved('{e_id}') ? '★' : '☆'">☆</span>
@@ -480,6 +485,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         type="button"
         class="action-pill"
         :class="{{ 'is-active': autoPlayNext }}"
+        :aria-pressed="autoPlayNext ? 'true' : 'false'"
         @click="toggleAutoPlay()"
         title="Automatically play the next episode when this one finishes"
       >
@@ -523,32 +529,36 @@ def render_card(ep: dict) -> str:
     }}"
     x-show="matchesFilters('{e_id}', `{e_title.lower()}`, `{e_room.lower()}`, `{e_tagline.lower()}`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/{e_id}.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('{e_id}', true)"
-      aria-label="Play {e_badge}: {e_title}"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/{e_id}.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('{e_id}', true)"
+        aria-label="Play {e_badge}: {e_title} ({e_dur})"
+      >
         <img
           src="{e_poster}"
-          alt="{e_title} — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">{e_badge}</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit({num})" x-cloak>NEW</span>
-        <span class="card-duration-chip">{e_dur}</span>
-        <span class="card-playing-chip" x-show="currentId === '{e_id}'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">{e_badge}</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit({num})" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">{e_dur}</span>
+      <span class="card-playing-chip" x-show="currentId === '{e_id}'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -572,10 +582,12 @@ def render_card(ep: dict) -> str:
           type="button"
           class="card-save-btn"
           :class="{{ 'is-saved': isSaved('{e_id}') }}"
+          :aria-pressed="isSaved('{e_id}') ? 'true' : 'false'"
           @click.stop="toggleSaved('{e_id}')"
           :title="isSaved('{e_id}') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('{e_id}') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('{e_id}') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('{e_id}') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -597,7 +609,11 @@ def render_grid_partial(category: str, episodes: list[dict]) -> str:
         <span class="card-ep-chip">EP. {next_ep_num:02d}</span>
         <span class="pending-pill">PENDING APPROVAL</span>
       </div>
-      <div class="coming-soon-icon" aria-hidden="true">⧗</div>
+      <div class="coming-soon-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 3h14M5 21h14M7 3v4.5a5 5 0 0 0 2.2 4.1L12 13.5l2.8-1.9A5 5 0 0 0 17 7.5V3M7 21v-4.5a5 5 0 0 1 2.2-4.1L12 10.5l2.8 1.9A5 5 0 0 1 17 16.5V21"/>
+        </svg>
+      </div>
       <h3 class="coming-soon-title">Next Incident in Production</h3>
       <p class="coming-soon-copy">
         Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode {next_ep_num:02d}.
@@ -614,7 +630,7 @@ def render_grid_partial(category: str, episodes: list[dict]) -> str:
 
     return f"""<!-- HTMX Partial: Episode Grid ({category}) -->
 <div class="shelf-meta-bar">
-  <span class="shelf-label">{label}</span>
+  <h2 class="shelf-label">{label}</h2>
   <span class="shelf-count">{count} widescreen {"sketch" if count == 1 else "sketches"}</span>
 </div>
 <div class="episode-grid" data-category="{html.escape(category)}">
