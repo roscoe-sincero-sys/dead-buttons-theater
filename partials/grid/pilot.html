@@ -54,13 +54,14 @@
         <span class="card-cat">Origin Sketch</span>
       </div>
       <h3 class="card-title">
-        <a
-          href="?ep=pilot-debugging-theater"
+        <button
+          type="button"
+          class="card-title-btn"
           hx-get="partials/player/pilot-debugging-theater.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click.prevent="selectEpisode('pilot-debugging-theater', true)"
-        >Debugging Theater</a>
+          @click="selectEpisode('pilot-debugging-theater', true)"
+        >Debugging Theater</button>
       </h3>
       <p class="card-tagline">The original animated sketch: rolling the system clock back thirty days.</p>
       <div class="card-footer">

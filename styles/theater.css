@@ -498,7 +498,7 @@ body.lights-out-active .theater-frame {
 }
 
 .meet-divider {
-  color: rgba(243, 234, 216, 0.28);
+  color: var(--cream-muted);
 }
 
 .meet-room {
@@ -1079,7 +1079,17 @@ body.lights-out-active .theater-frame {
   color: var(--ink-dark);
 }
 
-.card-title a:hover {
+.card-title-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+
+.card-title-btn:hover {
   color: var(--terracotta);
 }
 
