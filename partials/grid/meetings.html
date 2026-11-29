@@ -1,6 +1,6 @@
 <!-- HTMX Partial: Episode Grid (meetings) -->
 <div class="shelf-meta-bar">
-  <span class="shelf-label">Meetings &amp; Politics</span>
+  <h2 class="shelf-label">Meetings &amp; Politics</h2>
   <span class="shelf-count">9 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="meetings">
@@ -17,32 +17,36 @@
     }"
     x-show="matchesFilters('ep-27', `fifteen minutes`, `daily standup`, `a quick fifteen-minute standup where nobody remembered to tell support.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-27.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-27', true)"
-      aria-label="Play EP. 27: Fifteen Minutes"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-27.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-27', true)"
+        aria-label="Play EP. 27: Fifteen Minutes (0:51)"
+      >
         <img
           src="posters/ep-27.jpg"
-          alt="Fifteen Minutes — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 27</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(27)" x-cloak>NEW</span>
-        <span class="card-duration-chip">0:51</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-27'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 27</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(27)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:51</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-27'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -66,10 +70,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-27') }"
+          :aria-pressed="isSaved('ep-27') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-27')"
           :title="isSaved('ep-27') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-27') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-27') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-27') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -87,32 +93,36 @@
     }"
     x-show="matchesFilters('ep-24', `eight hundred columns`, `tuesday payments`, `a read-only payments export with 800 columns, starting with &#x27;exported by&#x27;.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-24.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-24', true)"
-      aria-label="Play EP. 24: Eight Hundred Columns"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-24.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-24', true)"
+        aria-label="Play EP. 24: Eight Hundred Columns (0:59)"
+      >
         <img
           src="posters/ep-24.jpg"
-          alt="Eight Hundred Columns — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 24</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(24)" x-cloak>NEW</span>
-        <span class="card-duration-chip">0:59</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-24'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 24</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(24)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:59</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-24'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -136,10 +146,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-24') }"
+          :aria-pressed="isSaved('ep-24') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-24')"
           :title="isSaved('ep-24') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-24') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-24') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-24') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -157,32 +169,36 @@
     }"
     x-show="matchesFilters('ep-19', `the parking lot`, `network test`, `where great questions go to await a follow-up that never arrives.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-19.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-19', true)"
-      aria-label="Play EP. 19: The Parking Lot"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-19.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-19', true)"
+        aria-label="Play EP. 19: The Parking Lot (1:06)"
+      >
         <img
           src="posters/ep-19.jpg"
-          alt="The Parking Lot — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 19</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(19)" x-cloak>NEW</span>
-        <span class="card-duration-chip">1:06</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-19'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 19</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(19)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:06</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-19'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -206,10 +222,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-19') }"
+          :aria-pressed="isSaved('ep-19') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-19')"
           :title="isSaved('ep-19') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-19') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-19') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-19') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -227,32 +245,36 @@
     }"
     x-show="matchesFilters('ep-17', `the handoff`, `knowledge transfer`, `a smooth transition where every critical detail stays in someone&#x27;s head.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-17.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-17', true)"
-      aria-label="Play EP. 17: The Handoff"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-17.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-17', true)"
+        aria-label="Play EP. 17: The Handoff (0:59)"
+      >
         <img
           src="posters/ep-17.jpg"
-          alt="The Handoff — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 17</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(17)" x-cloak>NEW</span>
-        <span class="card-duration-chip">0:59</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-17'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 17</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(17)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:59</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-17'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -276,10 +298,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-17') }"
+          :aria-pressed="isSaved('ep-17') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-17')"
           :title="isSaved('ep-17') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-17') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-17') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-17') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -297,32 +321,36 @@
     }"
     x-show="matchesFilters('ep-09', `off the record`, `quick sidebar`, `said while the red recording indicator is visibly blinking.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-09.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-09', true)"
-      aria-label="Play EP. 09: Off the Record"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-09.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-09', true)"
+        aria-label="Play EP. 09: Off the Record (1:06)"
+      >
         <img
           src="posters/ep-09.jpg"
-          alt="Off the Record — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 09</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(9)" x-cloak>NEW</span>
-        <span class="card-duration-chip">1:06</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-09'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 09</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(9)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:06</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-09'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -346,10 +374,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-09') }"
+          :aria-pressed="isSaved('ep-09') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-09')"
           :title="isSaved('ep-09') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-09') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-09') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-09') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -367,32 +397,36 @@
     }"
     x-show="matchesFilters('ep-05', `friendly reminder`, `follow-up thread`, `circling back with warm regards and escalating urgency.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-05.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-05', true)"
-      aria-label="Play EP. 05: Friendly Reminder"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-05.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-05', true)"
+        aria-label="Play EP. 05: Friendly Reminder (1:06)"
+      >
         <img
           src="posters/ep-05.jpg"
-          alt="Friendly Reminder — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 05</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(5)" x-cloak>NEW</span>
-        <span class="card-duration-chip">1:06</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-05'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 05</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(5)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:06</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-05'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -416,10 +450,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-05') }"
+          :aria-pressed="isSaved('ep-05') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-05')"
           :title="isSaved('ep-05') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-05') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-05') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-05') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -437,32 +473,36 @@
     }"
     x-show="matchesFilters('ep-04', `slide two`, `quarterly deck`, `everyone has a note on the deck. nobody has reached slide three.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-04.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-04', true)"
-      aria-label="Play EP. 04: Slide Two"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-04.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-04', true)"
+        aria-label="Play EP. 04: Slide Two (1:12)"
+      >
         <img
           src="posters/ep-04.jpg"
-          alt="Slide Two — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 04</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(4)" x-cloak>NEW</span>
-        <span class="card-duration-chip">1:12</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-04'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 04</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(4)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:12</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-04'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -486,10 +526,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-04') }"
+          :aria-pressed="isSaved('ep-04') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-04')"
           :title="isSaved('ep-04') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-04') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-04') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-04') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -507,32 +549,36 @@
     }"
     x-show="matchesFilters('ep-03', `all in favor`, `alignment sync`, `unanimous consensus, provided nobody checks what they voted for.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-03.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-03', true)"
-      aria-label="Play EP. 03: All in Favor"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-03.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-03', true)"
+        aria-label="Play EP. 03: All in Favor (1:19)"
+      >
         <img
           src="posters/ep-03.jpg"
-          alt="All in Favor — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 03</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(3)" x-cloak>NEW</span>
-        <span class="card-duration-chip">1:19</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-03'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 03</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(3)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:19</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-03'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -556,10 +602,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-03') }"
+          :aria-pressed="isSaved('ep-03') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-03')"
           :title="isSaved('ep-03') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-03') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-03') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-03') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -577,32 +625,36 @@
     }"
     x-show="matchesFilters('ep-02', `for the record`, `license review`, `a license review that invokes 1997 thirty-day shareware logic.`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/ep-02.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('ep-02', true)"
-      aria-label="Play EP. 02: For the Record"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-02.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-02', true)"
+        aria-label="Play EP. 02: For the Record (1:14)"
+      >
         <img
           src="posters/ep-02.jpg"
-          alt="For the Record — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">EP. 02</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit(2)" x-cloak>NEW</span>
-        <span class="card-duration-chip">1:14</span>
-        <span class="card-playing-chip" x-show="currentId === 'ep-02'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 02</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(2)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:14</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-02'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -626,10 +678,12 @@
           type="button"
           class="card-save-btn"
           :class="{ 'is-saved': isSaved('ep-02') }"
+          :aria-pressed="isSaved('ep-02') ? 'true' : 'false'"
           @click.stop="toggleSaved('ep-02')"
           :title="isSaved('ep-02') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('ep-02') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-02') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-02') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>

@@ -25,6 +25,8 @@
 </head>
 
 <body x-data="theaterApp()" x-init="init()">
+  <a href="#top" class="skip-link">Skip to main content</a>
+
   <!-- Lights Out Cinema Backdrop -->
   <div
     class="lights-out-backdrop"
@@ -37,13 +39,13 @@
   <!-- Sticky Marquee Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand-lockup">
+      <div class="brand-lockup">
         <span class="brand-emblem" aria-hidden="true"></span>
-        <span>
+        <div>
           <h1 class="brand-title">Dead Buttons Theater</h1>
           <span class="brand-sub">Widescreen Workplace Satire · Growing Archive</span>
-        </span>
-      </a>
+        </div>
+      </div>
 
       <nav class="header-actions" aria-label="Theater controls">
         <button
@@ -60,6 +62,8 @@
           type="button"
           class="header-pill"
           @click="drawerOpen = true"
+          :aria-expanded="drawerOpen ? 'true' : 'false'"
+          aria-controls="parking-lot-drawer"
           title="Open your saved Parking Lot list"
         >
           <span aria-hidden="true">★</span>
@@ -79,9 +83,9 @@
     </div>
   </header>
 
-  <main id="top" class="container">
+  <main id="top" tabindex="-1" class="container">
     <!-- Hero Intro & Return-Visitor Progress Ribbon -->
-    <section class="hero-intro">
+    <section class="hero-intro" aria-labelledby="hero-headline">
       <div>
         <div class="hero-eyebrow">
           <span class="hero-eyebrow-dot" aria-hidden="true"></span>
@@ -89,19 +93,26 @@
             32 Widescreen Shorts
           </span>
         </div>
-        <h2 class="hero-headline">
+        <h2 id="hero-headline" class="hero-headline">
           Every meeting could have been an email. <em>These became theater.</em>
         </h2>
       </div>
 
       <aside class="progress-card" aria-label="Your screening progress">
         <div class="progress-top">
-          <span class="progress-label">Your Screening Log</span>
+          <span id="screening-progress-label" class="progress-label">Your Screening Log</span>
           <span class="progress-count" x-text="`${watchedCount} / ${episodes.length || 32} Screened`">
             0 / 32 Screened
           </span>
         </div>
-        <div class="progress-track" role="progressbar" :aria-valuenow="watchedPercent" aria-valuemin="0" aria-valuemax="100">
+        <div
+          class="progress-track"
+          role="progressbar"
+          aria-labelledby="screening-progress-label"
+          :aria-valuenow="watchedPercent"
+          aria-valuemin="0"
+          aria-valuemax="100"
+        >
           <div class="progress-fill" :style="`width: ${watchedPercent}%`"></div>
         </div>
         <div class="progress-actions">
@@ -137,11 +148,12 @@
 
     <!-- Category Tabs (HTMX-driven) + Instant Search & Unwatched Filter (Alpine.js) -->
     <section class="controls-toolbar" aria-label="Browse and filter sketches">
-      <div class="category-tabs" role="tablist">
+      <div class="category-tabs" role="group" aria-label="Filter sketches by category">
         <button
           type="button"
           class="cat-tab"
           :class="{ 'is-active': activeCategory === 'all' }"
+          :aria-pressed="activeCategory === 'all' ? 'true' : 'false'"
           hx-get="partials/grid/all.html"
           hx-target="#episode-shelf"
           hx-swap="innerHTML transition:true"
@@ -155,6 +167,7 @@
           type="button"
           class="cat-tab"
           :class="{ 'is-active': activeCategory === 'meetings' }"
+          :aria-pressed="activeCategory === 'meetings' ? 'true' : 'false'"
           hx-get="partials/grid/meetings.html"
           hx-target="#episode-shelf"
           hx-swap="innerHTML transition:true"
@@ -167,6 +180,7 @@
           type="button"
           class="cat-tab"
           :class="{ 'is-active': activeCategory === 'releases' }"
+          :aria-pressed="activeCategory === 'releases' ? 'true' : 'false'"
           hx-get="partials/grid/releases.html"
           hx-target="#episode-shelf"
           hx-swap="innerHTML transition:true"
@@ -179,6 +193,7 @@
           type="button"
           class="cat-tab"
           :class="{ 'is-active': activeCategory === 'ops' }"
+          :aria-pressed="activeCategory === 'ops' ? 'true' : 'false'"
           hx-get="partials/grid/ops.html"
           hx-target="#episode-shelf"
           hx-swap="innerHTML transition:true"
@@ -191,6 +206,7 @@
           type="button"
           class="cat-tab"
           :class="{ 'is-active': activeCategory === 'pilot' }"
+          :aria-pressed="activeCategory === 'pilot' ? 'true' : 'false'"
           hx-get="partials/grid/pilot.html"
           hx-target="#episode-shelf"
           hx-swap="innerHTML transition:true"
@@ -202,13 +218,14 @@
 
       <div class="search-controls">
         <div class="search-box">
+          <label for="episode-search" class="sr-only">Search episodes</label>
           <span class="search-icon" aria-hidden="true">⌕</span>
           <input
+            id="episode-search"
             type="search"
             class="search-input"
             placeholder="Search incidents…"
             x-model="searchQuery"
-            aria-label="Search episodes"
           />
         </div>
 
@@ -216,6 +233,7 @@
           type="button"
           class="toggle-chip"
           :class="{ 'is-active': unwatchedOnly }"
+          :aria-pressed="unwatchedOnly ? 'true' : 'false'"
           @click="unwatchedOnly = !unwatchedOnly"
         >
           <span x-text="unwatchedOnly ? '✓ Unscreened Only' : 'Unscreened Only'">Unscreened Only</span>
@@ -245,14 +263,22 @@
     @click.self="drawerOpen = false"
     x-cloak
   >
-    <aside class="drawer-panel" aria-label="Parking Lot saved sketches">
+    <div
+      id="parking-lot-drawer"
+      class="drawer-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
       <div class="drawer-header">
         <div>
-          <h3 class="drawer-title">The Parking Lot</h3>
+          <h2 id="drawer-title" class="drawer-title">The Parking Lot</h2>
           <p class="drawer-sub">Sketches you saved for your next team sync.</p>
         </div>
         <button type="button" class="drawer-close" @click="drawerOpen = false" aria-label="Close Parking Lot">
-          ✕
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 3l10 10M13 3L3 13" />
+          </svg>
         </button>
       </div>
 
@@ -266,7 +292,7 @@
 
         <template x-for="ep in savedEpisodes" :key="ep.id">
           <div class="drawer-item">
-            <img class="drawer-thumb" :src="ep.poster" :alt="ep.title" />
+            <img class="drawer-thumb" :src="ep.poster" alt="" />
             <div class="drawer-item-info">
               <span class="drawer-item-badge" x-text="`${ep.badge} · ${ep.duration}`"></span>
               <span class="drawer-item-title" x-text="ep.title"></span>
@@ -274,13 +300,15 @@
                 <button
                   type="button"
                   class="mini-btn play-mini"
+                  :aria-label="`Play ${ep.title}`"
                   @click="drawerOpen = false; loadStageViaHtmx(ep.id, true); document.getElementById('screening-stage')?.scrollIntoView({ behavior: 'smooth' })"
                 >
-                  ▶ Play
+                  <span aria-hidden="true">▶</span> Play
                 </button>
                 <button
                   type="button"
                   class="mini-btn"
+                  :aria-label="`Remove ${ep.title} from Parking Lot`"
                   @click="toggleSaved(ep.id)"
                 >
                   Remove
@@ -290,7 +318,7 @@
           </div>
         </template>
       </div>
-    </aside>
+    </div>
   </div>
 
   <!-- Satirical Toast Notification -->
@@ -302,11 +330,13 @@
       </div>
       <button
         type="button"
+        class="toast-close"
         @click="toast = null"
-        style="background: none; border: none; font-size: 1rem; color: var(--ink-muted);"
         aria-label="Dismiss notification"
       >
-        ✕
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 3l10 10M13 3L3 13" />
+        </svg>
       </button>
     </div>
   </div>
@@ -318,7 +348,7 @@
         <strong style="color: var(--cream); font-family: var(--font-serif);">Dead Buttons Theater</strong>
         — Built with HTML, CSS, HTMX &amp; Alpine.js. Add new <code>.mp4</code> files to <code>Assets/</code> and run <code>python scripts/sync_catalog.py</code>.
       </div>
-      <div class="shortcut-strip" aria-label="Keyboard shortcuts">
+      <div class="shortcut-strip" role="group" aria-label="Keyboard shortcuts">
         <span><kbd>Space</kbd> Play/Pause</span>
         <span><kbd>[</kbd> <kbd>]</kbd> Prev/Next</span>
         <span><kbd>L</kbd> Lights Out</span>

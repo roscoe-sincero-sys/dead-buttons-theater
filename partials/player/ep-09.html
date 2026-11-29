@@ -27,10 +27,12 @@
         type="button"
         class="chrome-btn"
         :class="{ 'is-active': lightsOut }"
+        :aria-pressed="lightsOut ? 'true' : 'false'"
         @click="lightsOut = !lightsOut"
         title="Toggle Lights Out mode (L)"
       >
-        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+        <span aria-hidden="true" x-text="lightsOut ? '☀' : '◐'">◐</span>
+        <span x-text="lightsOut ? 'Lights On' : 'Lights Out'">Lights Out</span>
       </button>
     </div>
   </div>
@@ -49,6 +51,7 @@
       @ended="onVideoEnded('ep-09')"
     >
       <source src="Assets/Dead_Buttons_09_Off_the_Record.mp4" type="video/mp4" />
+      <track kind="captions" src="captions/ep-09.vtt" srclang="en" label="English" />
       Your browser does not support HTML5 video.
     </video>
   </div>
@@ -70,6 +73,7 @@
         type="button"
         class="action-pill"
         :class="{ 'is-saved': isSaved('ep-09') }"
+        :aria-pressed="isSaved('ep-09') ? 'true' : 'false'"
         @click="toggleSaved('ep-09')"
       >
         <span aria-hidden="true" x-text="isSaved('ep-09') ? '★' : '☆'">☆</span>
@@ -89,6 +93,7 @@
         type="button"
         class="action-pill"
         :class="{ 'is-active': autoPlayNext }"
+        :aria-pressed="autoPlayNext ? 'true' : 'false'"
         @click="toggleAutoPlay()"
         title="Automatically play the next episode when this one finishes"
       >
@@ -103,6 +108,7 @@
   <div class="stage-nav-bar">
     
         <button
+          type="button"
           class="stage-nav-btn"
           hx-get="partials/player/ep-08.html"
           hx-target="#screening-stage"
@@ -118,6 +124,7 @@
         </button>
     
         <button
+          type="button"
           class="stage-nav-btn stage-nav-next"
           hx-get="partials/player/ep-10.html"
           hx-target="#screening-stage"

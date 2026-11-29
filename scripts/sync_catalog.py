@@ -17,11 +17,13 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT / "Assets"
 POSTERS_DIR = ROOT / "posters"
+CAPTIONS_DIR = ROOT / "captions"
 DATA_DIR = ROOT / "data"
 PARTIALS_DIR = ROOT / "partials"
 PLAYER_PARTIALS_DIR = PARTIALS_DIR / "player"
@@ -285,6 +287,87 @@ def extract_poster(video_path: Path, poster_path: Path, duration: float, force: 
     subprocess.run(cmd, check=True)
 
 
+def ffmpeg_escape_path(path: Path) -> str:
+    return path.resolve().as_posix().replace(":", r"\:").replace("'", r"\'")
+
+
+def parse_timestamp_ms(ts: str) -> int:
+    h, m, rest = ts.split(":")
+    s, ms = rest.replace(",", ".").split(".")
+    return ((int(h) * 3600 + int(m) * 60 + int(s)) * 1000) + int(ms)
+
+
+def format_vtt_timestamp(ms: int) -> str:
+    ms = max(0, ms)
+    s, rem_ms = divmod(ms, 1000)
+    m, rem_s = divmod(s, 60)
+    h, rem_m = divmod(m, 60)
+    return f"{h:02d}:{rem_m:02d}:{rem_s:02d}.{rem_ms:03d}"
+
+
+def srt_to_vtt(srt_text: str) -> str:
+    blocks = re.split(r"\r?\n\r?\n+", srt_text.strip())
+    cues: list[str] = []
+    prev_end_ms = 0
+
+    for block in blocks:
+        lines = [line.strip() for line in block.splitlines() if line.strip()]
+        if len(lines) < 2:
+            continue
+        ts_idx = 1 if "-->" in lines[1] else (0 if "-->" in lines[0] else -1)
+        if ts_idx < 0:
+            continue
+        m = re.match(
+            r"(\d{2}:\d{2}:\d{2}[,.]\d{3})\s*-->\s*(\d{2}:\d{2}:\d{2}[,.]\d{3})",
+            lines[ts_idx],
+        )
+        if not m:
+            continue
+        text_lines = [ln for ln in lines[ts_idx + 1 :] if ln]
+        if not text_lines:
+            continue
+        start_ms = max(parse_timestamp_ms(m.group(1)), prev_end_ms)
+        end_ms = max(parse_timestamp_ms(m.group(2)), start_ms + 200)
+        prev_end_ms = end_ms
+        cues.append(
+            f"{format_vtt_timestamp(start_ms)} --> {format_vtt_timestamp(end_ms)}\n"
+            + "\n".join(text_lines)
+        )
+
+    return "WEBVTT\n\n" + "\n\n".join(cues) + "\n"
+
+
+def generate_captions(
+    video_path: Path, vtt_path: Path, model_path: Path, force: bool
+) -> None:
+    if vtt_path.exists() and not force:
+        return
+    with tempfile.TemporaryDirectory() as tmpdir:
+        srt_path = Path(tmpdir) / f"{vtt_path.stem}.srt"
+        af = (
+            f"whisper=model='{ffmpeg_escape_path(model_path)}'"
+            f":language=en:format=srt:queue=30"
+            f":destination='{ffmpeg_escape_path(srt_path)}'"
+        )
+        cmd = [
+            "ffmpeg",
+            "-y",
+            "-v",
+            "error",
+            "-i",
+            str(video_path),
+            "-vn",
+            "-af",
+            af,
+            "-f",
+            "null",
+            "-",
+        ]
+        subprocess.run(cmd, check=True)
+        srt_text = srt_path.read_text(encoding="utf-8", errors="replace") if srt_path.exists() else ""
+        vtt_path.write_text(srt_to_vtt(srt_text), encoding="utf-8")
+
+
 def parse_episode(path: Path) -> dict:
     stem = path.stem
     m = re.match(r"^Dead_Buttons_(\d+)_(.+)$", stem, re.IGNORECASE)
@@ -313,6 +396,7 @@ def parse_episode(path: Path) -> dict:
 
     duration, width, height = probe_video(path)
     poster_rel = f"posters/{slug}.jpg"
+    captions_rel = f"captions/{slug}.vtt"
     video_rel = f"Assets/{path.name}"
 
     return {
@@ -332,6 +416,7 @@ def parse_episode(path: Path) -> dict:
         "resolution": f"{width}×{height}",
         "video": video_rel,
         "poster": poster_rel,
+        "captions": captions_rel if (ROOT / captions_rel).exists() else None,
         "sizeMB": round(path.stat().st_size / (1024 * 1024), 1),
     }
 
@@ -346,13 +431,21 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
     e_cat = html.escape(ep["categoryLabel"])
     e_video = html.escape(ep["video"])
     e_poster = html.escape(ep["poster"])
+    e_captions = html.escape(ep["captions"]) if ep.get("captions") else ""
     e_dur = html.escape(ep["duration"])
     e_res = html.escape(ep["resolution"])
+
+    captions_track = (
+        f'\n      <track kind="captions" src="{e_captions}" srclang="en" label="English" />'
+        if e_captions
+        else ""
+    )
 
     prev_btn = ""
     if prev_ep:
         prev_btn = f"""
         <button
+          type="button"
           class="stage-nav-btn"
           hx-get="partials/player/{html.escape(prev_ep['id'])}.html"
           hx-target="#screening-stage"
@@ -373,6 +466,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
     if next_ep:
         next_btn = f"""
         <button
+          type="button"
           class="stage-nav-btn stage-nav-next"
           hx-get="partials/player/{html.escape(next_ep['id'])}.html"
           hx-target="#screening-stage"
@@ -418,10 +512,12 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         type="button"
         class="chrome-btn"
         :class="{{ 'is-active': lightsOut }}"
+        :aria-pressed="lightsOut ? 'true' : 'false'"
         @click="lightsOut = !lightsOut"
         title="Toggle Lights Out mode (L)"
       >
-        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+        <span aria-hidden="true" x-text="lightsOut ? '☀' : '◐'">◐</span>
+        <span x-text="lightsOut ? 'Lights On' : 'Lights Out'">Lights Out</span>
       </button>
     </div>
   </div>
@@ -439,7 +535,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
       @timeupdate="onTimeUpdate($event)"
       @ended="onVideoEnded('{e_id}')"
     >
-      <source src="{e_video}" type="video/mp4" />
+      <source src="{e_video}" type="video/mp4" />{captions_track}
       Your browser does not support HTML5 video.
     </video>
   </div>
@@ -461,6 +557,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         type="button"
         class="action-pill"
         :class="{{ 'is-saved': isSaved('{e_id}') }}"
+        :aria-pressed="isSaved('{e_id}') ? 'true' : 'false'"
         @click="toggleSaved('{e_id}')"
       >
         <span aria-hidden="true" x-text="isSaved('{e_id}') ? '★' : '☆'">☆</span>
@@ -480,6 +577,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         type="button"
         class="action-pill"
         :class="{{ 'is-active': autoPlayNext }}"
+        :aria-pressed="autoPlayNext ? 'true' : 'false'"
         @click="toggleAutoPlay()"
         title="Automatically play the next episode when this one finishes"
       >
@@ -523,32 +621,36 @@ def render_card(ep: dict) -> str:
     }}"
     x-show="matchesFilters('{e_id}', `{e_title.lower()}`, `{e_room.lower()}`, `{e_tagline.lower()}`)"
   >
-    <button
-      type="button"
-      class="card-poster-btn"
-      hx-get="partials/player/{e_id}.html"
-      hx-target="#screening-stage"
-      hx-swap="innerHTML transition:true"
-      @click="selectEpisode('{e_id}', true)"
-      aria-label="Play {e_badge}: {e_title}"
-    >
-      <div class="poster-wrap">
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/{e_id}.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('{e_id}', true)"
+        aria-label="Play {e_badge}: {e_title} ({e_dur})"
+      >
         <img
           src="{e_poster}"
-          alt="{e_title} — Dead Buttons Theater widescreen frame"
+          alt=""
           loading="lazy"
           decoding="async"
           width="960"
           height="540"
         />
-        <div class="poster-scrim"></div>
-        <span class="card-ep-chip">{e_badge}</span>
-        <span class="card-new-chip" x-show="isNewSinceLastVisit({num})" x-cloak>NEW</span>
-        <span class="card-duration-chip">{e_dur}</span>
-        <span class="card-playing-chip" x-show="currentId === '{e_id}'" x-cloak>● NOW SCREENING</span>
-        <span class="card-play-orb" aria-hidden="true">▶</span>
-      </div>
-    </button>
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">{e_badge}</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit({num})" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">{e_dur}</span>
+      <span class="card-playing-chip" x-show="currentId === '{e_id}'" x-cloak>● NOW SCREENING</span>
+    </div>
 
     <div class="card-body">
       <div class="card-meta-row">
@@ -572,10 +674,12 @@ def render_card(ep: dict) -> str:
           type="button"
           class="card-save-btn"
           :class="{{ 'is-saved': isSaved('{e_id}') }}"
+          :aria-pressed="isSaved('{e_id}') ? 'true' : 'false'"
           @click.stop="toggleSaved('{e_id}')"
           :title="isSaved('{e_id}') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span x-text="isSaved('{e_id}') ? '★ Saved' : '☆ Save'">☆ Save</span>
+          <span aria-hidden="true" x-text="isSaved('{e_id}') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('{e_id}') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
@@ -597,7 +701,11 @@ def render_grid_partial(category: str, episodes: list[dict]) -> str:
         <span class="card-ep-chip">EP. {next_ep_num:02d}</span>
         <span class="pending-pill">PENDING APPROVAL</span>
       </div>
-      <div class="coming-soon-icon" aria-hidden="true">⧗</div>
+      <div class="coming-soon-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 3h14M5 21h14M7 3v4.5a5 5 0 0 0 2.2 4.1L12 13.5l2.8-1.9A5 5 0 0 0 17 7.5V3M7 21v-4.5a5 5 0 0 1 2.2-4.1L12 10.5l2.8 1.9A5 5 0 0 1 17 16.5V21"/>
+        </svg>
+      </div>
       <h3 class="coming-soon-title">Next Incident in Production</h3>
       <p class="coming-soon-copy">
         Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode {next_ep_num:02d}.
@@ -614,7 +722,7 @@ def render_grid_partial(category: str, episodes: list[dict]) -> str:
 
     return f"""<!-- HTMX Partial: Episode Grid ({category}) -->
 <div class="shelf-meta-bar">
-  <span class="shelf-label">{label}</span>
+  <h2 class="shelf-label">{label}</h2>
   <span class="shelf-count">{count} widescreen {"sketch" if count == 1 else "sketches"}</span>
 </div>
 <div class="episode-grid" data-category="{html.escape(category)}">
@@ -626,13 +734,29 @@ def render_grid_partial(category: str, episodes: list[dict]) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build Dead Buttons Theater catalog and HTMX partials.")
     parser.add_argument("--force-posters", action="store_true", help="Regenerate all poster frames.")
+    parser.add_argument(
+        "--whisper-model",
+        type=Path,
+        default=None,
+        help="Path to a whisper.cpp GGML model file to generate missing WebVTT captions via FFmpeg.",
+    )
+    parser.add_argument(
+        "--force-captions",
+        action="store_true",
+        help="Regenerate all WebVTT captions (requires --whisper-model).",
+    )
     args = parser.parse_args()
 
     if not ASSETS_DIR.exists():
         print(f"Error: Assets directory not found at {ASSETS_DIR}", file=sys.stderr)
         return 1
 
+    if args.whisper_model and not args.whisper_model.exists():
+        print(f"Error: Whisper model not found at {args.whisper_model}", file=sys.stderr)
+        return 1
+
     POSTERS_DIR.mkdir(parents=True, exist_ok=True)
+    CAPTIONS_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     PLAYER_PARTIALS_DIR.mkdir(parents=True, exist_ok=True)
     GRID_PARTIALS_DIR.mkdir(parents=True, exist_ok=True)
@@ -646,6 +770,10 @@ def main() -> int:
     for mp4 in mp4_files:
         ep = parse_episode(mp4)
         extract_poster(mp4, ROOT / ep["poster"], ep["durationSeconds"], args.force_posters)
+        if args.whisper_model:
+            vtt_rel = f"captions/{ep['id']}.vtt"
+            generate_captions(mp4, ROOT / vtt_rel, args.whisper_model, args.force_captions)
+            ep["captions"] = vtt_rel
         episodes.append(ep)
 
     # Sort newest numbered episode first for display, with pilot/origin sketch at the end

@@ -27,10 +27,12 @@
         type="button"
         class="chrome-btn"
         :class="{ 'is-active': lightsOut }"
+        :aria-pressed="lightsOut ? 'true' : 'false'"
         @click="lightsOut = !lightsOut"
         title="Toggle Lights Out mode (L)"
       >
-        <span x-text="lightsOut ? '☀ Lights On' : '◐ Lights Out'">◐ Lights Out</span>
+        <span aria-hidden="true" x-text="lightsOut ? '☀' : '◐'">◐</span>
+        <span x-text="lightsOut ? 'Lights On' : 'Lights Out'">Lights Out</span>
       </button>
     </div>
   </div>
@@ -49,6 +51,7 @@
       @ended="onVideoEnded('pilot-debugging-theater')"
     >
       <source src="Assets/Dead_Buttons_Debugging_Theater.mp4" type="video/mp4" />
+      <track kind="captions" src="captions/pilot-debugging-theater.vtt" srclang="en" label="English" />
       Your browser does not support HTML5 video.
     </video>
   </div>
@@ -70,6 +73,7 @@
         type="button"
         class="action-pill"
         :class="{ 'is-saved': isSaved('pilot-debugging-theater') }"
+        :aria-pressed="isSaved('pilot-debugging-theater') ? 'true' : 'false'"
         @click="toggleSaved('pilot-debugging-theater')"
       >
         <span aria-hidden="true" x-text="isSaved('pilot-debugging-theater') ? '★' : '☆'">☆</span>
@@ -89,6 +93,7 @@
         type="button"
         class="action-pill"
         :class="{ 'is-active': autoPlayNext }"
+        :aria-pressed="autoPlayNext ? 'true' : 'false'"
         @click="toggleAutoPlay()"
         title="Automatically play the next episode when this one finishes"
       >
@@ -104,6 +109,7 @@
     <div class="stage-nav-spacer"></div>
     
         <button
+          type="button"
           class="stage-nav-btn stage-nav-next"
           hx-get="partials/player/ep-02.html"
           hx-target="#screening-stage"

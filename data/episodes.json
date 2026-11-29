@@ -49,6 +49,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_32_The_Test_Email.mp4",
       "poster": "posters/ep-32.jpg",
+      "captions": "captions/ep-32.vtt",
       "sizeMB": 4.2,
       "prevId": "ep-31",
       "nextId": null
@@ -70,6 +71,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_31_One_Seat.mp4",
       "poster": "posters/ep-31.jpg",
+      "captions": "captions/ep-31.vtt",
       "sizeMB": 4.2,
       "prevId": "ep-30",
       "nextId": "ep-32"
@@ -91,6 +93,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_30_Day_Thirty.mp4",
       "poster": "posters/ep-30.jpg",
+      "captions": "captions/ep-30.vtt",
       "sizeMB": 4.5,
       "prevId": "ep-29",
       "nextId": "ep-31"
@@ -112,6 +115,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_29_The_Other_Certificate.mp4",
       "poster": "posters/ep-29.jpg",
+      "captions": "captions/ep-29.vtt",
       "sizeMB": 4.5,
       "prevId": "ep-28",
       "nextId": "ep-30"
@@ -133,6 +137,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_28_Paid_in_Full.mp4",
       "poster": "posters/ep-28.jpg",
+      "captions": "captions/ep-28.vtt",
       "sizeMB": 4.9,
       "prevId": "ep-27",
       "nextId": "ep-29"
@@ -154,6 +159,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_27_Fifteen_Minutes.mp4",
       "poster": "posters/ep-27.jpg",
+      "captions": "captions/ep-27.vtt",
       "sizeMB": 4.8,
       "prevId": "ep-26",
       "nextId": "ep-28"
@@ -175,6 +181,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_26_Sixteen_Characters.mp4",
       "poster": "posters/ep-26.jpg",
+      "captions": "captions/ep-26.vtt",
       "sizeMB": 4.7,
       "prevId": "ep-25",
       "nextId": "ep-27"
@@ -196,6 +203,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_25_Prod_One.mp4",
       "poster": "posters/ep-25.jpg",
+      "captions": "captions/ep-25.vtt",
       "sizeMB": 4.6,
       "prevId": "ep-24",
       "nextId": "ep-26"
@@ -217,6 +225,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_24_Eight_Hundred_Columns.mp4",
       "poster": "posters/ep-24.jpg",
+      "captions": "captions/ep-24.vtt",
       "sizeMB": 4.7,
       "prevId": "ep-23",
       "nextId": "ep-25"
@@ -238,6 +247,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_23_Restore_Monday.mp4",
       "poster": "posters/ep-23.jpg",
+      "captions": "captions/ep-23.vtt",
       "sizeMB": 4.8,
       "prevId": "ep-22",
       "nextId": "ep-24"
@@ -259,6 +269,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_22_Please_Disregard.mp4",
       "poster": "posters/ep-22.jpg",
+      "captions": "captions/ep-22.vtt",
       "sizeMB": 5.0,
       "prevId": "ep-21",
       "nextId": "ep-23"
@@ -280,6 +291,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_21_The_Customer_Account.mp4",
       "poster": "posters/ep-21.jpg",
+      "captions": "captions/ep-21.vtt",
       "sizeMB": 4.7,
       "prevId": "ep-20",
       "nextId": "ep-22"
@@ -301,6 +313,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_20_The_Eight_Minute_Audit.mp4",
       "poster": "posters/ep-20.jpg",
+      "captions": "captions/ep-20.vtt",
       "sizeMB": 4.7,
       "prevId": "ep-19",
       "nextId": "ep-21"
@@ -322,6 +335,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_19_The_Parking_Lot.mp4",
       "poster": "posters/ep-19.jpg",
+      "captions": "captions/ep-19.vtt",
       "sizeMB": 7.1,
       "prevId": "ep-18",
       "nextId": "ep-20"
@@ -343,6 +357,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_18_No_Changes.mp4",
       "poster": "posters/ep-18.jpg",
+      "captions": "captions/ep-18.vtt",
       "sizeMB": 6.3,
       "prevId": "ep-17",
       "nextId": "ep-19"
@@ -364,6 +379,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_17_The_Handoff.mp4",
       "poster": "posters/ep-17.jpg",
+      "captions": "captions/ep-17.vtt",
       "sizeMB": 6.5,
       "prevId": "ep-16",
       "nextId": "ep-18"
@@ -385,6 +401,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_16_Planned_Maintenance.mp4",
       "poster": "posters/ep-16.jpg",
+      "captions": "captions/ep-16.vtt",
       "sizeMB": 6.7,
       "prevId": "ep-15",
       "nextId": "ep-17"
@@ -406,6 +423,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_15_Status_Page.mp4",
       "poster": "posters/ep-15.jpg",
+      "captions": "captions/ep-15.vtt",
       "sizeMB": 6.0,
       "prevId": "ep-14",
       "nextId": "ep-16"
@@ -427,6 +445,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_14_Scan_to_Pay.mp4",
       "poster": "posters/ep-14.jpg",
+      "captions": "captions/ep-14.vtt",
       "sizeMB": 6.3,
       "prevId": "ep-13",
       "nextId": "ep-15"
@@ -448,6 +467,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_13_Your_Feedback_Matters.mp4",
       "poster": "posters/ep-13.jpg",
+      "captions": "captions/ep-13.vtt",
       "sizeMB": 6.1,
       "prevId": "ep-12",
       "nextId": "ep-14"
@@ -469,6 +489,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_12_Press_Three.mp4",
       "poster": "posters/ep-12.jpg",
+      "captions": "captions/ep-12.vtt",
       "sizeMB": 5.6,
       "prevId": "ep-11",
       "nextId": "ep-13"
@@ -490,6 +511,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_11_Self_Service.mp4",
       "poster": "posters/ep-11.jpg",
+      "captions": "captions/ep-11.vtt",
       "sizeMB": 6.5,
       "prevId": "ep-10",
       "nextId": "ep-12"
@@ -511,6 +533,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_10_All_Tests_Passed.mp4",
       "poster": "posters/ep-10.jpg",
+      "captions": "captions/ep-10.vtt",
       "sizeMB": 7.1,
       "prevId": "ep-09",
       "nextId": "ep-11"
@@ -532,6 +555,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_09_Off_the_Record.mp4",
       "poster": "posters/ep-09.jpg",
+      "captions": "captions/ep-09.vtt",
       "sizeMB": 8.6,
       "prevId": "ep-08",
       "nextId": "ep-10"
@@ -553,6 +577,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_08_Please_Click_Once.mp4",
       "poster": "posters/ep-08.jpg",
+      "captions": "captions/ep-08.vtt",
       "sizeMB": 6.9,
       "prevId": "ep-07",
       "nextId": "ep-09"
@@ -574,6 +599,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_07_Required_Field.mp4",
       "poster": "posters/ep-07.jpg",
+      "captions": "captions/ep-07.vtt",
       "sizeMB": 6.3,
       "prevId": "ep-06",
       "nextId": "ep-08"
@@ -595,6 +621,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_06_Works_for_Me.mp4",
       "poster": "posters/ep-06.jpg",
+      "captions": "captions/ep-06.vtt",
       "sizeMB": 6.3,
       "prevId": "ep-05",
       "nextId": "ep-07"
@@ -616,6 +643,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_05_Friendly_Reminder.mp4",
       "poster": "posters/ep-05.jpg",
+      "captions": "captions/ep-05.vtt",
       "sizeMB": 6.0,
       "prevId": "ep-04",
       "nextId": "ep-06"
@@ -637,6 +665,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_04_Slide_Two.mp4",
       "poster": "posters/ep-04.jpg",
+      "captions": "captions/ep-04.vtt",
       "sizeMB": 6.7,
       "prevId": "ep-03",
       "nextId": "ep-05"
@@ -658,6 +687,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_03_All_in_Favor.mp4",
       "poster": "posters/ep-03.jpg",
+      "captions": "captions/ep-03.vtt",
       "sizeMB": 7.8,
       "prevId": "ep-02",
       "nextId": "ep-04"
@@ -679,6 +709,7 @@
       "resolution": "1920\u00d71080",
       "video": "Assets/Dead_Buttons_02_For_the_Record.mp4",
       "poster": "posters/ep-02.jpg",
+      "captions": "captions/ep-02.vtt",
       "sizeMB": 7.9,
       "prevId": "pilot-debugging-theater",
       "nextId": "ep-03"
@@ -700,6 +731,7 @@
       "resolution": "1280\u00d7720",
       "video": "Assets/Dead_Buttons_Debugging_Theater.mp4",
       "poster": "posters/pilot-debugging-theater.jpg",
+      "captions": "captions/pilot-debugging-theater.vtt",
       "sizeMB": 2.1,
       "prevId": null,
       "nextId": "ep-02"

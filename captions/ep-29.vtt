@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+I installed the new certificate on the web server.
+
+00:00:05.800 --> 00:00:07.240
+Refresh.
+
+00:00:07.240 --> 00:00:09.040
+Same privacy warning.
+
+00:00:09.040 --> 00:00:11.560
+Click the round arrow at the top.
+
+00:00:11.560 --> 00:00:13.200
+Same warning.
+
+00:00:13.200 --> 00:00:14.800
+New timestamp.
+
+00:00:14.800 --> 00:00:18.280
+The browser gets its certificate from the proxy.
+
+00:00:18.280 --> 00:00:19.960
+Which one did we renew?
+
+00:00:19.960 --> 00:00:22.160
+The web server has the new one.
+
+00:00:22.160 --> 00:00:25.840
+The proxy is still serving the expired one.
+
+00:00:25.840 --> 00:00:28.240
+Then replace the one on the proxy.
+
+00:00:28.240 --> 00:00:29.880
+Replace is gray.
+
+00:00:29.994 --> 00:00:31.754
+says request access.
+
+00:00:31.754 --> 00:00:33.214
+Fine.
+
+00:00:33.214 --> 00:00:35.514
+Click request access.
+
+00:00:35.514 --> 00:00:37.594
+That opens the public site.
+
+00:00:37.594 --> 00:00:39.834
+The one with the expired certificate?
+
+00:00:39.834 --> 00:00:41.694
+Same warning.
+
+00:00:41.694 --> 00:00:42.994
+Again.
+
+00:00:42.994 --> 00:00:44.834
+Can we call the proxy team?
+
+00:00:44.834 --> 00:00:47.874
+Their number is on the access page.
