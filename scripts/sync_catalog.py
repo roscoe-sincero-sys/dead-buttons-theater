@@ -31,6 +31,12 @@ GRID_PARTIALS_DIR = PARTIALS_DIR / "grid"
 
 # Curated editorial metadata for known episodes (new videos get automatic defaults)
 CURATED = {
+    "01": {
+        "category": "pilot",
+        "room": "License recovery",
+        "tagline": "The original illustrated sketch: rolling the system clock back to fix an expired app license.",
+        "status": "Click better",
+    },
     "02": {
         "category": "meetings",
         "room": "License review",

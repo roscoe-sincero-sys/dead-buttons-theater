@@ -2393,29 +2393,29 @@
   </article>
   <article
     class="episode-card"
-    data-ep-id="pilot-debugging-theater"
-    data-ep-num="0"
-    data-title="debugging theater"
+    data-ep-id="ep-01"
+    data-ep-num="1"
+    data-title="click better illustrated"
     data-room="license recovery"
-    data-tagline="the original animated sketch: rolling the system clock back thirty days."
+    data-tagline="the original illustrated sketch: rolling the system clock back to fix an expired app license."
     :class="{
-      'is-current': currentId === 'pilot-debugging-theater',
-      'is-watched': isWatched('pilot-debugging-theater')
+      'is-current': currentId === 'ep-01',
+      'is-watched': isWatched('ep-01')
     }"
-    x-show="matchesFilters('pilot-debugging-theater', `debugging theater`, `license recovery`, `the original animated sketch: rolling the system clock back thirty days.`)"
+    x-show="matchesFilters('ep-01', `click better illustrated`, `license recovery`, `the original illustrated sketch: rolling the system clock back to fix an expired app license.`)"
   >
     <div class="poster-wrap">
       <button
         type="button"
         class="card-poster-btn"
-        hx-get="partials/player/pilot-debugging-theater.html"
+        hx-get="partials/player/ep-01.html"
         hx-target="#screening-stage"
         hx-swap="innerHTML transition:true"
-        @click="selectEpisode('pilot-debugging-theater', true)"
-        aria-label="Play ORIGIN: Debugging Theater (1:53)"
+        @click="selectEpisode('ep-01', true)"
+        aria-label="Play EP. 01: Click Better Illustrated (1:32)"
       >
         <img
-          src="posters/pilot-debugging-theater.jpg"
+          src="posters/ep-01.jpg"
           alt=""
           loading="lazy"
           decoding="async"
@@ -2429,10 +2429,10 @@
           </svg>
         </span>
       </button>
-      <span class="card-ep-chip" aria-hidden="true">ORIGIN</span>
-      <span class="card-new-chip" x-show="isNewSinceLastVisit(0)" x-cloak>NEW</span>
-      <span class="card-duration-chip" aria-hidden="true">1:53</span>
-      <span class="card-playing-chip" x-show="currentId === 'pilot-debugging-theater'" x-cloak>● NOW SCREENING</span>
+      <span class="card-ep-chip" aria-hidden="true">EP. 01</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(1)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:32</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-01'" x-cloak>● NOW SCREENING</span>
     </div>
 
     <div class="card-body">
@@ -2444,26 +2444,26 @@
         <button
           type="button"
           class="card-title-btn"
-          hx-get="partials/player/pilot-debugging-theater.html"
+          hx-get="partials/player/ep-01.html"
           hx-target="#screening-stage"
           hx-swap="innerHTML transition:true"
-          @click="selectEpisode('pilot-debugging-theater', true)"
-        >Debugging Theater</button>
+          @click="selectEpisode('ep-01', true)"
+        >Click Better Illustrated</button>
       </h3>
-      <p class="card-tagline">The original animated sketch: rolling the system clock back thirty days.</p>
+      <p class="card-tagline">The original illustrated sketch: rolling the system clock back to fix an expired app license.</p>
       <div class="card-footer">
-        <span class="watched-stamp" x-show="isWatched('pilot-debugging-theater')" x-cloak>✓ Screened</span>
-        <span class="unwatched-dot" x-show="!isWatched('pilot-debugging-theater')">Unscreened</span>
+        <span class="watched-stamp" x-show="isWatched('ep-01')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-01')">Unscreened</span>
         <button
           type="button"
           class="card-save-btn"
-          :class="{ 'is-saved': isSaved('pilot-debugging-theater') }"
-          :aria-pressed="isSaved('pilot-debugging-theater') ? 'true' : 'false'"
-          @click.stop="toggleSaved('pilot-debugging-theater')"
-          :title="isSaved('pilot-debugging-theater') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+          :class="{ 'is-saved': isSaved('ep-01') }"
+          :aria-pressed="isSaved('ep-01') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-01')"
+          :title="isSaved('ep-01') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
         >
-          <span aria-hidden="true" x-text="isSaved('pilot-debugging-theater') ? '★' : '☆'">☆</span>
-          <span x-text="isSaved('pilot-debugging-theater') ? 'Saved' : 'Save'">Save</span>
+          <span aria-hidden="true" x-text="isSaved('ep-01') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-01') ? 'Saved' : 'Save'">Save</span>
         </button>
       </div>
     </div>
