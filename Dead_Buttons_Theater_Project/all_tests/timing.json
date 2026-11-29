@@ -1,0 +1,326 @@
+{
+ "beats": [
+  {
+   "key": "pass",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 5.9615,
+   "end": 6.2615,
+   "captions": [
+    [
+     2.45,
+     6.0815,
+     "I fixed the duplicate payments. All tests passed."
+    ]
+   ]
+  },
+  {
+   "key": "customer",
+   "person": "Pinky",
+   "start": 6.2615,
+   "speech_end": 8.55625,
+   "end": 8.83625,
+   "captions": [
+    [
+     6.2615,
+     8.67625,
+     "I\u2019ll try one payment with the customer account."
+    ]
+   ]
+  },
+  {
+   "key": "already",
+   "person": "Brain",
+   "start": 8.83625,
+   "speech_end": 10.071333333333333,
+   "end": 10.331333333333333,
+   "captions": [
+    [
+     8.83625,
+     10.191333333333333,
+     "We tested that already."
+    ]
+   ]
+  },
+  {
+   "key": "when",
+   "person": "Kumar",
+   "start": 10.331333333333333,
+   "speech_end": 12.565583333333333,
+   "end": 12.885583333333333,
+   "captions": [
+    [
+     10.331333333333333,
+     12.685583333333332,
+     "Before or after the last change?"
+    ]
+   ]
+  },
+  {
+   "key": "before",
+   "person": "Brain",
+   "start": 12.885583333333333,
+   "speech_end": 16.322333333333333,
+   "end": 16.712333333333333,
+   "captions": [
+    [
+     12.885583333333333,
+     16.442333333333334,
+     "Right before. The last change was just the button."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 16.712333333333333,
+   "speech_end": 18.820833333333333,
+   "end": 19.240833333333335,
+   "captions": [
+    [
+     16.712333333333333,
+     18.940833333333334,
+     "The button\u2019s grey, and I haven\u2019t clicked it."
+    ]
+   ]
+  },
+  {
+   "key": "method",
+   "person": "Harry",
+   "start": 19.240833333333335,
+   "speech_end": 24.915875,
+   "end": 25.225875,
+   "captions": [
+    [
+     19.240833333333335,
+     23.177858333333333,
+     "Let me read the test. Click Pay Now twice."
+    ],
+    [
+     23.177858333333333,
+     25.035875,
+     "Expect fewer than two payments."
+    ]
+   ]
+  },
+  {
+   "key": "zero",
+   "person": "Brain",
+   "start": 25.225875,
+   "speech_end": 27.642708333333335,
+   "end": 27.972708333333333,
+   "captions": [
+    [
+     25.225875,
+     27.762708333333336,
+     "It passed. We got zero."
+    ]
+   ]
+  },
+  {
+   "key": "less",
+   "person": "Kumar",
+   "start": 27.972708333333333,
+   "speech_end": 29.733375,
+   "end": 29.973374999999997,
+   "captions": [
+    [
+     27.972708333333333,
+     29.853375,
+     "Zero is fewer than two."
+    ]
+   ]
+  },
+  {
+   "key": "exactly",
+   "person": "Brain",
+   "start": 29.973375,
+   "speech_end": 30.744541666666667,
+   "end": 31.104541666666666,
+   "captions": [
+    [
+     29.973375,
+     30.864541666666668,
+     "Exactly."
+    ]
+   ]
+  },
+  {
+   "key": "one",
+   "person": "Pinky",
+   "start": 31.104541666666666,
+   "speech_end": 32.670833333333334,
+   "end": 33.15083333333333,
+   "captions": [
+    [
+     31.104541666666666,
+     32.79083333333333,
+     "It\u2019s also fewer than one."
+    ]
+   ]
+  },
+  {
+   "key": "test_one",
+   "person": "Harry",
+   "start": 33.15083333333333,
+   "speech_end": 35.33195833333333,
+   "end": 35.63195833333333,
+   "captions": [
+    [
+     33.15083333333333,
+     35.45195833333333,
+     "Was there a test for one successful payment?"
+    ]
+   ]
+  },
+  {
+   "key": "ticket",
+   "person": "Brain",
+   "start": 35.63195833333333,
+   "speech_end": 37.107708333333335,
+   "end": 37.457708333333336,
+   "captions": [
+    [
+     35.63195833333333,
+     37.22770833333333,
+     "There wasn\u2019t a ticket for that."
+    ]
+   ]
+  },
+  {
+   "key": "run",
+   "person": "Kumar",
+   "start": 37.457708333333336,
+   "speech_end": 40.579625,
+   "end": 41.239625,
+   "captions": [
+    [
+     37.457708333333336,
+     40.699625,
+     "I\u2019ve added the test. Let\u2019s run it."
+    ]
+   ]
+  },
+  {
+   "key": "still_grey",
+   "person": "Pinky",
+   "start": 41.239625,
+   "speech_end": 42.08,
+   "end": 42.53,
+   "captions": [
+    [
+     41.239625,
+     42.199999999999996,
+     "Still grey."
+    ]
+   ]
+  },
+  {
+   "key": "failed",
+   "person": "Kumar",
+   "start": 42.53,
+   "speech_end": 45.29470833333333,
+   "end": 45.68470833333333,
+   "captions": [
+    [
+     42.53,
+     45.41470833333333,
+     "Expected one. Got zero."
+    ]
+   ]
+  },
+  {
+   "key": "known",
+   "person": "Brain",
+   "start": 45.68470833333333,
+   "speech_end": 49.5635,
+   "end": 49.9235,
+   "captions": [
+    [
+     45.68470833333333,
+     47.69894166666667,
+     "We\u2019ll make that a known issue."
+    ],
+    [
+     47.69894166666667,
+     49.683499999999995,
+     "The duplicate payment fix can ship."
+    ]
+   ]
+  },
+  {
+   "key": "notes",
+   "person": "Harry",
+   "start": 49.9235,
+   "speech_end": 52.37225,
+   "end": 52.712250000000004,
+   "captions": [
+    [
+     49.9235,
+     52.49225,
+     "Should I put \u201ccannot make a payment\u201d in the release notes?"
+    ]
+   ]
+  },
+  {
+   "key": "limitations",
+   "person": "Brain",
+   "start": 52.71225,
+   "speech_end": 54.0655,
+   "end": 54.3755,
+   "captions": [
+    [
+     52.71225,
+     54.1855,
+     "Put it under Limitations."
+    ]
+   ]
+  },
+  {
+   "key": "plural",
+   "person": "Pinky",
+   "start": 54.3755,
+   "speech_end": 54.92433333333334,
+   "end": 55.49433333333334,
+   "captions": [
+    [
+     54.3755,
+     55.044333333333334,
+     "Plural?"
+    ]
+   ]
+  },
+  {
+   "key": "payments",
+   "person": "Harry",
+   "start": 55.49433333333333,
+   "speech_end": 57.83733333333333,
+   "end": 58.687333333333335,
+   "captions": [
+    [
+     55.49433333333333,
+     57.019041666666666,
+     "Just one."
+    ],
+    [
+     57.019041666666666,
+     57.95733333333333,
+     "Payments."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "early_click": 18.960833333333333,
+  "first_attempt": 20.900833333333335,
+  "second_attempt": 21.110833333333336,
+  "run": 40.719625,
+  "failed_click": 41.429624999999994,
+  "pass": 25.315875,
+  "fail": 42.660000000000004,
+  "publish": 59.80733333333333
+ },
+ "total": 62.166666666666664,
+ "frames": 1492,
+ "fps": 24
+}

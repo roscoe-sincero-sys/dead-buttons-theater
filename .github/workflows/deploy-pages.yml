@@ -3,6 +3,8 @@ name: Deploy Dead Buttons Theater to GitHub Pages
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - "Dead_Buttons_Theater_Project/**"
   workflow_dispatch:
 
 permissions:
@@ -26,6 +28,9 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
+      - name: Exclude source project from Pages artifact
+        run: rm -rf Dead_Buttons_Theater_Project
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

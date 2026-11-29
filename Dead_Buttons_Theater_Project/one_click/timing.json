@@ -1,0 +1,334 @@
+{
+ "beats": [
+  {
+   "key": "fixed",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 6.38,
+   "end": 6.6899999999999995,
+   "captions": [
+    [
+     2.45,
+     6.5,
+     "I fixed Pay Now. Pinky, try it from the customer account."
+    ]
+   ]
+  },
+  {
+   "key": "test",
+   "person": "Pinky",
+   "start": 6.69,
+   "speech_end": 11.328125,
+   "end": 11.618125,
+   "captions": [
+    [
+     6.69,
+     11.448125,
+     "One test invoice. One dollar. The button\u2019s blue."
+    ]
+   ]
+  },
+  {
+   "key": "go",
+   "person": "Brain",
+   "start": 11.618125,
+   "speech_end": 12.195,
+   "end": 12.645,
+   "captions": [
+    [
+     11.618125,
+     12.315,
+     "Click it."
+    ]
+   ]
+  },
+  {
+   "key": "processing",
+   "person": "Pinky",
+   "start": 12.645,
+   "speech_end": 14.385625,
+   "end": 14.915624999999999,
+   "captions": [
+    [
+     12.645,
+     14.505624999999998,
+     "It says payment is processing."
+    ]
+   ]
+  },
+  {
+   "key": "wait",
+   "person": "Kumar",
+   "start": 14.915625,
+   "speech_end": 15.863,
+   "end": 16.393,
+   "captions": [
+    [
+     14.915625,
+     15.982999999999999,
+     "Let it finish."
+    ]
+   ]
+  },
+  {
+   "key": "again",
+   "person": "Brain",
+   "start": 16.393,
+   "speech_end": 18.729875,
+   "end": 19.279875,
+   "captions": [
+    [
+     16.393,
+     18.849875,
+     "It didn\u2019t take. Click again."
+    ]
+   ]
+  },
+  {
+   "key": "twice",
+   "person": "Pinky",
+   "start": 19.279875,
+   "speech_end": 20.117708333333333,
+   "end": 20.637708333333332,
+   "captions": [
+    [
+     19.279875,
+     20.237708333333334,
+     "That\u2019s twice."
+    ]
+   ]
+  },
+  {
+   "key": "double",
+   "person": "Brain",
+   "start": 20.637708333333332,
+   "speech_end": 23.446708333333333,
+   "end": 24.136708333333335,
+   "captions": [
+    [
+     20.637708333333332,
+     23.566708333333334,
+     "Give it a double-click. A firm one."
+    ]
+   ]
+  },
+  {
+   "key": "instructions",
+   "person": "Harry",
+   "start": 24.136708333333335,
+   "speech_end": 26.026666666666667,
+   "end": 26.476666666666667,
+   "captions": [
+    [
+     24.136708333333335,
+     26.14666666666667,
+     "Is that one instruction or two clicks?"
+    ]
+   ]
+  },
+  {
+   "key": "receipts",
+   "person": "Pinky",
+   "start": 26.476666666666667,
+   "speech_end": 32.305625,
+   "end": 33.135625,
+   "captions": [
+    [
+     26.476666666666667,
+     28.3622,
+     "One receipt."
+    ],
+    [
+     28.3622,
+     29.9039,
+     "Two."
+    ],
+    [
+     29.9039,
+     31.6122,
+     "Three."
+    ],
+    [
+     31.6122,
+     32.425625,
+     "Four."
+    ]
+   ]
+  },
+  {
+   "key": "same",
+   "person": "Kumar",
+   "start": 33.135625,
+   "speech_end": 36.58975,
+   "end": 36.91975,
+   "captions": [
+    [
+     33.135625,
+     36.70975,
+     "Four payments. Same one-dollar invoice."
+    ]
+   ]
+  },
+  {
+   "key": "why",
+   "person": "Brain",
+   "start": 36.91975,
+   "speech_end": 38.433875,
+   "end": 38.833875,
+   "captions": [
+    [
+     36.91975,
+     38.553875,
+     "Why did you pay four times?"
+    ]
+   ]
+  },
+  {
+   "key": "rewind",
+   "person": "Pinky",
+   "start": 38.833875,
+   "speech_end": 40.68925,
+   "end": 41.60925,
+   "captions": [
+    [
+     38.833875,
+     40.80925,
+     "Would you like me to replay the meeting?"
+    ]
+   ]
+  },
+  {
+   "key": "refund",
+   "person": "Brain",
+   "start": 41.60925,
+   "speech_end": 43.036,
+   "end": 43.386,
+   "captions": [
+    [
+     41.60925,
+     43.156,
+     "Just refund the extra three."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 43.386,
+   "speech_end": 46.595625,
+   "end": 47.025625,
+   "captions": [
+    [
+     43.386,
+     46.715624999999996,
+     "Refund is grey. That feels familiar."
+    ]
+   ]
+  },
+  {
+   "key": "owner",
+   "person": "Kumar",
+   "start": 47.025625,
+   "speech_end": 51.868208333333335,
+   "end": 52.298208333333335,
+   "captions": [
+    [
+     47.025625,
+     50.63325,
+     "Only the account owner can issue a refund."
+    ],
+    [
+     50.63325,
+     51.98820833333333,
+     "That\u2019s you, Brain."
+    ]
+   ]
+  },
+  {
+   "key": "try",
+   "person": "Brain",
+   "start": 52.298208333333335,
+   "speech_end": 56.074625,
+   "end": 56.554624999999994,
+   "captions": [
+    [
+     52.298208333333335,
+     56.194624999999995,
+     "Fine. I clicked it. It\u2019s processing."
+    ]
+   ]
+  },
+  {
+   "key": "move",
+   "person": "Pinky",
+   "start": 56.554625,
+   "speech_end": 58.25033333333333,
+   "end": 58.75033333333333,
+   "captions": [
+    [
+     56.554625,
+     58.37033333333333,
+     "Now take your hand off the mouse."
+    ]
+   ]
+  },
+  {
+   "key": "fingers",
+   "person": "Brain",
+   "start": 58.75033333333333,
+   "speech_end": 59.884708333333336,
+   "end": 60.51470833333334,
+   "captions": [
+    [
+     58.75033333333333,
+     60.00470833333333,
+     "It\u2019s still processing."
+    ]
+   ]
+  },
+  {
+   "key": "hands",
+   "person": "Pinky",
+   "start": 60.51470833333333,
+   "speech_end": 62.27633333333333,
+   "end": 62.99633333333333,
+   "captions": [
+    [
+     60.51470833333333,
+     62.39633333333333,
+     "Both hands where I can see them."
+    ]
+   ]
+  },
+  {
+   "key": "notes",
+   "person": "Harry",
+   "start": 62.99633333333333,
+   "speech_end": 64.40320833333334,
+   "end": 65.22320833333333,
+   "captions": [
+    [
+     62.99633333333333,
+     64.52320833333334,
+     "I\u2019ll put that in the runbook."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "first": 12.335,
+  "second": 18.889875,
+  "third": 23.616708333333335,
+  "fourth": 23.776708333333332,
+  "grey_refund": 43.506,
+  "refund": 52.78820833333334,
+  "receipt_1": 26.516666666666666,
+  "receipt_2": 28.4022,
+  "receipt_3": 29.9439,
+  "receipt_4": 31.6522,
+  "runbook_stamp": 66.13320833333333
+ },
+ "total": 68.70833333333333,
+ "frames": 1649,
+ "fps": 24
+}

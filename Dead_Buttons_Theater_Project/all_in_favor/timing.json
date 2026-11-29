@@ -1,0 +1,388 @@
+{
+ "beats": [
+  {
+   "key": "monday",
+   "person": "Brain",
+   "start": 2.0,
+   "speech_end": 6.310958333333334,
+   "end": 6.580958333333333,
+   "captions": [
+    [
+     2.0,
+     4.8560083333333335,
+     "The web app license expired on Tuesday."
+    ],
+    [
+     4.8560083333333335,
+     6.430958333333334,
+     "Pinky, make it Monday."
+    ]
+   ]
+  },
+  {
+   "key": "laptop",
+   "person": "Pinky",
+   "start": 6.580958333333333,
+   "speech_end": 9.712958333333333,
+   "end": 9.922958333333334,
+   "captions": [
+    [
+     6.580958333333333,
+     9.832958333333332,
+     "On my laptop? The app lives on a server."
+    ]
+   ]
+  },
+  {
+   "key": "trial",
+   "person": "Brain",
+   "start": 9.922958333333334,
+   "speech_end": 13.569625,
+   "end": 13.949625000000001,
+   "captions": [
+    [
+     9.922958333333334,
+     12.112708333333334,
+     "Worked on thirty-day shareware."
+    ],
+    [
+     12.112708333333334,
+     13.689625,
+     "Click \u201cChange date and time.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 13.949625,
+   "speech_end": 16.972458333333332,
+   "end": 17.24245833333333,
+   "captions": [
+    [
+     13.949625,
+     17.092458333333333,
+     "It\u2019s grey. So\u2019s the button underneath."
+    ]
+   ]
+  },
+  {
+   "key": "expert",
+   "person": "Brain",
+   "start": 17.24245833333333,
+   "speech_end": 22.8045,
+   "end": 22.9645,
+   "captions": [
+    [
+     17.24245833333333,
+     21.634475,
+     "I\u2019m a full-stack developer. I deployed this app myself."
+    ],
+    [
+     21.634475,
+     22.924500000000002,
+     "You\u2019re clicking it wrong."
+    ]
+   ]
+  },
+  {
+   "key": "end",
+   "person": "Brain",
+   "start": 22.9645,
+   "speech_end": 23.917666666666666,
+   "end": 24.317666666666664,
+   "captions": [
+    [
+     22.9645,
+     24.037666666666667,
+     "Click the other end."
+    ]
+   ]
+  },
+  {
+   "key": "rights",
+   "person": "Pinky",
+   "start": 24.317666666666668,
+   "speech_end": 26.534041666666667,
+   "end": 26.964041666666667,
+   "captions": [
+    [
+     24.317666666666668,
+     26.654041666666668,
+     "That end wants an administrator too."
+    ]
+   ]
+  },
+  {
+   "key": "poll",
+   "person": "Brain",
+   "start": 26.964041666666667,
+   "speech_end": 31.646416666666667,
+   "end": 31.986416666666667,
+   "captions": [
+    [
+     26.964041666666667,
+     30.417466666666666,
+     "Fine. We\u2019ll change the server clock."
+    ],
+    [
+     30.417466666666666,
+     31.766416666666668,
+     "Let\u2019s put it to a vote."
+    ]
+   ]
+  },
+  {
+   "key": "risks",
+   "person": "Kumar",
+   "start": 31.986416666666667,
+   "speech_end": 39.5025,
+   "end": 39.6825,
+   "captions": [
+    [
+     31.986416666666667,
+     37.134191666666666,
+     "Before we do, what about logins? SSL certificates?"
+    ],
+    [
+     37.134191666666666,
+     39.622499999999995,
+     "The jobs that already ran on Monday?"
+    ]
+   ]
+  },
+  {
+   "key": "two",
+   "person": "Brain",
+   "start": 39.6825,
+   "speech_end": 41.31254166666667,
+   "end": 41.66254166666667,
+   "captions": [
+    [
+     39.6825,
+     41.432541666666665,
+     "Kumar, it\u2019s a two-button poll."
+    ]
+   ]
+  },
+  {
+   "key": "choices",
+   "person": "Harry",
+   "start": 41.66254166666667,
+   "speech_end": 42.72270833333334,
+   "end": 42.912708333333335,
+   "captions": [
+    [
+     41.66254166666667,
+     42.842708333333334,
+     "What are the choices?"
+    ]
+   ]
+  },
+  {
+   "key": "proposal",
+   "person": "Brain",
+   "start": 42.912708333333335,
+   "speech_end": 45.15275,
+   "end": 45.46275,
+   "captions": [
+    [
+     42.912708333333335,
+     45.272749999999995,
+     "Roll back the clock, or renew the license."
+    ]
+   ]
+  },
+  {
+   "key": "harry",
+   "person": "Harry",
+   "start": 45.46275,
+   "speech_end": 48.867125,
+   "end": 49.097125,
+   "captions": [
+    [
+     45.46275,
+     48.987125,
+     "Renew. I\u2019ve already worked one Monday this week."
+    ]
+   ]
+  },
+  {
+   "key": "kumar",
+   "person": "Kumar",
+   "start": 49.097125,
+   "speech_end": 51.52591666666667,
+   "end": 51.855916666666666,
+   "captions": [
+    [
+     49.097125,
+     51.645916666666665,
+     "So has payroll. Renew."
+    ]
+   ]
+  },
+  {
+   "key": "waiting",
+   "person": "Brain",
+   "start": 51.855916666666666,
+   "speech_end": 54.148291666666665,
+   "end": 54.44829166666666,
+   "captions": [
+    [
+     51.855916666666666,
+     54.26829166666666,
+     "Pinky? We\u2019re waiting on you."
+    ]
+   ]
+  },
+  {
+   "key": "pinky",
+   "person": "Pinky",
+   "start": 54.44829166666667,
+   "speech_end": 55.22620833333333,
+   "end": 55.66620833333333,
+   "captions": [
+    [
+     54.44829166666667,
+     55.34620833333333,
+     "There you go."
+    ]
+   ]
+  },
+  {
+   "key": "tally",
+   "person": "Harry",
+   "start": 55.66620833333333,
+   "speech_end": 58.48558333333333,
+   "end": 58.87558333333333,
+   "captions": [
+    [
+     55.66620833333333,
+     58.60558333333333,
+     "Three for renewal. One for time travel."
+    ]
+   ]
+  },
+  {
+   "key": "wrong",
+   "person": "Brain",
+   "start": 58.87558333333333,
+   "speech_end": 61.254125,
+   "end": 61.474125,
+   "captions": [
+    [
+     58.87558333333333,
+     61.374125,
+     "Pinky! You clicked the wrong one!"
+    ]
+   ]
+  },
+  {
+   "key": "first",
+   "person": "Pinky",
+   "start": 61.474125,
+   "speech_end": 63.00983333333333,
+   "end": 63.429833333333335,
+   "captions": [
+    [
+     61.474125,
+     63.12983333333333,
+     "On the first try, too."
+    ]
+   ]
+  },
+  {
+   "key": "change",
+   "person": "Brain",
+   "start": 63.429833333333335,
+   "speech_end": 64.31795833333334,
+   "end": 64.52795833333333,
+   "captions": [
+    [
+     63.429833333333335,
+     64.43795833333334,
+     "Change your vote."
+    ]
+   ]
+  },
+  {
+   "key": "closed",
+   "person": "Pinky",
+   "start": 64.52795833333333,
+   "speech_end": 66.925625,
+   "end": 67.19562499999999,
+   "captions": [
+    [
+     64.52795833333333,
+     67.045625,
+     "How? You closed the poll."
+    ]
+   ]
+  },
+  {
+   "key": "obvious",
+   "person": "Brain",
+   "start": 67.195625,
+   "speech_end": 71.40208333333334,
+   "end": 72.55208333333334,
+   "captions": [
+    [
+     67.195625,
+     70.13717500000001,
+     "Well, obviously you can\u2019t click it now."
+    ],
+    [
+     70.13717500000001,
+     71.52208333333334,
+     "See how the button\u2019s grey?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Pinky",
+   "start": 72.55208333333333,
+   "speech_end": 74.87491666666666,
+   "end": 75.72491666666666,
+   "captions": [
+    [
+     72.55208333333333,
+     74.99491666666667,
+     "While I\u2019ve got you, I have a Windows question."
+    ]
+   ]
+  }
+ ],
+ "clicks": [
+  [
+   13.679625,
+   "trial"
+  ],
+  [
+   14.729624999999999,
+   "grey"
+  ],
+  [
+   24.047666666666665,
+   "end"
+  ],
+  [
+   24.407666666666668,
+   "rights"
+  ],
+  [
+   63.30983333333334,
+   "change"
+  ]
+ ],
+ "votes": {
+  "Brain": 45.232749999999996,
+  "Harry": 45.86275,
+  "Kumar": 51.48591666666667,
+  "Pinky": 54.76829166666667
+ },
+ "close": 58.60558333333333,
+ "total": 78.58333333333333,
+ "frames": 1886,
+ "fps": 24
+}

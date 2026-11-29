@@ -1,0 +1,246 @@
+{
+ "beats": [
+  {
+   "key": "ready",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 5.704958333333333,
+   "end": 6.194958333333333,
+   "captions": [
+    [
+     2.52,
+     5.844958333333333,
+     "I\u2019ve fixed Pay Now. Deploy it to prod one."
+    ]
+   ]
+  },
+  {
+   "key": "which",
+   "person": "Pinky",
+   "start": 6.194958333333333,
+   "speech_end": 9.885083333333334,
+   "end": 10.395083333333334,
+   "captions": [
+    [
+     6.194958333333333,
+     10.025083333333335,
+     "Which prod one? I see three that look like that."
+    ]
+   ]
+  },
+  {
+   "key": "mine",
+   "person": "Brain",
+   "start": 10.395083333333334,
+   "speech_end": 11.544625,
+   "end": 12.014625,
+   "captions": [
+    [
+     10.395083333333334,
+     11.684625,
+     "The one I deployed to."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 12.014625,
+   "speech_end": 13.991291666666667,
+   "end": 14.521291666666666,
+   "captions": [
+    [
+     12.014625,
+     14.131291666666668,
+     "Deploy is grey until I pick a server."
+    ]
+   ]
+  },
+  {
+   "key": "name",
+   "person": "Brain",
+   "start": 14.521291666666666,
+   "speech_end": 16.490875,
+   "end": 17.200875,
+   "captions": [
+    [
+     14.521291666666666,
+     16.630875,
+     "Click the server name first, Pinky."
+    ]
+   ]
+  },
+  {
+   "key": "ask",
+   "person": "Pinky",
+   "start": 17.200875,
+   "speech_end": 18.898875,
+   "end": 19.428875,
+   "captions": [
+    [
+     17.200875,
+     19.038875,
+     "That\u2019s why I\u2019m asking which one."
+    ]
+   ]
+  },
+  {
+   "key": "spell",
+   "person": "Kumar",
+   "start": 19.428875,
+   "speech_end": 26.154458333333334,
+   "end": 26.724458333333335,
+   "captions": [
+    [
+     19.428875,
+     21.762583333333335,
+     "First one ends in a digit."
+    ],
+    [
+     21.762583333333332,
+     24.200708333333335,
+     "Second ends in a lowercase L."
+    ],
+    [
+     24.200708333333335,
+     26.294458333333335,
+     "Third ends in a capital I."
+    ]
+   ]
+  },
+  {
+   "key": "created",
+   "person": "Harry",
+   "start": 26.724458333333335,
+   "speech_end": 28.888458333333332,
+   "end": 29.438458333333333,
+   "captions": [
+    [
+     26.724458333333335,
+     29.028458333333333,
+     "All three say created by Brain."
+    ]
+   ]
+  },
+  {
+   "key": "public",
+   "person": "Brain",
+   "start": 29.438458333333333,
+   "speech_end": 31.3115,
+   "end": 31.8015,
+   "captions": [
+    [
+     29.438458333333333,
+     31.4515,
+     "Find the one that serves the public site."
+    ]
+   ]
+  },
+  {
+   "key": "history",
+   "person": "Kumar",
+   "start": 31.8015,
+   "speech_end": 35.274791666666665,
+   "end": 35.884791666666665,
+   "captions": [
+    [
+     31.8015,
+     35.414791666666666,
+     "The deployment history points to the one with the lowercase L."
+    ]
+   ]
+  },
+  {
+   "key": "selected",
+   "person": "Pinky",
+   "start": 35.884791666666665,
+   "speech_end": 38.525166666666664,
+   "end": 39.17516666666667,
+   "captions": [
+    [
+     35.884791666666665,
+     38.665166666666664,
+     "Selected. Deploy is blue."
+    ]
+   ]
+  },
+  {
+   "key": "friendly",
+   "person": "Brain",
+   "start": 39.17516666666667,
+   "speech_end": 41.89083333333333,
+   "end": 42.450833333333335,
+   "captions": [
+    [
+     39.17516666666667,
+     42.030833333333334,
+     "Wait. Give it a friendly name first."
+    ]
+   ]
+  },
+  {
+   "key": "rename",
+   "person": "Harry",
+   "start": 42.450833333333335,
+   "speech_end": 43.70283333333333,
+   "end": 44.45283333333333,
+   "captions": [
+    [
+     42.450833333333335,
+     43.84283333333333,
+     "I\u2019ll call it Production One."
+    ]
+   ]
+  },
+  {
+   "key": "duplicate",
+   "person": "Pinky",
+   "start": 44.45283333333333,
+   "speech_end": 46.073125,
+   "end": 46.653125,
+   "captions": [
+    [
+     44.45283333333333,
+     46.213125,
+     "There\u2019s already a Production One."
+    ]
+   ]
+  },
+  {
+   "key": "add",
+   "person": "Brain",
+   "start": 46.653125,
+   "speech_end": 48.049375,
+   "end": 48.769375,
+   "captions": [
+    [
+     46.653125,
+     48.189375,
+     "Then add a one at the end."
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Pinky",
+   "start": 48.769375,
+   "speech_end": 49.998416666666664,
+   "end": 51.21841666666667,
+   "captions": [
+    [
+     48.769375,
+     50.138416666666664,
+     "A digit this time?"
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "select": 35.46479166666666,
+  "rename": 43.87283333333333,
+  "stamp": 52.02841666666667
+ },
+ "total": 54.75,
+ "frames": 1314,
+ "fps": 24
+}

@@ -1,0 +1,330 @@
+{
+ "beats": [
+  {
+   "key": "why",
+   "person": "Brain",
+   "start": 2.5,
+   "speech_end": 6.8755,
+   "end": 7.185499999999999,
+   "captions": [
+    [
+     2.5,
+     4.787475,
+     "The license is still expired."
+    ],
+    [
+     4.787475,
+     6.9955,
+     "I\u2019m asking support why they didn\u2019t warn us."
+    ]
+   ]
+  },
+  {
+   "key": "renew",
+   "person": "Pinky",
+   "start": 7.1855,
+   "speech_end": 8.888625,
+   "end": 9.098625,
+   "captions": [
+    [
+     7.1855,
+     9.008624999999999,
+     "We could also ask how to renew it."
+    ]
+   ]
+  },
+  {
+   "key": "process",
+   "person": "Brain",
+   "start": 9.098625,
+   "speech_end": 11.242958333333334,
+   "end": 11.662958333333334,
+   "captions": [
+    [
+     9.098625,
+     11.362958333333333,
+     "First we find out where the process broke down."
+    ]
+   ]
+  },
+  {
+   "key": "count",
+   "person": "Support",
+   "start": 11.662958333333334,
+   "speech_end": 16.658125,
+   "end": 17.108124999999998,
+   "captions": [
+    [
+     11.662958333333334,
+     14.869700000000002,
+     "We sent renewal reminders thirty days, fourteen days,"
+    ],
+    [
+     14.869700000000002,
+     16.778125,
+     "and one day before expiration."
+    ]
+   ]
+  },
+  {
+   "key": "whom",
+   "person": "Brain",
+   "start": 17.108125,
+   "speech_end": 17.657833333333333,
+   "end": 17.957833333333333,
+   "captions": [
+    [
+     17.108125,
+     17.777833333333334,
+     "To whom?"
+    ]
+   ]
+  },
+  {
+   "key": "reply",
+   "person": "Support",
+   "start": 17.957833333333333,
+   "speech_end": 21.277208333333334,
+   "end": 21.677208333333333,
+   "captions": [
+    [
+     17.957833333333333,
+     21.397208333333335,
+     "The account owner. We also received your reply."
+    ]
+   ]
+  },
+  {
+   "key": "read",
+   "person": "Brain",
+   "start": 21.677208333333333,
+   "speech_end": 22.194875,
+   "end": 22.564875,
+   "captions": [
+    [
+     21.677208333333333,
+     22.314875,
+     "Read it."
+    ]
+   ]
+  },
+  {
+   "key": "quote",
+   "person": "Support",
+   "start": 22.564875,
+   "speech_end": 26.594083333333334,
+   "end": 27.714083333333335,
+   "captions": [
+    [
+     22.564875,
+     24.849666666666668,
+     "Please stop emailing me."
+    ],
+    [
+     24.849666666666668,
+     26.714083333333335,
+     "Kumar put it on my calendar."
+    ]
+   ]
+  },
+  {
+   "key": "calendar",
+   "person": "Kumar",
+   "start": 27.714083333333335,
+   "speech_end": 30.982541666666666,
+   "end": 31.332541666666668,
+   "captions": [
+    [
+     27.714083333333335,
+     31.102541666666667,
+     "I set it to remind you every day for three weeks."
+    ]
+   ]
+  },
+  {
+   "key": "separate",
+   "person": "Brain",
+   "start": 31.332541666666668,
+   "speech_end": 32.453583333333334,
+   "end": 32.733583333333335,
+   "captions": [
+    [
+     31.332541666666668,
+     32.57358333333333,
+     "That\u2019s a separate issue."
+    ]
+   ]
+  },
+  {
+   "key": "column",
+   "person": "Harry",
+   "start": 32.733583333333335,
+   "speech_end": 35.634375,
+   "end": 35.984375,
+   "captions": [
+    [
+     32.733583333333335,
+     35.754374999999996,
+     "Separate column. Same deadline."
+    ]
+   ]
+  },
+  {
+   "key": "yesterday",
+   "person": "Brain",
+   "start": 35.984375,
+   "speech_end": 37.802083333333336,
+   "end": 38.122083333333336,
+   "captions": [
+    [
+     35.984375,
+     37.92208333333333,
+     "Ask if they can renew it as of yesterday."
+    ]
+   ]
+  },
+  {
+   "key": "invoice",
+   "person": "Support",
+   "start": 38.122083333333336,
+   "speech_end": 42.30758333333333,
+   "end": 42.697583333333334,
+   "captions": [
+    [
+     38.122083333333336,
+     40.03146666666667,
+     "We can renew it today."
+    ],
+    [
+     40.03146666666667,
+     42.42758333333333,
+     "The invoice is in the email you replied to."
+    ]
+   ]
+  },
+  {
+   "key": "click",
+   "person": "Brain",
+   "start": 42.697583333333334,
+   "speech_end": 44.154041666666664,
+   "end": 44.52404166666666,
+   "captions": [
+    [
+     42.697583333333334,
+     44.27404166666666,
+     "Pinky, click the link."
+    ]
+   ]
+  },
+  {
+   "key": "share",
+   "person": "Pinky",
+   "start": 44.52404166666667,
+   "speech_end": 47.29720833333333,
+   "end": 47.51720833333333,
+   "captions": [
+    [
+     44.52404166666667,
+     47.41720833333333,
+     "I can see it. You\u2019re the one sharing."
+    ]
+   ]
+  },
+  {
+   "key": "blue",
+   "person": "Brain",
+   "start": 47.517208333333336,
+   "speech_end": 48.641625,
+   "end": 49.211625,
+   "captions": [
+    [
+     47.517208333333336,
+     48.761624999999995,
+     "Just click the blue button."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 49.211625,
+   "speech_end": 52.27408333333333,
+   "end": 52.58408333333333,
+   "captions": [
+    [
+     49.211625,
+     52.39408333333333,
+     "Yours is blue. Mine says \u201cview only.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "email",
+   "person": "Brain",
+   "start": 52.58408333333333,
+   "speech_end": 53.7585,
+   "end": 54.1085,
+   "captions": [
+    [
+     52.58408333333333,
+     53.878499999999995,
+     "Then send me the email."
+    ]
+   ]
+  },
+  {
+   "key": "already",
+   "person": "Kumar",
+   "start": 54.1085,
+   "speech_end": 56.104625,
+   "end": 56.534625,
+   "captions": [
+    [
+     54.1085,
+     56.224624999999996,
+     "The one you already replied to?"
+    ]
+   ]
+  },
+  {
+   "key": "reminder",
+   "person": "Brain",
+   "start": 56.534625,
+   "speech_end": 59.3275,
+   "end": 59.9575,
+   "captions": [
+    [
+     56.534625,
+     59.4475,
+     "Yes. And could you set a reminder?"
+    ]
+   ]
+  },
+  {
+   "key": "ending",
+   "person": "Harry",
+   "start": 59.9575,
+   "speech_end": 61.31695833333333,
+   "end": 62.196958333333335,
+   "captions": [
+    [
+     59.9575,
+     61.43695833333333,
+     "I\u2019ll put it on your calendar."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "count": 11.587958333333335,
+  "reply": 17.882833333333334,
+  "quote": 22.489875,
+  "invoice": 38.04708333333333,
+  "open_chat": 11.432958333333334,
+  "grey_click": 48.871624999999995,
+  "snooze": 63.41695833333333
+ },
+ "total": 65.75,
+ "frames": 1578,
+ "fps": 24
+}

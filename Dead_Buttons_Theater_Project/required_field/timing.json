@@ -1,0 +1,341 @@
+{
+ "beats": [
+  {
+   "key": "portal",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 5.339708333333333,
+   "end": 5.629708333333333,
+   "captions": [
+    [
+     2.45,
+     5.459708333333333,
+     "If customers still can\u2019t pay, file a bug through the portal."
+    ]
+   ]
+  },
+  {
+   "key": "screenshot",
+   "person": "Pinky",
+   "start": 5.629708333333333,
+   "speech_end": 9.006333333333334,
+   "end": 9.286333333333333,
+   "captions": [
+    [
+     5.629708333333333,
+     9.126333333333333,
+     "I uploaded a screenshot. Submit is grey."
+    ]
+   ]
+  },
+  {
+   "key": "required",
+   "person": "Brain",
+   "start": 9.286333333333333,
+   "speech_end": 10.598916666666666,
+   "end": 10.848916666666666,
+   "captions": [
+    [
+     9.286333333333333,
+     10.718916666666665,
+     "You missed a required field."
+    ]
+   ]
+  },
+  {
+   "key": "receipt",
+   "person": "Pinky",
+   "start": 10.848916666666666,
+   "speech_end": 13.515583333333334,
+   "end": 13.795583333333333,
+   "captions": [
+    [
+     10.848916666666666,
+     13.635583333333333,
+     "Just one. Receipt number."
+    ]
+   ]
+  },
+  {
+   "key": "email",
+   "person": "Brain",
+   "start": 13.795583333333333,
+   "speech_end": 15.54625,
+   "end": 15.776250000000001,
+   "captions": [
+    [
+     13.795583333333333,
+     15.66625,
+     "It\u2019s in the payment confirmation email."
+    ]
+   ]
+  },
+  {
+   "key": "no_email",
+   "person": "Pinky",
+   "start": 15.77625,
+   "speech_end": 18.741125,
+   "end": 19.111125,
+   "captions": [
+    [
+     15.77625,
+     18.861125,
+     "There is no email. I couldn\u2019t pay."
+    ]
+   ]
+  },
+  {
+   "key": "paradox",
+   "person": "Kumar",
+   "start": 19.111125,
+   "speech_end": 21.962291666666665,
+   "end": 22.332291666666666,
+   "captions": [
+    [
+     19.111125,
+     22.082291666666666,
+     "So you have to pay to report that you can\u2019t pay."
+    ]
+   ]
+  },
+  {
+   "key": "ridiculous",
+   "person": "Brain",
+   "start": 22.332291666666666,
+   "speech_end": 23.953291666666665,
+   "end": 24.263291666666664,
+   "captions": [
+    [
+     22.332291666666666,
+     24.073291666666666,
+     "You\u2019re making it sound ridiculous."
+    ]
+   ]
+  },
+  {
+   "key": "slower",
+   "person": "Harry",
+   "start": 24.263291666666667,
+   "speech_end": 25.523875,
+   "end": 26.003875,
+   "captions": [
+    [
+     24.263291666666667,
+     25.643875,
+     "I can read it slower."
+    ]
+   ]
+  },
+  {
+   "key": "staff",
+   "person": "Brain",
+   "start": 26.003875,
+   "speech_end": 29.222708333333333,
+   "end": 29.472708333333333,
+   "captions": [
+    [
+     26.003875,
+     29.342708333333334,
+     "Use my receipt. The one from my staff test."
+    ]
+   ]
+  },
+  {
+   "key": "blue",
+   "person": "Pinky",
+   "start": 29.472708333333333,
+   "speech_end": 32.13583333333333,
+   "end": 32.87583333333333,
+   "captions": [
+    [
+     29.472708333333333,
+     32.25583333333333,
+     "That did it. Submit is blue."
+    ]
+   ]
+  },
+  {
+   "key": "no_ticket",
+   "person": "Pinky",
+   "start": 32.87583333333333,
+   "speech_end": 37.71370833333334,
+   "end": 38.28370833333334,
+   "captions": [
+    [
+     32.87583333333333,
+     34.075541666666666,
+     "Oh."
+    ],
+    [
+     34.075541666666666,
+     37.833708333333334,
+     "Payment successful. No ticket created."
+    ]
+   ]
+  },
+  {
+   "key": "works",
+   "person": "Brain",
+   "start": 38.28370833333334,
+   "speech_end": 40.438291666666665,
+   "end": 40.73829166666666,
+   "captions": [
+    [
+     38.28370833333334,
+     40.55829166666666,
+     "Good. The form works."
+    ]
+   ]
+  },
+  {
+   "key": "form",
+   "person": "Kumar",
+   "start": 40.73829166666667,
+   "speech_end": 42.92304166666667,
+   "end": 43.16304166666667,
+   "captions": [
+    [
+     40.73829166666667,
+     43.04304166666667,
+     "Can you report a problem with the form?"
+    ]
+   ]
+  },
+  {
+   "key": "link",
+   "person": "Pinky",
+   "start": 43.163041666666665,
+   "speech_end": 44.26733333333333,
+   "end": 44.797333333333334,
+   "captions": [
+    [
+     43.163041666666665,
+     44.38733333333333,
+     "There\u2019s a link for that."
+    ]
+   ]
+  },
+  {
+   "key": "ticket",
+   "person": "Pinky",
+   "start": 44.797333333333334,
+   "speech_end": 46.155458333333335,
+   "end": 46.545458333333336,
+   "captions": [
+    [
+     44.797333333333334,
+     46.27545833333333,
+     "It wants a ticket number."
+    ]
+   ]
+  },
+  {
+   "key": "original",
+   "person": "Brain",
+   "start": 46.545458333333336,
+   "speech_end": 48.40754166666667,
+   "end": 48.637541666666664,
+   "captions": [
+    [
+     46.545458333333336,
+     48.527541666666664,
+     "Use the number from the original report."
+    ]
+   ]
+  },
+  {
+   "key": "wont",
+   "person": "Pinky",
+   "start": 48.637541666666664,
+   "speech_end": 50.286,
+   "end": 50.706,
+   "captions": [
+    [
+     48.637541666666664,
+     50.406,
+     "The one it wouldn\u2019t let me submit?"
+    ]
+   ]
+  },
+  {
+   "key": "share",
+   "person": "Brain",
+   "start": 50.706,
+   "speech_end": 51.660666666666664,
+   "end": 52.010666666666665,
+   "captions": [
+    [
+     50.706,
+     51.78066666666666,
+     "Share your screen."
+    ]
+   ]
+  },
+  {
+   "key": "whole",
+   "person": "Pinky",
+   "start": 52.010666666666665,
+   "speech_end": 53.446125,
+   "end": 53.926125,
+   "captions": [
+    [
+     52.010666666666665,
+     53.566125,
+     "I have been the whole time."
+    ]
+   ]
+  },
+  {
+   "key": "minutes",
+   "person": "Harry",
+   "start": 53.926125,
+   "speech_end": 55.49616666666667,
+   "end": 55.85616666666667,
+   "captions": [
+    [
+     53.926125,
+     55.616166666666665,
+     "Do the meeting minutes need a receipt?"
+    ]
+   ]
+  },
+  {
+   "key": "unable",
+   "person": "Brain",
+   "start": 55.85616666666667,
+   "speech_end": 57.677708333333335,
+   "end": 58.147708333333334,
+   "captions": [
+    [
+     55.85616666666667,
+     57.79770833333333,
+     "Just put down \u201cunable to reproduce.\u201d"
+    ]
+   ]
+  },
+  {
+   "key": "which",
+   "person": "Harry",
+   "start": 58.147708333333334,
+   "speech_end": 59.52854166666667,
+   "end": 60.33854166666667,
+   "captions": [
+    [
+     58.147708333333334,
+     59.64854166666667,
+     "The bug or the report?"
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "disabled": 9.106333333333334,
+  "submitted": 32.39583333333333,
+  "feedback": 44.45733333333333,
+  "blocked": 50.446,
+  "required_stamp": 61.41854166666667
+ },
+ "total": 63.75,
+ "frames": 1530,
+ "fps": 24
+}

@@ -1,0 +1,227 @@
+{
+ "beats": [
+  {
+   "key": "active",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.772958333333333,
+   "end": 7.252958333333333,
+   "captions": [
+    [
+     2.52,
+     6.912958333333333,
+     "The new license is active. Pinky, try a customer payment."
+    ]
+   ]
+  },
+  {
+   "key": "zero",
+   "person": "Pinky",
+   "start": 7.252958333333333,
+   "speech_end": 10.908333333333333,
+   "end": 11.448333333333334,
+   "captions": [
+    [
+     7.252958333333333,
+     11.048333333333334,
+     "Sign In is grey. It says zero seats available."
+    ]
+   ]
+  },
+  {
+   "key": "click",
+   "person": "Brain",
+   "start": 11.448333333333334,
+   "speech_end": 12.991833333333334,
+   "end": 13.811833333333333,
+   "captions": [
+    [
+     11.448333333333334,
+     13.131833333333335,
+     "Click the button under the notice."
+    ]
+   ]
+  },
+  {
+   "key": "same",
+   "person": "Pinky",
+   "start": 13.811833333333333,
+   "speech_end": 16.566041666666667,
+   "end": 17.126041666666666,
+   "captions": [
+    [
+     13.811833333333333,
+     16.706041666666668,
+     "I\u2019m on it. Zero seats."
+    ]
+   ]
+  },
+  {
+   "key": "using",
+   "person": "Kumar",
+   "start": 17.126041666666666,
+   "speech_end": 21.675625,
+   "end": 22.235625,
+   "captions": [
+    [
+     17.126041666666666,
+     20.205583333333333,
+     "The license lets one person in at a time."
+    ],
+    [
+     20.205583333333333,
+     21.815625,
+     "Brain\u2019s using the seat."
+    ]
+   ]
+  },
+  {
+   "key": "out",
+   "person": "Harry",
+   "start": 22.235625,
+   "speech_end": 23.526,
+   "end": 24.026,
+   "captions": [
+    [
+     22.235625,
+     23.666,
+     "Can you sign out for a minute?"
+    ]
+   ]
+  },
+  {
+   "key": "watch",
+   "person": "Brain",
+   "start": 24.026,
+   "speech_end": 25.361416666666667,
+   "end": 25.861416666666667,
+   "captions": [
+    [
+     24.026,
+     25.501416666666668,
+     "I need to watch the test."
+    ]
+   ]
+  },
+  {
+   "key": "sharing",
+   "person": "Pinky",
+   "start": 25.861416666666667,
+   "speech_end": 29.120375,
+   "end": 29.650375,
+   "captions": [
+    [
+     25.861416666666667,
+     29.260375,
+     "You can watch it here. I\u2019m sharing my screen."
+    ]
+   ]
+  },
+  {
+   "key": "inside",
+   "person": "Brain",
+   "start": 29.650375,
+   "speech_end": 31.392625,
+   "end": 31.882625,
+   "captions": [
+    [
+     29.650375,
+     31.532625,
+     "I need to see it from inside the app."
+    ]
+   ]
+  },
+  {
+   "key": "needs",
+   "person": "Kumar",
+   "start": 31.882625,
+   "speech_end": 34.545375,
+   "end": 35.085375,
+   "captions": [
+    [
+     31.882625,
+     34.685375,
+     "Pinky needs the seat to get inside the app."
+    ]
+   ]
+  },
+  {
+   "key": "when",
+   "person": "Harry",
+   "start": 35.085375,
+   "speech_end": 36.696416666666664,
+   "end": 37.20641666666667,
+   "captions": [
+    [
+     35.085375,
+     36.836416666666665,
+     "When should I mark the seat available?"
+    ]
+   ]
+  },
+  {
+   "key": "condition",
+   "person": "Brain",
+   "start": 37.20641666666667,
+   "speech_end": 39.346916666666665,
+   "end": 39.996916666666664,
+   "captions": [
+    [
+     37.20641666666667,
+     39.486916666666666,
+     "I\u2019ll sign out as soon as I see him sign in."
+    ]
+   ]
+  },
+  {
+   "key": "verify",
+   "person": "Harry",
+   "start": 39.996916666666664,
+   "speech_end": 42.350791666666666,
+   "end": 43.110791666666664,
+   "captions": [
+    [
+     39.996916666666664,
+     42.49079166666667,
+     "So the seat\u2019s available after verification."
+    ]
+   ]
+  },
+  {
+   "key": "what",
+   "person": "Pinky",
+   "start": 43.110791666666664,
+   "speech_end": 44.57879166666667,
+   "end": 45.18879166666667,
+   "captions": [
+    [
+     43.110791666666664,
+     44.71879166666667,
+     "Verification of what?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Harry",
+   "start": 45.18879166666667,
+   "speech_end": 46.16583333333333,
+   "end": 47.42583333333334,
+   "captions": [
+    [
+     45.18879166666667,
+     46.30583333333333,
+     "Availability."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "click": 13.211833333333335,
+  "type": 42.530791666666666,
+  "stamp": 48.23583333333334
+ },
+ "total": 50.958333333333336,
+ "frames": 1223,
+ "fps": 24
+}

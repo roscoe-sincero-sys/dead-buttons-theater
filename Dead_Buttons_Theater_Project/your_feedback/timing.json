@@ -1,0 +1,339 @@
+{
+ "beats": [
+  {
+   "key": "added",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 6.550625,
+   "end": 6.830625,
+   "captions": [
+    [
+     2.45,
+     5.030266666666667,
+     "I added a survey to the payments line."
+    ],
+    [
+     5.030266666666667,
+     6.670625,
+     "Now we\u2019ll know how callers feel."
+    ]
+   ]
+  },
+  {
+   "key": "waiting",
+   "person": "Kumar",
+   "start": 6.830625,
+   "speech_end": 9.954666666666666,
+   "end": 10.224666666666666,
+   "captions": [
+    [
+     6.830625,
+     10.074666666666666,
+     "I\u2019m still waiting for someone to take my payment."
+    ]
+   ]
+  },
+  {
+   "key": "while",
+   "person": "Brain",
+   "start": 10.224666666666666,
+   "speech_end": 11.877958333333334,
+   "end": 12.207958333333334,
+   "captions": [
+    [
+     10.224666666666666,
+     11.997958333333333,
+     "You can do the survey while you wait."
+    ]
+   ]
+  },
+  {
+   "key": "menu",
+   "person": "Menu",
+   "start": 12.207958333333334,
+   "speech_end": 16.395375,
+   "end": 16.695375000000002,
+   "captions": [
+    [
+     12.207958333333334,
+     14.160250000000001,
+     "Did we solve your problem?"
+    ],
+    [
+     14.160250000000001,
+     16.515375000000002,
+     "Press one for yes, or two for no."
+    ]
+   ]
+  },
+  {
+   "key": "no",
+   "person": "Kumar",
+   "start": 16.695375,
+   "speech_end": 17.043,
+   "end": 17.563,
+   "captions": [
+    [
+     16.695375,
+     17.163,
+     "Two."
+    ]
+   ]
+  },
+  {
+   "key": "line",
+   "person": "Menu",
+   "start": 17.563,
+   "speech_end": 18.794916666666666,
+   "end": 19.534916666666664,
+   "captions": [
+    [
+     17.563,
+     18.914916666666667,
+     "Please stay on the line."
+    ]
+   ]
+  },
+  {
+   "key": "saved",
+   "person": "Pinky",
+   "start": 19.534916666666668,
+   "speech_end": 20.8325,
+   "end": 21.1225,
+   "captions": [
+    [
+     19.534916666666668,
+     20.9525,
+     "Did that save his answer?"
+    ]
+   ]
+  },
+  {
+   "key": "queue",
+   "person": "Brain",
+   "start": 21.1225,
+   "speech_end": 24.040916666666668,
+   "end": 24.34091666666667,
+   "captions": [
+    [
+     21.1225,
+     24.16091666666667,
+     "No. It put him back in the support queue."
+    ]
+   ]
+  },
+  {
+   "key": "what",
+   "person": "Harry",
+   "start": 24.340916666666665,
+   "speech_end": 25.807958333333332,
+   "end": 26.107958333333332,
+   "captions": [
+    [
+     24.340916666666665,
+     25.927958333333333,
+     "What happens if he says yes?"
+    ]
+   ]
+  },
+  {
+   "key": "dial",
+   "person": "Kumar",
+   "start": 26.107958333333332,
+   "speech_end": 27.966666666666665,
+   "end": 28.516666666666666,
+   "captions": [
+    [
+     26.107958333333332,
+     28.086666666666666,
+     "I\u2019ll hang up and call back."
+    ]
+   ]
+  },
+  {
+   "key": "yes",
+   "person": "Kumar",
+   "start": 28.516666666666666,
+   "speech_end": 31.381708333333332,
+   "end": 32.00170833333333,
+   "captions": [
+    [
+     28.516666666666666,
+     31.501708333333333,
+     "Back at the survey. Pressing one."
+    ]
+   ]
+  },
+  {
+   "key": "thanks",
+   "person": "Menu",
+   "start": 32.00170833333333,
+   "speech_end": 35.06079166666667,
+   "end": 35.670791666666666,
+   "captions": [
+    [
+     32.00170833333333,
+     35.180791666666664,
+     "Thank you. Your response has been recorded."
+    ]
+   ]
+  },
+  {
+   "key": "hung",
+   "person": "Kumar",
+   "start": 35.670791666666666,
+   "speech_end": 36.65979166666666,
+   "end": 37.01979166666666,
+   "captions": [
+    [
+     35.670791666666666,
+     36.77979166666666,
+     "And it hung up."
+    ]
+   ]
+  },
+  {
+   "key": "completed",
+   "person": "Brain",
+   "start": 37.01979166666667,
+   "speech_end": 39.419,
+   "end": 39.729,
+   "captions": [
+    [
+     37.01979166666667,
+     39.538999999999994,
+     "See? That\u2019s a completed call."
+    ]
+   ]
+  },
+  {
+   "key": "just",
+   "person": "Pinky",
+   "start": 39.729,
+   "speech_end": 41.35608333333333,
+   "end": 41.65608333333333,
+   "captions": [
+    [
+     39.729,
+     41.47608333333333,
+     "He said yes just to get off hold."
+    ]
+   ]
+  },
+  {
+   "key": "field",
+   "person": "Brain",
+   "start": 41.656083333333335,
+   "speech_end": 42.8815,
+   "end": 43.261500000000005,
+   "captions": [
+    [
+     41.656083333333335,
+     43.0015,
+     "There\u2019s no field for that."
+    ]
+   ]
+  },
+  {
+   "key": "report",
+   "person": "Harry",
+   "start": 43.2615,
+   "speech_end": 45.534708333333334,
+   "end": 45.83470833333333,
+   "captions": [
+    [
+     43.2615,
+     45.65470833333333,
+     "The report says one hundred percent said yes."
+    ]
+   ]
+  },
+  {
+   "key": "twice",
+   "person": "Pinky",
+   "start": 45.83470833333333,
+   "speech_end": 47.20275,
+   "end": 47.49275,
+   "captions": [
+    [
+     45.83470833333333,
+     47.32275,
+     "I heard him answer twice."
+    ]
+   ]
+  },
+  {
+   "key": "counts",
+   "person": "Brain",
+   "start": 47.49275,
+   "speech_end": 50.1395,
+   "end": 50.6095,
+   "captions": [
+    [
+     47.49275,
+     50.259499999999996,
+     "Yes. One of those counts."
+    ]
+   ]
+  },
+  {
+   "key": "change",
+   "person": "Kumar",
+   "start": 50.6095,
+   "speech_end": 52.109833333333334,
+   "end": 52.429833333333335,
+   "captions": [
+    [
+     50.6095,
+     52.22983333333333,
+     "Can I change my answer?"
+    ]
+   ]
+  },
+  {
+   "key": "callback",
+   "person": "Brain",
+   "start": 52.429833333333335,
+   "speech_end": 53.652458333333335,
+   "end": 54.13245833333333,
+   "captions": [
+    [
+     52.429833333333335,
+     53.77245833333333,
+     "You\u2019ll have to call back."
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Menu",
+   "start": 54.13245833333333,
+   "speech_end": 57.65229166666666,
+   "end": 58.55229166666666,
+   "captions": [
+    [
+     54.13245833333333,
+     56.28118333333333,
+     "Your feedback matters."
+    ],
+    [
+     56.28118333333333,
+     57.77229166666666,
+     "Please stay on the line."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "no": 17.173,
+  "yes": 31.51170833333333,
+  "redial": 28.106666666666666,
+  "hangup": 35.23079166666667,
+  "call_back": 53.802458333333334,
+  "hold": 18.934916666666666,
+  "loop_return": 58.81229166666666
+ },
+ "total": 62.041666666666664,
+ "frames": 1489,
+ "fps": 24
+}

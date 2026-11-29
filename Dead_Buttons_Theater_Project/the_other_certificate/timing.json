@@ -1,0 +1,228 @@
+{
+ "beats": [
+  {
+   "key": "installed",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.439958333333333,
+   "end": 6.929958333333333,
+   "captions": [
+    [
+     2.52,
+     6.579958333333333,
+     "I installed the new certificate on the web server. Refresh."
+    ]
+   ]
+  },
+  {
+   "key": "warning",
+   "person": "Pinky",
+   "start": 6.929958333333333,
+   "speech_end": 8.375375,
+   "end": 8.885375,
+   "captions": [
+    [
+     6.929958333333333,
+     8.515375,
+     "Same privacy warning."
+    ]
+   ]
+  },
+  {
+   "key": "refresh",
+   "person": "Brain",
+   "start": 8.885375,
+   "speech_end": 10.42325,
+   "end": 11.22325,
+   "captions": [
+    [
+     8.885375,
+     10.56325,
+     "Click the round arrow at the top."
+    ]
+   ]
+  },
+  {
+   "key": "did",
+   "person": "Pinky",
+   "start": 11.22325,
+   "speech_end": 14.172375,
+   "end": 14.722375,
+   "captions": [
+    [
+     11.22325,
+     14.312375000000001,
+     "Same warning. New timestamp."
+    ]
+   ]
+  },
+  {
+   "key": "proxy",
+   "person": "Kumar",
+   "start": 14.722375,
+   "speech_end": 17.645458333333334,
+   "end": 18.145458333333334,
+   "captions": [
+    [
+     14.722375,
+     17.785458333333334,
+     "The browser gets its certificate from the proxy."
+    ]
+   ]
+  },
+  {
+   "key": "which",
+   "person": "Harry",
+   "start": 18.145458333333334,
+   "speech_end": 19.344625,
+   "end": 19.854625,
+   "captions": [
+    [
+     18.145458333333334,
+     19.484625,
+     "Which one did we renew?"
+    ]
+   ]
+  },
+  {
+   "key": "wrong",
+   "person": "Kumar",
+   "start": 19.854625,
+   "speech_end": 25.096375,
+   "end": 25.666375,
+   "captions": [
+    [
+     19.854625,
+     22.066333333333333,
+     "The web server has the new one."
+    ],
+    [
+     22.066333333333333,
+     25.236375,
+     "The proxy is still serving the expired one."
+    ]
+   ]
+  },
+  {
+   "key": "replace",
+   "person": "Brain",
+   "start": 25.666375,
+   "speech_end": 27.340375,
+   "end": 27.850375,
+   "captions": [
+    [
+     25.666375,
+     27.480375000000002,
+     "Then replace the one on the proxy."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 27.850375,
+   "speech_end": 31.230541666666667,
+   "end": 31.770541666666666,
+   "captions": [
+    [
+     27.850375,
+     31.370541666666668,
+     "Replace is grey. It says request access."
+    ]
+   ]
+  },
+  {
+   "key": "request",
+   "person": "Brain",
+   "start": 31.770541666666666,
+   "speech_end": 34.680416666666666,
+   "end": 35.510416666666664,
+   "captions": [
+    [
+     31.770541666666666,
+     34.82041666666667,
+     "Fine. Click Request Access."
+    ]
+   ]
+  },
+  {
+   "key": "site",
+   "person": "Pinky",
+   "start": 35.510416666666664,
+   "speech_end": 37.074666666666666,
+   "end": 37.574666666666666,
+   "captions": [
+    [
+     35.510416666666664,
+     37.214666666666666,
+     "That opens the public site."
+    ]
+   ]
+  },
+  {
+   "key": "same",
+   "person": "Harry",
+   "start": 37.574666666666666,
+   "speech_end": 39.273041666666664,
+   "end": 39.803041666666665,
+   "captions": [
+    [
+     37.574666666666666,
+     39.413041666666665,
+     "The one with the expired certificate?"
+    ]
+   ]
+  },
+  {
+   "key": "yes",
+   "person": "Pinky",
+   "start": 39.803041666666665,
+   "speech_end": 42.373375,
+   "end": 42.973375,
+   "captions": [
+    [
+     39.803041666666665,
+     42.513375,
+     "Same warning. Again."
+    ]
+   ]
+  },
+  {
+   "key": "call",
+   "person": "Brain",
+   "start": 42.973375,
+   "speech_end": 44.24625,
+   "end": 44.80625,
+   "captions": [
+    [
+     42.973375,
+     44.386250000000004,
+     "Can we call the proxy team?"
+    ]
+   ]
+  },
+  {
+   "key": "number",
+   "person": "Harry",
+   "start": 44.80625,
+   "speech_end": 46.8415,
+   "end": 48.1515,
+   "captions": [
+    [
+     44.80625,
+     46.981500000000004,
+     "Their number is on the access page."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "refresh": 10.65325,
+  "request": 34.88041666666667,
+  "warn": 35.06041666666667,
+  "stamp": 48.9615
+ },
+ "total": 51.666666666666664,
+ "frames": 1240,
+ "fps": 24
+}

@@ -1,0 +1,315 @@
+{
+ "beats": [
+  {
+   "key": "start",
+   "person": "Brain",
+   "start": 2.45,
+   "speech_end": 7.544666666666667,
+   "end": 7.834666666666667,
+   "captions": [
+    [
+     2.45,
+     4.787458333333333,
+     "The payments page is timing out."
+    ],
+    [
+     4.787458333333333,
+     7.664666666666667,
+     "I built a status page so customers don\u2019t have to call."
+    ]
+   ]
+  },
+  {
+   "key": "where",
+   "person": "Pinky",
+   "start": 7.834666666666666,
+   "speech_end": 8.615291666666666,
+   "end": 8.885291666666665,
+   "captions": [
+    [
+     7.834666666666666,
+     8.735291666666665,
+     "Where\u2019s the link?"
+    ]
+   ]
+  },
+  {
+   "key": "on",
+   "person": "Brain",
+   "start": 8.885291666666667,
+   "speech_end": 10.081166666666666,
+   "end": 10.391166666666667,
+   "captions": [
+    [
+     8.885291666666667,
+     10.201166666666666,
+     "On the payments page."
+    ]
+   ]
+  },
+  {
+   "key": "one",
+   "person": "Pinky",
+   "start": 10.391166666666667,
+   "speech_end": 11.84075,
+   "end": 12.210749999999999,
+   "captions": [
+    [
+     10.391166666666667,
+     11.960749999999999,
+     "The one that\u2019s timing out?"
+    ]
+   ]
+  },
+  {
+   "key": "paste",
+   "person": "Brain",
+   "start": 12.21075,
+   "speech_end": 13.38525,
+   "end": 13.975249999999999,
+   "captions": [
+    [
+     12.21075,
+     13.505249999999998,
+     "I\u2019ll paste it in chat."
+    ]
+   ]
+  },
+  {
+   "key": "server",
+   "person": "Kumar",
+   "start": 13.97525,
+   "speech_end": 16.42675,
+   "end": 16.72675,
+   "captions": [
+    [
+     13.97525,
+     16.54675,
+     "Both pages are on the same server."
+    ]
+   ]
+  },
+  {
+   "key": "checking",
+   "person": "Pinky",
+   "start": 16.72675,
+   "speech_end": 18.219041666666666,
+   "end": 18.549041666666664,
+   "captions": [
+    [
+     16.72675,
+     18.339041666666667,
+     "It says checking status."
+    ]
+   ]
+  },
+  {
+   "key": "what",
+   "person": "Harry",
+   "start": 18.549041666666668,
+   "speech_end": 19.33620833333333,
+   "end": 19.596208333333333,
+   "captions": [
+    [
+     18.549041666666668,
+     19.456208333333333,
+     "What\u2019s it checking?"
+    ]
+   ]
+  },
+  {
+   "key": "load",
+   "person": "Pinky",
+   "start": 19.596208333333333,
+   "speech_end": 20.902125,
+   "end": 21.282125,
+   "captions": [
+    [
+     19.596208333333333,
+     21.022125000000003,
+     "If the page will load."
+    ]
+   ]
+  },
+  {
+   "key": "green",
+   "person": "Brain",
+   "start": 21.282125,
+   "speech_end": 24.473166666666668,
+   "end": 24.783166666666666,
+   "captions": [
+    [
+     21.282125,
+     24.59316666666667,
+     "Mine\u2019s green. All systems operational."
+    ]
+   ]
+  },
+  {
+   "key": "laptop",
+   "person": "Kumar",
+   "start": 24.783166666666666,
+   "speech_end": 26.733083333333333,
+   "end": 27.003083333333333,
+   "captions": [
+    [
+     24.783166666666666,
+     26.853083333333334,
+     "That\u2019s the preview on your laptop."
+    ]
+   ]
+  },
+  {
+   "key": "same",
+   "person": "Brain",
+   "start": 27.003083333333333,
+   "speech_end": 28.208708333333334,
+   "end": 28.518708333333333,
+   "captions": [
+    [
+     27.003083333333333,
+     28.328708333333335,
+     "It\u2019s the same page."
+    ]
+   ]
+  },
+  {
+   "key": "response",
+   "person": "Pinky",
+   "start": 28.518708333333333,
+   "speech_end": 30.165625,
+   "end": 30.695625,
+   "captions": [
+    [
+     28.518708333333333,
+     30.285625,
+     "The live one says no response."
+    ]
+   ]
+  },
+  {
+   "key": "email",
+   "person": "Harry",
+   "start": 30.695625,
+   "speech_end": 32.1385,
+   "end": 32.4585,
+   "captions": [
+    [
+     30.695625,
+     32.2585,
+     "Should we send the outage email?"
+    ]
+   ]
+  },
+  {
+   "key": "once",
+   "person": "Brain",
+   "start": 32.4585,
+   "speech_end": 35.11920833333333,
+   "end": 35.41920833333333,
+   "captions": [
+    [
+     32.4585,
+     35.23920833333333,
+     "We\u2019ll send it once the status page confirms the outage."
+    ]
+   ]
+  },
+  {
+   "key": "confirm",
+   "person": "Pinky",
+   "start": 35.41920833333333,
+   "speech_end": 36.76566666666667,
+   "end": 37.025666666666666,
+   "captions": [
+    [
+     35.41920833333333,
+     36.885666666666665,
+     "I can confirm an outage."
+    ]
+   ]
+  },
+  {
+   "key": "you",
+   "person": "Brain",
+   "start": 37.025666666666666,
+   "speech_end": 38.45695833333333,
+   "end": 38.86695833333333,
+   "captions": [
+    [
+     37.025666666666666,
+     38.57695833333333,
+     "You\u2019re not the status page."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Harry",
+   "start": 38.866958333333336,
+   "speech_end": 40.08083333333333,
+   "end": 40.61083333333333,
+   "captions": [
+    [
+     38.866958333333336,
+     40.20083333333333,
+     "The Send button\u2019s grey."
+    ]
+   ]
+  },
+  {
+   "key": "unlocks",
+   "person": "Brain",
+   "start": 40.61083333333333,
+   "speech_end": 42.754333333333335,
+   "end": 43.044333333333334,
+   "captions": [
+    [
+     40.61083333333333,
+     42.87433333333333,
+     "It unlocks when the status check comes back."
+    ]
+   ]
+  },
+  {
+   "key": "status",
+   "person": "Pinky",
+   "start": 43.044333333333334,
+   "speech_end": 44.411,
+   "end": 44.721000000000004,
+   "captions": [
+    [
+     43.044333333333334,
+     44.531,
+     "What\u2019s the status of that?"
+    ]
+   ]
+  },
+  {
+   "key": "tag",
+   "person": "Harry",
+   "start": 44.721,
+   "speech_end": 45.277375,
+   "end": 46.167375,
+   "captions": [
+    [
+     44.721,
+     45.397375,
+     "Checking."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "paste": 13.505249999999998,
+  "open": 16.806749999999997,
+  "attempt": 40.21083333333333,
+  "retry": 45.487375,
+  "preview": 21.542125000000002,
+  "timeout": 28.748708333333333,
+  "draft_saved": 47.087375
+ },
+ "total": 49.791666666666664,
+ "frames": 1195,
+ "fps": 24
+}

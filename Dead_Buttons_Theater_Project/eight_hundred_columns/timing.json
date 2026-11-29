@@ -1,0 +1,247 @@
+{
+ "beats": [
+  {
+   "key": "total",
+   "person": "Brain",
+   "start": 2.52,
+   "speech_end": 6.185333333333333,
+   "end": 6.675333333333334,
+   "captions": [
+    [
+     2.52,
+     6.325333333333333,
+     "We need one number. How much did we collect on Tuesday?"
+    ]
+   ]
+  },
+  {
+   "key": "open",
+   "person": "Pinky",
+   "start": 6.675333333333334,
+   "speech_end": 10.598041666666667,
+   "end": 11.098041666666667,
+   "captions": [
+    [
+     6.675333333333334,
+     10.738041666666668,
+     "I opened the payments export. It\u2019s eight hundred columns."
+    ]
+   ]
+  },
+  {
+   "key": "hide",
+   "person": "Brain",
+   "start": 11.098041666666667,
+   "speech_end": 12.471916666666667,
+   "end": 12.981916666666667,
+   "captions": [
+    [
+     11.098041666666667,
+     12.611916666666668,
+     "Hide the columns you don\u2019t need."
+    ]
+   ]
+  },
+  {
+   "key": "grey",
+   "person": "Pinky",
+   "start": 12.981916666666667,
+   "speech_end": 14.286791666666666,
+   "end": 14.776791666666666,
+   "captions": [
+    [
+     12.981916666666667,
+     14.426791666666666,
+     "Hide Columns is grey."
+    ]
+   ]
+  },
+  {
+   "key": "select",
+   "person": "Brain",
+   "start": 14.776791666666666,
+   "speech_end": 18.177875,
+   "end": 18.997875,
+   "captions": [
+    [
+     14.776791666666666,
+     18.317875,
+     "Select the column first. Then click Hide."
+    ]
+   ]
+  },
+  {
+   "key": "locked",
+   "person": "Pinky",
+   "start": 18.997875,
+   "speech_end": 22.025291666666668,
+   "end": 22.585291666666667,
+   "captions": [
+    [
+     18.997875,
+     22.16529166666667,
+     "Still grey. The report is read-only."
+    ]
+   ]
+  },
+  {
+   "key": "first",
+   "person": "Harry",
+   "start": 22.585291666666667,
+   "speech_end": 24.087666666666667,
+   "end": 24.557666666666666,
+   "captions": [
+    [
+     22.585291666666667,
+     24.227666666666668,
+     "What are the first few columns?"
+    ]
+   ]
+  },
+  {
+   "key": "headers",
+   "person": "Pinky",
+   "start": 24.557666666666666,
+   "speech_end": 29.465208333333333,
+   "end": 30.045208333333335,
+   "captions": [
+    [
+     24.557666666666666,
+     27.817125,
+     "Exported By. Exported At."
+    ],
+    [
+     27.817125,
+     29.605208333333334,
+     "Time Zone of Exported At."
+    ]
+   ]
+  },
+  {
+   "key": "search",
+   "person": "Kumar",
+   "start": 30.045208333333335,
+   "speech_end": 31.311791666666668,
+   "end": 32.131791666666665,
+   "captions": [
+    [
+     30.045208333333335,
+     31.45179166666667,
+     "Search for Amount."
+    ]
+   ]
+  },
+  {
+   "key": "result",
+   "person": "Pinky",
+   "start": 32.131791666666665,
+   "speech_end": 35.302875,
+   "end": 35.862875,
+   "captions": [
+    [
+     32.131791666666665,
+     35.442875,
+     "One result. Column eight hundred."
+    ]
+   ]
+  },
+  {
+   "key": "amount",
+   "person": "Brain",
+   "start": 35.862875,
+   "speech_end": 38.066,
+   "end": 38.556,
+   "captions": [
+    [
+     35.862875,
+     38.206,
+     "Great. What\u2019s the amount?"
+    ]
+   ]
+  },
+  {
+   "key": "notes",
+   "person": "Pinky",
+   "start": 38.556,
+   "speech_end": 42.718125,
+   "end": 43.298125,
+   "captions": [
+    [
+     38.556,
+     42.858125,
+     "The column is Notes. It says, amount not included."
+    ]
+   ]
+  },
+  {
+   "key": "ask",
+   "person": "Brain",
+   "start": 43.298125,
+   "speech_end": 44.521708333333336,
+   "end": 44.991708333333335,
+   "captions": [
+    [
+     43.298125,
+     44.66170833333334,
+     "Does anyone have the total?"
+    ]
+   ]
+  },
+  {
+   "key": "totals",
+   "person": "Harry",
+   "start": 44.991708333333335,
+   "speech_end": 48.125083333333336,
+   "end": 48.625083333333336,
+   "captions": [
+    [
+     44.991708333333335,
+     48.26508333333334,
+     "I found Payment Totals. It\u2019s one column."
+    ]
+   ]
+  },
+  {
+   "key": "small",
+   "person": "Pinky",
+   "start": 48.625083333333336,
+   "speech_end": 49.83179166666667,
+   "end": 50.40179166666667,
+   "captions": [
+    [
+     48.625083333333336,
+     49.97179166666667,
+     "And it has the number."
+    ]
+   ]
+  },
+  {
+   "key": "send",
+   "person": "Brain",
+   "start": 50.40179166666667,
+   "speech_end": 53.99495833333334,
+   "end": 55.16495833333333,
+   "captions": [
+    [
+     50.40179166666667,
+     51.70425,
+     "Send the wide one."
+    ],
+    [
+     51.70425,
+     54.13495833333334,
+     "They need to see how much work went into this."
+    ]
+   ]
+  }
+ ],
+ "events": {
+  "hide_click": 18.407875,
+  "find": 31.50179166666667,
+  "attach": 54.30495833333334,
+  "stamp": 55.97495833333333
+ },
+ "total": 58.666666666666664,
+ "frames": 1408,
+ "fps": 24
+}
