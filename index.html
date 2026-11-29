@@ -85,8 +85,8 @@
       <div>
         <div class="hero-eyebrow">
           <span class="hero-eyebrow-dot" aria-hidden="true"></span>
-          <span x-text="`${episodes.length || 19} Widescreen Shorts · ${totalRuntime} Total Runtime`">
-            19 Widescreen Shorts
+          <span x-text="`${episodes.length || 32} Widescreen Shorts · ${totalRuntime} Total Runtime`">
+            32 Widescreen Shorts
           </span>
         </div>
         <h2 class="hero-headline">
@@ -97,8 +97,8 @@
       <aside class="progress-card" aria-label="Your screening progress">
         <div class="progress-top">
           <span class="progress-label">Your Screening Log</span>
-          <span class="progress-count" x-text="`${watchedCount} / ${episodes.length || 19} Screened`">
-            0 / 19 Screened
+          <span class="progress-count" x-text="`${watchedCount} / ${episodes.length || 32} Screened`">
+            0 / 32 Screened
           </span>
         </div>
         <div class="progress-track" role="progressbar" :aria-valuenow="watchedPercent" aria-valuemin="0" aria-valuemax="100">
@@ -148,7 +148,7 @@
           @click="activeCategory = 'all'"
         >
           <span>All Incidents</span>
-          <span class="tab-count" x-text="episodes.length || 19">19</span>
+          <span class="tab-count" x-text="episodes.length || 32">32</span>
         </button>
 
         <button

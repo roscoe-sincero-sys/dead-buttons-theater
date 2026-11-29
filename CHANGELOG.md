@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **13 New Widescreen Episodes (EP. 20 – EP. 32)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 32 sketches, 32:30 total runtime):
+  - EP. 20 *The Eight Minute Audit*, EP. 21 *The Customer Account*, EP. 22 *Please Disregard*, EP. 23 *Restore Monday*, EP. 24 *Eight Hundred Columns*, EP. 25 *Prod One*, EP. 26 *Sixteen Characters*, EP. 27 *Fifteen Minutes*, EP. 28 *Paid in Full*, EP. 29 *The Other Certificate*, EP. 30 *Day Thirty*, EP. 31 *One Seat*, and EP. 32 *The Test Email*.
 - **GitHub Pages Deployment** (`.github/workflows/deploy-pages.yml` and `.nojekyll`) for automatic live publishing on every push to `main`.
 
 ## [1.0.0] - 2026-11-28

@@ -116,6 +116,20 @@
             <strong>EP. 18 · No Changes</strong>
           </span>
         </button>
-    <div class="stage-nav-spacer"></div>
+    
+        <button
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-20.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-20')"
+          title="Next: The Eight Minute Audit (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 20 · The Eight Minute Audit</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
   </div>
 </article>
