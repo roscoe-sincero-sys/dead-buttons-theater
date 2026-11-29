@@ -6,6 +6,24 @@ A widescreen workplace satire video showcase built with **HTML, CSS, HTMX, and A
 
 Styled after the mid-century illustrated aesthetic of the series—featuring Brain, Pinky, Harry, and Kumar—Dead Buttons Theater pairs a cinematic 16:9 screening stage with dynamic HTMX partial swaps and Alpine.js interactivity.
 
+## Cast & Characters
+
+### Main Protagonists
+
+- **Pinky** — The long-suffering, perpetually screen-sharing operator ("Brain's wireless mouse"). Tasked with clicking greyed-out buttons, absorbing every rerouted support call, and trying to take lunch at noon, he counters impossible instructions with deadpan practicality.
+- **Harry** — The dry, unflappable meeting scribe and resident realist. Faithfully logs every absurd "proposed fix," coverage gap, and parking-lot item into the minutes while punctuating the chaos with understated one-liners.
+- **Kumar** — The methodical engineer and voice of technical reason. Consistently raises the inconvenient production questions—about SSL certificates, Kubernetes logins, scheduled jobs, and customer edge cases—and volunteers to test broken flows firsthand.
+
+### Main Antagonist
+
+- **Brain** — The supremely confident self-proclaimed "full-stack developer" and sole account owner who refuses to delegate admin rights. Convinced every broken flow is just a clicking-technique issue, Brain champions 1997 shareware workarounds, midnight emails, write-only surveys, and "self-service" portals that quietly assign everything to Pinky.
+
+### Minor & Recurring Characters
+
+- **Support (Vendor Support Rep)** — The calm, receipt-keeping support agent (*EP. 05: Friendly Reminder*) who politely quotes Brain's own ignored renewal warnings and replies back to the call.
+- **The Phone Menu (Automated IVR)** — The relentlessly polite automated voice system (*EP. 12: Press Three*, *EP. 13: Your Feedback Matters*) that routes every menu option straight to Pinky's desk, loops dissatisfied callers back onto hold, and hangs up once it logs a "yes."
+- **Off-Screen Stakeholders & Systems** — The unseen forces driving each incident: lawyers waiting on an expired app license, customers trying to pay online, the unverified `old-finance@example.test` inbox, and the greyed-out dead buttons themselves, which steadfastly decline to collaborate.
+
 ## Highlights
 
 - **Widescreen Screening Stage** — Viewport-aware 16:9 player with faux Google Meet chrome, live pulsing `REC ●` timecode, and **Lights Out** dimmer mode (`L`).
