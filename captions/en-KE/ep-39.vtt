@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+The reboot finished.
+
+00:00:04.600 --> 00:00:06.400
+Try the payment page.
+
+00:00:06.400 --> 00:00:08.920
+It says database unavailable.
+
+00:00:08.920 --> 00:00:10.960
+Start the database service.
+
+00:00:10.960 --> 00:00:12.860
+Start Service is grey.
+
+00:00:12.860 --> 00:00:15.240
+Click the one under the word Stopped.
+
+00:00:15.240 --> 00:00:16.760
+That's what I'm doing.
+
+00:00:16.760 --> 00:00:19.200
+It says admin access required.
+
+00:00:19.200 --> 00:00:23.440
+The database account lost permission to run as a service.
+
+00:00:23.440 --> 00:00:25.320
+When did we find that out?
+
+00:00:25.320 --> 00:00:27.080
+At the reboot.
+
+00:00:27.080 --> 00:00:28.833
+The web server came back.
+
+00:00:28.833 --> 00:00:31.750
+The database service stayed stopped.
+
+00:00:31.750 --> 00:00:33.917
+I'll reboot it again from my side.
+
+00:00:34.583 --> 00:00:36.625
+Two successful reboots.
+
+00:00:36.625 --> 00:00:38.500
+Same database error.
+
+00:00:38.500 --> 00:00:40.625
+Tell them the server is available.
+
+00:00:40.625 --> 00:00:42.250
+Available for what?
+
+00:00:42.250 --> 00:00:43.667
+Reboots.

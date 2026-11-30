@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+Ho impostato il test dei pagamenti ogni cinque minuti.
+
+00:00:05.880 --> 00:00:07.440
+«Esegui ora» è grigio.
+
+00:00:07.440 --> 00:00:09.520
+Clicca quello sotto la pianificazione.
+
+00:00:09.520 --> 00:00:11.120
+Lo sto facendo.
+
+00:00:11.120 --> 00:00:12.920
+Il runner è occupato.
+
+00:00:12.920 --> 00:00:14.840
+Quanto dura un test?
+
+00:00:14.840 --> 00:00:16.480
+Sette minuti.
+
+00:00:16.480 --> 00:00:18.400
+Abbiamo un solo runner.
+
+00:00:18.400 --> 00:00:20.760
+E allora cosa succede alle e cinque?
+
+00:00:20.760 --> 00:00:23.120
+Il test successivo si mette in coda.
+
+00:00:23.120 --> 00:00:25.200
+Eseguili ogni minuto.
+
+00:00:25.200 --> 00:00:27.200
+Così recuperiamo.
+
+00:00:27.200 --> 00:00:28.800
+Stesso runner.
+
+00:00:28.800 --> 00:00:30.250
+Più job in coda.
+
+00:00:30.790 --> 00:00:32.714
+Sei in attesa ora.
+
+00:00:32.714 --> 00:00:35.274
+Lancia un test veloce per controllare la coda.
+
+00:00:35.274 --> 00:00:37.114
+È settimo in coda.
+
+00:00:37.114 --> 00:00:39.834
+Devo eseguire anche quello ogni minuto?

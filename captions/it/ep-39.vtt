@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Il riavvio è finito.
+
+00:00:04.600 --> 00:00:06.400
+Prova la pagina di pagamento.
+
+00:00:06.400 --> 00:00:08.920
+Dice database non disponibile.
+
+00:00:08.920 --> 00:00:10.960
+Avvia il servizio del database.
+
+00:00:10.960 --> 00:00:12.860
+«Avvia servizio» è grigio.
+
+00:00:12.860 --> 00:00:15.240
+Clicca quello sotto la parola Arrestato.
+
+00:00:15.240 --> 00:00:16.760
+Lo sto facendo.
+
+00:00:16.760 --> 00:00:19.200
+Dice che serve l'accesso da amministratore.
+
+00:00:19.200 --> 00:00:23.440
+L'account del database ha perso il permesso di girare come servizio.
+
+00:00:23.440 --> 00:00:25.320
+Quando l'abbiamo scoperto?
+
+00:00:25.320 --> 00:00:27.080
+Al riavvio.
+
+00:00:27.080 --> 00:00:28.833
+Il server web è tornato su.
+
+00:00:28.833 --> 00:00:31.750
+Il servizio del database è rimasto fermo.
+
+00:00:31.750 --> 00:00:33.917
+Lo riavvio di nuovo dalla mia parte.
+
+00:00:34.583 --> 00:00:36.625
+Due riavvii riusciti.
+
+00:00:36.625 --> 00:00:38.500
+Stesso errore del database.
+
+00:00:38.500 --> 00:00:40.625
+Digli che il server è disponibile.
+
+00:00:40.625 --> 00:00:42.250
+Disponibile per cosa?
+
+00:00:42.250 --> 00:00:43.667
+Per i riavvii.

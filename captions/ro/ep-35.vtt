@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+Am setat testul de plată să ruleze la fiecare cinci minute.
+
+00:00:05.880 --> 00:00:07.440
+Rulează acum e gri.
+
+00:00:07.440 --> 00:00:09.520
+Dă click pe cel de sub program.
+
+00:00:09.520 --> 00:00:11.120
+Asta fac.
+
+00:00:11.120 --> 00:00:12.920
+Runnerul e ocupat.
+
+00:00:12.920 --> 00:00:14.840
+Cât durează un test?
+
+00:00:14.840 --> 00:00:16.480
+Șapte minute.
+
+00:00:16.480 --> 00:00:18.400
+Avem un singur runner.
+
+00:00:18.400 --> 00:00:20.760
+Atunci ce se întâmplă la și cinci?
+
+00:00:20.760 --> 00:00:23.120
+Următorul test se pune la coadă.
+
+00:00:23.120 --> 00:00:25.200
+Rulează-le în fiecare minut.
+
+00:00:25.200 --> 00:00:27.200
+Așa recuperăm.
+
+00:00:27.200 --> 00:00:28.800
+Același runner.
+
+00:00:28.800 --> 00:00:30.250
+Mai multe joburi la coadă.
+
+00:00:30.790 --> 00:00:32.714
+Șase așteaptă acum.
+
+00:00:32.714 --> 00:00:35.274
+Rulează un test rapid să verifici coada.
+
+00:00:35.274 --> 00:00:37.114
+E al șaptelea la coadă.
+
+00:00:37.114 --> 00:00:39.834
+Să-l rulez și pe ăla în fiecare minut?

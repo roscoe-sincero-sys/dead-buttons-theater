@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+De herstart is klaar.
+
+00:00:04.600 --> 00:00:06.400
+Probeer de betaalpagina.
+
+00:00:06.400 --> 00:00:08.920
+Er staat database niet beschikbaar.
+
+00:00:08.920 --> 00:00:10.960
+Start de databaseservice.
+
+00:00:10.960 --> 00:00:12.860
+Service starten is grijs.
+
+00:00:12.860 --> 00:00:15.240
+Klik op die onder het woord Gestopt.
+
+00:00:15.240 --> 00:00:16.760
+Doe ik.
+
+00:00:16.760 --> 00:00:19.200
+Er staat beheerdersrechten vereist.
+
+00:00:19.200 --> 00:00:23.440
+Het databaseaccount is het recht kwijt om als service te draaien.
+
+00:00:23.440 --> 00:00:25.320
+Wanneer kwamen we daarachter?
+
+00:00:25.320 --> 00:00:27.080
+Bij de herstart.
+
+00:00:27.080 --> 00:00:28.833
+De webserver kwam terug.
+
+00:00:28.833 --> 00:00:31.750
+De databaseservice bleef gestopt.
+
+00:00:31.750 --> 00:00:33.917
+Ik herstart hem nog een keer vanaf mijn kant.
+
+00:00:34.583 --> 00:00:36.625
+Twee geslaagde herstarts.
+
+00:00:36.625 --> 00:00:38.500
+Dezelfde databasefout.
+
+00:00:38.500 --> 00:00:40.625
+Zeg maar dat de server beschikbaar is.
+
+00:00:40.625 --> 00:00:42.250
+Beschikbaar voor wat?
+
+00:00:42.250 --> 00:00:43.667
+Herstarts.

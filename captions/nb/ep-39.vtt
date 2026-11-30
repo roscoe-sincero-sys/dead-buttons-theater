@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Omstarten er ferdig.
+
+00:00:04.600 --> 00:00:06.400
+Prøv betalingssiden.
+
+00:00:06.400 --> 00:00:08.920
+Det står at databasen er utilgjengelig.
+
+00:00:08.920 --> 00:00:10.960
+Start databasetjenesten.
+
+00:00:10.960 --> 00:00:12.860
+Start tjeneste er grå.
+
+00:00:12.860 --> 00:00:15.240
+Klikk den under ordet Stoppet.
+
+00:00:15.240 --> 00:00:16.760
+Det gjør jeg.
+
+00:00:16.760 --> 00:00:19.200
+Det står at administratortilgang kreves.
+
+00:00:19.200 --> 00:00:23.440
+Databasekontoen mistet tillatelsen til å kjøre som tjeneste.
+
+00:00:23.440 --> 00:00:25.320
+Når fant vi ut det?
+
+00:00:25.320 --> 00:00:27.080
+Ved omstarten.
+
+00:00:27.080 --> 00:00:28.833
+Webserveren kom tilbake.
+
+00:00:28.833 --> 00:00:31.750
+Databasetjenesten forble stoppet.
+
+00:00:31.750 --> 00:00:33.917
+Jeg starter den på nytt fra min side.
+
+00:00:34.583 --> 00:00:36.625
+To vellykkede omstarter.
+
+00:00:36.625 --> 00:00:38.500
+Samme databasefeil.
+
+00:00:38.500 --> 00:00:40.625
+Si til dem at serveren er tilgjengelig.
+
+00:00:40.625 --> 00:00:42.250
+Tilgjengelig for hva?
+
+00:00:42.250 --> 00:00:43.667
+Omstarter.

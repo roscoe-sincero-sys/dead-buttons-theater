@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Omstarten är klar.
+
+00:00:04.600 --> 00:00:06.400
+Prova betalningssidan.
+
+00:00:06.400 --> 00:00:08.920
+Det står att databasen inte är tillgänglig.
+
+00:00:08.920 --> 00:00:10.960
+Starta databastjänsten.
+
+00:00:10.960 --> 00:00:12.860
+Starta tjänst är grå.
+
+00:00:12.860 --> 00:00:15.240
+Klicka på den under ordet Stoppad.
+
+00:00:15.240 --> 00:00:16.760
+Det gör jag.
+
+00:00:16.760 --> 00:00:19.200
+Det står att administratörsbehörighet krävs.
+
+00:00:19.200 --> 00:00:23.440
+Databaskontot förlorade behörigheten att köras som tjänst.
+
+00:00:23.440 --> 00:00:25.320
+När fick vi veta det?
+
+00:00:25.320 --> 00:00:27.080
+Vid omstarten.
+
+00:00:27.080 --> 00:00:28.833
+Webbservern kom tillbaka.
+
+00:00:28.833 --> 00:00:31.750
+Databastjänsten förblev stoppad.
+
+00:00:31.750 --> 00:00:33.917
+Jag startar om den en gång till från mitt håll.
+
+00:00:34.583 --> 00:00:36.625
+Två lyckade omstarter.
+
+00:00:36.625 --> 00:00:38.500
+Samma databasfel.
+
+00:00:38.500 --> 00:00:40.625
+Säg till dem att servern är tillgänglig.
+
+00:00:40.625 --> 00:00:42.250
+Tillgänglig för vad?
+
+00:00:42.250 --> 00:00:43.667
+Omstarter.

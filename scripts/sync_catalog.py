@@ -229,6 +229,42 @@ CURATED = {
         "tagline": "A new caption track lands right on top of the one baked into the picture.",
         "status": "Both English",
     },
+    "34": {
+        "category": "releases",
+        "room": "Keyboard accessibility test",
+        "tagline": "Keyboard navigation passes: every active control visited twice. Pay Now was never one of them.",
+        "status": "On my tab",
+    },
+    "35": {
+        "category": "ops",
+        "room": "Test scheduler",
+        "tagline": "A seven-minute payment test scheduled every five minutes, then every minute to catch up.",
+        "status": "Seventh in line",
+    },
+    "36": {
+        "category": "meetings",
+        "room": "Screen share",
+        "tagline": "Brain takes remote control of a view-only screen share. By voice.",
+        "status": "View only",
+    },
+    "37": {
+        "category": "releases",
+        "room": "Invoice reminder",
+        "tagline": "The direct link to the invoice survives sign-in and arrives at Home.",
+        "status": "Return to sender",
+    },
+    "38": {
+        "category": "releases",
+        "room": "Parcel map",
+        "tagline": "Every zoom toward the parcel number lands on a sign-in box.",
+        "status": "Approximate",
+    },
+    "39": {
+        "category": "ops",
+        "room": "Server reboot",
+        "tagline": "Two successful reboots, one database service that stayed stopped.",
+        "status": "Available for reboots",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",

@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Le redémarrage est terminé.
+
+00:00:04.600 --> 00:00:06.400
+Essaie la page de paiement.
+
+00:00:06.400 --> 00:00:08.920
+C'est marqué base de données indisponible.
+
+00:00:08.920 --> 00:00:10.960
+Démarre le service de base de données.
+
+00:00:10.960 --> 00:00:12.860
+« Démarrer le service » est grisé.
+
+00:00:12.860 --> 00:00:15.240
+Clique sur celui sous le mot Arrêté.
+
+00:00:15.240 --> 00:00:16.760
+C'est ce que je fais.
+
+00:00:16.760 --> 00:00:19.200
+C'est marqué accès administrateur requis.
+
+00:00:19.200 --> 00:00:23.440
+Le compte de la base a perdu le droit de s'exécuter en tant que service.
+
+00:00:23.440 --> 00:00:25.320
+On l'a découvert quand ?
+
+00:00:25.320 --> 00:00:27.080
+Au redémarrage.
+
+00:00:27.080 --> 00:00:28.833
+Le serveur web est revenu.
+
+00:00:28.833 --> 00:00:31.750
+Le service de base de données est resté arrêté.
+
+00:00:31.750 --> 00:00:33.917
+Je le redémarre encore une fois de mon côté.
+
+00:00:34.583 --> 00:00:36.625
+Deux redémarrages réussis.
+
+00:00:36.625 --> 00:00:38.500
+Même erreur de base de données.
+
+00:00:38.500 --> 00:00:40.625
+Dis-leur que le serveur est disponible.
+
+00:00:40.625 --> 00:00:42.250
+Disponible pour quoi ?
+
+00:00:42.250 --> 00:00:43.667
+Pour des redémarrages.
