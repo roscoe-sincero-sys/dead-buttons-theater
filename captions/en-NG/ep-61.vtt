@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+The restart checklist asks for evidence from the access test.
+
+00:00:05.880 --> 00:00:07.540
+Attach the passing result.
+
+00:00:07.540 --> 00:00:11.120
+It asks for a screenshot of the database running after the restart.
+
+00:00:11.120 --> 00:00:12.250
+Is it running now?
+
+00:00:12.250 --> 00:00:13.200
+Yes.
+
+00:00:13.200 --> 00:00:16.120
+It kept running through the whole test.
+
+00:00:16.120 --> 00:00:17.670
+Then take a screenshot.
+
+00:00:17.670 --> 00:00:20.330
+It wants one from before the restart, too.
+
+00:00:20.330 --> 00:00:22.210
+Use the same screenshot.
+
+00:00:22.210 --> 00:00:24.420
+It says the files have to be different.
+
+00:00:24.420 --> 00:00:26.330
+Save the second one as After.
+
+00:00:26.330 --> 00:00:28.880
+The server clock is visible in both.
+
+00:00:28.880 --> 00:00:31.080
+It is the same time.
+
+00:00:31.080 --> 00:00:32.960
+What do I put for elapsed time?
+
+00:00:32.960 --> 00:00:34.200
+Zero.
+
+00:00:34.200 --> 00:00:37.500
+Now we have a screenshot to prove it.

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+Omstartschecklistan ber om bevis från åtkomsttestet.
+
+00:00:05.880 --> 00:00:07.540
+Bifoga det godkända resultatet.
+
+00:00:07.540 --> 00:00:11.120
+Den ber om en skärmdump av databasen som körs efter omstarten.
+
+00:00:11.120 --> 00:00:12.250
+Körs den nu?
+
+00:00:12.250 --> 00:00:13.200
+Ja.
+
+00:00:13.200 --> 00:00:16.120
+Den kördes genom hela testet.
+
+00:00:16.120 --> 00:00:17.670
+Ta en skärmdump, då.
+
+00:00:17.670 --> 00:00:20.330
+Den vill ha en från före omstarten också.
+
+00:00:20.330 --> 00:00:22.210
+Använd samma skärmdump.
+
+00:00:22.210 --> 00:00:24.420
+Det står att filerna måste vara olika.
+
+00:00:24.420 --> 00:00:26.330
+Spara den andra som Efter.
+
+00:00:26.330 --> 00:00:28.880
+Serverklockan syns på båda.
+
+00:00:28.880 --> 00:00:31.080
+Det är samma tid.
+
+00:00:31.080 --> 00:00:32.960
+Vad skriver jag för förfluten tid?
+
+00:00:32.960 --> 00:00:34.200
+Noll.
+
+00:00:34.200 --> 00:00:37.500
+Nu har vi en skärmdump som bevisar det.

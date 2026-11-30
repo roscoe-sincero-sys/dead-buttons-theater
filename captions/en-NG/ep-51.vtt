@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+The director opened the Finance incident log.
+
+00:00:05.040 --> 00:00:06.670
+That wasn't in the export.
+
+00:00:06.670 --> 00:00:08.580
+Finance emailed it to her.
+
+00:00:08.580 --> 00:00:11.620
+It has the outage and the six-minute recovery.
+
+00:00:11.620 --> 00:00:13.540
+Why is that different from the dashboard?
+
+00:00:13.540 --> 00:00:15.600
+The dashboard only reads the template.
+
+00:00:15.600 --> 00:00:17.830
+The template was blank.
+
+00:00:17.830 --> 00:00:19.580
+We need one source of truth.
+
+00:00:19.580 --> 00:00:22.670
+Great. Use the incident log.
+
+00:00:22.670 --> 00:00:24.500
+Can we make it match the dashboard?
+
+00:00:24.500 --> 00:00:25.790
+It's read only.
+
+00:00:25.790 --> 00:00:26.750
+Who owns it?
+
+00:00:26.750 --> 00:00:27.920
+Finance.
+
+00:00:27.920 --> 00:00:29.880
+Ask them for an editable copy.
+
+00:00:29.880 --> 00:00:32.710
+We could correct the dashboard right now.
+
+00:00:32.710 --> 00:00:35.120
+That one has already been printed o.

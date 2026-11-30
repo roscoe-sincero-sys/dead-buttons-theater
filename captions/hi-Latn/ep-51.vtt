@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+Director ne Finance ka incident log khola.
+
+00:00:05.040 --> 00:00:06.670
+Woh export mein nahi tha.
+
+00:00:06.670 --> 00:00:08.580
+Finance ne unhe email kiya tha.
+
+00:00:08.580 --> 00:00:11.620
+Usme outage bhi hai aur chhe minute ki recovery bhi.
+
+00:00:11.620 --> 00:00:13.540
+Woh dashboard se alag kyun hai?
+
+00:00:13.540 --> 00:00:15.600
+Dashboard sirf template padhta hai.
+
+00:00:15.600 --> 00:00:17.830
+Template khaali tha.
+
+00:00:17.830 --> 00:00:19.580
+Humein sach ka ek hi source chahiye.
+
+00:00:19.580 --> 00:00:22.670
+Badhiya. Incident log use karo.
+
+00:00:22.670 --> 00:00:24.500
+Kya use dashboard se match kar sakte hain?
+
+00:00:24.500 --> 00:00:25.790
+Woh read only hai.
+
+00:00:25.790 --> 00:00:26.750
+Uska owner kaun hai?
+
+00:00:26.750 --> 00:00:27.920
+Finance.
+
+00:00:27.920 --> 00:00:29.880
+Unse editable copy maango.
+
+00:00:29.880 --> 00:00:32.710
+Hum abhi dashboard theek kar sakte hain.
+
+00:00:32.710 --> 00:00:35.120
+Woh toh print ho chuka hai.

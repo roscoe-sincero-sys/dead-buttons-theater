@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Primo punto.
+
+00:00:04.300 --> 00:00:06.710
+Approvare il riavvio del database di ieri sera.
+
+00:00:06.710 --> 00:00:08.300
+Approvato.
+
+00:00:08.300 --> 00:00:09.580
+Pinky, vai pure.
+
+00:00:09.580 --> 00:00:11.330
+I pagamenti sono già tornati.
+
+00:00:11.330 --> 00:00:15.170
+Il job di ripristino ha riavviato il servizio alle 17:18.
+
+00:00:15.170 --> 00:00:16.290
+Chi l'ha approvato?
+
+00:00:16.290 --> 00:00:17.600
+Nessuno.
+
+00:00:17.600 --> 00:00:19.250
+È stato automatico.
+
+00:00:19.250 --> 00:00:21.540
+Allora dobbiamo approvarlo retroattivamente.
+
+00:00:21.540 --> 00:00:24.460
+Il modulo chiede se l'approvazione è arrivata prima del riavvio.
+
+00:00:24.460 --> 00:00:26.500
+È arrivata prima che chiudessimo il ticket.
+
+00:00:26.500 --> 00:00:28.540
+Quello è un altro timestamp.
+
+00:00:28.540 --> 00:00:30.330
+Aggiungilo al runbook.
+
+00:00:30.330 --> 00:00:32.790
+Ottenere l'approvazione prima che parta il job di ripristino.
+
+00:00:32.790 --> 00:00:34.330
+E se non c'è nessuno disponibile?
+
+00:00:34.330 --> 00:00:35.620
+Fissa una riunione.
+
+00:00:35.620 --> 00:00:37.040
+Prima del disservizio?
+
+00:00:37.040 --> 00:00:39.380
+Ora sì che pensi in anticipo.
