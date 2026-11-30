@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Stagingoefening.
+
+00:00:04.300 --> 00:00:06.620
+Harry, start de klok als het misgaat.
+
+00:00:06.620 --> 00:00:09.000
+Ik heb de stagingserver herstart.
+
+00:00:09.000 --> 00:00:11.170
+De betaalpagina werkt nog steeds.
+
+00:00:11.170 --> 00:00:12.420
+De klok staat klaar.
+
+00:00:12.420 --> 00:00:15.710
+Staging gebruikt het serviceaccount van de database niet.
+
+00:00:15.710 --> 00:00:16.880
+Wat gebruikt het dan?
+
+00:00:16.880 --> 00:00:18.710
+Jouw beheerdersaccount.
+
+00:00:18.710 --> 00:00:19.330
+Waarom?
+
+00:00:19.330 --> 00:00:21.920
+Het serviceaccount wilde niet starten.
+
+00:00:21.920 --> 00:00:23.830
+Jij zei dat we het werkend moesten krijgen.
+
+00:00:23.830 --> 00:00:25.000
+Prima.
+
+00:00:25.000 --> 00:00:26.960
+Laat staging gelijk zijn aan productie.
+
+00:00:26.960 --> 00:00:29.290
+Ik zet het om naar het serviceaccount.
+
+00:00:29.290 --> 00:00:31.330
+Nu start de database niet.
+
+00:00:31.330 --> 00:00:32.400
+Goed.
+
+00:00:32.400 --> 00:00:33.830
+Start de klok.
+
+00:00:33.830 --> 00:00:36.460
+Het opstartrecht ontbreekt.
+
+00:00:36.460 --> 00:00:39.120
+Dat is de oplossing die we in productie hebben gedaan.
+
+00:00:39.120 --> 00:00:40.420
+Kopieer die ook.
+
+00:00:40.420 --> 00:00:41.790
+Het werkt weer.
+
+00:00:41.790 --> 00:00:43.250
+Moet ik de tijd noteren?
+
+00:00:43.250 --> 00:00:44.600
+Nee.
+
+00:00:44.600 --> 00:00:46.580
+Dat was voorbereiding.

@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Staging-Übung.
+
+00:00:04.300 --> 00:00:06.620
+Harry, starte die Uhr, wenn es ausfällt.
+
+00:00:06.620 --> 00:00:09.000
+Ich habe den Staging-Server neu gestartet.
+
+00:00:09.000 --> 00:00:11.170
+Die Zahlungsseite funktioniert noch.
+
+00:00:11.170 --> 00:00:12.420
+Die Uhr ist bereit.
+
+00:00:12.420 --> 00:00:15.710
+Staging nutzt das Dienstkonto der Datenbank nicht.
+
+00:00:15.710 --> 00:00:16.880
+Was nutzt es denn?
+
+00:00:16.880 --> 00:00:18.710
+Dein Adminkonto.
+
+00:00:18.710 --> 00:00:19.330
+Warum?
+
+00:00:19.330 --> 00:00:21.920
+Das Dienstkonto ist nicht gestartet.
+
+00:00:21.920 --> 00:00:23.830
+Du hast gesagt, wir sollen es zum Laufen bringen.
+
+00:00:23.830 --> 00:00:25.000
+Na gut.
+
+00:00:25.000 --> 00:00:26.960
+Gleicht Staging an die Produktion an.
+
+00:00:26.960 --> 00:00:29.290
+Ich stelle es auf das Dienstkonto um.
+
+00:00:29.290 --> 00:00:31.330
+Jetzt startet die Datenbank nicht.
+
+00:00:31.330 --> 00:00:32.400
+Gut.
+
+00:00:32.400 --> 00:00:33.830
+Starte die Uhr.
+
+00:00:33.830 --> 00:00:36.460
+Es fehlt die Startberechtigung.
+
+00:00:36.460 --> 00:00:39.120
+Das ist die Lösung, die wir in Produktion gemacht haben.
+
+00:00:39.120 --> 00:00:40.420
+Kopier die auch.
+
+00:00:40.420 --> 00:00:41.790
+Es läuft wieder.
+
+00:00:41.790 --> 00:00:43.250
+Soll ich die Zeit erfassen?
+
+00:00:43.250 --> 00:00:44.600
+Nein.
+
+00:00:44.600 --> 00:00:46.580
+Das war Einrichtung.

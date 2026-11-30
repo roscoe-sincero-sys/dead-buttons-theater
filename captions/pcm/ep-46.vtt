@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Staging drill.
+
+00:00:04.300 --> 00:00:06.620
+Harry, start di clock when e fail.
+
+00:00:06.620 --> 00:00:09.000
+I don restart di staging server.
+
+00:00:09.000 --> 00:00:11.170
+Di payment page still dey work.
+
+00:00:11.170 --> 00:00:12.420
+Di clock don ready.
+
+00:00:12.420 --> 00:00:15.710
+Staging no dey use di database service account.
+
+00:00:15.710 --> 00:00:16.880
+Wetin e dey use?
+
+00:00:16.880 --> 00:00:18.710
+Your admin account.
+
+00:00:18.710 --> 00:00:19.330
+Why?
+
+00:00:19.330 --> 00:00:21.920
+Di service account no fit start.
+
+00:00:21.920 --> 00:00:23.830
+Na you talk say make we make am work.
+
+00:00:23.830 --> 00:00:25.000
+Okay.
+
+00:00:25.000 --> 00:00:26.960
+Make staging match production.
+
+00:00:26.960 --> 00:00:29.290
+I go switch am to di service account.
+
+00:00:29.290 --> 00:00:31.330
+Now di database no gree start.
+
+00:00:31.330 --> 00:00:32.400
+Good.
+
+00:00:32.400 --> 00:00:33.830
+Start di clock.
+
+00:00:33.830 --> 00:00:36.460
+E no get di startup permission.
+
+00:00:36.460 --> 00:00:39.120
+Na dat fix we do for production.
+
+00:00:39.120 --> 00:00:40.420
+Copy dat one too.
+
+00:00:40.420 --> 00:00:41.790
+E dey work again.
+
+00:00:41.790 --> 00:00:43.250
+Make I record di time?
+
+00:00:43.250 --> 00:00:44.600
+No.
+
+00:00:44.600 --> 00:00:46.580
+Dat one na setup.

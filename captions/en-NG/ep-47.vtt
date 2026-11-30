@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+The drill time is excluded.
+
+00:00:05.000 --> 00:00:07.040
+This week's recovery time is blank.
+
+00:00:07.040 --> 00:00:08.580
+The director wants a number.
+
+00:00:08.580 --> 00:00:11.720
+There was no production outage.
+
+00:00:11.720 --> 00:00:13.420
+There's no recovery time.
+
+00:00:13.420 --> 00:00:14.670
+Then put zero.
+
+00:00:14.670 --> 00:00:17.380
+Zero seconds means we recovered instantly.
+
+00:00:17.380 --> 00:00:19.710
+We can call that a hundred percent improvement.
+
+00:00:19.710 --> 00:00:21.500
+The chart already did.
+
+00:00:21.500 --> 00:00:24.520
+Change the label to "no incident."
+
+00:00:24.520 --> 00:00:25.580
+Keep the blank.
+
+00:00:25.580 --> 00:00:27.250
+The director likes the number.
+
+00:00:27.250 --> 00:00:28.580
+I could add a footnote.
+
+00:00:28.580 --> 00:00:30.750
+Can you make the footnote show only on hover?
+
+00:00:30.750 --> 00:00:32.670
+She prints the report o.
+
+00:00:32.670 --> 00:00:34.380
+Perfect.

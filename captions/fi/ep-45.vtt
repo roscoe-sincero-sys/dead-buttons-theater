@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Aloittakaa tuotantoharjoitus.
+
+00:00:04.300 --> 00:00:06.330
+Harry, käynnistä kello.
+
+00:00:06.330 --> 00:00:09.380
+Muutoslomake kysyy odotettua asiakasvaikutusta.
+
+00:00:09.380 --> 00:00:10.600
+Ei mitään.
+
+00:00:10.600 --> 00:00:12.620
+Olemme takaisin 38 sekunnissa.
+
+00:00:12.620 --> 00:00:16.880
+Asiakkaat voivat silti yrittää maksaa niiden 38 sekunnin aikana.
+
+00:00:16.880 --> 00:00:20.290
+Jos valitset kyllä, se kysyy, milloin lähetimme katkosilmoituksen.
+
+00:00:20.290 --> 00:00:21.330
+Kuinka paljon etukäteen?
+
+00:00:21.330 --> 00:00:22.920
+Kaksi arkipäivää.
+
+00:00:22.920 --> 00:00:24.000
+Valitse ei.
+
+00:00:24.000 --> 00:00:26.750
+Nyt se kysyy, mistä aiomme palautua.
+
+00:00:26.750 --> 00:00:28.580
+Hyvä kysymys.
+
+00:00:28.580 --> 00:00:29.600
+Hyvä on.
+
+00:00:29.600 --> 00:00:31.500
+Tehkää harjoitus testiympäristössä.
+
+00:00:31.500 --> 00:00:33.120
+Muutanko kaavion otsikon?
+
+00:00:33.120 --> 00:00:33.960
+Miksi?
+
+00:00:33.960 --> 00:00:35.750
+Palautusaika testiympäristössä.
+
+00:00:35.750 --> 00:00:36.800
+Ei.
+
+00:00:36.800 --> 00:00:39.040
+Laita kaaviokin testiympäristöön.
+
+00:00:39.040 --> 00:00:41.290
+Katsooko kukaan kaavioita testiympäristössä?
+
+00:00:41.290 --> 00:00:43.120
+Juuri niin.

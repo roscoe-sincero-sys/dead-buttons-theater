@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+Analizziamo il nostro ripristino in trentotto secondi.
+
+00:00:05.040 --> 00:00:07.360
+La nuova policy ha retto domenica.
+
+00:00:07.360 --> 00:00:10.520
+Ho controllato la pagina di pagamento dopo il riavvio.
+
+00:00:10.520 --> 00:00:11.620
+Funzionava.
+
+00:00:11.620 --> 00:00:12.880
+Era quello l'obiettivo.
+
+00:00:12.880 --> 00:00:14.120
+Bene.
+
+00:00:14.120 --> 00:00:16.000
+Qual è stato il tempo di ripristino questa settimana?
+
+00:00:16.000 --> 00:00:17.640
+Non c'era niente da ripristinare.
+
+00:00:17.640 --> 00:00:19.560
+Allora cosa metto nel grafico dell'andamento?
+
+00:00:19.560 --> 00:00:22.520
+Puoi riportare una settimana senza disservizi.
+
+00:00:22.520 --> 00:00:24.440
+Il grafico ha bisogno di due punti.
+
+00:00:24.440 --> 00:00:26.520
+Potremmo fare un ripristino di prova.
+
+00:00:26.520 --> 00:00:27.960
+In staging.
+
+00:00:27.960 --> 00:00:29.920
+Posso preparare un'esercitazione.
+
+00:00:29.994 --> 00:00:31.754
+Conterebbe nei numeri di produzione?
+
+00:00:31.754 --> 00:00:32.754
+No.
+
+00:00:32.754 --> 00:00:34.754
+Allora fate l'esercitazione in produzione.
+
+00:00:34.754 --> 00:00:36.514
+Durante la finestra di manutenzione?
+
+00:00:36.514 --> 00:00:38.194
+Durante questa riunione.
+
+00:00:38.194 --> 00:00:39.834
+Siamo già tutti qui.
+
+00:00:39.834 --> 00:00:41.754
+Invito anche i clienti?

@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Cvičenie v stagingu.
+
+00:00:04.300 --> 00:00:06.620
+Harry, spusti stopky, keď to spadne.
+
+00:00:06.620 --> 00:00:09.000
+Reštartoval som stagingový server.
+
+00:00:09.000 --> 00:00:11.170
+Platobná stránka stále funguje.
+
+00:00:11.170 --> 00:00:12.420
+Stopky sú pripravené.
+
+00:00:12.420 --> 00:00:15.710
+Staging nepoužíva služobný účet databázy.
+
+00:00:15.710 --> 00:00:16.880
+Tak čo používa?
+
+00:00:16.880 --> 00:00:18.710
+Tvoj administrátorský účet.
+
+00:00:18.710 --> 00:00:19.330
+Prečo?
+
+00:00:19.330 --> 00:00:21.920
+Služobný účet sa nedal spustiť.
+
+00:00:21.920 --> 00:00:23.830
+Povedala si nám, nech to rozbeháme.
+
+00:00:23.830 --> 00:00:25.000
+Dobre.
+
+00:00:25.000 --> 00:00:26.960
+Nech staging zodpovedá produkcii.
+
+00:00:26.960 --> 00:00:29.290
+Prepnem ho na služobný účet.
+
+00:00:29.290 --> 00:00:31.330
+Teraz sa databáza nespustí.
+
+00:00:31.330 --> 00:00:32.400
+Dobre.
+
+00:00:32.400 --> 00:00:33.830
+Spusti stopky.
+
+00:00:33.830 --> 00:00:36.460
+Chýba mu štartovacie oprávnenie.
+
+00:00:36.460 --> 00:00:39.120
+To je oprava, ktorú sme spravili v produkcii.
+
+00:00:39.120 --> 00:00:40.420
+Skopíruj aj tú.
+
+00:00:40.420 --> 00:00:41.790
+Zase to funguje.
+
+00:00:41.790 --> 00:00:43.250
+Mám zaznamenať čas?
+
+00:00:43.250 --> 00:00:44.600
+Nie.
+
+00:00:44.600 --> 00:00:46.580
+To bola príprava.

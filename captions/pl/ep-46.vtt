@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Ćwiczenie na stagingu.
+
+00:00:04.300 --> 00:00:06.620
+Harry, włącz stoper, jak padnie.
+
+00:00:06.620 --> 00:00:09.000
+Zrestartowałem serwer stagingowy.
+
+00:00:09.000 --> 00:00:11.170
+Strona płatności dalej działa.
+
+00:00:11.170 --> 00:00:12.420
+Stoper gotowy.
+
+00:00:12.420 --> 00:00:15.710
+Staging nie używa konta usługi bazy danych.
+
+00:00:15.710 --> 00:00:16.880
+To czego używa?
+
+00:00:16.880 --> 00:00:18.710
+Twojego konta administratora.
+
+00:00:18.710 --> 00:00:19.330
+Dlaczego?
+
+00:00:19.330 --> 00:00:21.920
+Konto usługi nie chciało wystartować.
+
+00:00:21.920 --> 00:00:23.830
+Kazałaś nam sprawić, żeby działało.
+
+00:00:23.830 --> 00:00:25.000
+Dobra.
+
+00:00:25.000 --> 00:00:26.960
+Niech staging odpowiada produkcji.
+
+00:00:26.960 --> 00:00:29.290
+Przełączę je na konto usługi.
+
+00:00:29.290 --> 00:00:31.330
+Teraz baza danych nie startuje.
+
+00:00:31.330 --> 00:00:32.400
+Dobrze.
+
+00:00:32.400 --> 00:00:33.830
+Włącz stoper.
+
+00:00:33.830 --> 00:00:36.460
+Brakuje uprawnienia startowego.
+
+00:00:36.460 --> 00:00:39.120
+To ta poprawka, którą zrobiliśmy na produkcji.
+
+00:00:39.120 --> 00:00:40.420
+Skopiuj ją też.
+
+00:00:40.420 --> 00:00:41.790
+Znowu działa.
+
+00:00:41.790 --> 00:00:43.250
+Mam zapisać czas?
+
+00:00:43.250 --> 00:00:44.600
+Nie.
+
+00:00:44.600 --> 00:00:46.580
+To była konfiguracja.

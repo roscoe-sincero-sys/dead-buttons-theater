@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Staging drill.
+
+00:00:04.300 --> 00:00:06.620
+Harry, stert the clock whan it fails.
+
+00:00:06.620 --> 00:00:09.000
+A resterted the staging server.
+
+00:00:09.000 --> 00:00:11.170
+The peyment page still warks.
+
+00:00:11.170 --> 00:00:12.420
+The clock's ready.
+
+00:00:12.420 --> 00:00:15.710
+Staging disnae uise the database service accoont.
+
+00:00:15.710 --> 00:00:16.880
+Whit dis it uise?
+
+00:00:16.880 --> 00:00:18.710
+Yer admin accoont.
+
+00:00:18.710 --> 00:00:19.330
+How?
+
+00:00:19.330 --> 00:00:21.920
+The service accoont couldnae stert.
+
+00:00:21.920 --> 00:00:23.830
+Ye telt us tae mak it wark.
+
+00:00:23.830 --> 00:00:25.000
+Fine.
+
+00:00:25.000 --> 00:00:26.960
+Mak staging match production.
+
+00:00:26.960 --> 00:00:29.290
+A'll switch it tae the service accoont.
+
+00:00:29.290 --> 00:00:31.330
+Nou the database winnae stert.
+
+00:00:31.330 --> 00:00:32.400
+Guid.
+
+00:00:32.400 --> 00:00:33.830
+Stert the clock.
+
+00:00:33.830 --> 00:00:36.460
+It's missin the stert-up permission.
+
+00:00:36.460 --> 00:00:39.120
+That's the fix we made in production.
+
+00:00:39.120 --> 00:00:40.420
+Copy that an aw.
+
+00:00:40.420 --> 00:00:41.790
+It warks again.
+
+00:00:41.790 --> 00:00:43.250
+Dae A record the time?
+
+00:00:43.250 --> 00:00:44.600
+Naw.
+
+00:00:44.600 --> 00:00:46.580
+That wis setup.

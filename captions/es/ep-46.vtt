@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Simulacro en preproducción.
+
+00:00:04.300 --> 00:00:06.620
+Harry, pon en marcha el reloj cuando falle.
+
+00:00:06.620 --> 00:00:09.000
+Reinicié el servidor de preproducción.
+
+00:00:09.000 --> 00:00:11.170
+La página de pago sigue funcionando.
+
+00:00:11.170 --> 00:00:12.420
+El reloj está listo.
+
+00:00:12.420 --> 00:00:15.710
+Preproducción no usa la cuenta de servicio de la base de datos.
+
+00:00:15.710 --> 00:00:16.880
+¿Entonces qué usa?
+
+00:00:16.880 --> 00:00:18.710
+Tu cuenta de administrador.
+
+00:00:18.710 --> 00:00:19.330
+¿Por qué?
+
+00:00:19.330 --> 00:00:21.920
+La cuenta de servicio no arrancaba.
+
+00:00:21.920 --> 00:00:23.830
+Nos dijiste que lo hiciéramos funcionar.
+
+00:00:23.830 --> 00:00:25.000
+Bien.
+
+00:00:25.000 --> 00:00:26.960
+Haced que preproducción sea igual a producción.
+
+00:00:26.960 --> 00:00:29.290
+La cambiaré a la cuenta de servicio.
+
+00:00:29.290 --> 00:00:31.330
+Ahora la base de datos no arranca.
+
+00:00:31.330 --> 00:00:32.400
+Bien.
+
+00:00:32.400 --> 00:00:33.830
+Pon en marcha el reloj.
+
+00:00:33.830 --> 00:00:36.460
+Le falta el permiso de arranque.
+
+00:00:36.460 --> 00:00:39.120
+Ese es el arreglo que hicimos en producción.
+
+00:00:39.120 --> 00:00:40.420
+Cópialo también.
+
+00:00:40.420 --> 00:00:41.790
+Vuelve a funcionar.
+
+00:00:41.790 --> 00:00:43.250
+¿Registro el tiempo?
+
+00:00:43.250 --> 00:00:44.600
+No.
+
+00:00:44.600 --> 00:00:46.580
+Eso fue la preparación.

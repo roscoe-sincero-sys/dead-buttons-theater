@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Exercice en préproduction.
+
+00:00:04.300 --> 00:00:06.620
+Harry, démarre le chrono quand ça tombe.
+
+00:00:06.620 --> 00:00:09.000
+J'ai redémarré le serveur de préproduction.
+
+00:00:09.000 --> 00:00:11.170
+La page de paiement marche toujours.
+
+00:00:11.170 --> 00:00:12.420
+Le chrono est prêt.
+
+00:00:12.420 --> 00:00:15.710
+La préproduction n'utilise pas le compte de service de la base.
+
+00:00:15.710 --> 00:00:16.880
+Elle utilise quoi, alors ?
+
+00:00:16.880 --> 00:00:18.710
+Ton compte administrateur.
+
+00:00:18.710 --> 00:00:19.330
+Pourquoi ?
+
+00:00:19.330 --> 00:00:21.920
+Le compte de service ne démarrait pas.
+
+00:00:21.920 --> 00:00:23.830
+Tu nous as dit de faire en sorte que ça marche.
+
+00:00:23.830 --> 00:00:25.000
+Bon.
+
+00:00:25.000 --> 00:00:26.960
+Alignez la préproduction sur la production.
+
+00:00:26.960 --> 00:00:29.290
+Je la bascule sur le compte de service.
+
+00:00:29.290 --> 00:00:31.330
+Maintenant la base ne démarre plus.
+
+00:00:31.330 --> 00:00:32.400
+Bien.
+
+00:00:32.400 --> 00:00:33.830
+Démarre le chrono.
+
+00:00:33.830 --> 00:00:36.460
+Il manque le droit de démarrage.
+
+00:00:36.460 --> 00:00:39.120
+C'est le correctif qu'on a fait en production.
+
+00:00:39.120 --> 00:00:40.420
+Copie-le aussi.
+
+00:00:40.420 --> 00:00:41.790
+Ça remarche.
+
+00:00:41.790 --> 00:00:43.250
+Je note le temps ?
+
+00:00:43.250 --> 00:00:44.600
+Non.
+
+00:00:44.600 --> 00:00:46.580
+Ça, c'était la mise en place.

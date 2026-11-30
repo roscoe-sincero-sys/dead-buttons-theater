@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+Let's review our thirty-eight-second recovery.
+
+00:00:05.040 --> 00:00:07.360
+The new policy stayed in place on Sunday.
+
+00:00:07.360 --> 00:00:10.520
+I checked the payment page after the restart.
+
+00:00:10.520 --> 00:00:11.620
+It worked.
+
+00:00:11.620 --> 00:00:12.880
+That was the goal.
+
+00:00:12.880 --> 00:00:14.120
+Good.
+
+00:00:14.120 --> 00:00:16.000
+What was our recovery time this week?
+
+00:00:16.000 --> 00:00:17.640
+There was nothing to recover.
+
+00:00:17.640 --> 00:00:19.560
+Then what do I put in the trend chart?
+
+00:00:19.560 --> 00:00:22.520
+You can report a week without an outage.
+
+00:00:22.520 --> 00:00:24.440
+The chart needs two points.
+
+00:00:24.440 --> 00:00:26.520
+We could run a practice recovery.
+
+00:00:26.520 --> 00:00:27.960
+In staging.
+
+00:00:27.960 --> 00:00:29.920
+I can set up a drill.
+
+00:00:29.994 --> 00:00:31.754
+Would that count in the production numbers?
+
+00:00:31.754 --> 00:00:32.754
+No.
+
+00:00:32.754 --> 00:00:34.754
+Then put the drill in production.
+
+00:00:34.754 --> 00:00:36.514
+During the maintenance window?
+
+00:00:36.514 --> 00:00:38.194
+During this meeting.
+
+00:00:38.194 --> 00:00:39.834
+We're already all here.
+
+00:00:39.834 --> 00:00:41.754
+Should I invite the customers?

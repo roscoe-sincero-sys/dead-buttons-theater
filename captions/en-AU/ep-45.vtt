@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Start the production drill.
+
+00:00:04.300 --> 00:00:06.330
+Harry, start the clock.
+
+00:00:06.330 --> 00:00:09.380
+The change form asks for expected customer impact.
+
+00:00:09.380 --> 00:00:10.600
+None.
+
+00:00:10.600 --> 00:00:12.620
+We'll be back in thirty-eight seconds.
+
+00:00:12.620 --> 00:00:16.880
+Customers can still try to pay during those thirty-eight seconds.
+
+00:00:16.880 --> 00:00:20.290
+If you select yes, it asks when we sent the outage notice.
+
+00:00:20.290 --> 00:00:21.330
+How far ahead?
+
+00:00:21.330 --> 00:00:22.920
+Two working days.
+
+00:00:22.920 --> 00:00:24.000
+Select no.
+
+00:00:24.000 --> 00:00:26.750
+Now it asks what we're planning to recover from.
+
+00:00:26.750 --> 00:00:28.580
+That is a good question.
+
+00:00:28.580 --> 00:00:29.600
+Fine.
+
+00:00:29.600 --> 00:00:31.500
+Run the drill in staging.
+
+00:00:31.500 --> 00:00:33.120
+Should I change the chart title?
+
+00:00:33.120 --> 00:00:33.960
+To what?
+
+00:00:33.960 --> 00:00:35.750
+Recovery time in staging.
+
+00:00:35.750 --> 00:00:36.800
+No.
+
+00:00:36.800 --> 00:00:39.040
+Put the chart in staging too.
+
+00:00:39.040 --> 00:00:41.290
+Does anyone look at charts in staging?
+
+00:00:41.290 --> 00:00:43.120
+Exactly, mate.

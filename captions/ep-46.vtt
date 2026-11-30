@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Staging drill.
+
+00:00:04.300 --> 00:00:06.620
+Harry, start the clock when it fails.
+
+00:00:06.620 --> 00:00:09.000
+I restarted the staging server.
+
+00:00:09.000 --> 00:00:11.170
+The payment page still works.
+
+00:00:11.170 --> 00:00:12.420
+The clock is ready.
+
+00:00:12.420 --> 00:00:15.710
+Staging doesn't use the database service account.
+
+00:00:15.710 --> 00:00:16.880
+What does it use?
+
+00:00:16.880 --> 00:00:18.710
+Your admin account.
+
+00:00:18.710 --> 00:00:19.330
+Why?
+
+00:00:19.330 --> 00:00:21.920
+The service account couldn't start.
+
+00:00:21.920 --> 00:00:23.830
+You told us to make it work.
+
+00:00:23.830 --> 00:00:25.000
+Fine.
+
+00:00:25.000 --> 00:00:26.960
+Make staging match production.
+
+00:00:26.960 --> 00:00:29.290
+I'll switch it to the service account.
+
+00:00:29.290 --> 00:00:31.330
+Now the database won't start.
+
+00:00:31.330 --> 00:00:32.400
+Good.
+
+00:00:32.400 --> 00:00:33.830
+Start the clock.
+
+00:00:33.830 --> 00:00:36.460
+It's missing the startup permission.
+
+00:00:36.460 --> 00:00:39.120
+That's the fix we made in production.
+
+00:00:39.120 --> 00:00:40.420
+Copy that too.
+
+00:00:40.420 --> 00:00:41.790
+It works again.
+
+00:00:41.790 --> 00:00:43.250
+Do I record the time?
+
+00:00:43.250 --> 00:00:44.600
+No.
+
+00:00:44.600 --> 00:00:46.580
+That was setup.

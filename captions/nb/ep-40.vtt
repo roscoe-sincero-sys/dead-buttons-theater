@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+Databasekontoen mistet tillatelsen til å kjøre som tjeneste.
+
+00:00:07.000 --> 00:00:09.000
+En administrator må gi den tilbake.
+
+00:00:09.000 --> 00:00:11.000
+Jeg ga den tilbake.
+
+00:00:11.000 --> 00:00:13.000
+Pinky, prøv betalingssiden.
+
+00:00:13.000 --> 00:00:14.000
+Det virker.
+
+00:00:14.000 --> 00:00:16.000
+Databasen kjører.
+
+00:00:16.000 --> 00:00:17.000
+Bra.
+
+00:00:17.000 --> 00:00:19.000
+Harry, lukk hendelsen.
+
+00:00:19.000 --> 00:00:21.000
+Permanent løsning.
+
+00:00:21.000 --> 00:00:22.000
+Hva gjør den permanent?
+
+00:00:22.000 --> 00:00:24.000
+Jeg klikket Bruk.
+
+00:00:24.000 --> 00:00:28.000
+Serverpolicyen fjernet den tillatelsen ved oppstart.
+
+00:00:28.000 --> 00:00:30.000
+Oppdaterte du policyen også?
+
+00:00:30.000 --> 00:00:31.994
+Jeg fikset selve serveren.
+
+00:00:31.994 --> 00:00:37.994
+Da kan policyen ta tillatelsen bort igjen ved neste planlagte omstart.
+
+00:00:37.994 --> 00:00:39.494
+Når er neste omstart?
+
+00:00:39.494 --> 00:00:40.994
+Søndag klokka elleve.
+
+00:00:40.994 --> 00:00:41.994
+Greit.
+
+00:00:41.994 --> 00:00:44.994
+Sett «permanent løsning» i kalenderen hver mandag.
+
+00:00:44.994 --> 00:00:46.994
+Hvem skal eie invitasjonen?
+
+00:00:46.994 --> 00:00:47.994
+Pinky.
+
+00:00:47.994 --> 00:00:49.994
+Jeg har fortsatt ikke administratorrettigheter.
+
+00:00:49.994 --> 00:00:51.994
+Du har kalenderrettigheter.
