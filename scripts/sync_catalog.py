@@ -223,6 +223,12 @@ CURATED = {
         "tagline": "Testing customer email delivery on a form restricted to staff addresses only.",
         "status": "Staff only",
     },
+    "33": {
+        "category": "releases",
+        "room": "Payment demo captions",
+        "tagline": "A new caption track lands right on top of the one baked into the picture.",
+        "status": "Both English",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",
