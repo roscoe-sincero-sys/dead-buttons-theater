@@ -69,20 +69,33 @@ function theaterApp() {
         this.latestEpisodeNumber = data.latestEpisodeNumber || 0;
 
         // Track "New Since Last Visit"
-        const storedMax = localStorage.getItem(STORAGE_KEYS.lastSeenEp);
-        if (storedMax !== null) {
+        let storedMax = null;
+        try {
+          storedMax = localStorage.getItem(STORAGE_KEYS.lastSeenEp);
+        } catch {
+          storedMax = null;
+        }
+        const isFirstVisit = storedMax === null;
+        if (!isFirstVisit) {
           this.previousVisitMaxEp = Number(storedMax);
         } else {
           // First visit: mark the newest 2 episodes as NEW to catch the eye
           this.previousVisitMaxEp = Math.max(0, this.latestEpisodeNumber - 2);
         }
-        localStorage.setItem(STORAGE_KEYS.lastSeenEp, String(this.latestEpisodeNumber));
+        try {
+          localStorage.setItem(STORAGE_KEYS.lastSeenEp, String(this.latestEpisodeNumber));
+        } catch {
+          // Ignore storage restrictions
+        }
 
-        // Determine initial episode from URL ?ep=... or latest
+        // Determine initial episode from URL ?ep=... or first episode (first visit) / latest (returning)
         const params = new URLSearchParams(window.location.search);
         const requested = params.get("ep");
+        const firstEpisode =
+          this.episodes.find((e) => !e.prevId) || this.episodes[this.episodes.length - 1];
+        const defaultEpisode = isFirstVisit ? firstEpisode : this.episodes[0];
         const initial =
-          this.episodes.find((e) => e.id === requested) || this.episodes[0];
+          this.episodes.find((e) => e.id === requested) || defaultEpisode;
 
         if (initial) {
           this.currentId = initial.id;
