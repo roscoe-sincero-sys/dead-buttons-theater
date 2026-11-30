@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Exercițiu în staging.
+
+00:00:04.300 --> 00:00:06.620
+Harry, pornește cronometrul când cade.
+
+00:00:06.620 --> 00:00:09.000
+Am repornit serverul de staging.
+
+00:00:09.000 --> 00:00:11.170
+Pagina de plată încă merge.
+
+00:00:11.170 --> 00:00:12.420
+Cronometrul e gata.
+
+00:00:12.420 --> 00:00:15.710
+Staging-ul nu folosește contul de serviciu al bazei de date.
+
+00:00:15.710 --> 00:00:16.880
+Atunci ce folosește?
+
+00:00:16.880 --> 00:00:18.710
+Contul tău de administrator.
+
+00:00:18.710 --> 00:00:19.330
+De ce?
+
+00:00:19.330 --> 00:00:21.920
+Contul de serviciu nu pornea.
+
+00:00:21.920 --> 00:00:23.830
+Ne-ai spus să-l facem să meargă.
+
+00:00:23.830 --> 00:00:25.000
+Bine.
+
+00:00:25.000 --> 00:00:26.960
+Aliniați staging-ul cu producția.
+
+00:00:26.960 --> 00:00:29.290
+Îl trec pe contul de serviciu.
+
+00:00:29.290 --> 00:00:31.330
+Acum baza de date nu pornește.
+
+00:00:31.330 --> 00:00:32.400
+Bine.
+
+00:00:32.400 --> 00:00:33.830
+Pornește cronometrul.
+
+00:00:33.830 --> 00:00:36.460
+Îi lipsește permisiunea de pornire.
+
+00:00:36.460 --> 00:00:39.120
+E remedierea pe care am făcut-o în producție.
+
+00:00:39.120 --> 00:00:40.420
+Copiaz-o și pe aia.
+
+00:00:40.420 --> 00:00:41.790
+Merge din nou.
+
+00:00:41.790 --> 00:00:43.250
+Să notez timpul?
+
+00:00:43.250 --> 00:00:44.600
+Nu.
+
+00:00:44.600 --> 00:00:46.580
+Aia a fost pregătirea.

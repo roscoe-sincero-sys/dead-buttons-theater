@@ -1,9 +1,163 @@
 <!-- HTMX Partial: Episode Grid (releases) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Releases &amp; QA</h2>
-  <span class="shelf-count">15 widescreen sketches</span>
+  <span class="shelf-count">17 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="releases">
+  <article
+    class="episode-card"
+    data-ep-id="ep-46"
+    data-ep-num="46"
+    data-title="same as production"
+    data-room="staging drill"
+    data-tagline="making staging match production breaks it exactly the way production broke."
+    :class="{
+      'is-current': currentId === 'ep-46',
+      'is-watched': isWatched('ep-46')
+    }"
+    x-show="matchesFilters('ep-46', `same as production`, `staging drill`, `making staging match production breaks it exactly the way production broke.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-46.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-46', true)"
+        aria-label="Play EP. 46: Same as Production (0:50)"
+      >
+        <img
+          src="posters/ep-46.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 46</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(46)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:50</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-46'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Staging drill</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-46.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-46', true)"
+        >Same as Production</button>
+      </h3>
+      <p class="card-tagline">Making staging match production breaks it exactly the way production broke.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-46')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-46')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-46') }"
+          :aria-pressed="isSaved('ep-46') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-46')"
+          :title="isSaved('ep-46') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-46') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-46') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-45"
+    data-ep-num="45"
+    data-title="expected impact"
+    data-room="change request"
+    data-tagline="the change form asks what a production drill will cost customers. the drill moves to staging, and so does the chart."
+    :class="{
+      'is-current': currentId === 'ep-45',
+      'is-watched': isWatched('ep-45')
+    }"
+    x-show="matchesFilters('ep-45', `expected impact`, `change request`, `the change form asks what a production drill will cost customers. the drill moves to staging, and so does the chart.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-45.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-45', true)"
+        aria-label="Play EP. 45: Expected Impact (0:46)"
+      >
+        <img
+          src="posters/ep-45.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 45</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(45)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:46</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-45'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Change request</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-45.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-45', true)"
+        >Expected Impact</button>
+      </h3>
+      <p class="card-tagline">The change form asks what a production drill will cost customers. The drill moves to staging, and so does the chart.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-45')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-45')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-45') }"
+          :aria-pressed="isSaved('ep-45') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-45')"
+          :title="isSaved('ep-45') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-45') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-45') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-38"

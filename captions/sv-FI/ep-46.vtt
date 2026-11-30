@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Stagingövning.
+
+00:00:04.300 --> 00:00:06.620
+Harry, starta klockan när det fallerar.
+
+00:00:06.620 --> 00:00:09.000
+Jag startade om stagingservern.
+
+00:00:09.000 --> 00:00:11.170
+Betalningssidan fungerar fortfarande.
+
+00:00:11.170 --> 00:00:12.420
+Klockan är redo.
+
+00:00:12.420 --> 00:00:15.710
+Staging använder inte databasens tjänstekonto.
+
+00:00:15.710 --> 00:00:16.880
+Vad använder den då?
+
+00:00:16.880 --> 00:00:18.710
+Ditt administratörskonto.
+
+00:00:18.710 --> 00:00:19.330
+Varför?
+
+00:00:19.330 --> 00:00:21.920
+Tjänstekontot kunde inte starta.
+
+00:00:21.920 --> 00:00:23.830
+Du sa åt oss att få det att fungera.
+
+00:00:23.830 --> 00:00:25.000
+Okej.
+
+00:00:25.000 --> 00:00:26.960
+Få staging att matcha produktion.
+
+00:00:26.960 --> 00:00:29.290
+Jag byter den till tjänstekontot.
+
+00:00:29.290 --> 00:00:31.330
+Nu startar inte databasen.
+
+00:00:31.330 --> 00:00:32.400
+Bra.
+
+00:00:32.400 --> 00:00:33.830
+Starta klockan.
+
+00:00:33.830 --> 00:00:36.460
+Den saknar startbehörigheten.
+
+00:00:36.460 --> 00:00:39.120
+Det är rättelsen vi gjorde i produktion.
+
+00:00:39.120 --> 00:00:40.420
+Kopiera den också.
+
+00:00:40.420 --> 00:00:41.790
+Det fungerar igen.
+
+00:00:41.790 --> 00:00:43.250
+Ska jag registrera tiden?
+
+00:00:43.250 --> 00:00:44.600
+Nej.
+
+00:00:44.600 --> 00:00:46.580
+Det där var förberedelser.

@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Esercitazione in staging.
+
+00:00:04.300 --> 00:00:06.620
+Harry, fai partire il cronometro quando cade.
+
+00:00:06.620 --> 00:00:09.000
+Ho riavviato il server di staging.
+
+00:00:09.000 --> 00:00:11.170
+La pagina di pagamento funziona ancora.
+
+00:00:11.170 --> 00:00:12.420
+Il cronometro è pronto.
+
+00:00:12.420 --> 00:00:15.710
+Lo staging non usa l'account di servizio del database.
+
+00:00:15.710 --> 00:00:16.880
+E cosa usa?
+
+00:00:16.880 --> 00:00:18.710
+Il tuo account di amministratore.
+
+00:00:18.710 --> 00:00:19.330
+Perché?
+
+00:00:19.330 --> 00:00:21.920
+L'account di servizio non partiva.
+
+00:00:21.920 --> 00:00:23.830
+Ci hai detto tu di farlo funzionare.
+
+00:00:23.830 --> 00:00:25.000
+Va bene.
+
+00:00:25.000 --> 00:00:26.960
+Allineate lo staging alla produzione.
+
+00:00:26.960 --> 00:00:29.290
+Lo passo all'account di servizio.
+
+00:00:29.290 --> 00:00:31.330
+Ora il database non parte.
+
+00:00:31.330 --> 00:00:32.400
+Bene.
+
+00:00:32.400 --> 00:00:33.830
+Fai partire il cronometro.
+
+00:00:33.830 --> 00:00:36.460
+Manca il permesso di avvio.
+
+00:00:36.460 --> 00:00:39.120
+È la correzione che abbiamo fatto in produzione.
+
+00:00:39.120 --> 00:00:40.420
+Copia anche quella.
+
+00:00:40.420 --> 00:00:41.790
+Funziona di nuovo.
+
+00:00:41.790 --> 00:00:43.250
+Registro il tempo?
+
+00:00:43.250 --> 00:00:44.600
+No.
+
+00:00:44.600 --> 00:00:46.580
+Quella era la preparazione.

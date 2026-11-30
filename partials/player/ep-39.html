@@ -173,6 +173,21 @@
             <strong>EP. 38 · One Click Closer</strong>
           </span>
         </button>
-    <div class="stage-nav-spacer"></div>
+    
+        <button
+          type="button"
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-40.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-40')"
+          title="Next: Permanent Fix (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 40 · Permanent Fix</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
   </div>
 </article>

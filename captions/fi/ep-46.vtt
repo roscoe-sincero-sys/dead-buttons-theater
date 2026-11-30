@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Testiympäristön harjoitus.
+
+00:00:04.300 --> 00:00:06.620
+Harry, käynnistä kello kun se kaatuu.
+
+00:00:06.620 --> 00:00:09.000
+Käynnistin testipalvelimen uudelleen.
+
+00:00:09.000 --> 00:00:11.170
+Maksusivu toimii yhä.
+
+00:00:11.170 --> 00:00:12.420
+Kello on valmis.
+
+00:00:12.420 --> 00:00:15.710
+Testiympäristö ei käytä tietokannan palvelutiliä.
+
+00:00:15.710 --> 00:00:16.880
+Mitä se sitten käyttää?
+
+00:00:16.880 --> 00:00:18.710
+Sinun ylläpitäjätiliäsi.
+
+00:00:18.710 --> 00:00:19.330
+Miksi?
+
+00:00:19.330 --> 00:00:21.920
+Palvelutili ei käynnistynyt.
+
+00:00:21.920 --> 00:00:23.830
+Sinä käskit saada sen toimimaan.
+
+00:00:23.830 --> 00:00:25.000
+Hyvä on.
+
+00:00:25.000 --> 00:00:26.960
+Tehkää testiympäristöstä samanlainen kuin tuotanto.
+
+00:00:26.960 --> 00:00:29.290
+Vaihdan sen palvelutiliin.
+
+00:00:29.290 --> 00:00:31.330
+Nyt tietokanta ei käynnisty.
+
+00:00:31.330 --> 00:00:32.400
+Hyvä.
+
+00:00:32.400 --> 00:00:33.830
+Käynnistä kello.
+
+00:00:33.830 --> 00:00:36.460
+Siltä puuttuu käynnistysoikeus.
+
+00:00:36.460 --> 00:00:39.120
+Se on se korjaus, jonka teimme tuotannossa.
+
+00:00:39.120 --> 00:00:40.420
+Kopioi sekin.
+
+00:00:40.420 --> 00:00:41.790
+Se toimii taas.
+
+00:00:41.790 --> 00:00:43.250
+Kirjaanko ajan?
+
+00:00:43.250 --> 00:00:44.600
+Ei.
+
+00:00:44.600 --> 00:00:46.580
+Se oli valmistelua.

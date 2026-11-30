@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Drill ka time exclude kiya gaya hai.
+
+00:00:05.000 --> 00:00:07.040
+Is hafte ka recovery time khaali hai.
+
+00:00:07.040 --> 00:00:08.580
+Director ko ek number chahiye.
+
+00:00:08.580 --> 00:00:11.720
+Production mein koi outage nahi hua.
+
+00:00:11.720 --> 00:00:13.420
+Koi recovery time hai hi nahi.
+
+00:00:13.420 --> 00:00:14.670
+Toh zero daal do.
+
+00:00:14.670 --> 00:00:17.380
+Zero second ka matlab hai hum turant recover ho gaye.
+
+00:00:17.380 --> 00:00:19.710
+Hum ise sau percent improvement keh sakte hain.
+
+00:00:19.710 --> 00:00:21.500
+Chart pehle hi keh chuka hai.
+
+00:00:21.500 --> 00:00:24.520
+Label badal ke "no incident" kar do.
+
+00:00:24.520 --> 00:00:25.580
+Khaali hi rehne do.
+
+00:00:25.580 --> 00:00:27.250
+Director ko number pasand hai.
+
+00:00:27.250 --> 00:00:28.580
+Main ek footnote add kar sakta hoon.
+
+00:00:28.580 --> 00:00:30.750
+Kya footnote sirf hover pe dikh sakta hai?
+
+00:00:30.750 --> 00:00:32.670
+Woh report print karti hain.
+
+00:00:32.670 --> 00:00:34.380
+Perfect.

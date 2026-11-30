@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Staging drill.
+
+00:00:04.300 --> 00:00:06.620
+Harry, jab fail ho tab clock chalu karna.
+
+00:00:06.620 --> 00:00:09.000
+Maine staging server restart kiya.
+
+00:00:09.000 --> 00:00:11.170
+Payment page abhi bhi chal raha hai.
+
+00:00:11.170 --> 00:00:12.420
+Clock ready hai.
+
+00:00:12.420 --> 00:00:15.710
+Staging database service account use nahi karta.
+
+00:00:15.710 --> 00:00:16.880
+Toh kya use karta hai?
+
+00:00:16.880 --> 00:00:18.710
+Aapka admin account.
+
+00:00:18.710 --> 00:00:19.330
+Kyun?
+
+00:00:19.330 --> 00:00:21.920
+Service account start nahi ho pa raha tha.
+
+00:00:21.920 --> 00:00:23.830
+Aapne hi kaha tha ki chalao.
+
+00:00:23.830 --> 00:00:25.000
+Theek hai.
+
+00:00:25.000 --> 00:00:26.960
+Staging ko production jaisa banao.
+
+00:00:26.960 --> 00:00:29.290
+Main ise service account pe switch kar doonga.
+
+00:00:29.290 --> 00:00:31.330
+Ab database start nahi ho raha.
+
+00:00:31.330 --> 00:00:32.400
+Badhiya.
+
+00:00:32.400 --> 00:00:33.830
+Clock chalu karo.
+
+00:00:33.830 --> 00:00:36.460
+Isme startup permission nahi hai.
+
+00:00:36.460 --> 00:00:39.120
+Yahi fix humne production mein kiya tha.
+
+00:00:39.120 --> 00:00:40.420
+Woh bhi copy kar do.
+
+00:00:40.420 --> 00:00:41.790
+Phir se chal gaya.
+
+00:00:41.790 --> 00:00:43.250
+Kya main time record karoon?
+
+00:00:43.250 --> 00:00:44.600
+Nahi.
+
+00:00:44.600 --> 00:00:46.580
+Woh toh setup tha.
