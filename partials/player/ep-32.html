@@ -173,6 +173,21 @@
             <strong>EP. 31 · One Seat</strong>
           </span>
         </button>
-    <div class="stage-nav-spacer"></div>
+    
+        <button
+          type="button"
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-33.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-33')"
+          title="Next: Two Captions (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 33 · Two Captions</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
   </div>
 </article>
