@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+Pehla item.
+
+00:00:04.300 --> 00:00:06.710
+Kal raat ke database restart ko approval.
+
+00:00:06.710 --> 00:00:08.300
+Approved.
+
+00:00:08.300 --> 00:00:09.580
+Pinky, aage badho.
+
+00:00:09.580 --> 00:00:11.330
+Payments pehle hi wapas aa chuke hain.
+
+00:00:11.330 --> 00:00:15.170
+Recovery job ne paanch baj ke athaarah minute pe service restart kar di.
+
+00:00:15.170 --> 00:00:16.290
+Use kisne approve kiya?
+
+00:00:16.290 --> 00:00:17.600
+Kisi ne nahi.
+
+00:00:17.600 --> 00:00:19.250
+Woh automatic tha.
+
+00:00:19.250 --> 00:00:21.540
+Toh humein use retroactively approve karna hoga.
+
+00:00:21.540 --> 00:00:24.460
+Form pooch raha hai ki approval restart se pehle mila tha ya nahi.
+
+00:00:24.460 --> 00:00:26.500
+Ticket band karne se pehle mil gaya tha.
+
+00:00:26.500 --> 00:00:28.540
+Woh alag timestamp hai.
+
+00:00:28.540 --> 00:00:30.330
+Ise runbook mein daal do.
+
+00:00:30.330 --> 00:00:32.790
+Recovery job chalne se pehle approval lo.
+
+00:00:32.790 --> 00:00:34.330
+Aur agar koi available na ho?
+
+00:00:34.330 --> 00:00:35.620
+Meeting schedule kar lo.
+
+00:00:35.620 --> 00:00:37.040
+Outage se pehle?
+
+00:00:37.040 --> 00:00:39.380
+Ab tum aage ki soch rahe ho.

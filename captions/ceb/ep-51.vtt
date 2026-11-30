@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.040
+Giablihan sa director ang incident log sa Finance.
+
+00:00:05.040 --> 00:00:06.670
+Wala na sa export.
+
+00:00:06.670 --> 00:00:08.580
+Gi-email kini sa Finance kaniya.
+
+00:00:08.580 --> 00:00:11.620
+Naa niini ang outage ug ang unom ka minuto nga recovery.
+
+00:00:11.620 --> 00:00:13.540
+Nganong lahi kana sa dashboard?
+
+00:00:13.540 --> 00:00:15.600
+Ang template ra ang gibasa sa dashboard.
+
+00:00:15.600 --> 00:00:17.830
+Blangko ang template.
+
+00:00:17.830 --> 00:00:19.580
+Kinahanglan nato og usa ka source of truth.
+
+00:00:19.580 --> 00:00:22.670
+Nindot. Gamita ang incident log.
+
+00:00:22.670 --> 00:00:24.500
+Mapahaom ba nato kini sa dashboard?
+
+00:00:24.500 --> 00:00:25.790
+Read only kini.
+
+00:00:25.790 --> 00:00:26.750
+Kinsa ang tag-iya?
+
+00:00:26.750 --> 00:00:27.920
+Ang Finance.
+
+00:00:27.920 --> 00:00:29.880
+Pangayo sila og kopya nga ma-edit.
+
+00:00:29.880 --> 00:00:32.710
+Ma-correct nato ang dashboard karon dayon.
+
+00:00:32.710 --> 00:00:35.120
+Na-print na kana.

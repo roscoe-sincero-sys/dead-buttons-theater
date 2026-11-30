@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+La lista de comprobación del reinicio pide pruebas del test de acceso.
+
+00:00:05.880 --> 00:00:07.540
+Adjunta el resultado superado.
+
+00:00:07.540 --> 00:00:11.120
+Pide una captura de la base de datos funcionando después del reinicio.
+
+00:00:11.120 --> 00:00:12.250
+¿Está funcionando ahora?
+
+00:00:12.250 --> 00:00:13.200
+Sí.
+
+00:00:13.200 --> 00:00:16.120
+Siguió funcionando durante toda la prueba.
+
+00:00:16.120 --> 00:00:17.670
+Entonces haz una captura.
+
+00:00:17.670 --> 00:00:20.330
+También quiere una de antes del reinicio.
+
+00:00:20.330 --> 00:00:22.210
+Usa la misma captura.
+
+00:00:22.210 --> 00:00:24.420
+Dice que los archivos tienen que ser distintos.
+
+00:00:24.420 --> 00:00:26.330
+Guarda la segunda como Después.
+
+00:00:26.330 --> 00:00:28.880
+El reloj del servidor se ve en las dos.
+
+00:00:28.880 --> 00:00:31.080
+Es la misma hora.
+
+00:00:31.080 --> 00:00:32.960
+¿Qué pongo en tiempo transcurrido?
+
+00:00:32.960 --> 00:00:34.200
+Cero.
+
+00:00:34.200 --> 00:00:37.500
+Ahora tenemos una captura que lo demuestra.

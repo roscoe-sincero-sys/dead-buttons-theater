@@ -1,9 +1,163 @@
 <!-- HTMX Partial: Episode Grid (releases) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Releases &amp; QA</h2>
-  <span class="shelf-count">17 widescreen sketches</span>
+  <span class="shelf-count">19 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="releases">
+  <article
+    class="episode-card"
+    data-ep-id="ep-62"
+    data-ep-num="62"
+    data-title="independent verification"
+    data-room="verification box"
+    data-tagline="the log shows no restart, but the verifier only confirms that two attachments arrived."
+    :class="{
+      'is-current': currentId === 'ep-62',
+      'is-watched': isWatched('ep-62')
+    }"
+    x-show="matchesFilters('ep-62', `independent verification`, `verification box`, `the log shows no restart, but the verifier only confirms that two attachments arrived.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-62.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-62', true)"
+        aria-label="Play EP. 62: Independent Verification (0:41)"
+      >
+        <img
+          src="posters/ep-62.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 62</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(62)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:41</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-62'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Verification box</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-62.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-62', true)"
+        >Independent Verification</button>
+      </h3>
+      <p class="card-tagline">The log shows no restart, but the verifier only confirms that two attachments arrived.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-62')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-62')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-62') }"
+          :aria-pressed="isSaved('ep-62') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-62')"
+          :title="isSaved('ep-62') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-62') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-62') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-61"
+    data-ep-num="61"
+    data-title="before and after"
+    data-room="restart checklist"
+    data-tagline="the checklist wants before and after screenshots. the same one goes in twice."
+    :class="{
+      'is-current': currentId === 'ep-61',
+      'is-watched': isWatched('ep-61')
+    }"
+    x-show="matchesFilters('ep-61', `before and after`, `restart checklist`, `the checklist wants before and after screenshots. the same one goes in twice.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-61.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-61', true)"
+        aria-label="Play EP. 61: Before and After (0:41)"
+      >
+        <img
+          src="posters/ep-61.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 61</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(61)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">0:41</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-61'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Restart checklist</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-61.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-61', true)"
+        >Before and After</button>
+      </h3>
+      <p class="card-tagline">The checklist wants before and after screenshots. The same one goes in twice.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-61')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-61')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-61') }"
+          :aria-pressed="isSaved('ep-61') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-61')"
+          :title="isSaved('ep-61') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-61') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-61') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-46"
