@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Der Neustart ist durch.
+
+00:00:04.600 --> 00:00:06.400
+Probier die Zahlungsseite.
+
+00:00:06.400 --> 00:00:08.920
+Da steht „Datenbank nicht verfügbar“.
+
+00:00:08.920 --> 00:00:10.960
+Starte den Datenbankdienst.
+
+00:00:10.960 --> 00:00:12.860
+„Dienst starten“ ist grau.
+
+00:00:12.860 --> 00:00:15.240
+Klick den unter dem Wort „Beendet“.
+
+00:00:15.240 --> 00:00:16.760
+Mache ich.
+
+00:00:16.760 --> 00:00:19.200
+Da steht „Administratorrechte erforderlich“.
+
+00:00:19.200 --> 00:00:23.440
+Das Datenbankkonto hat die Berechtigung verloren, als Dienst zu laufen.
+
+00:00:23.440 --> 00:00:25.320
+Wann haben wir das gemerkt?
+
+00:00:25.320 --> 00:00:27.080
+Beim Neustart.
+
+00:00:27.080 --> 00:00:28.833
+Der Webserver kam wieder hoch.
+
+00:00:28.833 --> 00:00:31.750
+Der Datenbankdienst blieb beendet.
+
+00:00:31.750 --> 00:00:33.917
+Ich starte ihn von meiner Seite aus noch mal neu.
+
+00:00:34.583 --> 00:00:36.625
+Zwei erfolgreiche Neustarts.
+
+00:00:36.625 --> 00:00:38.500
+Derselbe Datenbankfehler.
+
+00:00:38.500 --> 00:00:40.625
+Sag ihnen, der Server ist verfügbar.
+
+00:00:40.625 --> 00:00:42.250
+Verfügbar wofür?
+
+00:00:42.250 --> 00:00:43.667
+Neustarts.

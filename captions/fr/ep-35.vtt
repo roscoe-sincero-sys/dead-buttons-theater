@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+J'ai programmé le test de paiement toutes les cinq minutes.
+
+00:00:05.880 --> 00:00:07.440
+« Exécuter maintenant » est grisé.
+
+00:00:07.440 --> 00:00:09.520
+Clique sur celui sous le planning.
+
+00:00:09.520 --> 00:00:11.120
+C'est ce que je fais.
+
+00:00:11.120 --> 00:00:12.920
+Le runner est occupé.
+
+00:00:12.920 --> 00:00:14.840
+Combien de temps dure un test ?
+
+00:00:14.840 --> 00:00:16.480
+Sept minutes.
+
+00:00:16.480 --> 00:00:18.400
+On a un seul runner.
+
+00:00:18.400 --> 00:00:20.760
+Et alors, il se passe quoi à cinq ?
+
+00:00:20.760 --> 00:00:23.120
+Le test suivant fait la queue.
+
+00:00:23.120 --> 00:00:25.200
+Lance-les toutes les minutes.
+
+00:00:25.200 --> 00:00:27.200
+Ça nous fera rattraper le retard.
+
+00:00:27.200 --> 00:00:28.800
+Même runner.
+
+00:00:28.800 --> 00:00:30.250
+Plus de jobs dans la file.
+
+00:00:30.790 --> 00:00:32.714
+Six en attente.
+
+00:00:32.714 --> 00:00:35.274
+Lance un test rapide pour vérifier la file.
+
+00:00:35.274 --> 00:00:37.114
+Il est septième dans la file.
+
+00:00:37.114 --> 00:00:39.834
+Je le lance aussi toutes les minutes ?

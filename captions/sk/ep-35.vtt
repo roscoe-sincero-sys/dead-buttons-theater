@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.880
+Nastavila som platobný test, aby bežal každých päť minút.
+
+00:00:05.880 --> 00:00:07.440
+Spustiť teraz je sivé.
+
+00:00:07.440 --> 00:00:09.520
+Klikni na to pod plánom.
+
+00:00:09.520 --> 00:00:11.120
+Klikám.
+
+00:00:11.120 --> 00:00:12.920
+Runner je zaneprázdnený.
+
+00:00:12.920 --> 00:00:14.840
+Ako dlho trvá jeden test?
+
+00:00:14.840 --> 00:00:16.480
+Sedem minút.
+
+00:00:16.480 --> 00:00:18.400
+Máme jeden runner.
+
+00:00:18.400 --> 00:00:20.760
+Tak čo sa stane päť minút po?
+
+00:00:20.760 --> 00:00:23.120
+Ďalší test sa zaradí do radu.
+
+00:00:23.120 --> 00:00:25.200
+Spúšťaj ich každú minútu.
+
+00:00:25.200 --> 00:00:27.200
+To nás dorovná.
+
+00:00:27.200 --> 00:00:28.800
+Ten istý runner.
+
+00:00:28.800 --> 00:00:30.250
+Viac úloh v rade.
+
+00:00:30.790 --> 00:00:32.714
+Šesť teraz čaká.
+
+00:00:32.714 --> 00:00:35.274
+Spusť rýchly test na kontrolu radu.
+
+00:00:35.274 --> 00:00:37.114
+Je siedmy v rade.
+
+00:00:37.114 --> 00:00:39.834
+Mám aj ten spúšťať každú minútu?

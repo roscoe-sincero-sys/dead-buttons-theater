@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Restart zakończony.
+
+00:00:04.600 --> 00:00:06.400
+Spróbuj strony płatności.
+
+00:00:06.400 --> 00:00:08.920
+Pisze, że baza danych jest niedostępna.
+
+00:00:08.920 --> 00:00:10.960
+Uruchom usługę bazy danych.
+
+00:00:10.960 --> 00:00:12.860
+„Uruchom usługę” jest szare.
+
+00:00:12.860 --> 00:00:15.240
+Kliknij ten pod słowem Zatrzymana.
+
+00:00:15.240 --> 00:00:16.760
+Klikam.
+
+00:00:16.760 --> 00:00:19.200
+Pisze, że wymagany jest dostęp administratora.
+
+00:00:19.200 --> 00:00:23.440
+Konto bazy danych straciło uprawnienie do działania jako usługa.
+
+00:00:23.440 --> 00:00:25.320
+Kiedy się o tym dowiedzieliśmy?
+
+00:00:25.320 --> 00:00:27.080
+Przy restarcie.
+
+00:00:27.080 --> 00:00:28.833
+Serwer WWW wrócił.
+
+00:00:28.833 --> 00:00:31.750
+Usługa bazy danych została zatrzymana.
+
+00:00:31.750 --> 00:00:33.917
+Zrestartuję go jeszcze raz u siebie.
+
+00:00:34.583 --> 00:00:36.625
+Dwa udane restarty.
+
+00:00:36.625 --> 00:00:38.500
+Ten sam błąd bazy danych.
+
+00:00:38.500 --> 00:00:40.625
+Powiedz im, że serwer jest dostępny.
+
+00:00:40.625 --> 00:00:42.250
+Dostępny do czego?
+
+00:00:42.250 --> 00:00:43.667
+Do restartów.

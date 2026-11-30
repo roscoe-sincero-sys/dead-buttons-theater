@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - **New Widescreen Episode (EP. 33 *Two Captions*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Releases & QA* (bringing the archive to 33 sketches, 33:02 total runtime).
 - **52-Language Closed Captions for EP. 33**: English WebVTT track (`captions/ep-33.vtt`, transcribed with whisper.cpp and corrected against the on-screen dialogue) plus 51 localized tracks (`captions/{lang}/ep-33.vtt`).
+- **6 New Widescreen Episodes (EP. 34 – EP. 39)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 39 sketches, 37:39 total runtime):
+  - EP. 34 *Put It on My Tab*, EP. 35 *Every Five Minutes*, EP. 36 *Voice Control*, EP. 37 *Direct Link*, EP. 38 *One Click Closer*, and EP. 39 *Restart Complete*.
+- **52-Language Closed Captions for EP. 34 – EP. 39**: English WebVTT tracks checked against the on-screen dialogue, with cue timings taken from whisper.cpp and the dialogue bar's on-screen changes, plus 51 localized tracks per episode.
 
 ## [1.1.0] - 2026-11-29
 

@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+El reinicio terminó.
+
+00:00:04.600 --> 00:00:06.400
+Prueba la página de pago.
+
+00:00:06.400 --> 00:00:08.920
+Dice base de datos no disponible.
+
+00:00:08.920 --> 00:00:10.960
+Inicia el servicio de base de datos.
+
+00:00:10.960 --> 00:00:12.860
+«Iniciar servicio» está en gris.
+
+00:00:12.860 --> 00:00:15.240
+Haz clic en el que está bajo la palabra Detenido.
+
+00:00:15.240 --> 00:00:16.760
+Eso hago.
+
+00:00:16.760 --> 00:00:19.200
+Dice que se requiere acceso de administrador.
+
+00:00:19.200 --> 00:00:23.440
+La cuenta de la base de datos perdió el permiso para ejecutarse como servicio.
+
+00:00:23.440 --> 00:00:25.320
+¿Cuándo nos enteramos?
+
+00:00:25.320 --> 00:00:27.080
+En el reinicio.
+
+00:00:27.080 --> 00:00:28.833
+El servidor web volvió.
+
+00:00:28.833 --> 00:00:31.750
+El servicio de base de datos siguió detenido.
+
+00:00:31.750 --> 00:00:33.917
+Lo reiniciaré otra vez desde mi lado.
+
+00:00:34.583 --> 00:00:36.625
+Dos reinicios exitosos.
+
+00:00:36.625 --> 00:00:38.500
+El mismo error de base de datos.
+
+00:00:38.500 --> 00:00:40.625
+Diles que el servidor está disponible.
+
+00:00:40.625 --> 00:00:42.250
+¿Disponible para qué?
+
+00:00:42.250 --> 00:00:43.667
+Para reinicios.
