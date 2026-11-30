@@ -7,10 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-29
+
 ### Added
-- **13 New Widescreen Episodes (EP. 20 – EP. 32)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 32 sketches, 32:30 total runtime):
+- **13 New Widescreen Episodes (EP. 20 – EP. 32)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 32 sketches, 32:09 total runtime):
   - EP. 20 *The Eight Minute Audit*, EP. 21 *The Customer Account*, EP. 22 *Please Disregard*, EP. 23 *Restore Monday*, EP. 24 *Eight Hundred Columns*, EP. 25 *Prod One*, EP. 26 *Sixteen Characters*, EP. 27 *Fifteen Minutes*, EP. 28 *Paid in Full*, EP. 29 *The Other Certificate*, EP. 30 *Day Thirty*, EP. 31 *One Seat*, and EP. 32 *The Test Email*.
-- **GitHub Pages Deployment** (`.github/workflows/deploy-pages.yml` and `.nojekyll`) for automatic live publishing on every push to `main`.
+- **52-Language Closed Captions (WebVTT)**: Added English captions plus 51 localized WebVTT caption tracks across all 32 episodes (`captions/`), automatically wired into `data/episodes.json` and player `<track>` elements by `scripts/sync_catalog.py`.
+- **Editable Episode Source Project** (`Dead_Buttons_Theater_Project/`): Added editable source builds for episodes 2–32 (including dialogue scripts, recorded voice takes, WAV mixes, caption timings, artwork, animation code, fonts, reference materials, and offline Windows Python 3.12 wheels), excluded from GitHub Pages deployment artifacts.
+- **GitHub Pages Deployment** (`.github/workflows/deploy-pages.yml` and `.nojekyll`) with split `build` and `deploy` jobs for reliable automatic publishing on pushes to `main`.
+- **Cast & Characters Guide** in `README.md` profiling the main protagonists (Pinky, Harry, Kumar), main antagonist (Brain), and minor/recurring characters.
+
+### Changed
+- **Origin Sketch Upgraded to EP. 01 (*Click Better Illustrated*)**: Replaced `Assets/Dead_Buttons_Debugging_Theater.mp4` (`pilot-debugging-theater`) with 1080p `Assets/Dead_Buttons_01_Click_Better_Illustrated.mp4` (`ep-01`), regenerated its poster (`posters/ep-01.jpg`), and added all 52 synchronized WebVTT caption tracks.
+- **First-Time Visitor Experience**: Updated `scripts/theater.js` so first-time visitors start on `ep-01` (*Click Better Illustrated*) instead of the latest episode, while returning visitors continue landing on the newest episode and `?ep=...` deep links remain respected.
+
+### Fixed
+- **Accessibility & WAVE Compliance (#1)**: Resolved accessibility violations, contrast errors (including `.meet-divider`), and suspicious link text alerts across the theater UI.
+
+### Co-Authors
+- **ChatGPT 6.2 Sol**
+- **Google Gemini 4 Neon**
 
 ## [1.0.0] - 2026-11-28
 
