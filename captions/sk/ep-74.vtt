@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Dnes začíname skoro, o siedmej ráno, lebo Brain má oznámenie.
+
+00:00:08.420 --> 00:00:13.580
+Odchádza? Oslávime to, alebo počkáme, kým to bude písomne?
+
+00:00:13.580 --> 00:00:18.920
+Najprv sa zoznámte s Willom, naším novým vývojárom, a s Valerie, osobou, ktorá ho vedie.
+
+00:00:18.920 --> 00:00:25.420
+Ďalší zamestnanec Valerie, P-Sizzle, je dnes mimo kancelárie. Zajtra sa vráti.
+
+00:00:25.420 --> 00:00:30.000
+Áno. A nech Brain oznámi čokoľvek, plne to podporujem.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle má umelecké meno.
+
+00:00:32.380 --> 00:00:37.580
+Valerie má vopred schválený súhlas. Zatiaľ silný onboarding.
+
+00:00:37.580 --> 00:00:44.960
+Dnes spúšťame novú prioritnú iniciatívu, aby sme preniesli do budúcnosti celú generáciu údajov o bezpečnosti práce.
+
+00:00:44.960 --> 00:00:48.920
+Vyčleňujem na to dva dni. Možno jeden.
+
+00:00:48.920 --> 00:00:56.120
+Will, zmigruješ naše údaje OSHA zo starej databázy Microsoft Access 1.0 do SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Používa sa pri tom nová technológia nazývaná fuzzy porovnávanie reťazcov.
+
+00:00:59.380 --> 00:01:05.790
+Fuzzy porovnávanie. Konečne databázová funkcia, ktorá rozumie požiadavkám Brain.
+
+00:01:05.790 --> 00:01:12.500
+Vysvetlím vám migráciu dát. Najprv musia staré dáta prejsť cez neostrú vrstvu reality.
+
+00:01:12.500 --> 00:01:16.790
+To, čo sa stalo, zachováme tak, že to presunieme na miesto, kde sa to mohlo stať inak.
+
+00:01:16.790 --> 00:01:21.710
+Potom zoberieme všetky názvy, ktoré môžu označovať to isté miesto, a dáme im skóre istoty.
+
+00:01:21.710 --> 00:01:27.250
+Sto percent znamená to isté miesto. Stodesať znamená, že vedenie súhlasí.
+
+00:01:27.250 --> 00:01:32.120
+Ak sú dve zhody nerozhodne, použijeme tú, ktorá je skôr v našich strategických prioritách.
+
+00:01:32.120 --> 00:01:36.290
+Databáza tomu hovorí index. Ja tomu hovorím zosúladenie.
+
+00:01:36.290 --> 00:01:39.290
+Chýbajúce riadky prechádzajú približnou rekonštrukciou.
+
+00:01:39.290 --> 00:01:44.620
+Ak nenájdeme pôvodný incident, vytvoríme zhodu pre incident, ktorý by sme našli, keby tam bol.
+
+00:01:44.620 --> 00:01:47.750
+Dátumy normalizujeme podľa fiškálneho kalendára.
+
+00:01:47.750 --> 00:01:53.080
+Každý incident mimo vykazovaného obdobia je historicky presný, ale prevádzkovo predčasný.
+
+00:01:53.080 --> 00:01:59.120
+Duplicitné záznamy sú iná vec. Jeden si necháme pre audítorskú stopu a jeden pre prezentáciu.
+
+00:01:59.120 --> 00:02:03.420
+Ak sa kópie nezhodujú, klasifikujeme ich ako dva nezávislé zdroje.
+
+00:02:03.420 --> 00:02:09.290
+Postavili sme aj cestu na rollback. Ak sa nová verzia nezhoduje so starými dátami, posunieme staré dáta dopredu,
+
+00:02:09.290 --> 00:02:11.420
+kým sa nezhodnú s novou verziou.
+
+00:02:11.420 --> 00:02:17.210
+Na validáciu porovnáme zmigrované súčty s cieľovými súčtami, ktoré sme vygenerovali z migrácie.
+
+00:02:17.210 --> 00:02:21.250
+Miera zhody je vynikajúca, pokiaľ nikto neimportuje druhý názor.
+
+00:02:21.250 --> 00:02:25.170
+Čokoľvek, čo stále neprejde kontrolou, sa stane zdokumentovanou výnimkou.
+
+00:02:25.170 --> 00:02:31.460
+Keď je výnimka zdokumentovaná, už sa nepočíta ako neočakávaná a môžeme ju označiť ako očakávané správanie.
+
+00:02:31.460 --> 00:02:34.420
+To myslíme vytvorením nového základu.
+
+00:02:34.420 --> 00:02:41.170
+Vezmeme staré fakty, rozostríme ich a najlepšie pasujúcu verziu povýšime do produkcie ako historický záznam.
+
+00:02:41.170 --> 00:02:49.880
+Ak sa kvalifikujú dve verzie reality, vyberieme tú s menšou veľkosťou súboru. To je kompresia a audítori nemusia otvárať obe.
+
+00:02:49.880 --> 00:02:55.830
+Do pol siedmej ráno som už dvadsaťosemkrát upravila a zmenila Willov migračný skript.
+
+00:02:55.830 --> 00:02:59.250
+Od začiatku tejto porady som pridala ďalších sedemnásť zmien.
+
+00:02:59.250 --> 00:03:00.670
+Ale ja som ešte ani nezačal.
+
+00:03:00.670 --> 00:03:04.790
+O Microsoft Access som nikdy nepočul. Ešte som nebol na svete.
+
+00:03:04.790 --> 00:03:10.670
+Vitaj na palube, Will. Štyridsaťpäť revízií pred tvojím prvým riadkom.
+
+00:03:10.670 --> 00:03:14.420
+Tu tomu hovoríme náskok.

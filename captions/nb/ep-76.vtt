@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, jeg har en viktig kunngjøring.
+
+00:00:04.880 --> 00:00:06.250
+Å, nei.
+
+00:00:06.250 --> 00:00:11.500
+Alle demper lyden. Jeg vil ha et rent opptak av øyeblikket dette blir et prosjekt.
+
+00:00:11.500 --> 00:00:15.620
+I dag gjennomfører vi en historisk modernisering av fylkestabellen.
+
+00:00:15.620 --> 00:00:22.500
+Vi skal importere countydata fra den amerikanske folketellingen og bringe hvert county i Amerika i tråd med databasen vår.
+
+00:00:22.500 --> 00:00:29.670
+Men det er en krise. Vår primærnøkkel på tre tegn kan bare romme tusen unike rader.
+
+00:00:29.670 --> 00:00:34.670
+Vi trenger tre tusen. To tusen countyer er i ferd med å miste plassen sin.
+
+00:00:34.670 --> 00:00:45.170
+Tusen hvis du bare bruker sifre. Tillater du bokstaver og tall, gir tre tegn 46 656 kombinasjoner.
+
+00:00:45.170 --> 00:00:49.960
+Som fullstackutvikler vet jeg det. Vi skal gjøre endringer.
+
+00:00:49.960 --> 00:00:54.290
+Vi beholder de tre siste sifrene i folketellingskoden i primærnøkkelfeltet.
+
+00:00:54.290 --> 00:01:00.620
+De to første sifrene går i delstatsfeltet. Nå kan to delstater begge ha county 001.
+
+00:01:00.620 --> 00:01:08.460
+Så hver gang du kobler en annen tabell til denne, må du matche primærnøkkelen og delstaten. Du trenger begge for å vite hvilket county du mener.
+
+00:01:08.460 --> 00:01:15.330
+Så legger vi de samme tre sifrene i County-feltet. County og Primary Key får identiske verdier.
+
+00:01:15.330 --> 00:01:17.170
+Det er fullstackarbeid.
+
+00:01:17.170 --> 00:01:25.710
+Gode nyheter. Vi har flyttet duplikatene ut av radene og inn i kolonnene. Duplikatene er veldig fornøyde med den ekstra plassen.
+
+00:01:25.710 --> 00:01:29.170
+Jeg vil presentere tre utviklere som skal hjelpe oss.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Og Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron og Stevie Wonder, dere fikser de lagrede prosedyrene og visningene.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, du fikser rapportene.
+
+00:01:41.880 --> 00:01:44.040
+Dette er en monumental innsats.
+
+00:01:44.040 --> 00:01:50.080
+Lykke til, nytt team. Hvis dere finner en join jeg skrev, si at jeg sa den pleide å være lykkelig.
+
+00:01:50.080 --> 00:01:57.250
+Hvis vi uansett bruker folketellingsverdiene som nøkler, hvorfor gjør vi ikke nøkkelen fem tegn bred?
+
+00:01:57.250 --> 00:02:06.420
+En FIPS-kode for county inneholder allerede de to delstatssifrene og de tre countysifrene. Bare behold alle fem sammen.
+
+00:02:06.420 --> 00:02:15.790
+Da kan vi importere de fulle kodene og fortsatt koble på ett felt. Vi slipper å skrive om hver join til å bruke to felt.
+
+00:02:15.790 --> 00:02:23.040
+Og kaste bort denne storslåtte planen jeg har laget? Jeg er fullstackutvikler. Jeg har laget tabeller og kolonner før.
+
+00:02:23.040 --> 00:02:32.670
+Ja, vi så tabellen med 800 kolonner. Vakkert arbeid. Ingen bruker den, noe som er gode nyheter for den horisontale rullefeltet.

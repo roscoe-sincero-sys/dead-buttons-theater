@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Sunt aici. Am deschise cele două cazuri de test.
+
+00:00:06.380 --> 00:00:09.080
+Am lansat hotfixul la miezul nopții.
+
+00:00:09.080 --> 00:00:12.420
+Le-am scris tuturor directorilor că l-am lansat.
+
+00:00:12.420 --> 00:00:17.290
+Ar trebui să fie o corecție ușoară. Ruchie a explicat-o perfect.
+
+00:00:17.290 --> 00:00:19.960
+Ar înțelege-o și un copil de cinci ani.
+
+00:00:19.960 --> 00:00:23.330
+Probabil trebuia să punem unul pe lista de distribuție.
+
+00:00:23.330 --> 00:00:25.540
+Hotfixul n-a mers.
+
+00:00:25.540 --> 00:00:27.790
+Să vă explic ce am făcut.
+
+00:00:27.790 --> 00:00:30.120
+Mai întâi, am rehidratat service mesh-ul la margine,
+
+00:00:30.120 --> 00:00:33.380
+ca să poată containerul să-și negocieze propria definiție a disponibilității.
+
+00:00:33.380 --> 00:00:35.420
+Apoi am dat Kubernetes în grijă cache-ul
+
+00:00:35.420 --> 00:00:38.420
+și am făcut din cache sistemul de referință pentru Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Am mutat magistrala de evenimente într-o coadă de mesaje serverless.
+
+00:00:41.540 --> 00:00:45.170
+Coada nu avea niciun mesaj, așa că am scalat-o orizontal.
+
+00:00:45.170 --> 00:00:49.250
+După aceea, am activat urmărirea distribuită în tot lacul de date.
+
+00:00:49.250 --> 00:00:53.620
+A dus înapoi la același lac, exact ce vrem într-o buclă închisă.
+
+00:00:53.620 --> 00:00:57.040
+M-am gândit la zero trust pentru stratul de observabilitate.
+
+00:00:57.040 --> 00:01:01.540
+Dar dacă avem încredere zero la sută în el, nu putem folosi dashboardul ca să dovedim că funcționează.
+
+00:01:01.540 --> 00:01:04.540
+Am decuplat și front-endul de back-end.
+
+00:01:04.540 --> 00:01:09.000
+Acum ambele capete pot livra independent. Asta e muncă full stack.
+
+00:01:09.000 --> 00:01:11.830
+Din perspectiva părților interesate, am promovat rollbackul
+
+00:01:11.830 --> 00:01:15.000
+și am obținut acordul tuturor celor de pe e-mail care n-au răspuns.
+
+00:01:15.000 --> 00:01:16.750
+Apoi am scos offline fructele la îndemână
+
+00:01:16.750 --> 00:01:19.250
+ca să revenim la ele și să le valorificăm la scară.
+
+00:01:19.250 --> 00:01:21.540
+Am făcut shift left pe foaia de parcurs.
+
+00:01:21.540 --> 00:01:25.790
+Asta ne-a pus pe culoarul greșit, așa că am programat o sesiune separată ca să mutăm foaia de parcurs.
+
+00:01:25.790 --> 00:01:28.620
+Am aliniat fluxul de valoare cu steaua noastră polară.
+
+00:01:28.620 --> 00:01:32.750
+Steaua polară încă n-a aprobat, dar e pe agenda comitetului director.
+
+00:01:32.750 --> 00:01:36.460
+Am trimis și un rezumat executiv al rezumatului executiv.
+
+00:01:36.460 --> 00:01:40.790
+Asta a dat conducerii o singură sursă pe care o poate redirecționa în două formate diferite.
+
+00:01:40.790 --> 00:01:45.500
+Pe partea guvernamentală, am deschis o perioadă de consultare publică pentru fluxul de lucru intern.
+
+00:01:45.500 --> 00:01:48.500
+Așteptăm îndrumări dacă ar trebui să fie public.
+
+00:01:48.500 --> 00:01:52.710
+Am verificat textul alocărilor bugetare cu calendarul de păstrare a documentelor.
+
+00:01:52.710 --> 00:01:56.790
+Sunt pe ani fiscali diferiți, așa că am escaladat la proprietarul calendarului.
+
+00:01:56.790 --> 00:02:00.170
+Mai e și memorandumul de înțelegere interinstituțional.
+
+00:02:00.170 --> 00:02:04.540
+Avem o singură instituție în ședință, așa că l-am redactat de la noi către noi înșine.
+
+00:02:04.540 --> 00:02:09.080
+Am pus proiectul în fluxul de guvernanță până se stabilește competența.
+
+00:02:09.080 --> 00:02:12.210
+Guvernanța mi l-a trimis înapoi pentru o verificare independentă.
+
+00:02:12.210 --> 00:02:15.540
+În final, am depus o derogare provizorie pentru derogare.
+
+00:02:15.540 --> 00:02:19.120
+Asta ne permite să continuăm verificarea dacă putem începe verificarea.
+
+00:02:19.120 --> 00:02:24.210
+Și după toate astea, Ruchie, e vina ta că explicația n-a fost clară.

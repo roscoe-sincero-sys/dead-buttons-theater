@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Aaj hum jaldi shuru kar rahe hain, subah saat baje, kyunki Brain ko kuch announcement karni hai.
+
+00:00:08.420 --> 00:00:13.580
+Kya woh naukri chhod rahi hain? Celebrate karein, ya likhit mein aane ka intezaar karein?
+
+00:00:13.580 --> 00:00:18.920
+Pehle, miliye Will se, humare naye developer, aur Valerie se, unke supervisor.
+
+00:00:18.920 --> 00:00:25.420
+Valerie ke doosre employee, P-Sizzle, aaj office se bahar hain. Woh kal lautenge.
+
+00:00:25.420 --> 00:00:30.000
+Haan. Aur Brain jo bhi announce karne wali hain, main uske poore saath hoon.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle ko stage name milta hai.
+
+00:00:32.380 --> 00:00:37.580
+Valerie ko sehmat hone ki pehle se clearance mili hai. Ab tak badhiya onboarding.
+
+00:00:37.580 --> 00:00:44.960
+Aaj hum ek nayi, high-priority initiative shuru kar rahe hain, taaki workplace safety data ki poori ek generation future mein pahunche.
+
+00:00:44.960 --> 00:00:48.920
+Main do din de rahi hoon. Shayad ek.
+
+00:00:48.920 --> 00:00:56.120
+Will, tum humara OSHA data ek legacy Microsoft Access 1.0 database se SQL Server 2025 mein migrate karoge.
+
+00:00:56.120 --> 00:00:59.380
+Ismein fuzzy string matching naam ki nayi technology use hoti hai.
+
+00:00:59.380 --> 00:01:05.790
+Fuzzy matching. Aakhirkaar, ek database feature jo Brain ki requirements samajhta hai.
+
+00:01:05.790 --> 00:01:12.500
+Main data migration samjhati hoon. Pehle, legacy data ko ek fuzzy reality layer se guzarna hota hai.
+
+00:01:12.500 --> 00:01:16.790
+Jo hua use hum aisi jagah le jaa ke preserve karte hain jahan woh alag tarah se ho sakta tha.
+
+00:01:16.790 --> 00:01:21.710
+Phir hum un sabhi naamon ko, jo shayad ek hi jagah ke hon, ek confidence score dete hain.
+
+00:01:21.710 --> 00:01:27.250
+Sau percent ka matlab hai wahi jagah. Ek sau das ka matlab hai leadership agree karti hai.
+
+00:01:27.250 --> 00:01:32.120
+Agar do matches barabar hon, toh hum woh lete hain jo humari strategic priorities mein pehle aata hai.
+
+00:01:32.120 --> 00:01:36.290
+Database ise index kehta hai. Main ise alignment kehti hoon.
+
+00:01:36.290 --> 00:01:39.290
+Missing rows approximate reconstruction se guzarti hain.
+
+00:01:39.290 --> 00:01:44.620
+Agar humein original incident na mile, toh hum us incident ka match banate hain jo wahan hota toh humein milta.
+
+00:01:44.620 --> 00:01:47.750
+Hum dates ko fiscal calendar ke hisaab se normalize karte hain.
+
+00:01:47.750 --> 00:01:53.080
+Reporting period se bahar ka koi bhi incident historically accurate hai, par operationally premature.
+
+00:01:53.080 --> 00:01:59.120
+Duplicate records alag hain. Ek hum audit trail ke liye rakhte hain aur ek presentation ke liye.
+
+00:01:59.120 --> 00:02:03.420
+Agar copies disagree karein, toh hum unhe do independent sources maante hain.
+
+00:02:03.420 --> 00:02:09.290
+Humne ek rollback path bhi banaya hai. Agar naya version purane data se match na kare, toh hum purane data ko aage roll karte hain
+
+00:02:09.290 --> 00:02:11.420
+jab tak woh naye version se agree na kar le.
+
+00:02:11.420 --> 00:02:17.210
+Validation ke liye, hum migrated totals ko un target totals se compare karte hain jo humne migration se generate kiye.
+
+00:02:17.210 --> 00:02:21.250
+Match rate excellent hai, basharte koi second opinion import na kare.
+
+00:02:21.250 --> 00:02:25.170
+Jo bhi cheez phir bhi check mein fail ho, woh ek documented exception ban jaati hai.
+
+00:02:25.170 --> 00:02:31.460
+Ek baar exception documented ho jaaye, toh woh unexpected nahi gina jaata, aur hum use expected behavior mark kar sakte hain.
+
+00:02:31.460 --> 00:02:34.420
+Nayi baseline banane se humara yahi matlab hai.
+
+00:02:34.420 --> 00:02:41.170
+Hum legacy facts lete hain, unhe fuzzy banate hain, aur best-fitting version ko historical record ke taur pe production mein promote karte hain.
+
+00:02:41.170 --> 00:02:49.880
+Agar reality ke do versions qualify karein, toh hum chhoti file size wala chunte hain. Yeh compression hai, aur auditors ko dono kholne se bachata hai.
+
+00:02:49.880 --> 00:02:55.830
+Aaj subah saadhe chhe tak, main Will ki migration script attaais baar edit aur modify kar chuki thi.
+
+00:02:55.830 --> 00:02:59.250
+Is meeting ke shuru hone ke baad maine satrah aur changes jode hain.
+
+00:02:59.250 --> 00:03:00.670
+Par maine toh abhi shuru bhi nahi kiya.
+
+00:03:00.670 --> 00:03:04.790
+Maine Microsoft Access ka naam kabhi nahi suna. Tab main paida bhi nahi hua tha.
+
+00:03:04.790 --> 00:03:10.670
+Welcome aboard, Will. Tumhari pehli line se pehle paintaalis revisions.
+
+00:03:10.670 --> 00:03:14.420
+Yahan ise hum head start kehte hain.

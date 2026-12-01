@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Ik ben er. Ik heb de twee testgevallen open.
+
+00:00:06.380 --> 00:00:09.080
+Ik heb de hotfix om middernacht uitgerold.
+
+00:00:09.080 --> 00:00:12.420
+Ik heb alle leidinggevenden gemaild dat ik hem had uitgerold.
+
+00:00:12.420 --> 00:00:17.290
+Het zou een simpele fix moeten zijn. Ruchie legde het perfect uit.
+
+00:00:17.290 --> 00:00:19.960
+Een kind van vijf zou het snappen.
+
+00:00:19.960 --> 00:00:23.330
+We hadden er waarschijnlijk een op de verzendlijst moeten zetten.
+
+00:00:23.330 --> 00:00:25.540
+De hotfix werkte niet.
+
+00:00:25.540 --> 00:00:27.790
+Ik loop even door wat ik heb gedaan.
+
+00:00:27.790 --> 00:00:30.120
+Eerst heb ik de service mesh aan de edge gerehydrateerd
+
+00:00:30.120 --> 00:00:33.380
+zodat de container zijn eigen definitie van uptime kon onderhandelen.
+
+00:00:33.380 --> 00:00:35.420
+Toen heb ik Kubernetes de leiding gegeven over de cache
+
+00:00:35.420 --> 00:00:38.420
+en de cache het bronsysteem voor Kubernetes gemaakt.
+
+00:00:38.420 --> 00:00:41.540
+Ik heb de eventbus naar een serverless berichtenwachtrij verplaatst.
+
+00:00:41.540 --> 00:00:45.170
+De wachtrij had geen berichten, dus heb ik hem horizontaal geschaald.
+
+00:00:45.170 --> 00:00:49.250
+Daarna heb ik distributed tracing over het hele datameer aangezet.
+
+00:00:49.250 --> 00:00:53.620
+Het leidde terug naar hetzelfde meer, precies wat we willen in een gesloten lus.
+
+00:00:53.620 --> 00:00:57.040
+Ik heb zero trust overwogen voor de observability-laag.
+
+00:00:57.040 --> 00:01:01.540
+Maar als we die nul procent vertrouwen, kunnen we met het dashboard niet bewijzen dat hij werkt.
+
+00:01:01.540 --> 00:01:04.540
+Ik heb ook de frontend losgekoppeld van de backend.
+
+00:01:04.540 --> 00:01:09.000
+Nu kunnen beide kanten onafhankelijk opleveren. Dat is fullstackwerk.
+
+00:01:09.000 --> 00:01:11.830
+Vanuit stakeholderperspectief heb ik de rollback afgestemd
+
+00:01:11.830 --> 00:01:15.000
+en draagvlak gekregen van iedereen in de mail die niet reageerde.
+
+00:01:15.000 --> 00:01:16.750
+Daarna heb ik het laaghangend fruit offline gehaald
+
+00:01:16.750 --> 00:01:19.250
+zodat we erop terug kunnen komen en het op schaal kunnen benutten.
+
+00:01:19.250 --> 00:01:21.540
+We zijn op de roadmap naar links geschoven.
+
+00:01:21.540 --> 00:01:25.790
+Dat zette ons in de verkeerde zwembaan, dus plande ik een breakout om de roadmap te verplaatsen.
+
+00:01:25.790 --> 00:01:28.620
+Ik heb de waardestroom gekoppeld aan onze poolster.
+
+00:01:28.620 --> 00:01:32.750
+De poolster heeft nog niet getekend, maar het staat op de agenda van de stuurgroep.
+
+00:01:32.750 --> 00:01:36.460
+Ik heb ook een managementsamenvatting van de managementsamenvatting gestuurd.
+
+00:01:36.460 --> 00:01:40.790
+Zo had de leiding één bron die ze in twee verschillende formaten konden doorsturen.
+
+00:01:40.790 --> 00:01:45.500
+Aan overheidskant heb ik een openbare inspraakperiode geopend voor de interne workflow.
+
+00:01:45.500 --> 00:01:48.500
+We wachten op richtlijnen of die openbaar moet zijn.
+
+00:01:48.500 --> 00:01:52.710
+Ik heb de begrotingstekst naast het bewaarschema voor archieven gelegd.
+
+00:01:52.710 --> 00:01:56.790
+Die hebben verschillende boekjaren, dus heb ik het geëscaleerd naar de eigenaar van de agenda.
+
+00:01:56.790 --> 00:02:00.170
+Dan is er nog het intergemeentelijk convenant.
+
+00:02:00.170 --> 00:02:04.540
+Er zit maar één instantie in de vergadering, dus heb ik het van ons aan onszelf opgesteld.
+
+00:02:04.540 --> 00:02:09.080
+Ik heb het concept in de governance-pijplijn gezet in afwachting van een bevoegdheidsbesluit.
+
+00:02:09.080 --> 00:02:12.210
+Governance stuurde het naar mij terug voor een onafhankelijke beoordeling.
+
+00:02:12.210 --> 00:02:15.540
+Tot slot heb ik een voorlopige vrijstelling voor de vrijstelling ingediend.
+
+00:02:15.540 --> 00:02:19.120
+Daarmee kunnen we verder met de beoordeling of we de beoordeling kunnen starten.
+
+00:02:19.120 --> 00:02:24.210
+En na dat alles, Ruchie, ligt dit bij jou omdat je niet duidelijk was.

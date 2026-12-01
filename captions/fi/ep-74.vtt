@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Aloitamme tänään aikaisin, kello seitsemän, koska Brainilla on ilmoitus.
+
+00:00:08.420 --> 00:00:13.580
+Eroaako hän? Juhlitaanko, vai odotetaanko, kunnes se on kirjallisena?
+
+00:00:13.580 --> 00:00:18.920
+Ensin: tässä Will, uusi kehittäjämme, ja Valerie, hänen esihenkilönsä.
+
+00:00:18.920 --> 00:00:25.420
+Valerien toinen työntekijä, P-Sizzle, on tänään poissa toimistolta. Hän palaa huomenna.
+
+00:00:25.420 --> 00:00:30.000
+Kyllä. Ja mitä Brain sitten ilmoittaakin, olen täysin sen takana.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzlellä on taiteilijanimi.
+
+00:00:32.380 --> 00:00:37.580
+Valerie saa ennakkoluvan olla samaa mieltä. Vahva perehdytys tähän mennessä.
+
+00:00:37.580 --> 00:00:44.960
+Tänään käynnistämme uuden, korkean prioriteetin aloitteen tuodaksemme kokonaisen sukupolven työturvallisuusdataa tulevaisuuteen.
+
+00:00:44.960 --> 00:00:48.920
+Varaan siihen kaksi päivää. Ehkä yhden.
+
+00:00:48.920 --> 00:00:56.120
+Will, siirrät OSHA-datamme vanhasta Microsoft Access 1.0 -tietokannasta SQL Server 2025:een.
+
+00:00:56.120 --> 00:00:59.380
+Siinä käytetään uutta teknologiaa nimeltä sumea merkkijonohaku.
+
+00:00:59.380 --> 00:01:05.790
+Sumea haku. Vihdoin tietokantaominaisuus, joka ymmärtää Brainin vaatimukset.
+
+00:01:05.790 --> 00:01:12.500
+Selitän datan siirron. Ensin vanhan datan on kuljettava sumean todellisuuskerroksen läpi.
+
+00:01:12.500 --> 00:01:16.790
+Säilytämme sen, mitä tapahtui, siirtämällä sen paikkaan, jossa se olisi voinut tapahtua toisin.
+
+00:01:16.790 --> 00:01:21.710
+Sitten otamme kaikki nimet, jotka voivat tarkoittaa samaa paikkaa, ja annamme niille luottamuspisteet.
+
+00:01:21.710 --> 00:01:27.250
+Sata prosenttia tarkoittaa samaa paikkaa. Satakymmenen tarkoittaa, että johto on samaa mieltä.
+
+00:01:27.250 --> 00:01:32.120
+Jos kaksi osumaa on tasan, käytämme sitä, joka tulee ensin strategisissa prioriteeteissamme.
+
+00:01:32.120 --> 00:01:36.290
+Tietokanta kutsuu sitä indeksiksi. Minä kutsun sitä linjaukseksi.
+
+00:01:36.290 --> 00:01:39.290
+Puuttuvat rivit käyvät läpi likimääräisen rekonstruktion.
+
+00:01:39.290 --> 00:01:44.620
+Jos emme löydä alkuperäistä häiriötä, luomme osuman häiriölle, jonka olisimme löytäneet, jos se olisi ollut siellä.
+
+00:01:44.620 --> 00:01:47.750
+Normalisoimme päivämäärät tilikalenterin mukaan.
+
+00:01:47.750 --> 00:01:53.080
+Jokainen raportointikauden ulkopuolinen häiriö on historiallisesti tarkka mutta operatiivisesti ennenaikainen.
+
+00:01:53.080 --> 00:01:59.120
+Kaksoiskappaleet ovat eri asia. Säilytämme yhden kirjausketjua ja yhden esitystä varten.
+
+00:01:59.120 --> 00:02:03.420
+Jos kopiot ovat ristiriidassa, luokittelemme ne kahdeksi riippumattomaksi lähteeksi.
+
+00:02:03.420 --> 00:02:09.290
+Rakensimme myös palautuspolun. Jos uusi versio ei vastaa vanhaa dataa, vieritämme vanhaa dataa eteenpäin,
+
+00:02:09.290 --> 00:02:11.420
+kunnes se on samaa mieltä uuden version kanssa.
+
+00:02:11.420 --> 00:02:17.210
+Validointia varten vertaamme siirrettyjä summia tavoitesummiin, jotka tuotimme siirrosta.
+
+00:02:17.210 --> 00:02:21.250
+Osumaprosentti on erinomainen, kunhan kukaan ei tuo toista mielipidettä.
+
+00:02:21.250 --> 00:02:25.170
+Kaikesta, mikä yhä epäonnistuu tarkistuksessa, tulee dokumentoitu poikkeus.
+
+00:02:25.170 --> 00:02:31.460
+Kun poikkeus on dokumentoitu, sitä ei enää lasketa odottamattomaksi, ja voimme merkitä sen odotetuksi käytökseksi.
+
+00:02:31.460 --> 00:02:34.420
+Sitä tarkoitamme uuden perustason luomisella.
+
+00:02:34.420 --> 00:02:41.170
+Otamme vanhat tosiasiat, sumennamme ne ja ylennämme parhaiten sopivan version tuotantoon historialliseksi tallenteeksi.
+
+00:02:41.170 --> 00:02:49.880
+Jos kaksi todellisuuden versiota kelpaa, valitsemme sen, jonka tiedostokoko on pienempi. Se on pakkausta, eikä tarkastajien tarvitse avata molempia.
+
+00:02:49.880 --> 00:02:55.830
+Puoli seitsemään mennessä tänä aamuna olin jo muokannut ja muuttanut Willin siirtoskriptiä kaksikymmentäkahdeksan kertaa.
+
+00:02:55.830 --> 00:02:59.250
+Olen lisännyt seitsemäntoista muutosta tämän palaverin alun jälkeen.
+
+00:02:59.250 --> 00:03:00.670
+Mutta en ole vielä edes aloittanut.
+
+00:03:00.670 --> 00:03:04.790
+En ole koskaan kuullut Microsoft Accessista. En ollut vielä syntynyt.
+
+00:03:04.790 --> 00:03:10.670
+Tervetuloa mukaan, Will. Neljäkymmentäviisi versiota ennen ensimmäistä riviäsi.
+
+00:03:10.670 --> 00:03:14.420
+Täällä sitä kutsutaan etumatkaksi.

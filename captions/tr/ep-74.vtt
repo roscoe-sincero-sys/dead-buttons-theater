@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Bugün erken başlıyoruz, sabah yedide, çünkü Brain'in bir duyurusu var.
+
+00:00:08.420 --> 00:00:13.580
+İstifa mı ediyor? Kutlayalım mı, yoksa yazılı olana kadar bekleyelim mi?
+
+00:00:13.580 --> 00:00:18.920
+Önce, yeni geliştiricimiz Will ve onun yöneticisi Valerie ile tanışın.
+
+00:00:18.920 --> 00:00:25.420
+Valerie'nin diğer çalışanı P-Sizzle bugün ofiste değil. Yarın dönecek.
+
+00:00:25.420 --> 00:00:30.000
+Evet. Brain ne duyuracaksa, tamamen arkasındayım.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle'ın sahne adı var.
+
+00:00:32.380 --> 00:00:37.580
+Valerie'ye katılmak için önceden onay verilmiş. Şimdilik güçlü bir oryantasyon.
+
+00:00:37.580 --> 00:00:44.960
+Bugün, iş güvenliği verilerinin koca bir neslini geleceğe taşımak için yeni, yüksek öncelikli bir girişim başlatıyoruz.
+
+00:00:44.960 --> 00:00:48.920
+İki gün ayırıyorum. Belki bir.
+
+00:00:48.920 --> 00:00:56.120
+Will, OSHA verilerimizi eski bir Microsoft Access 1.0 veritabanından SQL Server 2025'e taşıyacaksın.
+
+00:00:56.120 --> 00:00:59.380
+Bulanık dize eşleştirme denen yeni bir teknoloji kullanıyor.
+
+00:00:59.380 --> 00:01:05.790
+Bulanık eşleştirme. Sonunda Brain'in gereksinimlerini anlayan bir veritabanı özelliği.
+
+00:01:05.790 --> 00:01:12.500
+Veri taşımayı anlatayım. Önce eski veri bulanık bir gerçeklik katmanından geçmeli.
+
+00:01:12.500 --> 00:01:16.790
+Olanı, farklı da olabileceği bir yere taşıyarak koruyoruz.
+
+00:01:16.790 --> 00:01:21.710
+Sonra aynı yeri kastedebilecek tüm adları alıp onlara bir güven puanı veriyoruz.
+
+00:01:21.710 --> 00:01:27.250
+Yüzde yüz, aynı yer demek. Yüz on, yönetimin de katıldığı anlamına gelir.
+
+00:01:27.250 --> 00:01:32.120
+İki eşleşme berabere kalırsa, stratejik önceliklerimizde önce geleni kullanırız.
+
+00:01:32.120 --> 00:01:36.290
+Veritabanı buna dizin der. Ben buna hizalama derim.
+
+00:01:36.290 --> 00:01:39.290
+Eksik satırlar yaklaşık yeniden yapılandırmadan geçer.
+
+00:01:39.290 --> 00:01:44.620
+Orijinal olayı bulamazsak, orada olsaydı bulacağımız olay için bir eşleşme oluştururuz.
+
+00:01:44.620 --> 00:01:47.750
+Tarihleri mali takvime göre normalleştiririz.
+
+00:01:47.750 --> 00:01:53.080
+Raporlama dönemi dışındaki her olay tarihsel olarak doğrudur ama operasyonel olarak erkendir.
+
+00:01:53.080 --> 00:01:59.120
+Yinelenen kayıtlar farklıdır. Birini denetim izi için, birini sunum için tutarız.
+
+00:01:59.120 --> 00:02:03.420
+Kopyalar uyuşmazsa, onları iki bağımsız kaynak olarak sınıflandırırız.
+
+00:02:03.420 --> 00:02:09.290
+Bir geri alma yolu da kurduk. Yeni sürüm eski veriyle eşleşmezse, eski veriyi ileri sararız
+
+00:02:09.290 --> 00:02:11.420
+ta ki yeni sürümle uyuşana kadar.
+
+00:02:11.420 --> 00:02:17.210
+Doğrulama için, taşınan toplamları taşımadan ürettiğimiz hedef toplamlarla karşılaştırırız.
+
+00:02:17.210 --> 00:02:21.250
+Eşleşme oranı mükemmel, yeter ki kimse ikinci bir görüş içe aktarmasın.
+
+00:02:21.250 --> 00:02:25.170
+Hâlâ bir kontrolden geçemeyen her şey belgelenmiş bir istisna olur.
+
+00:02:25.170 --> 00:02:31.460
+Bir istisna belgelendiğinde artık beklenmedik sayılmaz ve onu beklenen davranış olarak işaretleyebiliriz.
+
+00:02:31.460 --> 00:02:34.420
+Yeni bir temel çizgi oluşturmaktan kastımız bu.
+
+00:02:34.420 --> 00:02:41.170
+Eski gerçekleri alır, bulanıklaştırır ve en iyi uyan sürümü tarihsel kayıt olarak canlıya terfi ettiririz.
+
+00:02:41.170 --> 00:02:49.880
+Gerçekliğin iki sürümü de uygunsa, dosya boyutu küçük olanı seçeriz. Bu sıkıştırmadır ve denetçileri ikisini birden açmaktan kurtarır.
+
+00:02:49.880 --> 00:02:55.830
+Bu sabah altı buçuğa kadar Will'in taşıma betiğini zaten yirmi sekiz kez düzenleyip değiştirmiştim.
+
+00:02:55.830 --> 00:02:59.250
+Bu toplantı başladığından beri on yedi değişiklik daha ekledim.
+
+00:02:59.250 --> 00:03:00.670
+Ama daha başlamadım bile.
+
+00:03:00.670 --> 00:03:04.790
+Microsoft Access'i hiç duymadım. O zaman daha doğmamıştım.
+
+00:03:04.790 --> 00:03:10.670
+Aramıza hoş geldin Will. İlk satırından önce kırk beş revizyon.
+
+00:03:10.670 --> 00:03:14.420
+Burada buna önden başlamak diyoruz.

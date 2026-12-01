@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+I'm here. I have the two test cases open.
+
+00:00:06.380 --> 00:00:09.080
+I deployed the hotfix at midnight.
+
+00:00:09.080 --> 00:00:12.420
+I emailed every executive to tell them I'd deployed it.
+
+00:00:12.420 --> 00:00:17.290
+It should be an easy fix. Ruchie explained it perfectly.
+
+00:00:17.290 --> 00:00:19.960
+Sure a five-year-old could understand it.
+
+00:00:19.960 --> 00:00:23.330
+We probably should've put one on the distribution list.
+
+00:00:23.330 --> 00:00:25.540
+The hotfix didn't work.
+
+00:00:25.540 --> 00:00:27.790
+Let me walk you through what I did.
+
+00:00:27.790 --> 00:00:30.120
+First, I rehydrated the service mesh at the edge
+
+00:00:30.120 --> 00:00:33.380
+so the container could negotiate its own definition of uptime.
+
+00:00:33.380 --> 00:00:35.420
+Then I put Kubernetes in charge of the cache
+
+00:00:35.420 --> 00:00:38.420
+and made the cache the system of record for Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+I moved the event bus to a serverless message queue.
+
+00:00:41.540 --> 00:00:45.170
+The queue didn't have any messages, so I scaled it horizontally.
+
+00:00:45.170 --> 00:00:49.250
+After that, I enabled distributed tracing across the data lake.
+
+00:00:49.250 --> 00:00:53.620
+It traced back to the same lake, which is exactly what we want in a closed loop.
+
+00:00:53.620 --> 00:00:57.040
+I did consider zero trust for the observability layer.
+
+00:00:57.040 --> 00:01:01.540
+But if we trust it zero percent, we can't use the dashboard to prove it's working.
+
+00:01:01.540 --> 00:01:04.540
+I also decoupled the front end from the back end.
+
+00:01:04.540 --> 00:01:09.000
+Now both ends can deliver independently. That's full-stack work.
+
+00:01:09.000 --> 00:01:11.830
+From a stakeholder perspective, I socialized the rollback
+
+00:01:11.830 --> 00:01:15.000
+and got buy-in from everyone on the email who didn't reply.
+
+00:01:15.000 --> 00:01:16.750
+Then I took the low-hanging fruit offline
+
+00:01:16.750 --> 00:01:19.250
+so we could circle back and leverage it at scale.
+
+00:01:19.250 --> 00:01:21.540
+We shifted left on the roadmap.
+
+00:01:21.540 --> 00:01:25.790
+That put us in the wrong swim lane, so I scheduled a breakout to move the roadmap.
+
+00:01:25.790 --> 00:01:28.620
+I mapped the value stream to our north star.
+
+00:01:28.620 --> 00:01:32.750
+The north star hasn't signed off yet, but it's on the steering committee agenda.
+
+00:01:32.750 --> 00:01:36.460
+I also sent an executive summary of the executive summary.
+
+00:01:36.460 --> 00:01:40.790
+That gave leadership a single source they could forward in two different formats.
+
+00:01:40.790 --> 00:01:45.500
+On the government side, I opened a public comment period for the internal workflow.
+
+00:01:45.500 --> 00:01:48.500
+We're waiting on guidance about whether it should be public.
+
+00:01:48.500 --> 00:01:52.710
+I checked the appropriations language against the records retention schedule.
+
+00:01:52.710 --> 00:01:56.790
+They're on different fiscal years, so I escalated it to the calendar owner.
+
+00:01:56.790 --> 00:02:00.170
+There's also the interagency memorandum of understanding.
+
+00:02:00.170 --> 00:02:04.540
+We only have one agency in the meeting, so I drafted it from us to ourselves.
+
+00:02:04.540 --> 00:02:09.080
+I put the draft in the governance pipeline pending a determination of jurisdiction.
+
+00:02:09.080 --> 00:02:12.210
+Governance routed it back to me for an independent review.
+
+00:02:12.210 --> 00:02:15.540
+Finally, I filed a provisional waiver for the waiver.
+
+00:02:15.540 --> 00:02:19.120
+That lets us proceed with the review of whether we can start the review.
+
+00:02:19.120 --> 00:02:24.210
+And after all that, Ruchie, this is on you for not being clear.

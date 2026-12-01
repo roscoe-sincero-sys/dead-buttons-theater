@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Vi starter tidlig i dag, klokka sju, fordi Brain har en kunngjøring.
+
+00:00:08.420 --> 00:00:13.580
+Slutter hun? Skal vi feire, eller vente til det er skriftlig?
+
+00:00:13.580 --> 00:00:18.920
+Først, møt Will, vår nye utvikler, og Valerie, lederen hans.
+
+00:00:18.920 --> 00:00:25.420
+Valeries andre ansatte, P-Sizzle, er ikke på kontoret i dag. Han er tilbake i morgen.
+
+00:00:25.420 --> 00:00:30.000
+Ja. Og hva enn Brain skal kunngjøre, stiller jeg meg helt bak det.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle får artistnavn.
+
+00:00:32.380 --> 00:00:37.580
+Valerie får forhåndsklarering til å være enig. Sterk onboarding så langt.
+
+00:00:37.580 --> 00:00:44.960
+I dag lanserer vi et nytt, høyt prioritert initiativ for å ta en hel generasjon HMS-data inn i framtiden.
+
+00:00:44.960 --> 00:00:48.920
+Jeg setter av to dager. Kanskje én.
+
+00:00:48.920 --> 00:00:56.120
+Will, du skal migrere OSHA-dataene våre fra en gammel Microsoft Access 1.0-database til SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Den bruker en ny teknologi som heter uskarp strengmatching.
+
+00:00:59.380 --> 00:01:05.790
+Uskarp matching. Endelig en databasefunksjon som forstår kravene til Brain.
+
+00:01:05.790 --> 00:01:12.500
+La meg forklare datamigrering. Først må de gamle dataene gjennom et uskarpt virkelighetslag.
+
+00:01:12.500 --> 00:01:16.790
+Vi bevarer det som skjedde ved å flytte det til et sted der det kunne ha skjedd annerledes.
+
+00:01:16.790 --> 00:01:21.710
+Så tar vi alle navnene som kan vise til samme sted og gir dem en tillitsscore.
+
+00:01:21.710 --> 00:01:27.250
+Hundre prosent betyr at det er samme sted. Hundre og ti betyr at ledelsen er enig.
+
+00:01:27.250 --> 00:01:32.120
+Hvis to treff står likt, bruker vi det som kommer først i de strategiske prioriteringene våre.
+
+00:01:32.120 --> 00:01:36.290
+Databasen kaller det en indeks. Jeg kaller det forankring.
+
+00:01:36.290 --> 00:01:39.290
+Manglende rader går gjennom tilnærmet rekonstruksjon.
+
+00:01:39.290 --> 00:01:44.620
+Hvis vi ikke finner den opprinnelige hendelsen, lager vi et treff for hendelsen vi ville ha funnet hvis den var der.
+
+00:01:44.620 --> 00:01:47.750
+Vi normaliserer datoene mot regnskapskalenderen.
+
+00:01:47.750 --> 00:01:53.080
+Enhver hendelse utenfor rapporteringsperioden er historisk korrekt, men operativt for tidlig.
+
+00:01:53.080 --> 00:01:59.120
+Duplikater er annerledes. Vi beholder én for revisjonssporet og én for presentasjonen.
+
+00:01:59.120 --> 00:02:03.420
+Hvis kopiene er uenige, klassifiserer vi dem som to uavhengige kilder.
+
+00:02:03.420 --> 00:02:09.290
+Vi har også laget en tilbakerullingsvei. Hvis den nye versjonen ikke stemmer med de gamle dataene, ruller vi de gamle dataene framover
+
+00:02:09.290 --> 00:02:11.420
+til de stemmer med den nye versjonen.
+
+00:02:11.420 --> 00:02:17.210
+Til validering sammenligner vi de migrerte totalene med måltotalene vi genererte fra migreringen.
+
+00:02:17.210 --> 00:02:21.250
+Treffraten er utmerket, så lenge ingen importerer en annen mening.
+
+00:02:21.250 --> 00:02:25.170
+Alt som fortsatt feiler en kontroll, blir et dokumentert unntak.
+
+00:02:25.170 --> 00:02:31.460
+Når et unntak er dokumentert, regnes det ikke lenger som uventet, og vi kan merke det som forventet atferd.
+
+00:02:31.460 --> 00:02:34.420
+Det er det vi mener med å lage en ny baseline.
+
+00:02:34.420 --> 00:02:41.170
+Vi tar de gamle fakta, gjør dem uskarpe og forfremmer den best tilpassede versjonen til produksjon som historisk dokumentasjon.
+
+00:02:41.170 --> 00:02:49.880
+Hvis to versjoner av virkeligheten kvalifiserer, velger vi den med minst filstørrelse. Det er komprimering, og det sparer revisorene for å åpne begge.
+
+00:02:49.880 --> 00:02:55.830
+Klokka halv sju i morges hadde jeg allerede redigert og endret migreringsskriptet til Will tjueåtte ganger.
+
+00:02:55.830 --> 00:02:59.250
+Jeg har lagt til sytten endringer til siden møtet startet.
+
+00:02:59.250 --> 00:03:00.670
+Men jeg har ikke begynt ennå.
+
+00:03:00.670 --> 00:03:04.790
+Jeg har aldri hørt om Microsoft Access. Jeg var ikke født ennå.
+
+00:03:04.790 --> 00:03:10.670
+Velkommen om bord, Will. Førtifem revisjoner før din første linje.
+
+00:03:10.670 --> 00:03:14.420
+Her kaller vi det et forsprang.

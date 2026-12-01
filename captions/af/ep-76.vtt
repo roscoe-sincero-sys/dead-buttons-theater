@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Span, ek het 'n belangrike aankondiging.
+
+00:00:04.880 --> 00:00:06.250
+Ag, nee.
+
+00:00:06.250 --> 00:00:11.500
+Almal demp. Ek wil 'n skoon opname hê van die oomblik wat dit 'n projek word.
+
+00:00:11.500 --> 00:00:15.620
+Vandag onderneem ons 'n historiese modernisering van die county-tabel.
+
+00:00:15.620 --> 00:00:22.500
+Ons gaan county-data van die Amerikaanse sensus invoer en elke county in Amerika in lyn bring met ons databasis.
+
+00:00:22.500 --> 00:00:29.670
+Daar is egter 'n krisis. Ons primêre sleutel van drie karakters kan net duisend unieke rye hou.
+
+00:00:29.670 --> 00:00:34.670
+Ons het drieduisend nodig. Tweeduisend counties gaan nêrens hê om heen te gaan nie.
+
+00:00:34.670 --> 00:00:45.170
+Duisend as jy net syfers gebruik. As jy letters en nommers toelaat, gee drie karakters jou 46 656 kombinasies.
+
+00:00:45.170 --> 00:00:49.960
+As 'n volstapelontwikkelaar weet ek dit. Ons gaan veranderinge maak.
+
+00:00:49.960 --> 00:00:54.290
+Ons hou die laaste drie syfers van die sensuskode in die primêre sleutelveld.
+
+00:00:54.290 --> 00:01:00.620
+Die eerste twee syfers gaan in die staatveld. Nou kan twee state albei county 001 hê.
+
+00:01:00.620 --> 00:01:08.460
+So elke keer as jy 'n ander tabel aan hierdie een koppel, pas die primêre sleutel en die staat. Jy sal albei nodig hê om te sê watter county jy bedoel.
+
+00:01:08.460 --> 00:01:15.330
+Dan sit ons daardie selfde drie syfers in die County-veld. County en Primary Key sal identiese waardes hê.
+
+00:01:15.330 --> 00:01:17.170
+Dis volstapelwerk.
+
+00:01:17.170 --> 00:01:25.710
+Goeie nuus. Ons het die duplikate uit die rye en in die kolomme geskuif. Die duplikate is baie bly oor die ekstra spasie.
+
+00:01:25.710 --> 00:01:29.170
+Ek wil graag drie ontwikkelaars voorstel wat ons gaan help.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+En Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron en Stevie Wonder, julle gaan die gestoorde prosedures en aansigte regmaak.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, jy gaan die verslae regmaak.
+
+00:01:41.880 --> 00:01:44.040
+Dit is 'n monumentale poging.
+
+00:01:44.040 --> 00:01:50.080
+Sterkte, nuwe span. As julle 'n join kry wat ek geskryf het, sê vir hom ek het gesê hy was vroeër gelukkig.
+
+00:01:50.080 --> 00:01:57.250
+As ons die sensuswaardes in elk geval as sleutels gebruik, hoekom maak ons nie die sleutel vyf karakters wyd nie?
+
+00:01:57.250 --> 00:02:06.420
+'n County-FIPS-kode sluit reeds die twee staatsyfers en die drie county-syfers in. Hou net al vyf saam.
+
+00:02:06.420 --> 00:02:15.790
+Dan kan ons die volle kodes invoer en steeds op een veld koppel. Ons hoef nie elke join oor te skryf om twee velde te gebruik nie.
+
+00:02:15.790 --> 00:02:23.040
+En hierdie grootse plan wat ek gemaak het, mors? Ek is 'n volstapelontwikkelaar. Ek het al voorheen tabelle en kolomme gemaak.
+
+00:02:23.040 --> 00:02:32.670
+Ja, ons het die tabel met 800 kolomme gesien. Pragtige werk. Niemand gebruik dit nie, wat goeie nuus is vir die horisontale rolbalk.

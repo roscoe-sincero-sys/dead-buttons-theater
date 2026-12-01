@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Je suis là. J'ai ouvert les deux cas de test.
+
+00:00:06.380 --> 00:00:09.080
+J'ai déployé le correctif urgent à minuit.
+
+00:00:09.080 --> 00:00:12.420
+J'ai écrit à tous les dirigeants pour leur dire que je l'avais déployé.
+
+00:00:12.420 --> 00:00:17.290
+Ça devrait être facile à corriger. Ruchie l'a parfaitement expliqué.
+
+00:00:17.290 --> 00:00:19.960
+Un enfant de cinq ans comprendrait.
+
+00:00:19.960 --> 00:00:23.330
+On aurait sans doute dû en mettre un sur la liste de diffusion.
+
+00:00:23.330 --> 00:00:25.540
+Le correctif urgent n'a pas marché.
+
+00:00:25.540 --> 00:00:27.790
+Laissez-moi vous expliquer ce que j'ai fait.
+
+00:00:27.790 --> 00:00:30.120
+D'abord, j'ai réhydraté le service mesh en périphérie
+
+00:00:30.120 --> 00:00:33.380
+pour que le conteneur puisse négocier sa propre définition de la disponibilité.
+
+00:00:33.380 --> 00:00:35.420
+Puis j'ai confié le cache à Kubernetes
+
+00:00:35.420 --> 00:00:38.420
+et j'ai fait du cache le système de référence de Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+J'ai déplacé le bus d'événements vers une file de messages serverless.
+
+00:00:41.540 --> 00:00:45.170
+La file n'avait aucun message, alors je l'ai mise à l'échelle horizontalement.
+
+00:00:45.170 --> 00:00:49.250
+Ensuite, j'ai activé le traçage distribué sur tout le lac de données.
+
+00:00:49.250 --> 00:00:53.620
+Ça remontait au même lac, ce qui est exactement ce qu'on veut dans une boucle fermée.
+
+00:00:53.620 --> 00:00:57.040
+J'ai bien envisagé le zero trust pour la couche d'observabilité.
+
+00:00:57.040 --> 00:01:01.540
+Mais si on lui fait confiance à zéro pour cent, on ne peut pas prouver avec le tableau de bord qu'elle fonctionne.
+
+00:01:01.540 --> 00:01:04.540
+J'ai aussi découplé le front-end du back-end.
+
+00:01:04.540 --> 00:01:09.000
+Maintenant, les deux bouts peuvent livrer indépendamment. C'est du travail full stack.
+
+00:01:09.000 --> 00:01:11.830
+Du point de vue des parties prenantes, j'ai fait circuler le retour arrière
+
+00:01:11.830 --> 00:01:15.000
+et j'ai obtenu l'adhésion de tous ceux du mail qui n'ont pas répondu.
+
+00:01:15.000 --> 00:01:16.750
+Ensuite, j'ai mis hors ligne les gains rapides
+
+00:01:16.750 --> 00:01:19.250
+pour qu'on puisse y revenir et les exploiter à grande échelle.
+
+00:01:19.250 --> 00:01:21.540
+On a fait du shift left sur la feuille de route.
+
+00:01:21.540 --> 00:01:25.790
+Ça nous a mis dans le mauvais couloir, alors j'ai planifié un atelier pour déplacer la feuille de route.
+
+00:01:25.790 --> 00:01:28.620
+J'ai aligné la chaîne de valeur sur notre étoile polaire.
+
+00:01:28.620 --> 00:01:32.750
+L'étoile polaire n'a pas encore validé, mais c'est à l'ordre du jour du comité de pilotage.
+
+00:01:32.750 --> 00:01:36.460
+J'ai aussi envoyé une synthèse de la synthèse.
+
+00:01:36.460 --> 00:01:40.790
+Ça a donné à la direction une source unique à transférer dans deux formats différents.
+
+00:01:40.790 --> 00:01:45.500
+Côté administration, j'ai ouvert une consultation publique sur le processus interne.
+
+00:01:45.500 --> 00:01:48.500
+On attend des directives pour savoir s'il doit être public.
+
+00:01:48.500 --> 00:01:52.710
+J'ai comparé le texte des crédits budgétaires au calendrier de conservation des archives.
+
+00:01:52.710 --> 00:01:56.790
+Ils n'ont pas le même exercice, alors j'ai fait remonter ça au propriétaire du calendrier.
+
+00:01:56.790 --> 00:02:00.170
+Il y a aussi le protocole d'accord interagences.
+
+00:02:00.170 --> 00:02:04.540
+On n'a qu'une seule agence à la réunion, alors je l'ai rédigé de nous à nous-mêmes.
+
+00:02:04.540 --> 00:02:09.080
+J'ai mis le projet dans le circuit de gouvernance en attendant qu'on détermine la compétence.
+
+00:02:09.080 --> 00:02:12.210
+La Gouvernance me l'a renvoyé pour un examen indépendant.
+
+00:02:12.210 --> 00:02:15.540
+Enfin, j'ai déposé une dérogation provisoire pour la dérogation.
+
+00:02:15.540 --> 00:02:19.120
+Ça nous permet de poursuivre l'examen de la question de savoir si on peut commencer l'examen.
+
+00:02:19.120 --> 00:02:24.210
+Et après tout ça, Ruchie, c'est ta faute, tes explications n'étaient pas claires.

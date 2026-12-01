@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Ich bin da. Ich habe die beiden Testfälle offen.
+
+00:00:06.380 --> 00:00:09.080
+Ich habe den Hotfix um Mitternacht ausgerollt.
+
+00:00:09.080 --> 00:00:12.420
+Ich habe allen Führungskräften gemailt, dass ich ihn ausgerollt habe.
+
+00:00:12.420 --> 00:00:17.290
+Das sollte ein einfacher Fix sein. Ruchie hat es perfekt erklärt.
+
+00:00:17.290 --> 00:00:19.960
+Das hätte ein fünfjähriges Kind verstanden.
+
+00:00:19.960 --> 00:00:23.330
+Wir hätten wohl eins auf den Verteiler setzen sollen.
+
+00:00:23.330 --> 00:00:25.540
+Der Hotfix hat nicht funktioniert.
+
+00:00:25.540 --> 00:00:27.790
+Ich erkläre euch, was ich gemacht habe.
+
+00:00:27.790 --> 00:00:30.120
+Zuerst habe ich das Service Mesh am Edge rehydriert,
+
+00:00:30.120 --> 00:00:33.380
+damit der Container seine eigene Definition von Uptime aushandeln kann.
+
+00:00:33.380 --> 00:00:35.420
+Dann habe ich Kubernetes die Verantwortung für den Cache übertragen
+
+00:00:35.420 --> 00:00:38.420
+und den Cache zum führenden System für Kubernetes gemacht.
+
+00:00:38.420 --> 00:00:41.540
+Ich habe den Event Bus in eine serverlose Message Queue verlegt.
+
+00:00:41.540 --> 00:00:45.170
+Die Queue hatte keine Nachrichten, also habe ich sie horizontal skaliert.
+
+00:00:45.170 --> 00:00:49.250
+Danach habe ich verteiltes Tracing über den ganzen Data Lake aktiviert.
+
+00:00:49.250 --> 00:00:53.620
+Es führte zurück zum selben Lake, genau das wollen wir in einem geschlossenen Kreislauf.
+
+00:00:53.620 --> 00:00:57.040
+Ich habe Zero Trust für die Observability-Schicht erwogen.
+
+00:00:57.040 --> 00:01:01.540
+Aber wenn wir ihr null Prozent vertrauen, können wir mit dem Dashboard nicht beweisen, dass sie funktioniert.
+
+00:01:01.540 --> 00:01:04.540
+Außerdem habe ich das Frontend vom Backend entkoppelt.
+
+00:01:04.540 --> 00:01:09.000
+Jetzt können beide Enden unabhängig liefern. Das ist Full-Stack-Arbeit.
+
+00:01:09.000 --> 00:01:11.830
+Aus Stakeholder-Sicht habe ich den Rollback kommuniziert
+
+00:01:11.830 --> 00:01:15.000
+und das Buy-in von allen im Mailverteiler geholt, die nicht geantwortet haben.
+
+00:01:15.000 --> 00:01:16.750
+Dann habe ich die tief hängenden Früchte offline genommen,
+
+00:01:16.750 --> 00:01:19.250
+damit wir später darauf zurückkommen und sie skaliert nutzen können.
+
+00:01:19.250 --> 00:01:21.540
+Wir haben auf der Roadmap nach links verschoben.
+
+00:01:21.540 --> 00:01:25.790
+Das hat uns auf die falsche Bahn gebracht, also habe ich einen Breakout angesetzt, um die Roadmap zu verschieben.
+
+00:01:25.790 --> 00:01:28.620
+Ich habe den Value Stream auf unseren Nordstern abgebildet.
+
+00:01:28.620 --> 00:01:32.750
+Der Nordstern hat noch nicht abgezeichnet, steht aber auf der Agenda des Lenkungsausschusses.
+
+00:01:32.750 --> 00:01:36.460
+Ich habe auch eine Zusammenfassung der Management-Zusammenfassung verschickt.
+
+00:01:36.460 --> 00:01:40.790
+Damit hatte die Führung eine einzige Quelle, die sie in zwei verschiedenen Formaten weiterleiten konnte.
+
+00:01:40.790 --> 00:01:45.500
+Auf Behördenseite habe ich eine öffentliche Kommentierungsfrist für den internen Workflow eröffnet.
+
+00:01:45.500 --> 00:01:48.500
+Wir warten auf eine Richtlinie, ob er öffentlich sein soll.
+
+00:01:48.500 --> 00:01:52.710
+Ich habe die Haushaltsformulierung mit dem Aufbewahrungsplan abgeglichen.
+
+00:01:52.710 --> 00:01:56.790
+Die laufen auf unterschiedlichen Geschäftsjahren, also habe ich es an die Kalenderverantwortlichen eskaliert.
+
+00:01:56.790 --> 00:02:00.170
+Dann gibt es noch die behördenübergreifende Absichtserklärung.
+
+00:02:00.170 --> 00:02:04.540
+Wir haben nur eine Behörde im Meeting, also habe ich sie von uns an uns selbst aufgesetzt.
+
+00:02:04.540 --> 00:02:09.080
+Ich habe den Entwurf in die Governance-Pipeline gegeben, bis die Zuständigkeit geklärt ist.
+
+00:02:09.080 --> 00:02:12.210
+Die Governance hat ihn mir zur unabhängigen Prüfung zurückgeschickt.
+
+00:02:12.210 --> 00:02:15.540
+Zuletzt habe ich eine vorläufige Ausnahme für die Ausnahme beantragt.
+
+00:02:15.540 --> 00:02:19.120
+Damit können wir mit der Prüfung fortfahren, ob wir die Prüfung beginnen können.
+
+00:02:19.120 --> 00:02:24.210
+Und nach alldem, Ruchie, liegt das an dir, weil du dich nicht klar ausgedrückt hast.

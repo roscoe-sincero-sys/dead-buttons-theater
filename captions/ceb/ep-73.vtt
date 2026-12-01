@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Mao ni ang daan nga paagi. Pilion nako kining file ug i-click ang Copy.
+
+00:00:07.170 --> 00:00:10.540
+Moadto ko sa folder nga gusto nako ug i-click ang Paste.
+
+00:00:10.540 --> 00:00:14.210
+Karon naa nay kopya dinhi ug naa gihapon didto ang daan nga file.
+
+00:00:14.210 --> 00:00:19.790
+Parehas nga file, bag-ong paagi. I-click nako ang Initiate Duplication Request.
+
+00:00:19.790 --> 00:00:25.330
+Pilion nako ang samang folder. Grey ang Submit for Placement Review.
+
+00:00:25.330 --> 00:00:27.330
+Wala gyud moabot didto ang kopya.
+
+00:00:27.330 --> 00:00:32.170
+Gusto nila og usa ka file dinhi ug lain nga parehas niini didto.
+
+00:00:32.170 --> 00:00:36.670
+Magpabilin ang unang file kon asa kini. Mao ra na.
+
+00:00:36.670 --> 00:00:39.920
+Ang bag-ong workflow mohimo og Jira ticket pinaagi sa pag-convert sa clipboard event
+
+00:00:39.920 --> 00:00:42.880
+ngadto sa cloud-native nga deliverable nga adunay kaugalingong backlog.
+
+00:00:42.880 --> 00:00:46.540
+Ang pag-submit sa Jira ticket moagi niini sa governance pipeline.
+
+00:00:46.540 --> 00:00:49.920
+Ang payload mobalhin gikan sa pending submission ngadto sa submitted pending.
+
+00:00:49.920 --> 00:00:53.210
+Dayon i-load-balance nato ang ticket sa atong mga resource.
+
+00:00:53.210 --> 00:00:56.420
+Usa ra ang resource, busa i-assign kini sa Jira kang Pinky.
+
+00:00:56.420 --> 00:00:59.330
+Busa ako ang makakuha og ticket ug wala gihapon silay file?
+
+00:00:59.330 --> 00:01:03.750
+Mag-poll ta ani. Unsang bersyon ang gusto sa mga user?
+
+00:01:03.750 --> 00:01:08.830
+Copy ug paste, o Initiate Duplication Request ug Submit for Placement Review?
+
+00:01:08.830 --> 00:01:13.540
+Upat para sa copy ug paste. Zero para sa bag-ong bersyon.
+
+00:01:13.540 --> 00:01:18.290
+Zero nga boto. Mag-file unta ko og ticket aron mahibal-an asa miadto ang suporta niini,
+
+00:01:18.290 --> 00:01:21.170
+pero daghan na kaayog trabaho si Pinky.

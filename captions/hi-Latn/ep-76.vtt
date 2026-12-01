@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, mujhe ek zaroori announcement karni hai.
+
+00:00:04.880 --> 00:00:06.250
+Arre baap re.
+
+00:00:06.250 --> 00:00:11.500
+Sab mute karo. Mujhe us pal ki saaf recording chahiye jab yeh ek project banta hai.
+
+00:00:11.500 --> 00:00:15.620
+Aaj hum county table ka ek historic modernization shuru kar rahe hain.
+
+00:00:15.620 --> 00:00:22.500
+Hum United States Census se county data import karenge aur America ki har county ko apne database ke saath align karenge.
+
+00:00:22.500 --> 00:00:29.670
+Par ek crisis hai. Humari three-character primary key mein sirf ek hazaar unique rows aa sakti hain.
+
+00:00:29.670 --> 00:00:34.670
+Humein teen hazaar chahiye. Do hazaar counties ke paas jaane ko koi jagah nahi bachegi.
+
+00:00:34.670 --> 00:00:45.170
+Ek hazaar, agar sirf digits use karein. Letters aur numbers dono chalein, toh teen characters se 46,656 combinations bante hain.
+
+00:00:45.170 --> 00:00:49.960
+Ek full stack developer hone ke naate, mujhe yeh pata hai. Hum changes karne wale hain.
+
+00:00:49.960 --> 00:00:54.290
+Hum Census code ke aakhri teen digits primary key field mein rakhenge.
+
+00:00:54.290 --> 00:01:00.620
+Pehle do digits state field mein jaayenge. Ab do states mein dono ki county 001 ho sakti hai.
+
+00:01:00.620 --> 00:01:08.460
+Toh jab bhi tum koi aur table isse join karo, primary key aur state dono match karo. Kaunsi county hai yeh batane ke liye dono chahiye.
+
+00:01:08.460 --> 00:01:15.330
+Phir hum wahi teen digits County field mein daalenge. County aur Primary Key mein ek jaisi values hongi.
+
+00:01:15.330 --> 00:01:17.170
+Yeh full stack kaam hai.
+
+00:01:17.170 --> 00:01:25.710
+Achhi khabar. Humne duplicates ko rows se nikaal ke columns mein daal diya hai. Duplicates extra space se bahut khush hain.
+
+00:01:25.710 --> 00:01:29.170
+Main teen developers se milwana chahti hoon jo humari madad karenge.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Aur Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron, aur Stevie Wonder, tum log stored procedures aur views theek karoge.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, reports tumhare zimme.
+
+00:01:41.880 --> 00:01:44.040
+Yeh ek monumental effort hai.
+
+00:01:44.040 --> 00:01:50.080
+Good luck, nayi team. Agar koi join mile jo maine likha tha, toh use batana ki maine kaha tha woh kabhi khush hua karta tha.
+
+00:01:50.080 --> 00:01:57.250
+Agar hum Census values ko hi keys bana rahe hain, toh key ko paanch characters wide kyun na karein?
+
+00:01:57.250 --> 00:02:06.420
+County FIPS code mein pehle se state ke do digits aur county ke teen digits hote hain. Bas paanchon saath rakho.
+
+00:02:06.420 --> 00:02:15.790
+Phir hum poore codes import kar sakte hain aur phir bhi ek hi field pe join kar sakte hain. Har join ko do fields ke liye dobara likhne se bach jaayenge.
+
+00:02:15.790 --> 00:02:23.040
+Aur meri banayi is grand scheme ko barbaad karein? Main full stack developer hoon. Maine pehle bhi tables aur columns banaye hain.
+
+00:02:23.040 --> 00:02:32.670
+Haan, humne 800-column wali table dekhi hai. Shaandaar kaam. Koi use use nahi karta, jo horizontal scroll bar ke liye badhiya khabar hai.

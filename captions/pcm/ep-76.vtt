@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, I get important announcement.
+
+00:00:04.880 --> 00:00:06.250
+Chai.
+
+00:00:06.250 --> 00:00:11.500
+Everybody mute. I want clean recording of di moment wey dis one go turn project.
+
+00:00:11.500 --> 00:00:15.620
+Today, we dey do historic modernization of di county table.
+
+00:00:15.620 --> 00:00:22.500
+We go import county data from di United States Census and bring every county for America into alignment with our database.
+
+00:00:22.500 --> 00:00:29.670
+But crisis dey. Our three-character primary key fit hold only one thousand unique rows.
+
+00:00:29.670 --> 00:00:34.670
+We need three thousand. Two thousand counties wan dey without where to go.
+
+00:00:34.670 --> 00:00:45.170
+One thousand if you use only digits. If you allow letters and numbers, three characters go give you 46,656 combinations.
+
+00:00:45.170 --> 00:00:49.960
+As full stack developer, I know dis. We go make changes.
+
+00:00:49.960 --> 00:00:54.290
+We go keep di last three digits of di Census code for di primary key field.
+
+00:00:54.290 --> 00:01:00.620
+Di first two digits go enter di state field. Now two states fit both get county 001.
+
+00:01:00.620 --> 00:01:08.460
+So every time you join another table to dis one, match di primary key and di state. You go need both to know which county you mean.
+
+00:01:08.460 --> 00:01:15.330
+Then we go put dat same three digits for di County field. County and Primary Key go get di same values.
+
+00:01:15.330 --> 00:01:17.170
+Na full stack work be dat.
+
+00:01:17.170 --> 00:01:25.710
+Good news. We don move di duplicates comot from di rows enter di columns. Di duplicates dey very happy with di extra space.
+
+00:01:25.710 --> 00:01:29.170
+I wan introduce three developers wey go dey help us.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+And Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron, and Stevie Wonder, una go fix di stored procedures and views.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, you go fix di reports.
+
+00:01:41.880 --> 00:01:44.040
+Dis na monumental effort.
+
+00:01:44.040 --> 00:01:50.080
+Good luck, new team. If una find join wey I write, tell am say I talk say e bin dey happy before.
+
+00:01:50.080 --> 00:01:57.250
+If we dey use di Census values as keys anyway, why we no go make di key five characters wide?
+
+00:01:57.250 --> 00:02:06.420
+County FIPS code don already get di two state digits and di three county digits. Just keep all five together.
+
+00:02:06.420 --> 00:02:15.790
+Then we fit import di full codes and still join on one field. We fit skip to rewrite every join to use two fields.
+
+00:02:15.790 --> 00:02:23.040
+And waste dis big plan wey I make? I be full stack developer. I don make tables and columns before.
+
+00:02:23.040 --> 00:02:32.670
+Yes, we see di 800-column table. Fine work. Nobody dey use am, wey be great news for di horizontal scroll bar.

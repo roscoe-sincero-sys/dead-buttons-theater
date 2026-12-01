@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, A've an important announcement.
+
+00:00:04.880 --> 00:00:06.250
+Oh, michty.
+
+00:00:06.250 --> 00:00:11.500
+Awbody mute. A want a clean recordin o the moment this becomes a project.
+
+00:00:11.500 --> 00:00:15.620
+The day, we unnertak a historic modernization o the county table.
+
+00:00:15.620 --> 00:00:22.500
+We will import county data fae the United States Census an bring ilka county in America intae alignment wi oor database.
+
+00:00:22.500 --> 00:00:29.670
+There is, howiver, a crisis. Oor three-character primary key can haud only a thoosand unique rows.
+
+00:00:29.670 --> 00:00:34.670
+We need three thoosand. Twa thoosand counties are aboot tae hae naewhaur tae gang.
+
+00:00:34.670 --> 00:00:45.170
+A thoosand if ye only uise digits. If ye allow letters an nummers, three characters gie ye 46,656 combinations.
+
+00:00:45.170 --> 00:00:49.960
+As a full stack developer, A ken this. We will be makin chynges.
+
+00:00:49.960 --> 00:00:54.290
+We'll keep the last three digits o the Census code in the primary key field.
+
+00:00:54.290 --> 00:01:00.620
+The first twa digits gang in the state field. Nou twa states can baith hae county 001.
+
+00:01:00.620 --> 00:01:08.460
+Sae ilka time ye join anither table tae this ane, match the primary key an the state. Ye'll need baith tae tell which county ye mean.
+
+00:01:08.460 --> 00:01:15.330
+Syne we pit thae very same three digits in the County field. County an Primary Key will hae identical values.
+
+00:01:15.330 --> 00:01:17.170
+That's full stack wark.
+
+00:01:17.170 --> 00:01:25.710
+Guid news. We've muived the duplicates oot the rows an intae the columns. The duplicates are gey happy wi the extra space.
+
+00:01:25.710 --> 00:01:29.170
+A'd like tae introduce three developers that will be helpin us.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+An Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron, an Stevie Wonder, ye'll fix the stored procedures an views.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, ye'll fix the reports.
+
+00:01:41.880 --> 00:01:44.040
+This is a monumental effort.
+
+00:01:44.040 --> 00:01:50.080
+Guid luck, new team. If ye find a join A wrote, tell it A said it uised tae be happy.
+
+00:01:50.080 --> 00:01:57.250
+If we're uisin the Census values as keys onywey, hou come we dinnae mak the key five characters wide?
+
+00:01:57.250 --> 00:02:06.420
+A county FIPS code awready includes the twa state digits an the three county digits. Juist keep aw five thegither.
+
+00:02:06.420 --> 00:02:15.790
+Syne we can import the full codes an still join on ae field. We can skip rewritin ilka join tae uise twa fields.
+
+00:02:15.790 --> 00:02:23.040
+An waste this grand scheme A've made? A'm a full stack developer. A've made tables an columns afore.
+
+00:02:23.040 --> 00:02:32.670
+Aye, we saw the 800-column table. Bonnie wark. Naebody uises it, which is braw news for the horizontal scroll bar.

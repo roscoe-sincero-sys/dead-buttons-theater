@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Ecco il vecchio metodo. Scelgo questo file e clicco Copia.
+
+00:00:07.170 --> 00:00:10.540
+Vado nella cartella che voglio e clicco Incolla.
+
+00:00:10.540 --> 00:00:14.210
+Ora qui c'è una copia e il vecchio file è ancora lì.
+
+00:00:14.210 --> 00:00:19.790
+Stesso file, nuovo metodo. Clicco Avvia richiesta di duplicazione.
+
+00:00:19.790 --> 00:00:25.330
+Scelgo la stessa cartella. Invia per revisione del posizionamento è grigio.
+
+00:00:25.330 --> 00:00:27.330
+La copia non arriva mai.
+
+00:00:27.330 --> 00:00:32.170
+La gente vuole un file qui e un altro identico là.
+
+00:00:32.170 --> 00:00:36.670
+Il primo file resta dov'è. Tutto qui.
+
+00:00:36.670 --> 00:00:39.920
+Il nuovo flusso crea un ticket Jira convertendo un evento degli appunti
+
+00:00:39.920 --> 00:00:42.880
+in un deliverable cloud native con un proprio backlog.
+
+00:00:42.880 --> 00:00:46.540
+Inviare il ticket Jira lo instrada nella pipeline di governance.
+
+00:00:46.540 --> 00:00:49.920
+Il payload passa da invio in sospeso a inviato in sospeso.
+
+00:00:49.920 --> 00:00:53.210
+Poi bilanciamo il ticket tra le nostre risorse.
+
+00:00:53.210 --> 00:00:56.420
+C'è una sola risorsa, quindi Jira lo assegna a Pinky.
+
+00:00:56.420 --> 00:00:59.330
+Quindi io ricevo un ticket e loro continuano a non ricevere un file?
+
+00:00:59.330 --> 00:01:03.750
+Facciamo un sondaggio. Quale versione preferirebbero gli utenti?
+
+00:01:03.750 --> 00:01:08.830
+Copia e incolla, o Avvia richiesta di duplicazione e Invia per revisione del posizionamento?
+
+00:01:08.830 --> 00:01:13.540
+Quattro per copia e incolla. Zero per la nuova versione.
+
+00:01:13.540 --> 00:01:18.290
+Zero voti. Aprirei un ticket per capire dove è finito il suo sostegno,
+
+00:01:18.290 --> 00:01:21.170
+ma Pinky ha già abbastanza da fare.

@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Estoy aquí. Tengo abiertos los dos casos de prueba.
+
+00:00:06.380 --> 00:00:09.080
+Desplegué el hotfix a medianoche.
+
+00:00:09.080 --> 00:00:12.420
+Envié un correo a todos los directivos para decirles que lo había desplegado.
+
+00:00:12.420 --> 00:00:17.290
+Debería ser fácil de arreglar. Ruchie lo explicó perfectamente.
+
+00:00:17.290 --> 00:00:19.960
+Lo entendería un niño de cinco años.
+
+00:00:19.960 --> 00:00:23.330
+Quizá deberíamos haber puesto uno en la lista de distribución.
+
+00:00:23.330 --> 00:00:25.540
+El hotfix no funcionó.
+
+00:00:25.540 --> 00:00:27.790
+Os explico lo que hice.
+
+00:00:27.790 --> 00:00:30.120
+Primero, rehidraté la malla de servicios en el borde
+
+00:00:30.120 --> 00:00:33.380
+para que el contenedor pudiera negociar su propia definición de disponibilidad.
+
+00:00:33.380 --> 00:00:35.420
+Luego puse a Kubernetes a cargo de la caché
+
+00:00:35.420 --> 00:00:38.420
+e hice de la caché el sistema de registro de Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Moví el bus de eventos a una cola de mensajes serverless.
+
+00:00:41.540 --> 00:00:45.170
+La cola no tenía mensajes, así que la escalé horizontalmente.
+
+00:00:45.170 --> 00:00:49.250
+Después, activé el rastreo distribuido en todo el lago de datos.
+
+00:00:49.250 --> 00:00:53.620
+Rastreó hasta el mismo lago, que es justo lo que queremos en un circuito cerrado.
+
+00:00:53.620 --> 00:00:57.040
+Sí consideré confianza cero para la capa de observabilidad.
+
+00:00:57.040 --> 00:01:01.540
+Pero si confiamos en ella un cero por ciento, no podemos usar el panel para demostrar que funciona.
+
+00:01:01.540 --> 00:01:04.540
+También desacoplé el frontend del backend.
+
+00:01:04.540 --> 00:01:09.000
+Ahora ambos extremos pueden entregar de forma independiente. Eso es trabajo full stack.
+
+00:01:09.000 --> 00:01:11.830
+Desde la perspectiva de las partes interesadas, socialicé el rollback
+
+00:01:11.830 --> 00:01:15.000
+y obtuve la aprobación de todos los del correo que no respondieron.
+
+00:01:15.000 --> 00:01:16.750
+Luego desconecté la fruta madura
+
+00:01:16.750 --> 00:01:19.250
+para poder retomarla y aprovecharla a escala.
+
+00:01:19.250 --> 00:01:21.540
+Hicimos shift left en la hoja de ruta.
+
+00:01:21.540 --> 00:01:25.790
+Eso nos dejó en el carril equivocado, así que programé una sesión aparte para mover la hoja de ruta.
+
+00:01:25.790 --> 00:01:28.620
+Alineé la cadena de valor con nuestra estrella polar.
+
+00:01:28.620 --> 00:01:32.750
+La estrella polar aún no ha dado el visto bueno, pero está en el orden del día del comité directivo.
+
+00:01:32.750 --> 00:01:36.460
+También envié un resumen ejecutivo del resumen ejecutivo.
+
+00:01:36.460 --> 00:01:40.790
+Eso dio a la dirección una única fuente que podía reenviar en dos formatos distintos.
+
+00:01:40.790 --> 00:01:45.500
+En el lado gubernamental, abrí un periodo de comentarios públicos para el flujo de trabajo interno.
+
+00:01:45.500 --> 00:01:48.500
+Estamos esperando orientación sobre si debería ser público.
+
+00:01:48.500 --> 00:01:52.710
+Cotejé el texto de las asignaciones presupuestarias con el calendario de conservación de registros.
+
+00:01:52.710 --> 00:01:56.790
+Van por ejercicios fiscales distintos, así que lo escalé al responsable del calendario.
+
+00:01:56.790 --> 00:02:00.170
+También está el memorando de entendimiento interinstitucional.
+
+00:02:00.170 --> 00:02:04.540
+Solo hay una institución en la reunión, así que lo redacté de nosotros para nosotros mismos.
+
+00:02:04.540 --> 00:02:09.080
+Puse el borrador en el circuito de gobernanza a la espera de que se determine la competencia.
+
+00:02:09.080 --> 00:02:12.210
+Gobernanza me lo devolvió para una revisión independiente.
+
+00:02:12.210 --> 00:02:15.540
+Por último, presenté una exención provisional para la exención.
+
+00:02:15.540 --> 00:02:19.120
+Eso nos permite seguir con la revisión de si podemos empezar la revisión.
+
+00:02:19.120 --> 00:02:24.210
+Y después de todo eso, Ruchie, la culpa es tuya por no explicarlo con claridad.

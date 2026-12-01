@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Ania ko. Bukas na nako ang duha ka test case.
+
+00:00:06.380 --> 00:00:09.080
+Gi-deploy nako ang hotfix sa tungang gabii.
+
+00:00:09.080 --> 00:00:12.420
+Gi-email nako ang tanang executive aron isulti nga na-deploy na nako.
+
+00:00:12.420 --> 00:00:17.290
+Dali ra unta ni ayohon. Klaro kaayo ang pagpasabot ni Ruchie.
+
+00:00:17.290 --> 00:00:19.960
+Masabtan ni bisan sa lima ka tuig nga bata.
+
+00:00:19.960 --> 00:00:23.330
+Tingali angay unta tang nagbutang og usa sa distribution list.
+
+00:00:23.330 --> 00:00:25.540
+Wala molihok ang hotfix.
+
+00:00:25.540 --> 00:00:27.790
+Isaysay nako ninyo kon unsay akong gibuhat.
+
+00:00:27.790 --> 00:00:30.120
+Una, gi-rehydrate nako ang service mesh sa edge
+
+00:00:30.120 --> 00:00:33.380
+aron ang container makigsabot sa kaugalingon niyang depinisyon sa uptime.
+
+00:00:33.380 --> 00:00:35.420
+Dayon gipiyal nako sa Kubernetes ang cache
+
+00:00:35.420 --> 00:00:38.420
+ug gihimo nakong system of record sa Kubernetes ang cache.
+
+00:00:38.420 --> 00:00:41.540
+Gibalhin nako ang event bus ngadto sa serverless message queue.
+
+00:00:41.540 --> 00:00:45.170
+Walay mensahe ang queue, busa gi-scale nako kini horizontally.
+
+00:00:45.170 --> 00:00:49.250
+Human ana, gi-enable nako ang distributed tracing sa tibuok data lake.
+
+00:00:49.250 --> 00:00:53.620
+Nag-trace kini balik sa samang lake, nga mao gyud ang gusto nato sa closed loop.
+
+00:00:53.620 --> 00:00:57.040
+Gikonsiderar nako ang zero trust para sa observability layer.
+
+00:00:57.040 --> 00:01:01.540
+Pero kon zero percent ang atong pagsalig niini, dili nato magamit ang dashboard aron pamatud-an nga molihok kini.
+
+00:01:01.540 --> 00:01:04.540
+Gi-decouple pud nako ang front end gikan sa back end.
+
+00:01:04.540 --> 00:01:09.000
+Karon makahatod na nga independente ang duha ka tumoy. Full-stack nga trabaho na.
+
+00:01:09.000 --> 00:01:11.830
+Sa panan-aw sa stakeholder, gi-socialize nako ang rollback
+
+00:01:11.830 --> 00:01:15.000
+ug nakakuha og buy-in gikan sa tanan sa email nga wala mo-reply.
+
+00:01:15.000 --> 00:01:16.750
+Dayon gi-offline nako ang low-hanging fruit
+
+00:01:16.750 --> 00:01:19.250
+aron makabalik ta ug ma-leverage kini at scale.
+
+00:01:19.250 --> 00:01:21.540
+Nag-shift left ta sa roadmap.
+
+00:01:21.540 --> 00:01:25.790
+Nabutang ta sa sayop nga swim lane, busa nag-iskedyul ko og breakout aron ibalhin ang roadmap.
+
+00:01:25.790 --> 00:01:28.620
+Gi-map nako ang value stream sa atong north star.
+
+00:01:28.620 --> 00:01:32.750
+Wala pa mo-sign off ang north star, pero naa na kini sa agenda sa steering committee.
+
+00:01:32.750 --> 00:01:36.460
+Nagpadala pud ko og executive summary sa executive summary.
+
+00:01:36.460 --> 00:01:40.790
+Naghatag kana sa leadership og usa ka tinubdan nga ilang ma-forward sa duha ka lain-laing format.
+
+00:01:40.790 --> 00:01:45.500
+Sa bahin sa gobyerno, giablihan nako og public comment period ang internal workflow.
+
+00:01:45.500 --> 00:01:48.500
+Naghulat pa ta og giya kon kinahanglan ba kini nga publiko.
+
+00:01:48.500 --> 00:01:52.710
+Gisusi nako ang appropriations language batok sa records retention schedule.
+
+00:01:52.710 --> 00:01:56.790
+Lain-laig fiscal year sila, busa gi-escalate nako sa tag-iya sa calendar.
+
+00:01:56.790 --> 00:02:00.170
+Naa pud ang interagency memorandum of understanding.
+
+00:02:00.170 --> 00:02:04.540
+Usa ra ka ahensya ang naa sa meeting, busa gi-draft nako kini gikan nato ngadto sa atong kaugalingon.
+
+00:02:04.540 --> 00:02:09.080
+Gibutang nako ang draft sa governance pipeline samtang naghulat sa determinasyon sa hurisdiksyon.
+
+00:02:09.080 --> 00:02:12.210
+Gibalik kini sa Governance ngari nako para sa independent review.
+
+00:02:12.210 --> 00:02:15.540
+Sa katapusan, nag-file ko og provisional waiver para sa waiver.
+
+00:02:15.540 --> 00:02:19.120
+Makapadayon ta ana sa review kon makasugod ba ta sa review.
+
+00:02:19.120 --> 00:02:24.210
+Ug human sa tanan, Ruchie, ikaw ang sad-an kay dili ka klaro.

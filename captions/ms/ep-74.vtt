@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Kita mula awal hari ini, pukul tujuh pagi, sebab Brain ada pengumuman.
+
+00:00:08.420 --> 00:00:13.580
+Dia nak berhenti ke? Patut kita raikan, atau tunggu sampai ada hitam putih?
+
+00:00:13.580 --> 00:00:18.920
+Pertama, kenali Will, pembangun baharu kita, dan Valerie, penyelianya.
+
+00:00:18.920 --> 00:00:25.420
+Seorang lagi pekerja Valerie, P-Sizzle, tiada di pejabat hari ini. Dia balik esok.
+
+00:00:25.420 --> 00:00:30.000
+Ya. Dan apa pun yang Brain nak umumkan, saya sokong sepenuhnya.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle ada nama pentas.
+
+00:00:32.380 --> 00:00:37.580
+Valerie dapat kelulusan awal untuk bersetuju. Orientasi yang mantap setakat ini.
+
+00:00:37.580 --> 00:00:44.960
+Hari ini kita lancarkan inisiatif baharu berkeutamaan tinggi untuk membawa satu generasi data keselamatan tempat kerja ke masa depan.
+
+00:00:44.960 --> 00:00:48.920
+Saya peruntukkan dua hari. Mungkin satu.
+
+00:00:48.920 --> 00:00:56.120
+Will, awak akan pindahkan data OSHA kita daripada pangkalan data Microsoft Access 1.0 lama ke SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Ia guna teknologi baharu yang dipanggil padanan rentetan kabur.
+
+00:00:59.380 --> 00:01:05.790
+Padanan kabur. Akhirnya, ciri pangkalan data yang faham keperluan Brain.
+
+00:01:05.790 --> 00:01:12.500
+Biar saya terangkan pemindahan data. Pertama, data lama perlu melalui lapisan realiti kabur.
+
+00:01:12.500 --> 00:01:16.790
+Kita pelihara apa yang berlaku dengan memindahkannya ke tempat yang ia boleh berlaku secara berbeza.
+
+00:01:16.790 --> 00:01:21.710
+Kemudian kita ambil semua nama yang mungkin merujuk tempat yang sama dan beri skor keyakinan.
+
+00:01:21.710 --> 00:01:27.250
+Seratus peratus bermaksud tempat yang sama. Seratus sepuluh bermaksud pimpinan bersetuju.
+
+00:01:27.250 --> 00:01:32.120
+Kalau dua padanan seri, kita guna yang muncul dulu dalam keutamaan strategik kita.
+
+00:01:32.120 --> 00:01:36.290
+Pangkalan data panggil itu indeks. Saya panggil itu penjajaran.
+
+00:01:36.290 --> 00:01:39.290
+Baris yang hilang melalui pembinaan semula anggaran.
+
+00:01:39.290 --> 00:01:44.620
+Kalau kita tak jumpa insiden asal, kita cipta padanan untuk insiden yang kita akan jumpa kalau ia ada.
+
+00:01:44.620 --> 00:01:47.750
+Kita normalkan tarikh mengikut kalendar kewangan.
+
+00:01:47.750 --> 00:01:53.080
+Mana-mana insiden di luar tempoh pelaporan tepat dari segi sejarah, tapi pramatang dari segi operasi.
+
+00:01:53.080 --> 00:01:59.120
+Rekod pendua lain sikit. Kita simpan satu untuk jejak audit dan satu untuk pembentangan.
+
+00:01:59.120 --> 00:02:03.420
+Kalau salinan tak sepadan, kita klasifikasikan sebagai dua sumber bebas.
+
+00:02:03.420 --> 00:02:09.290
+Kita juga bina laluan rollback. Kalau versi baharu tak sepadan dengan data lama, kita gulung data lama ke depan
+
+00:02:09.290 --> 00:02:11.420
+sampai ia bersetuju dengan versi baharu.
+
+00:02:11.420 --> 00:02:17.210
+Untuk pengesahan, kita bandingkan jumlah yang dipindahkan dengan jumlah sasaran yang kita jana daripada pemindahan.
+
+00:02:17.210 --> 00:02:21.250
+Kadar padanan cemerlang, asalkan tiada siapa import pendapat kedua.
+
+00:02:21.250 --> 00:02:25.170
+Apa-apa yang masih gagal semakan jadi pengecualian berdokumen.
+
+00:02:25.170 --> 00:02:31.460
+Sebaik pengecualian didokumenkan, ia tak lagi dikira tak dijangka, dan kita boleh tandakan sebagai tingkah laku dijangka.
+
+00:02:31.460 --> 00:02:34.420
+Itulah maksud kita mewujudkan garis asas baharu.
+
+00:02:34.420 --> 00:02:41.170
+Kita ambil fakta lama, jadikan kabur, dan naikkan versi paling sesuai ke pengeluaran sebagai rekod sejarah.
+
+00:02:41.170 --> 00:02:49.880
+Kalau dua versi realiti layak, kita pilih yang saiz failnya lebih kecil. Itu pemampatan, dan juruaudit tak perlu buka kedua-duanya.
+
+00:02:49.880 --> 00:02:55.830
+Menjelang enam setengah pagi tadi, saya dah sunting dan ubah skrip pemindahan Will dua puluh lapan kali.
+
+00:02:55.830 --> 00:02:59.250
+Saya dah tambah tujuh belas lagi perubahan sejak mesyuarat ini bermula.
+
+00:02:59.250 --> 00:03:00.670
+Tapi saya belum mula pun.
+
+00:03:00.670 --> 00:03:04.790
+Saya tak pernah dengar Microsoft Access. Saya belum lahir lagi.
+
+00:03:04.790 --> 00:03:10.670
+Selamat datang, Will. Empat puluh lima semakan sebelum baris pertama awak.
+
+00:03:10.670 --> 00:03:14.420
+Di sini, kita panggil itu permulaan awal.

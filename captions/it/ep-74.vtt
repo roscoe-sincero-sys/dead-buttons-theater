@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Oggi iniziamo presto, alle sette, perché Brain ha un annuncio.
+
+00:00:08.420 --> 00:00:13.580
+Si licenzia? Festeggiamo o aspettiamo che sia per iscritto?
+
+00:00:13.580 --> 00:00:18.920
+Prima di tutto, vi presento Will, il nostro nuovo sviluppatore, e Valerie, che lo supervisiona.
+
+00:00:18.920 --> 00:00:25.420
+L'altro dipendente di Valerie, P-Sizzle, oggi è fuori ufficio. Torna domani.
+
+00:00:25.420 --> 00:00:30.000
+Sì. E qualunque cosa Brain stia per annunciare, la appoggio pienamente.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle ha un nome d'arte.
+
+00:00:32.380 --> 00:00:37.580
+Valerie ha l'autorizzazione preventiva a essere d'accordo. Ottimo inserimento finora.
+
+00:00:37.580 --> 00:00:44.960
+Oggi lanciamo una nuova iniziativa ad alta priorità per portare nel futuro un'intera generazione di dati sulla sicurezza sul lavoro.
+
+00:00:44.960 --> 00:00:48.920
+Ci dedico due giorni. Forse uno.
+
+00:00:48.920 --> 00:00:56.120
+Will, migrerai i nostri dati OSHA da un vecchio database Microsoft Access 1.0 a SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Usa una nuova tecnologia chiamata corrispondenza approssimata delle stringhe.
+
+00:00:59.380 --> 00:01:05.790
+Corrispondenza approssimata. Finalmente una funzione di database che capisce i requisiti di Brain.
+
+00:01:05.790 --> 00:01:12.500
+Vi spiego la migrazione dei dati. Prima, i dati legacy devono passare attraverso un livello di realtà sfumata.
+
+00:01:12.500 --> 00:01:16.790
+Preserviamo quello che è successo spostandolo in un posto dove sarebbe potuto succedere diversamente.
+
+00:01:16.790 --> 00:01:21.710
+Poi prendiamo tutti i nomi che potrebbero riferirsi allo stesso posto e diamo loro un punteggio di affidabilità.
+
+00:01:21.710 --> 00:01:27.250
+Cento per cento significa stesso posto. Centodieci significa che la dirigenza è d'accordo.
+
+00:01:27.250 --> 00:01:32.120
+Se due corrispondenze sono pari, usiamo quella che compare prima nelle nostre priorità strategiche.
+
+00:01:32.120 --> 00:01:36.290
+Il database lo chiama indice. Io lo chiamo allineamento.
+
+00:01:36.290 --> 00:01:39.290
+Le righe mancanti passano per una ricostruzione approssimativa.
+
+00:01:39.290 --> 00:01:44.620
+Se non troviamo l'incidente originale, creiamo una corrispondenza per l'incidente che avremmo trovato se ci fosse stato.
+
+00:01:44.620 --> 00:01:47.750
+Normalizziamo le date rispetto al calendario fiscale.
+
+00:01:47.750 --> 00:01:53.080
+Qualsiasi incidente fuori dal periodo di rendicontazione è storicamente esatto, ma operativamente prematuro.
+
+00:01:53.080 --> 00:01:59.120
+I record duplicati sono un'altra cosa. Ne conserviamo uno per la traccia di audit e uno per la presentazione.
+
+00:01:59.120 --> 00:02:03.420
+Se le copie non concordano, le classifichiamo come due fonti indipendenti.
+
+00:02:03.420 --> 00:02:09.290
+Abbiamo anche costruito un percorso di rollback. Se la nuova versione non corrisponde ai vecchi dati, facciamo avanzare i vecchi dati
+
+00:02:09.290 --> 00:02:11.420
+finché non concordano con la nuova versione.
+
+00:02:11.420 --> 00:02:17.210
+Per la validazione, confrontiamo i totali migrati con i totali obiettivo che abbiamo generato dalla migrazione.
+
+00:02:17.210 --> 00:02:21.250
+Il tasso di corrispondenza è eccellente, purché nessuno importi un secondo parere.
+
+00:02:21.250 --> 00:02:25.170
+Tutto ciò che continua a fallire un controllo diventa un'eccezione documentata.
+
+00:02:25.170 --> 00:02:31.460
+Una volta documentata, un'eccezione non conta più come imprevista, e possiamo segnarla come comportamento atteso.
+
+00:02:31.460 --> 00:02:34.420
+È questo che intendiamo per creare una nuova baseline.
+
+00:02:34.420 --> 00:02:41.170
+Prendiamo i fatti legacy, li rendiamo sfumati e promuoviamo in produzione la versione più adatta come archivio storico.
+
+00:02:41.170 --> 00:02:49.880
+Se due versioni della realtà sono idonee, scegliamo quella con il file più piccolo. È compressione, e risparmia ai revisori di aprirle entrambe.
+
+00:02:49.880 --> 00:02:55.830
+Alle sei e mezza di stamattina avevo già modificato e rivisto lo script di migrazione di Will ventotto volte.
+
+00:02:55.830 --> 00:02:59.250
+Ho aggiunto altre diciassette modifiche da quando è iniziata questa riunione.
+
+00:02:59.250 --> 00:03:00.670
+Ma non ho ancora cominciato.
+
+00:03:00.670 --> 00:03:04.790
+Non ho mai sentito parlare di Microsoft Access. Non ero ancora nato.
+
+00:03:04.790 --> 00:03:10.670
+Benvenuto a bordo, Will. Quarantacinque revisioni prima della tua prima riga.
+
+00:03:10.670 --> 00:03:14.420
+Qui lo chiamiamo vantaggio in partenza.

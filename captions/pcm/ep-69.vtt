@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+I dey here. I don open di two test cases.
+
+00:00:06.380 --> 00:00:09.080
+I deploy di hotfix for midnight.
+
+00:00:09.080 --> 00:00:12.420
+I email every executive say I don deploy am.
+
+00:00:12.420 --> 00:00:17.290
+E suppose be easy fix. Ruchie explain am well well.
+
+00:00:17.290 --> 00:00:19.960
+Even five-year-old pikin go understand am.
+
+00:00:19.960 --> 00:00:23.330
+Maybe we for put one for di distribution list.
+
+00:00:23.330 --> 00:00:25.540
+Di hotfix no work.
+
+00:00:25.540 --> 00:00:27.790
+Make I explain wetin I do.
+
+00:00:27.790 --> 00:00:30.120
+First, I rehydrate di service mesh for di edge
+
+00:00:30.120 --> 00:00:33.380
+so di container fit negotiate im own definition of uptime.
+
+00:00:33.380 --> 00:00:35.420
+Then I put Kubernetes in charge of di cache
+
+00:00:35.420 --> 00:00:38.420
+and make di cache di system of record for Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+I move di event bus go serverless message queue.
+
+00:00:41.540 --> 00:00:45.170
+Di queue no get any message, so I scale am horizontally.
+
+00:00:45.170 --> 00:00:49.250
+After dat one, I enable distributed tracing across di data lake.
+
+00:00:49.250 --> 00:00:53.620
+E trace back to di same lake, wey be exactly wetin we want for closed loop.
+
+00:00:53.620 --> 00:00:57.040
+I consider zero trust for di observability layer.
+
+00:00:57.040 --> 00:01:01.540
+But if we trust am zero percent, we no fit use di dashboard prove say e dey work.
+
+00:01:01.540 --> 00:01:04.540
+I still decouple di front end from di back end.
+
+00:01:04.540 --> 00:01:09.000
+Now both ends fit deliver independently. Na full-stack work be dat.
+
+00:01:09.000 --> 00:01:11.830
+From stakeholder perspective, I socialize di rollback
+
+00:01:11.830 --> 00:01:15.000
+and collect buy-in from everybody for di email wey no reply.
+
+00:01:15.000 --> 00:01:16.750
+Then I take di low-hanging fruit offline
+
+00:01:16.750 --> 00:01:19.250
+so we fit circle back come leverage am at scale.
+
+00:01:19.250 --> 00:01:21.540
+We shift left for di roadmap.
+
+00:01:21.540 --> 00:01:25.790
+Dat one put us for di wrong swim lane, so I schedule breakout to move di roadmap.
+
+00:01:25.790 --> 00:01:28.620
+I map di value stream to our north star.
+
+00:01:28.620 --> 00:01:32.750
+Di north star never sign off, but e dey for di steering committee agenda.
+
+00:01:32.750 --> 00:01:36.460
+I still send executive summary of di executive summary.
+
+00:01:36.460 --> 00:01:40.790
+Dat one give leadership one single source wey dem fit forward for two different formats.
+
+00:01:40.790 --> 00:01:45.500
+For di government side, I open public comment period for di internal workflow.
+
+00:01:45.500 --> 00:01:48.500
+We dey wait for guidance whether e suppose be public.
+
+00:01:48.500 --> 00:01:52.710
+I check di appropriations language against di records retention schedule.
+
+00:01:52.710 --> 00:01:56.790
+Dem dey different fiscal years, so I escalate am to di calendar owner.
+
+00:01:56.790 --> 00:02:00.170
+Di interagency memorandum of understanding still dey.
+
+00:02:00.170 --> 00:02:04.540
+Na only one agency dey di meeting, so I draft am from us to ourselves.
+
+00:02:04.540 --> 00:02:09.080
+I put di draft for di governance pipeline pending determination of jurisdiction.
+
+00:02:09.080 --> 00:02:12.210
+Governance route am back to me for independent review.
+
+00:02:12.210 --> 00:02:15.540
+Finally, I file provisional waiver for di waiver.
+
+00:02:15.540 --> 00:02:19.120
+Dat one go allow us proceed with di review of whether we fit start di review.
+
+00:02:19.120 --> 00:02:24.210
+And after all dis, Ruchie, na your fault because you no clear.

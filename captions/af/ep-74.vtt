@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Ons begin vroeg vandag, om sewe-uur, want Brain het 'n aankondiging.
+
+00:00:08.420 --> 00:00:13.580
+Bedank sy? Moet ons feesvier, of wag tot dit op skrif is?
+
+00:00:13.580 --> 00:00:18.920
+Eerstens, ontmoet Will, ons nuwe ontwikkelaar, en Valerie, sy toesighouer.
+
+00:00:18.920 --> 00:00:25.420
+Valerie se ander werknemer, P-Sizzle, is vandag uit die kantoor. Hy is môre terug.
+
+00:00:25.420 --> 00:00:30.000
+Ja. En wat Brain ook al gaan aankondig, ek staan ten volle daaragter.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle kry 'n verhoognaam.
+
+00:00:32.380 --> 00:00:37.580
+Valerie kry voorafklaring om saam te stem. Sterk inlywing tot dusver.
+
+00:00:37.580 --> 00:00:44.960
+Vandag loods ons 'n nuwe inisiatief met hoë prioriteit om 'n hele generasie werkplekveiligheidsdata die toekoms in te neem.
+
+00:00:44.960 --> 00:00:48.920
+Ek ken twee dae toe. Dalk een.
+
+00:00:48.920 --> 00:00:56.120
+Will, jy gaan ons OSHA-data van 'n ou Microsoft Access 1.0-databasis na SQL Server 2025 migreer.
+
+00:00:56.120 --> 00:00:59.380
+Dit gebruik 'n nuwe tegnologie genaamd wasige stringpassing.
+
+00:00:59.380 --> 00:01:05.790
+Wasige passing. Uiteindelik 'n databasisfunksie wat Brain se vereistes verstaan.
+
+00:01:05.790 --> 00:01:12.500
+Kom ek verduidelik datamigrasie. Eers moet die ou data deur 'n wasige werklikheidslaag gaan.
+
+00:01:12.500 --> 00:01:16.790
+Ons bewaar wat gebeur het deur dit te skuif na 'n plek waar dit anders kon gebeur het.
+
+00:01:16.790 --> 00:01:21.710
+Dan neem ons al die name wat na dieselfde plek kan verwys en gee hulle 'n vertrouetelling.
+
+00:01:21.710 --> 00:01:27.250
+Honderd persent beteken dis dieselfde plek. Honderd-en-tien beteken leierskap stem saam.
+
+00:01:27.250 --> 00:01:32.120
+As twee passings gelykop is, gebruik ons die een wat eerste in ons strategiese prioriteite verskyn.
+
+00:01:32.120 --> 00:01:36.290
+Die databasis noem dit 'n indeks. Ek noem dit belyning.
+
+00:01:36.290 --> 00:01:39.290
+Ontbrekende rye gaan deur benaderde rekonstruksie.
+
+00:01:39.290 --> 00:01:44.620
+As ons nie die oorspronklike voorval kan vind nie, skep ons 'n passing vir die voorval wat ons sou gevind het as dit daar was.
+
+00:01:44.620 --> 00:01:47.750
+Ons normaliseer die datums volgens die boekjaarkalender.
+
+00:01:47.750 --> 00:01:53.080
+Enige voorval buite die verslagtydperk is histories akkuraat, maar operasioneel voortydig.
+
+00:01:53.080 --> 00:01:59.120
+Duplikaatrekords is anders. Ons hou een vir die oudit-spoor en een vir die aanbieding.
+
+00:01:59.120 --> 00:02:03.420
+As die kopieë verskil, klassifiseer ons hulle as twee onafhanklike bronne.
+
+00:02:03.420 --> 00:02:09.290
+Ons het ook 'n terugrolpad gebou. As die nuwe weergawe nie met die ou data ooreenstem nie, rol ons die ou data vorentoe
+
+00:02:09.290 --> 00:02:11.420
+totdat dit met die nuwe weergawe saamstem.
+
+00:02:11.420 --> 00:02:17.210
+Vir validering vergelyk ons die gemigreerde totale met die teikentotale wat ons uit die migrasie gegenereer het.
+
+00:02:17.210 --> 00:02:21.250
+Die passingskoers is uitstekend, solank niemand 'n tweede mening invoer nie.
+
+00:02:21.250 --> 00:02:25.170
+Enigiets wat steeds 'n kontrole druip, word 'n gedokumenteerde uitsondering.
+
+00:02:25.170 --> 00:02:31.460
+Sodra 'n uitsondering gedokumenteer is, tel dit nie meer as onverwags nie, en ons kan dit as verwagte gedrag merk.
+
+00:02:31.460 --> 00:02:34.420
+Dis wat ons bedoel met die skep van 'n nuwe basislyn.
+
+00:02:34.420 --> 00:02:41.170
+Ons neem die ou feite, maak hulle wasig en bevorder die beste passende weergawe na produksie as die historiese rekord.
+
+00:02:41.170 --> 00:02:49.880
+As twee weergawes van die werklikheid kwalifiseer, kies ons die een met die kleiner lêergrootte. Dis kompressie, en dit spaar die ouditeure om albei oop te maak.
+
+00:02:49.880 --> 00:02:55.830
+Teen halfsewe vanoggend het ek Will se migrasieskrip al agt-en-twintig keer gewysig en verander.
+
+00:02:55.830 --> 00:02:59.250
+Ek het nog sewentien veranderinge bygevoeg sedert hierdie vergadering begin het.
+
+00:02:59.250 --> 00:03:00.670
+Maar ek het nog nie eers begin nie.
+
+00:03:00.670 --> 00:03:04.790
+Ek het nog nooit van Microsoft Access gehoor nie. Ek was nog nie gebore nie.
+
+00:03:04.790 --> 00:03:10.670
+Welkom aan boord, Will. Vyf-en-veertig hersienings voor jou eerste reël.
+
+00:03:10.670 --> 00:03:14.420
+Hier noem ons dit 'n voorsprong.

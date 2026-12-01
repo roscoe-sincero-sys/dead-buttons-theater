@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Sayo ta magsugod karon, alas siyete sa buntag, kay naay pahibalo si Brain.
+
+00:00:08.420 --> 00:00:13.580
+Mo-resign na ba siya? Mag-celebrate ta, o maghulat ta nga isulat kini?
+
+00:00:13.580 --> 00:00:18.920
+Una, ipaila nako si Will, among bag-ong developer, ug si Valerie, iyang supervisor.
+
+00:00:18.920 --> 00:00:25.420
+Ang laing empleyado ni Valerie, si P-Sizzle, wala sa opisina karon. Mobalik siya ugma.
+
+00:00:25.420 --> 00:00:30.000
+Oo. Ug bisan unsay ipahibalo ni Brain, suportado ko kini sa hingpit.
+
+00:00:30.000 --> 00:00:32.380
+Si P-Sizzle naay stage name.
+
+00:00:32.380 --> 00:00:37.580
+Si Valerie naay abante nga pagtugot nga mouyon. Lig-on ang onboarding hangtod karon.
+
+00:00:37.580 --> 00:00:44.960
+Karon ilunsad nato ang bag-o ug high-priority nga inisyatibo aron dad-on sa umaabot ang tibuok henerasyon sa workplace safety data.
+
+00:00:44.960 --> 00:00:48.920
+Mohatag ko og duha ka adlaw. Basin usa.
+
+00:00:48.920 --> 00:00:56.120
+Will, i-migrate nimo ang atong OSHA data gikan sa daan nga Microsoft Access 1.0 database ngadto sa SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Mogamit kini og bag-ong teknolohiya nga gitawag og fuzzy string matching.
+
+00:00:59.380 --> 00:01:05.790
+Fuzzy matching. Sa kataposan, usa ka database feature nga makasabot sa mga requirement ni Brain.
+
+00:01:05.790 --> 00:01:12.500
+Isaysay nako ang data migration. Una, ang daan nga data kinahanglang moagi sa fuzzy reality layer.
+
+00:01:12.500 --> 00:01:16.790
+Gipreserba nato ang nahitabo pinaagi sa pagbalhin niini sa lugar diin lahi unta ang pagkahitabo niini.
+
+00:01:16.790 --> 00:01:21.710
+Dayon kuhaon nato ang tanang ngalan nga basin nagtumong sa samang lugar ug hatagan sila og confidence score.
+
+00:01:21.710 --> 00:01:27.250
+Ang usa ka gatos ka porsyento nagpasabot nga parehas nga lugar. Ang usa ka gatos ug napulo nagpasabot nga mouyon ang leadership.
+
+00:01:27.250 --> 00:01:32.120
+Kon tabla ang duha ka match, gamiton nato ang una nga makita sa atong strategic priorities.
+
+00:01:32.120 --> 00:01:36.290
+Gitawag kana sa database og index. Gitawag nako kana og alignment.
+
+00:01:36.290 --> 00:01:39.290
+Ang nawala nga mga row moagi sa approximate reconstruction.
+
+00:01:39.290 --> 00:01:44.620
+Kon dili nato makit-an ang orihinal nga insidente, mohimo ta og match para sa insidente nga makit-an unta nato kon naa pa.
+
+00:01:44.620 --> 00:01:47.750
+Gi-normalize nato ang mga petsa batok sa fiscal calendar.
+
+00:01:47.750 --> 00:01:53.080
+Ang bisan unsang insidente gawas sa reporting period tukma sa kasaysayan, pero sayo pa sa operasyon.
+
+00:01:53.080 --> 00:01:59.120
+Lahi ang duplicate records. Magtipig ta og usa para sa audit trail ug usa para sa presentasyon.
+
+00:01:59.120 --> 00:02:03.420
+Kon dili magkauyon ang mga kopya, iklasipikar nato sila nga duha ka independenteng tinubdan.
+
+00:02:03.420 --> 00:02:09.290
+Naghimo pud ta og rollback path. Kon dili motakdo ang bag-ong bersyon sa daan nga data, i-roll forward nato ang daan nga data
+
+00:02:09.290 --> 00:02:11.420
+hangtod mouyon kini sa bag-ong bersyon.
+
+00:02:11.420 --> 00:02:17.210
+Para sa validation, ikumpara nato ang migrated totals sa target totals nga atong gihimo gikan sa migration.
+
+00:02:17.210 --> 00:02:21.250
+Maayo kaayo ang match rate, basta walay mo-import og ikaduhang opinyon.
+
+00:02:21.250 --> 00:02:25.170
+Bisan unsa nga mapakyas gihapon sa check mahimong documented exception.
+
+00:02:25.170 --> 00:02:31.460
+Kon ma-document na ang exception, dili na kini maihap nga wala gilauman, ug mamarkahan nato kini nga expected behavior.
+
+00:02:31.460 --> 00:02:34.420
+Mao na ang among gipasabot sa paghimo og bag-ong baseline.
+
+00:02:34.420 --> 00:02:41.170
+Kuhaon nato ang daan nga kamatuoran, himoon kining fuzzy, ug i-promote sa production ang labing haom nga bersyon isip historical record.
+
+00:02:41.170 --> 00:02:49.880
+Kon duha ka bersyon sa reyalidad ang kwalipikado, pilion nato ang mas gamay ang file size. Compression na, ug makaluwas sa mga auditor sa pag-abli sa duha.
+
+00:02:49.880 --> 00:02:55.830
+Pag-alas sais y medya karong buntaga, kawhaan ug walo na ka beses nakong na-edit ug giusab ang migration script ni Will.
+
+00:02:55.830 --> 00:02:59.250
+Napulog pito pa ka kausaban ang akong gidugang sukad nagsugod kini nga meeting.
+
+00:02:59.250 --> 00:03:00.670
+Pero wala pa man ko nagsugod.
+
+00:03:00.670 --> 00:03:04.790
+Wala pa gyud koy nadungog nga Microsoft Access. Wala pa ko natawo.
+
+00:03:04.790 --> 00:03:10.670
+Maayong pag-abot, Will. Kap-atan ug lima ka rebisyon sa wala pa ang imong unang linya.
+
+00:03:10.670 --> 00:03:14.420
+Diri, gitawag nato kana og head start.

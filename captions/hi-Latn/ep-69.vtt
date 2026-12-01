@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Main yahan hoon. Dono test cases mere saamne khule hain.
+
+00:00:06.380 --> 00:00:09.080
+Maine aadhi raat ko hotfix deploy kiya.
+
+00:00:09.080 --> 00:00:12.420
+Maine har executive ko email karke bataya ki maine deploy kar diya.
+
+00:00:12.420 --> 00:00:17.290
+Yeh aasaan fix hona chahiye. Ruchie ne bilkul saaf samjhaya tha.
+
+00:00:17.290 --> 00:00:19.960
+Paanch saal ka bachcha bhi samajh jaata.
+
+00:00:19.960 --> 00:00:23.330
+Shayad ek ko distribution list mein daal dena chahiye tha.
+
+00:00:23.330 --> 00:00:25.540
+Hotfix ne kaam nahi kiya.
+
+00:00:25.540 --> 00:00:27.790
+Main batati hoon ki maine kya kiya.
+
+00:00:27.790 --> 00:00:30.120
+Pehle, maine edge pe service mesh ko rehydrate kiya
+
+00:00:30.120 --> 00:00:33.380
+taaki container uptime ki apni definition khud negotiate kar sake.
+
+00:00:33.380 --> 00:00:35.420
+Phir maine cache ki zimmedari Kubernetes ko di
+
+00:00:35.420 --> 00:00:38.420
+aur cache ko Kubernetes ka system of record bana diya.
+
+00:00:38.420 --> 00:00:41.540
+Main event bus ko serverless message queue pe le gayi.
+
+00:00:41.540 --> 00:00:45.170
+Queue mein koi message nahi tha, toh maine use horizontally scale kiya.
+
+00:00:45.170 --> 00:00:49.250
+Uske baad, maine poore data lake mein distributed tracing on ki.
+
+00:00:49.250 --> 00:00:53.620
+Woh usi lake tak trace hui, jo closed loop mein humein bilkul yahi chahiye.
+
+00:00:53.620 --> 00:00:57.040
+Maine observability layer ke liye zero trust pe vichaar kiya tha.
+
+00:00:57.040 --> 00:01:01.540
+Par agar hum us pe zero percent bharosa karein, toh dashboard se saabit nahi kar sakte ki woh chal raha hai.
+
+00:01:01.540 --> 00:01:04.540
+Maine front end ko back end se bhi decouple kar diya.
+
+00:01:04.540 --> 00:01:09.000
+Ab dono ends independently deliver kar sakte hain. Yeh full-stack kaam hai.
+
+00:01:09.000 --> 00:01:11.830
+Stakeholder perspective se, maine rollback ko socialize kiya
+
+00:01:11.830 --> 00:01:15.000
+aur email pe jisne reply nahi kiya, un sabka buy-in le liya.
+
+00:01:15.000 --> 00:01:16.750
+Phir maine low-hanging fruit offline kar diya
+
+00:01:16.750 --> 00:01:19.250
+taaki hum circle back karke use scale pe leverage kar sakein.
+
+00:01:19.250 --> 00:01:21.540
+Humne roadmap pe shift left kiya.
+
+00:01:21.540 --> 00:01:25.790
+Usse hum galat swim lane mein aa gaye, toh maine roadmap move karne ke liye breakout schedule kiya.
+
+00:01:25.790 --> 00:01:28.620
+Maine value stream ko humare north star se map kiya.
+
+00:01:28.620 --> 00:01:32.750
+North star ne abhi sign-off nahi kiya, par yeh steering committee ke agenda mein hai.
+
+00:01:32.750 --> 00:01:36.460
+Maine executive summary ki executive summary bhi bheji.
+
+00:01:36.460 --> 00:01:40.790
+Usse leadership ko ek single source mila jise woh do alag formats mein forward kar sakein.
+
+00:01:40.790 --> 00:01:45.500
+Government side pe, maine internal workflow ke liye public comment period khola.
+
+00:01:45.500 --> 00:01:48.500
+Hum guidance ka intezaar kar rahe hain ki kya use public hona chahiye.
+
+00:01:48.500 --> 00:01:52.710
+Maine appropriations language ko records retention schedule se check kiya.
+
+00:01:52.710 --> 00:01:56.790
+Dono alag fiscal years pe hain, toh maine ise calendar owner tak escalate kiya.
+
+00:01:56.790 --> 00:02:00.170
+Interagency memorandum of understanding bhi hai.
+
+00:02:00.170 --> 00:02:04.540
+Meeting mein humari sirf ek agency hai, toh maine use humari taraf se humein hi draft kiya.
+
+00:02:04.540 --> 00:02:09.080
+Maine draft ko governance pipeline mein daala, jurisdiction tay hone tak.
+
+00:02:09.080 --> 00:02:12.210
+Governance ne use independent review ke liye mujhe hi wapas bhej diya.
+
+00:02:12.210 --> 00:02:15.540
+Aakhir mein, maine waiver ke liye ek provisional waiver file kiya.
+
+00:02:15.540 --> 00:02:19.120
+Isse hum is review pe aage badh sakte hain ki kya hum review shuru kar sakte hain.
+
+00:02:19.120 --> 00:02:24.210
+Aur is sab ke baad, Ruchie, saaf na batane ki galti tumhari hai.

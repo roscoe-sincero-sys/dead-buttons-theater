@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+A'm here. A've got the twa test cases open.
+
+00:00:06.380 --> 00:00:09.080
+A deployed the hotfix at midnicht.
+
+00:00:09.080 --> 00:00:12.420
+A emailed ilka executive tae tell them A'd deployed it.
+
+00:00:12.420 --> 00:00:17.290
+It should be an easy fix. Ruchie explained it perfectly.
+
+00:00:17.290 --> 00:00:19.960
+A five-year-auld could unnerstaund it.
+
+00:00:19.960 --> 00:00:23.330
+We shoulda probably pit ane on the distribution list.
+
+00:00:23.330 --> 00:00:25.540
+The hotfix didnae wark.
+
+00:00:25.540 --> 00:00:27.790
+Let me walk ye through whit A did.
+
+00:00:27.790 --> 00:00:30.120
+First, A rehydratit the service mesh at the edge
+
+00:00:30.120 --> 00:00:33.380
+sae the container could negotiate its ain definition o uptime.
+
+00:00:33.380 --> 00:00:35.420
+Syne A pit Kubernetes in chairge o the cache
+
+00:00:35.420 --> 00:00:38.420
+an made the cache the system o record for Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+A muived the event bus tae a serverless message queue.
+
+00:00:41.540 --> 00:00:45.170
+The queue didnae hae ony messages, sae A scaled it horizontally.
+
+00:00:45.170 --> 00:00:49.250
+Efter that, A enabled distributit tracin across the data lake.
+
+00:00:49.250 --> 00:00:53.620
+It traced back tae the same lake, which is exactly whit we want in a closed loop.
+
+00:00:53.620 --> 00:00:57.040
+A did consider zero trust for the observability layer.
+
+00:00:57.040 --> 00:01:01.540
+But if we trust it zero percent, we cannae uise the dashboard tae pruve it's warkin.
+
+00:01:01.540 --> 00:01:04.540
+A also decoupled the front end fae the back end.
+
+00:01:04.540 --> 00:01:09.000
+Nou baith ends can deliver independently. That's full-stack wark.
+
+00:01:09.000 --> 00:01:11.830
+Fae a stakeholder perspective, A socialized the rollback
+
+00:01:11.830 --> 00:01:15.000
+an got buy-in fae awbody on the email that didnae reply.
+
+00:01:15.000 --> 00:01:16.750
+Syne A took the low-hingin fruit offline
+
+00:01:16.750 --> 00:01:19.250
+sae we could circle back an leverage it at scale.
+
+00:01:19.250 --> 00:01:21.540
+We shiftit left on the roadmap.
+
+00:01:21.540 --> 00:01:25.790
+That pit us in the wrang swim lane, sae A scheduled a breakoot tae muive the roadmap.
+
+00:01:25.790 --> 00:01:28.620
+A mapped the value stream tae oor north star.
+
+00:01:28.620 --> 00:01:32.750
+The north star hasnae signed aff yet, but it's on the steerin committee agenda.
+
+00:01:32.750 --> 00:01:36.460
+A also sent an executive summary o the executive summary.
+
+00:01:36.460 --> 00:01:40.790
+That gied leadership a single source they could forrit in twa different formats.
+
+00:01:40.790 --> 00:01:45.500
+On the government side, A opened a public comment period for the internal workflow.
+
+00:01:45.500 --> 00:01:48.500
+We're waitin on guidance aboot whether it should be public.
+
+00:01:48.500 --> 00:01:52.710
+A checkit the appropriations language against the records retention schedule.
+
+00:01:52.710 --> 00:01:56.790
+They're on different fiscal years, sae A escalatit it tae the calendar owner.
+
+00:01:56.790 --> 00:02:00.170
+There's also the interagency memorandum o unnerstaundin.
+
+00:02:00.170 --> 00:02:04.540
+We only hae ane agency in the meetin, sae A draftit it fae us tae oorsels.
+
+00:02:04.540 --> 00:02:09.080
+A pit the draft in the governance pipeline pendin a determination o jurisdiction.
+
+00:02:09.080 --> 00:02:12.210
+Governance routit it back tae me for an independent review.
+
+00:02:12.210 --> 00:02:15.540
+Feenally, A filed a provisional waiver for the waiver.
+
+00:02:15.540 --> 00:02:19.120
+That lets us proceed wi the review o whether we can stert the review.
+
+00:02:19.120 --> 00:02:24.210
+An efter aw that, Ruchie, this is on you for no bein clear.
