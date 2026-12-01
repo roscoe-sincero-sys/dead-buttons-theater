@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Ieri mi s-a atribuit migrarea datelor de locații într-una din cele două baze de date ale 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+Procedura a trecut toate verificările în test. În producție s-a oprit la o încălcare a cheii primare.
+
+00:00:15.460 --> 00:00:19.250
+Un ID de locație pe care încercam să-l inserez exista deja.
+
+00:00:19.250 --> 00:00:21.000
+Ai folosit aceeași procedură?
+
+00:00:21.000 --> 00:00:24.540
+Aceeași procedură. Același fișier de intrare.
+
+00:00:24.540 --> 00:00:33.830
+Date de pornire diferite. Acesta e un tabel cu versiuni de sistem. Tabelul principal păstrează versiunea curentă a fiecărei locații.
+
+00:00:33.830 --> 00:00:40.420
+Când o locație se schimbă, SQL Server poate păstra versiunea veche într-un tabel de istoric.
+
+00:00:40.420 --> 00:00:48.380
+Am verificat testul. Tabelul principal și tabelul de istoric fuseseră golite complet înainte ca Daisy s-o ruleze.
+
+00:00:48.380 --> 00:00:54.670
+Gândește-te la o tablă albă și un caiet. Tabla arată unde sunt lucrurile acum.
+
+00:00:54.670 --> 00:00:57.880
+Caietul ține minte unde erau înainte.
+
+00:00:57.880 --> 00:01:00.040
+Și în test, amândouă erau goale?
+
+00:01:00.040 --> 00:01:07.710
+Da. Ca să le golești cum au fost golite aici, cineva a trebuit să oprească partea care ține caietul la zi,
+
+00:01:07.710 --> 00:01:13.880
+să șteargă ambele tabele, să facă un tabel principal nou, apoi să repornească istoricul.
+
+00:01:13.880 --> 00:01:19.420
+Sunt patru pași separați. Un clic accidental nu le face pe toate patru.
+
+00:01:19.420 --> 00:01:21.620
+Și cum a făcut asta să treacă testul?
+
+00:01:21.620 --> 00:01:29.750
+Daisy punea etichete pe cutii. În test, fiecare loc era gol, așa că fiecare etichetă se potrivea.
+
+00:01:29.750 --> 00:01:35.040
+În producție, unele locuri aveau deja cutii cu acele etichete.
+
+00:01:35.040 --> 00:01:45.670
+Baza de date a zis: „Avem deja unul din ăsta.” Am testat umplerea unui raft gol. Producția avea un raft pe care oamenii îl foloseau deja.
+
+00:01:45.670 --> 00:01:50.830
+Dacă testul ar fi păstrat măcar unul dintre ID-urile existente din import, aș fi putut prinde problema.
+
+00:01:50.830 --> 00:01:58.920
+Am resetat testul ca să stabilim o linie de bază temporală de cameră curată. Istoricul ne împiedica să observăm o inserare proaspătă.
+
+00:01:58.920 --> 00:02:04.710
+Producția, evident, își păstrează continuitatea istorică. Acolo trebuie să păstrăm datele,
+
+00:02:04.710 --> 00:02:08.250
+așa că am omis resetarea și am preluat rezultatul testului.
+
+00:02:08.250 --> 00:02:10.500
+Am preluat bifa verde?
+
+00:02:10.500 --> 00:02:14.210
+Exact. Bifa verde era livrabilul.
+
+00:02:14.210 --> 00:02:18.710
+Doar ca să știu ce să caut data viitoare: cum arată sabotajul?
+
+00:02:18.710 --> 00:02:22.330
+Primește și el o bifă verde sau are o pictogramă separată?

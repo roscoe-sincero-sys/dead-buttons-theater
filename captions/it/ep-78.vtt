@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Ho eseguito la stored procedure che svuota e ricarica la tabella di lavoro delle contee. Di solito restituisce qualche migliaio di righe.
+
+00:00:10.210 --> 00:00:12.920
+Stavolta ne ha restituite decine di milioni.
+
+00:00:12.920 --> 00:00:15.250
+Quello sullo schermo è tutto il database?
+
+00:00:15.250 --> 00:00:16.580
+Quella è la tabella.
+
+00:00:16.580 --> 00:00:18.380
+E dov'è tutto il database?
+
+00:00:18.380 --> 00:00:20.420
+Di solito è più piccolo della tabella.
+
+00:00:21.000 --> 00:00:25.710
+Sono entrato in 2ndSeed. È questa la parte in cui scopro come l'app usa la contea?
+
+00:00:25.710 --> 00:00:30.960
+Ricordi che due stati possono avere entrambi una contea numero 001?
+
+00:00:30.960 --> 00:00:35.210
+Pensa a due aule che hanno entrambe un armadietto numero uno.
+
+00:00:35.210 --> 00:00:42.580
+Se ti dico di mettere una copia di un biglietto nell'armadietto uno e non ti dico l'aula, potresti metterne una copia in entrambi.
+
+00:00:42.580 --> 00:00:44.580
+Quindi la procedura ha tralasciato lo stato?
+
+00:00:44.580 --> 00:00:53.540
+Sì. Ha fatto la corrispondenza solo sul numero di contea. Ha creato una nuova riga per ogni corrispondenza, anche quelle sbagliate.
+
+00:00:53.540 --> 00:01:01.420
+Fallo più e più volte e ottieni milioni di righe in più. Tutte quelle copie devono pur finire da qualche parte.
+
+00:01:01.420 --> 00:01:04.380
+Hanno occupato quasi duecento gigabyte.
+
+00:01:04.380 --> 00:01:13.080
+Se una tabella che di solito ha qualche migliaio di righe all'improvviso occupa duecento gigabyte, io mi fermerei lì e controllerei il join.
+
+00:01:13.080 --> 00:01:19.210
+Ci sono abbastanza informazioni per capire che qualcosa è andato storto prima ancora di aprire la procedura.
+
+00:01:19.210 --> 00:01:24.670
+Mi sono fermata eccome. Ho fatto il backup della tabella, modificato la procedura e l'ho rieseguita.
+
+00:01:24.670 --> 00:01:29.500
+Grazie al cielo. Per un attimo ho pensato che avremmo perso le contee in più.
+
+00:01:29.500 --> 00:01:37.330
+La nuova esecuzione è tornata con la dimensione prevista. Il che mi porta al perché Daisy non ha corretto la procedura quando le sono stati assegnati i report.
+
+00:01:37.330 --> 00:01:39.830
+Quale report usa quella procedura?
+
+00:01:39.830 --> 00:01:42.170
+Nessun report la chiama direttamente.
+
+00:01:42.170 --> 00:01:44.170
+Quale report legge la tabella?
+
+00:01:45.670 --> 00:01:47.620
+Daisy lavora sui report.
+
+00:01:47.620 --> 00:01:51.710
+Sì. È proprio lì che mi sarei aspettata che se ne accorgesse.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, hai un déjà vu? Spiegherei la sensazione a Daisy, ma a quanto pare martedì scorso le è stato assegnato di spiegarla a sé stessa.

@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Yesterday dem assign me make I migrate di location data enter one of 2ndSeed two databases.
+
+00:00:08.580 --> 00:00:15.460
+Di procedure pass every check for test. For production e stop for primary key violation.
+
+00:00:15.460 --> 00:00:19.250
+One location ID wey I dey try insert don already dey there.
+
+00:00:19.250 --> 00:00:21.000
+You use di same procedure?
+
+00:00:21.000 --> 00:00:24.540
+Same procedure. Same input file.
+
+00:00:24.540 --> 00:00:33.830
+Di starting data different. Dis one na system-versioned table. Di main table dey hold di current version of every location.
+
+00:00:33.830 --> 00:00:40.420
+When location change, SQL Server fit keep di old version for history table.
+
+00:00:40.420 --> 00:00:48.380
+I check test. Dem don wipe di main table and di history table clean before Daisy run am.
+
+00:00:48.380 --> 00:00:54.670
+Think of whiteboard and notebook. Di whiteboard dey show where tins dey now.
+
+00:00:54.670 --> 00:00:57.880
+Di notebook dey remember where dem dey before.
+
+00:00:57.880 --> 00:01:00.040
+And for test, both of dem empty?
+
+00:01:00.040 --> 00:01:07.710
+Yes. To wipe dem di way wey dem wipe am here, somebody must off di part wey dey keep di notebook up to date,
+
+00:01:07.710 --> 00:01:13.880
+remove both tables, make new main table, then on di history feature back.
+
+00:01:13.880 --> 00:01:19.420
+Na four separate steps be dat. One mistake click no fit do all four.
+
+00:01:19.420 --> 00:01:21.620
+How dat one take make di test pass?
+
+00:01:21.620 --> 00:01:29.750
+Daisy dey put labels for boxes. For test, every space empty, so every label fit.
+
+00:01:29.750 --> 00:01:35.040
+For production, some spaces don already get boxes wey get dat labels.
+
+00:01:35.040 --> 00:01:45.670
+Di database talk say, "We don already get one of dat one." We test how to fill empty shelf. Production get shelf wey people don dey use.
+
+00:01:45.670 --> 00:01:50.830
+If test keep even one of di IDs wey dey di import before, I for catch am.
+
+00:01:50.830 --> 00:01:58.920
+We reset test to establish clean-room temporal baseline. Di history dey disturb our ability to observe fresh insert.
+
+00:01:58.920 --> 00:02:04.710
+Production, obviously, dey keep im historical continuity. We need preserve di data for there,
+
+00:02:04.710 --> 00:02:08.250
+so we skip di reset and carry di test result go front.
+
+00:02:08.250 --> 00:02:10.500
+We carry di green check go front?
+
+00:02:10.500 --> 00:02:14.210
+Exactly. Di green check na di deliverable.
+
+00:02:14.210 --> 00:02:18.710
+Just make I know wetin to look for next time, wetin sabotage dey look like?
+
+00:02:18.710 --> 00:02:22.330
+E sef dey get green check, or e get im own icon?

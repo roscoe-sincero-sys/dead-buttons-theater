@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Gestern wurde mir zugewiesen, die Standortdaten in eine der zwei Datenbanken von 2ndSeed zu migrieren.
+
+00:00:08.580 --> 00:00:15.460
+Die Prozedur hat in Test jede Prüfung bestanden. In Produktion ist sie an einer Primärschlüsselverletzung gescheitert.
+
+00:00:15.460 --> 00:00:19.250
+Eine Standort-ID, die ich einfügen wollte, gab es schon.
+
+00:00:19.250 --> 00:00:21.000
+Hast du dieselbe Prozedur verwendet?
+
+00:00:21.000 --> 00:00:24.540
+Dieselbe Prozedur. Dieselbe Eingabedatei.
+
+00:00:24.540 --> 00:00:33.830
+Andere Ausgangsdaten. Das ist eine systemversionierte Tabelle. Die Haupttabelle enthält die aktuelle Version jedes Standorts.
+
+00:00:33.830 --> 00:00:40.420
+Wenn sich ein Standort ändert, kann SQL Server die alte Version in einer Verlaufstabelle aufbewahren.
+
+00:00:40.420 --> 00:00:48.380
+Ich habe Test geprüft. Haupttabelle und Verlaufstabelle waren beide komplett geleert worden, bevor Daisy sie ausgeführt hat.
+
+00:00:48.380 --> 00:00:54.670
+Stell dir ein Whiteboard und ein Notizbuch vor. Das Whiteboard zeigt, wo die Dinge jetzt sind.
+
+00:00:54.670 --> 00:00:57.880
+Das Notizbuch weiß noch, wo sie früher waren.
+
+00:00:57.880 --> 00:01:00.040
+Und in Test waren beide leer?
+
+00:01:00.040 --> 00:01:07.710
+Ja. Um sie so zu leeren, wie sie hier geleert wurden, musste jemand den Teil abschalten, der das Notizbuch aktuell hält,
+
+00:01:07.710 --> 00:01:13.880
+beide Tabellen entfernen, eine neue Haupttabelle anlegen und dann die Verlaufsfunktion wieder einschalten.
+
+00:01:13.880 --> 00:01:19.420
+Das sind vier getrennte Schritte. Ein versehentlicher Klick schafft nicht alle vier.
+
+00:01:19.420 --> 00:01:21.620
+Wie hat das den Test bestehen lassen?
+
+00:01:21.620 --> 00:01:29.750
+Daisy hat Etiketten auf Kisten geklebt. In Test war jeder Platz leer, also hat jedes Etikett gepasst.
+
+00:01:29.750 --> 00:01:35.040
+In Produktion standen auf manchen Plätzen schon Kisten mit diesen Etiketten.
+
+00:01:35.040 --> 00:01:45.670
+Die Datenbank sagte: „So eins haben wir schon.“ Wir haben das Befüllen eines leeren Regals getestet. Produktion hatte ein Regal, das schon benutzt wurde.
+
+00:01:45.670 --> 00:01:50.830
+Wenn Test auch nur eine der vorhandenen IDs aus dem Import behalten hätte, hätte ich es bemerken können.
+
+00:01:50.830 --> 00:01:58.920
+Wir haben Test zurückgesetzt, um eine temporale Reinraum-Baseline herzustellen. Der Verlauf hat unsere Fähigkeit gestört, einen frischen Insert zu beobachten.
+
+00:01:58.920 --> 00:02:04.710
+Produktion behält natürlich ihre historische Kontinuität. Dort müssen wir die Daten bewahren,
+
+00:02:04.710 --> 00:02:08.250
+also haben wir das Zurücksetzen weggelassen und das Testergebnis übernommen.
+
+00:02:08.250 --> 00:02:10.500
+Wir haben den grünen Haken übernommen?
+
+00:02:10.500 --> 00:02:14.210
+Genau. Der grüne Haken war der Liefergegenstand.
+
+00:02:14.210 --> 00:02:18.710
+Nur damit ich weiß, worauf ich nächstes Mal achten muss: Wie sieht Sabotage aus?
+
+00:02:18.710 --> 00:02:22.330
+Bekommt die auch einen grünen Haken, oder gibt es ein eigenes Symbol?

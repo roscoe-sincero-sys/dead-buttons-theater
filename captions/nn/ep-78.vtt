@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Eg køyrde den lagra prosedyren som tømer og lastar inn countyarbeidstabellen på nytt. Vanlegvis kjem han tilbake med nokre tusen rader.
+
+00:00:10.210 --> 00:00:12.920
+Denne gongen kom han tilbake med titals millionar.
+
+00:00:12.920 --> 00:00:15.250
+Er det heile databasen på skjermen?
+
+00:00:15.250 --> 00:00:16.580
+Det er tabellen.
+
+00:00:16.580 --> 00:00:18.380
+Kvar er heile databasen?
+
+00:00:18.380 --> 00:00:20.420
+Vanlegvis mindre enn tabellen.
+
+00:00:21.000 --> 00:00:25.710
+Eg kom inn i 2ndSeed. Er det no eg finn ut korleis appen brukar countyet?
+
+00:00:25.710 --> 00:00:30.960
+Hugsar du at to delstatar begge kan ha eit county med nummer 001?
+
+00:00:30.960 --> 00:00:35.210
+Tenk på to klasserom som begge har ei hylle med nummer éin.
+
+00:00:35.210 --> 00:00:42.580
+Viss eg ber deg leggje ein kopi av ein lapp i hylle éin, og eg ikkje seier kva klasserom, kan du leggje ein kopi i begge.
+
+00:00:42.580 --> 00:00:44.580
+Så prosedyren utelét delstaten?
+
+00:00:44.580 --> 00:00:53.540
+Ja. Han matcha berre på countynummer. Han laga ei ny rad for kvart treff, også dei gale.
+
+00:00:53.540 --> 00:01:01.420
+Gjer det om og om att, så får du millionar av ekstra rader. Alle dei kopiane må hamne ein stad.
+
+00:01:01.420 --> 00:01:04.380
+Dei tok opp nesten to hundre gigabyte.
+
+00:01:04.380 --> 00:01:13.080
+Viss ein tabell som vanlegvis har nokre tusen rader brått tek to hundre gigabyte, ville eg stoppa der og sjekka joinen.
+
+00:01:13.080 --> 00:01:19.210
+Det er nok informasjon til å vite at noko gjekk gale før du i det heile opnar prosedyren.
+
+00:01:19.210 --> 00:01:24.670
+Eg stoppa jo. Eg tok tryggleikskopi av tabellen, redigerte prosedyren og køyrde han att.
+
+00:01:24.670 --> 00:01:29.500
+Gudskjelov. Eit augneblink trudde eg vi kunne miste dei ekstra countya.
+
+00:01:29.500 --> 00:01:37.330
+Den nye køyringa kom tilbake med venta storleik. Noko som bringar meg til kvifor Daisy ikkje fiksa prosedyren då ho fekk rapportane.
+
+00:01:37.330 --> 00:01:39.830
+Kva rapport brukar den prosedyren?
+
+00:01:39.830 --> 00:01:42.170
+Ingen av rapportane kallar han direkte.
+
+00:01:42.170 --> 00:01:44.170
+Kva rapport les tabellen?
+
+00:01:45.670 --> 00:01:47.620
+Daisy jobbar med rapportar.
+
+00:01:47.620 --> 00:01:51.710
+Ja. Det var der eg hadde venta at ho skulle leggje merke til det.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, får du déjà vu? Eg ville forklart kjensla for Daisy, men visstnok fekk ho i oppgåve å forklare ho for seg sjølv førre tysdag.

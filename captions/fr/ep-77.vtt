@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+J'essaie de me connecter à 2ndSeed pour voir où l'appli utilise le champ comté.
+
+00:00:06.960 --> 00:00:12.040
+Mon mot de passe ne marche plus. Quelqu'un peut m'expliquer comment revenir dans Seed ?
+
+00:00:12.040 --> 00:00:21.080
+Sur la page de connexion de Seed, regarde sous la case du mot de passe. Tu vois le bouton « Réinitialiser le mot de passe » ? Clique dessus.
+
+00:00:21.080 --> 00:00:27.710
+Saisis ton e-mail. Seed t'envoie un message avec un lien. Ouvre le message et clique sur le lien.
+
+00:00:27.710 --> 00:00:34.790
+Choisis un nouveau mot de passe. Enregistre-le. Puis reviens et connecte-toi avec ton nouveau mot de passe.
+
+00:00:34.790 --> 00:00:39.080
+Chaque fois que tu oublies ton mot de passe, utilise ce même bouton.
+
+00:00:39.080 --> 00:00:45.290
+Il te permet d'en créer un nouveau, comme ça tu n'as pas à deviner l'ancien ni à attendre que quelqu'un t'aide.
+
+00:00:45.290 --> 00:00:52.500
+Regardez ça. Contrairement à « Payer maintenant », « Réinitialiser le mot de passe » n'est jamais grisé. Tiens, je fais le mien.
+
+00:00:52.500 --> 00:00:59.000
+Je clique sur « Réinitialiser le mot de passe ». Je saisis mon e-mail et j'appuie sur « Envoyer ». Voilà le message.
+
+00:00:59.000 --> 00:01:06.580
+J'ouvre le lien. Je choisis un nouveau mot de passe. J'appuie sur « Enregistrer ». Et maintenant je peux me reconnecter.
+
+00:01:06.580 --> 00:01:14.330
+C'est plutôt standard dans une application moderne. Si on oublie son mot de passe, on peut le régler soi-même.
+
+00:01:14.330 --> 00:01:22.880
+Et Ruchie a expliqué très clairement. Utiliser le bouton de la page de connexion, suivre l'e-mail et définir un nouveau mot de passe.
+
+00:01:22.880 --> 00:01:26.040
+Un enfant de cinq ans y arriverait avant le goûter.
+
+00:01:26.040 --> 00:01:31.830
+Ce qui tombe bien, parce que c'est à peu près le temps qu'on a avant qu'on demande pourquoi « Payer maintenant » ne marche toujours pas.
+
+00:01:31.830 --> 00:01:35.460
+Ce que tu dois vraiment faire, c'est mettre à jour les données seed des brevets.
+
+00:01:35.460 --> 00:01:39.670
+Commence par télécharger les fichiers sources au format XLSX.
+
+00:01:39.670 --> 00:01:43.210
+Mets-les dans le dossier NAS désigné dans le cloud.
+
+00:01:43.210 --> 00:01:47.000
+Je dis désigné parce qu'on a plusieurs dossiers qui s'appellent « Désigné ».
+
+00:01:47.000 --> 00:01:51.080
+Ça déclenche une ingestion par lots interne et automatisée, qui fera pleuvoir ton accès
+
+00:01:51.080 --> 00:01:56.080
+tout en laissant intactes toutes les intégrations système préexistantes et postexistantes.
+
+00:01:56.080 --> 00:02:00.420
+Si ton accès ne tombe pas, vérifie qu'il est toujours dans les prévisions.
+
+00:02:00.420 --> 00:02:03.830
+Avant l'ingestion, promeus la première ligne en en-têtes.
+
+00:02:03.830 --> 00:02:08.830
+Si c'est déjà un en-tête, promeus-la encore une fois pour qu'elle ait l'autorité d'approuver les lignes en dessous.
+
+00:02:08.830 --> 00:02:15.580
+Ensuite, lance une somme de contrôle en lecture seule sur la copie modifiable. Si les sommes de contrôle concordent, la feuille de calcul est prête.
+
+00:02:15.580 --> 00:02:20.960
+Si elles diffèrent, la feuille de calcul fait preuve d'initiative. Dans les deux cas, marque-la comme prête.
+
+00:02:20.960 --> 00:02:25.210
+Enfin, planifie une rétrospective pour le lot qui n'a pas encore tourné.
+
+00:02:25.210 --> 00:02:30.420
+Ça donne aux intégrations postexistantes l'occasion d'exprimer leurs inquiétudes avant qu'elles ne préexistent.
+
+00:02:30.420 --> 00:02:34.960
+Et s'il vous plaît, ne cliquez pas sur « Réinitialiser le mot de passe » pendant que le cloud traite votre accès.
+
+00:02:34.960 --> 00:02:37.670
+Il ne sait pas sur qui d'entre vous pleuvoir.
+
+00:02:37.670 --> 00:02:45.250
+Un enfant de cinq ans est de retour avant le goûter. Brain attend toujours le feu vert du propriétaire du ciel, quel qu'il soit.

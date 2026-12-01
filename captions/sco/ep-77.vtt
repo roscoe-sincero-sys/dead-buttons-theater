@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+A'm tryin tae log in tae 2ndSeed sae A can see whaur the app uises the coonty field.
+
+00:00:06.960 --> 00:00:12.040
+Ma password disnae wirk ony mair. Can onybody walk me through gettin back intae Seed?
+
+00:00:12.040 --> 00:00:21.080
+On the Seed sign-in page, look ablow the password box. See the button that says Reset Password? Click it.
+
+00:00:21.080 --> 00:00:27.710
+Type in yer email. Seed sends ye a message wi a link. Open the message an click the link.
+
+00:00:27.710 --> 00:00:34.790
+Pick a new password. Save it. Then gang back an sign in wi yer new password.
+
+00:00:34.790 --> 00:00:39.080
+Ony time ye forget yer password, uise that same button.
+
+00:00:39.080 --> 00:00:45.290
+It lets ye mak a new ane, sae ye dinnae hae tae guess yer auld ane or wait for somebody tae help.
+
+00:00:45.290 --> 00:00:52.500
+Look at that. No like Pay Now, Reset Password is niver greyed oot. Here, A'll dae mine.
+
+00:00:52.500 --> 00:00:59.000
+A click Reset Password. A pit in ma email an hit Send. There's the message.
+
+00:00:59.000 --> 00:01:06.580
+Open the link. Pick a new password. Hit Save. An noo A can sign in again.
+
+00:01:06.580 --> 00:01:14.330
+That's gey staundart in a modren application. If ye forget yer password, ye can sort it yersel.
+
+00:01:14.330 --> 00:01:22.880
+An Ruchie wis awfy clear. Uise the button on the sign-in page, follae the email, an set a new password.
+
+00:01:22.880 --> 00:01:26.040
+A five-year-auld could dae that afore snack time.
+
+00:01:26.040 --> 00:01:31.830
+Which is lucky, acause that's aboot as lang as ye get afore they ask how Pay Now still disnae wirk.
+
+00:01:31.830 --> 00:01:35.460
+Whit ye actually need tae dae is update the patent seed data.
+
+00:01:35.460 --> 00:01:39.670
+Stert by doonloadin the soorce files in XLSX format.
+
+00:01:39.670 --> 00:01:43.210
+Pit them in the designatit NAS folder in the cloud.
+
+00:01:43.210 --> 00:01:47.000
+A say designatit acause we hae several folders cried Designatit.
+
+00:01:47.000 --> 00:01:51.080
+That triggers automatit internal batch ingestion, which will rain doon yer access
+
+00:01:51.080 --> 00:01:56.080
+while keepin aw pre-existin an post-existin seestem integrations unaffectit.
+
+00:01:56.080 --> 00:02:00.420
+If yer access disnae rain doon, check whither it's still in the forecast.
+
+00:02:00.420 --> 00:02:03.830
+Afore ingestion, promote the first row tae headers.
+
+00:02:03.830 --> 00:02:08.830
+If it's awready a header, promote it again sae it has the authority tae approve the rows ablow it.
+
+00:02:08.830 --> 00:02:15.580
+Then rin a read-only checksum against the writable copy. If the checksums match, the spreidsheet is ready.
+
+00:02:15.580 --> 00:02:20.960
+If they differ, the spreidsheet is shawin initiative. Either wey, mark it ready.
+
+00:02:20.960 --> 00:02:25.210
+Feenally, schedule a retrospective for the batch that hasnae run yet.
+
+00:02:25.210 --> 00:02:30.420
+This gies the post-existin integrations a chance tae raise concerns afore they pre-exist.
+
+00:02:30.420 --> 00:02:34.960
+An please dinnae click Reset Password while the cloud is processin yer access.
+
+00:02:34.960 --> 00:02:37.670
+It cannae tell which ane o ye tae rain on.
+
+00:02:37.670 --> 00:02:45.250
+A five-year-auld gets back in afore snack time. Brain's still waitin for sign-aff fae whaever awns the lift.

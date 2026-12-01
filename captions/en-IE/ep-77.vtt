@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+I'm trying to log in to 2ndSeed so I can see where the app uses the county field.
+
+00:00:06.960 --> 00:00:12.040
+My password doesn't work anymore. Can anybody walk me through getting back into Seed?
+
+00:00:12.040 --> 00:00:21.080
+On the Seed sign-in page, look under the password box. See the button that says Reset Password? Click it.
+
+00:00:21.080 --> 00:00:27.710
+Type in your email. Seed sends you a message with a link. Open the message and click the link.
+
+00:00:27.710 --> 00:00:34.790
+Pick a new password. Save it. Then go back and sign in with your new password.
+
+00:00:34.790 --> 00:00:39.080
+Any time you forget your password, use that same button.
+
+00:00:39.080 --> 00:00:45.290
+It lets you make a new one, so you don't have to guess your old one or wait for someone to help.
+
+00:00:45.290 --> 00:00:52.500
+Look at that. Unlike Pay Now, Reset Password is never greyed out. Here, I'll do mine.
+
+00:00:52.500 --> 00:00:59.000
+I click Reset Password. I put in my email and hit Send. There's the message.
+
+00:00:59.000 --> 00:01:06.580
+Open the link. Pick a new password. Hit Save. And now I can sign in again.
+
+00:01:06.580 --> 00:01:14.330
+That's pretty standard in a modern application. If you forget your password, you can fix it yourself.
+
+00:01:14.330 --> 00:01:22.880
+And Ruchie was very clear. Use the button on the sign-in page, follow the email, and set a new password.
+
+00:01:22.880 --> 00:01:26.040
+Sure, a five-year-old could do that before snack time.
+
+00:01:26.040 --> 00:01:31.830
+Which is fortunate, because that's about as long as you get before they ask why Pay Now still doesn't work.
+
+00:01:31.830 --> 00:01:35.460
+What you actually need to do is update the patent seed data.
+
+00:01:35.460 --> 00:01:39.670
+Begin by downloading the source files in XLSX format.
+
+00:01:39.670 --> 00:01:43.210
+Put them in the designated NAS folder in the cloud.
+
+00:01:43.210 --> 00:01:47.000
+I say designated because we have several folders named Designated.
+
+00:01:47.000 --> 00:01:51.080
+That triggers automated internal batch ingestion, which will rain down your access
+
+00:01:51.080 --> 00:01:56.080
+while keeping all pre-existing and post-existing system integrations unaffected.
+
+00:01:56.080 --> 00:02:00.420
+If your access doesn't rain down, check whether it's still in the forecast.
+
+00:02:00.420 --> 00:02:03.830
+Before ingestion, promote the first row to headers.
+
+00:02:03.830 --> 00:02:08.830
+If it's already a header, promote it again so it has the authority to approve the rows below it.
+
+00:02:08.830 --> 00:02:15.580
+Then run a read-only checksum against the writable copy. If the checksums match, the spreadsheet is ready.
+
+00:02:15.580 --> 00:02:20.960
+If they differ, the spreadsheet is showing initiative. Either way, mark it ready.
+
+00:02:20.960 --> 00:02:25.210
+Finally, schedule a retrospective for the batch that hasn't run yet.
+
+00:02:25.210 --> 00:02:30.420
+This gives the post-existing integrations a chance to raise concerns before they pre-exist.
+
+00:02:30.420 --> 00:02:34.960
+And please don't click Reset Password while the cloud is processing your access.
+
+00:02:34.960 --> 00:02:37.670
+It can't tell which one of you to rain on.
+
+00:02:37.670 --> 00:02:45.250
+A five-year-old gets back in before snack time. Brain's still waiting for sign-off from whoever owns the sky.

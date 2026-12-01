@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Ejecuté el procedimiento almacenado que vacía y recarga la tabla de trabajo de condados. Normalmente devuelve unos pocos miles de filas.
+
+00:00:10.210 --> 00:00:12.920
+Esta vez devolvió decenas de millones.
+
+00:00:12.920 --> 00:00:15.250
+¿Eso en la pantalla es toda la base de datos?
+
+00:00:15.250 --> 00:00:16.580
+Eso es la tabla.
+
+00:00:16.580 --> 00:00:18.380
+¿Y dónde está toda la base de datos?
+
+00:00:18.380 --> 00:00:20.420
+Normalmente es más pequeña que la tabla.
+
+00:00:21.000 --> 00:00:25.710
+Ya entré en 2ndSeed. ¿Esta es la parte en la que descubro cómo usa la app el condado?
+
+00:00:25.710 --> 00:00:30.960
+¿Recuerdas que dos estados pueden tener un condado con el número 001?
+
+00:00:30.960 --> 00:00:35.210
+Piensa en dos aulas que tienen un casillero con el número uno.
+
+00:00:35.210 --> 00:00:42.580
+Si te digo que pongas una copia de una nota en el casillero uno y no te digo el aula, quizá pongas una copia en los dos.
+
+00:00:42.580 --> 00:00:44.580
+¿Así que el procedimiento omitió el estado?
+
+00:00:44.580 --> 00:00:53.540
+Sí. Emparejó solo por número de condado. Creó una fila nueva por cada coincidencia, incluso las equivocadas.
+
+00:00:53.540 --> 00:01:01.420
+Haz eso una y otra vez y tienes millones de filas de más. Todas esas copias tienen que ir a algún sitio.
+
+00:01:01.420 --> 00:01:04.380
+Ocuparon casi doscientos gigabytes.
+
+00:01:04.380 --> 00:01:13.080
+Si una tabla que suele tener unos pocos miles de filas de repente ocupa doscientos gigabytes, yo pararía ahí y revisaría el join.
+
+00:01:13.080 --> 00:01:19.210
+Hay información suficiente para saber que algo salió mal antes incluso de abrir el procedimiento.
+
+00:01:19.210 --> 00:01:24.670
+Sí que paré. Hice una copia de seguridad de la tabla, edité el procedimiento y lo volví a ejecutar.
+
+00:01:24.670 --> 00:01:29.500
+Menos mal. Por un momento pensé que podíamos perder los condados de más.
+
+00:01:29.500 --> 00:01:37.330
+La nueva ejecución volvió con el tamaño esperado. Lo que me lleva a por qué Daisy no arregló el procedimiento cuando le asignaron los informes.
+
+00:01:37.330 --> 00:01:39.830
+¿Qué informe usa ese procedimiento?
+
+00:01:39.830 --> 00:01:42.170
+Ninguno de los informes lo llama directamente.
+
+00:01:42.170 --> 00:01:44.170
+¿Qué informe lee la tabla?
+
+00:01:45.670 --> 00:01:47.620
+Daisy trabaja en los informes.
+
+00:01:47.620 --> 00:01:51.710
+Sí. Ahí es donde habría esperado que se diera cuenta.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, ¿tienes un déjà vu? Le explicaría la sensación a Daisy, pero al parecer el martes pasado le asignaron explicársela a sí misma.

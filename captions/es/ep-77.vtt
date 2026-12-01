@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+Estoy intentando entrar en 2ndSeed para ver dónde usa la app el campo del condado.
+
+00:00:06.960 --> 00:00:12.040
+Mi contraseña ya no funciona. ¿Alguien me puede explicar cómo volver a entrar en Seed?
+
+00:00:12.040 --> 00:00:21.080
+En la página de inicio de sesión de Seed, mira debajo del cuadro de la contraseña. ¿Ves el botón que dice «Restablecer contraseña»? Haz clic.
+
+00:00:21.080 --> 00:00:27.710
+Escribe tu correo. Seed te envía un mensaje con un enlace. Abre el mensaje y haz clic en el enlace.
+
+00:00:27.710 --> 00:00:34.790
+Elige una contraseña nueva. Guárdala. Luego vuelve e inicia sesión con tu nueva contraseña.
+
+00:00:34.790 --> 00:00:39.080
+Siempre que olvides tu contraseña, usa ese mismo botón.
+
+00:00:39.080 --> 00:00:45.290
+Te permite crear una nueva, así no tienes que adivinar la antigua ni esperar a que alguien te ayude.
+
+00:00:45.290 --> 00:00:52.500
+Mirad eso. A diferencia de «Pagar ahora», «Restablecer contraseña» nunca está en gris. A ver, hago la mía.
+
+00:00:52.500 --> 00:00:59.000
+Hago clic en «Restablecer contraseña». Pongo mi correo y le doy a «Enviar». Ahí está el mensaje.
+
+00:00:59.000 --> 00:01:06.580
+Abre el enlace. Elige una contraseña nueva. Dale a «Guardar». Y ya puedo volver a iniciar sesión.
+
+00:01:06.580 --> 00:01:14.330
+Eso es bastante estándar en una aplicación moderna. Si olvidas la contraseña, puedes arreglarlo por tu cuenta.
+
+00:01:14.330 --> 00:01:22.880
+Y Ruchie lo explicó muy claro. Usa el botón de la página de inicio de sesión, sigue el correo y pon una contraseña nueva.
+
+00:01:22.880 --> 00:01:26.040
+Un niño de cinco años podría hacerlo antes de la merienda.
+
+00:01:26.040 --> 00:01:31.830
+Lo cual es una suerte, porque es más o menos el tiempo que tienes antes de que pregunten por qué «Pagar ahora» sigue sin funcionar.
+
+00:01:31.830 --> 00:01:35.460
+Lo que de verdad tienes que hacer es actualizar los datos semilla de patentes.
+
+00:01:35.460 --> 00:01:39.670
+Empieza descargando los archivos fuente en formato XLSX.
+
+00:01:39.670 --> 00:01:43.210
+Ponlos en la carpeta NAS designada en la nube.
+
+00:01:43.210 --> 00:01:47.000
+Digo designada porque tenemos varias carpetas llamadas «Designada».
+
+00:01:47.000 --> 00:01:51.080
+Eso activa una ingesta por lotes interna y automatizada, que hará llover tu acceso
+
+00:01:51.080 --> 00:01:56.080
+manteniendo intactas todas las integraciones de sistema preexistentes y posexistentes.
+
+00:01:56.080 --> 00:02:00.420
+Si tu acceso no llueve, comprueba si sigue en el pronóstico.
+
+00:02:00.420 --> 00:02:03.830
+Antes de la ingesta, asciende la primera fila a encabezados.
+
+00:02:03.830 --> 00:02:08.830
+Si ya es un encabezado, asciéndela otra vez para que tenga autoridad para aprobar las filas de debajo.
+
+00:02:08.830 --> 00:02:15.580
+Después ejecuta una suma de comprobación de solo lectura contra la copia editable. Si las sumas coinciden, la hoja de cálculo está lista.
+
+00:02:15.580 --> 00:02:20.960
+Si difieren, la hoja de cálculo está mostrando iniciativa. En cualquier caso, márcala como lista.
+
+00:02:20.960 --> 00:02:25.210
+Por último, programa una retrospectiva del lote que aún no se ha ejecutado.
+
+00:02:25.210 --> 00:02:30.420
+Así las integraciones posexistentes tienen ocasión de plantear sus dudas antes de preexistir.
+
+00:02:30.420 --> 00:02:34.960
+Y por favor, no hagáis clic en «Restablecer contraseña» mientras la nube procesa vuestro acceso.
+
+00:02:34.960 --> 00:02:37.670
+No sabe sobre quién de vosotros llover.
+
+00:02:37.670 --> 00:02:45.250
+Un niño de cinco años vuelve a entrar antes de la merienda. Brain sigue esperando el visto bueno de quien sea el dueño del cielo.

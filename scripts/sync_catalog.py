@@ -487,6 +487,30 @@ CURATED = {
         "tagline": "The three-character key runs out of room, so the county code gets split across two fields and copied into a third.",
         "status": "Two more characters",
     },
+    "77": {
+        "category": "ops",
+        "room": "Password reset",
+        "tagline": "Ruchie walks Will through the Reset Password button while Brain prescribes a cloud batch that rains down access.",
+        "status": "Still in the forecast",
+    },
+    "78": {
+        "category": "ops",
+        "room": "County work table",
+        "tagline": "A join on county number alone turns a few thousand rows into two hundred gigabytes, and Daisy is asked why she missed it.",
+        "status": "Two hundred gigabytes",
+    },
+    "79": {
+        "category": "releases",
+        "room": "Location migration",
+        "tagline": "Daisy's procedure passes in a wiped test database, then hits a primary key violation in production.",
+        "status": "Green check carried forward",
+    },
+    "80": {
+        "category": "meetings",
+        "room": "Decision meeting",
+        "tagline": "Four people read Brain's meeting invite for fifty-five minutes while waiting for its author to join.",
+        "status": "Firm deadline",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",

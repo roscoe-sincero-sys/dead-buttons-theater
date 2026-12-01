@@ -1,9 +1,163 @@
 <!-- HTMX Partial: Episode Grid (ops) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Ops &amp; Outages</h2>
-  <span class="shelf-count">24 widescreen sketches</span>
+  <span class="shelf-count">26 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="ops">
+  <article
+    class="episode-card"
+    data-ep-id="ep-78"
+    data-ep-num="78"
+    data-title="two hundred gigabytes"
+    data-room="county work table"
+    data-tagline="a join on county number alone turns a few thousand rows into two hundred gigabytes, and daisy is asked why she missed it."
+    :class="{
+      'is-current': currentId === 'ep-78',
+      'is-watched': isWatched('ep-78')
+    }"
+    x-show="matchesFilters('ep-78', `two hundred gigabytes`, `county work table`, `a join on county number alone turns a few thousand rows into two hundred gigabytes, and daisy is asked why she missed it.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-78.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-78', true)"
+        aria-label="Play EP. 78: Two Hundred Gigabytes (2:06)"
+      >
+        <img
+          src="posters/ep-78.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 78</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(78)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:06</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-78'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">County work table</span>
+        <span class="card-cat">Ops &amp; Outages</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-78.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-78', true)"
+        >Two Hundred Gigabytes</button>
+      </h3>
+      <p class="card-tagline">A join on county number alone turns a few thousand rows into two hundred gigabytes, and Daisy is asked why she missed it.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-78')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-78')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-78') }"
+          :aria-pressed="isSaved('ep-78') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-78')"
+          :title="isSaved('ep-78') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-78') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-78') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-77"
+    data-ep-num="77"
+    data-title="rain down your access remastered"
+    data-room="password reset"
+    data-tagline="ruchie walks will through the reset password button while brain prescribes a cloud batch that rains down access."
+    :class="{
+      'is-current': currentId === 'ep-77',
+      'is-watched': isWatched('ep-77')
+    }"
+    x-show="matchesFilters('ep-77', `rain down your access remastered`, `password reset`, `ruchie walks will through the reset password button while brain prescribes a cloud batch that rains down access.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-77.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-77', true)"
+        aria-label="Play EP. 77: Rain Down Your Access Remastered (2:48)"
+      >
+        <img
+          src="posters/ep-77.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 77</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(77)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:48</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-77'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Password reset</span>
+        <span class="card-cat">Ops &amp; Outages</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-77.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-77', true)"
+        >Rain Down Your Access Remastered</button>
+      </h3>
+      <p class="card-tagline">Ruchie walks Will through the Reset Password button while Brain prescribes a cloud batch that rains down access.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-77')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-77')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-77') }"
+          :aria-pressed="isSaved('ep-77') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-77')"
+          :title="isSaved('ep-77') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-77') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-77') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-76"

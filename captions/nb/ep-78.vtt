@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Jeg kjørte den lagrede prosedyren som tømmer og laster inn countyarbeidstabellen på nytt. Vanligvis kommer den tilbake med noen tusen rader.
+
+00:00:10.210 --> 00:00:12.920
+Denne gangen kom den tilbake med titalls millioner.
+
+00:00:12.920 --> 00:00:15.250
+Er det hele databasen på skjermen?
+
+00:00:15.250 --> 00:00:16.580
+Det er tabellen.
+
+00:00:16.580 --> 00:00:18.380
+Hvor er hele databasen?
+
+00:00:18.380 --> 00:00:20.420
+Vanligvis mindre enn tabellen.
+
+00:00:21.000 --> 00:00:25.710
+Jeg kom inn i 2ndSeed. Er det nå jeg finner ut hvordan appen bruker countyet?
+
+00:00:25.710 --> 00:00:30.960
+Husker du at to delstater begge kan ha et county med nummer 001?
+
+00:00:30.960 --> 00:00:35.210
+Tenk på to klasserom som begge har en hylle med nummer én.
+
+00:00:35.210 --> 00:00:42.580
+Hvis jeg ber deg legge en kopi av en lapp i hylle én, og jeg ikke sier hvilket klasserom, kan du legge en kopi i begge.
+
+00:00:42.580 --> 00:00:44.580
+Så prosedyren utelot delstaten?
+
+00:00:44.580 --> 00:00:53.540
+Ja. Den matchet bare på countynummer. Den lagde en ny rad for hvert treff, også de gale.
+
+00:00:53.540 --> 00:01:01.420
+Gjør det om og om igjen, så får du millioner av ekstra rader. Alle de kopiene må havne et sted.
+
+00:01:01.420 --> 00:01:04.380
+De tok opp nesten to hundre gigabyte.
+
+00:01:04.380 --> 00:01:13.080
+Hvis en tabell som vanligvis har noen tusen rader plutselig tar to hundre gigabyte, ville jeg stoppet der og sjekket joinen.
+
+00:01:13.080 --> 00:01:19.210
+Det er nok informasjon til å vite at noe gikk galt før du i det hele tatt åpner prosedyren.
+
+00:01:19.210 --> 00:01:24.670
+Jeg stoppet jo. Jeg tok sikkerhetskopi av tabellen, redigerte prosedyren og kjørte den igjen.
+
+00:01:24.670 --> 00:01:29.500
+Gudskjelov. Et øyeblikk trodde jeg vi kunne miste de ekstra countyene.
+
+00:01:29.500 --> 00:01:37.330
+Den nye kjøringen kom tilbake med forventet størrelse. Noe som bringer meg til hvorfor Daisy ikke fikset prosedyren da hun fikk rapportene.
+
+00:01:37.330 --> 00:01:39.830
+Hvilken rapport bruker den prosedyren?
+
+00:01:39.830 --> 00:01:42.170
+Ingen av rapportene kaller den direkte.
+
+00:01:42.170 --> 00:01:44.170
+Hvilken rapport leser tabellen?
+
+00:01:45.670 --> 00:01:47.620
+Daisy jobber med rapporter.
+
+00:01:47.620 --> 00:01:51.710
+Ja. Det var der jeg hadde forventet at hun skulle legge merke til det.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, får du déjà vu? Jeg ville forklart følelsen for Daisy, men visstnok fikk hun i oppgave å forklare den for seg selv sist tirsdag.

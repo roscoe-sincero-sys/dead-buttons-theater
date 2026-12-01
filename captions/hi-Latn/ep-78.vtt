@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Maine woh stored procedure chalaya jo county work table ko truncate karke dobara load karta hai. Aam taur par kuch hazaar rows aati hain.
+
+00:00:10.210 --> 00:00:12.920
+Is baar crore aayi.
+
+00:00:12.920 --> 00:00:15.250
+Screen par yeh poora database hai kya?
+
+00:00:15.250 --> 00:00:16.580
+Yeh table hai.
+
+00:00:16.580 --> 00:00:18.380
+Toh poora database kahan hai?
+
+00:00:18.380 --> 00:00:20.420
+Aam taur par table se chhota hota hai.
+
+00:00:21.000 --> 00:00:25.710
+Main 2ndSeed mein ghus gaya. Kya ab woh hissa hai jahan mujhe pata chalega ki app county ka istemaal kaise karta hai?
+
+00:00:25.710 --> 00:00:30.960
+Yaad hai, do states dono mein county number 001 ho sakti hai?
+
+00:00:30.960 --> 00:00:35.210
+Socho, do classrooms hain aur dono mein ek number ka cubby hai.
+
+00:00:35.210 --> 00:00:42.580
+Agar main tumse kahoon ki ek note ki copy cubby number ek mein rakho, aur classroom na bataoon, toh tum shayad dono mein copy rakh do.
+
+00:00:42.580 --> 00:00:44.580
+Yaani procedure ne state chhod diya?
+
+00:00:44.580 --> 00:00:53.540
+Haan. Usne sirf county number se match kiya. Har match par ek nayi row banayi, galat walon par bhi.
+
+00:00:53.540 --> 00:01:01.420
+Aisa baar-baar karo toh lakhon extra rows ban jaati hain. Un saari copies ko kahin toh jaana hai.
+
+00:01:01.420 --> 00:01:04.380
+Unhone lagbhag do sau gigabyte jagah le li.
+
+00:01:04.380 --> 00:01:13.080
+Agar jo table aam taur par kuch hazaar rows rakhta hai, achanak do sau gigabyte le le, toh main wahin rukkar join check karta.
+
+00:01:13.080 --> 00:01:19.210
+Procedure kholne se pehle hi yeh jaanne ke liye kaafi jaankari hai ki kuch gadbad hui hai.
+
+00:01:19.210 --> 00:01:24.670
+Main ruki thi. Maine table ka backup liya, procedure edit kiya, aur phir se chalaya.
+
+00:01:24.670 --> 00:01:29.500
+Shukr hai. Ek pal ko laga ki hum extra counties kho denge.
+
+00:01:29.500 --> 00:01:37.330
+Dobara chalane par size ummeed ke mutabik aaya. Ab baat yeh ki Daisy ne procedure theek kyun nahi kiya, jab use reports saunpi gayi thi.
+
+00:01:37.330 --> 00:01:39.830
+Kaunsi report woh procedure use karti hai?
+
+00:01:39.830 --> 00:01:42.170
+Koi bhi report use seedhe call nahi karti.
+
+00:01:42.170 --> 00:01:44.170
+Kaunsi report woh table padhti hai?
+
+00:01:45.670 --> 00:01:47.620
+Daisy reports par kaam karti hai.
+
+00:01:47.620 --> 00:01:51.710
+Haan. Wahin mujhe ummeed thi ki woh ise pakad legi.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, déjà vu ho raha hai? Main Daisy ko yeh ehsaas samjha deta, par lagta hai pichhle Mangalvaar use khud ko hi samjhane ka kaam saunpa gaya tha.

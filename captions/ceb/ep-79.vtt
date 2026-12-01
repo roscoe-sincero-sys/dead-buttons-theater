@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Gahapon gi-assign ko nga i-migrate ang location data ngadto sa usa sa duha ka database sa 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+Ang procedure nakapasar sa tanang check sa test. Sa production mihunong kini tungod sa primary key violation.
+
+00:00:15.460 --> 00:00:19.250
+Ang location ID nga akong gisulayan og insert naa na diay.
+
+00:00:19.250 --> 00:00:21.000
+Parehas ba nga procedure ang imong gigamit?
+
+00:00:21.000 --> 00:00:24.540
+Parehas nga procedure. Parehas nga input file.
+
+00:00:24.540 --> 00:00:33.830
+Lahi ang sinugdanang data. Kini usa ka system-versioned table. Ang main table nagkupot sa kasamtangang bersyon sa matag location.
+
+00:00:33.830 --> 00:00:40.420
+Kon mausab ang usa ka location, ang SQL Server makatipig sa daang bersyon sa usa ka history table.
+
+00:00:40.420 --> 00:00:48.380
+Gisusi nako ang test. Ang main table ug ang history table parehong nahawan na sa wala pa kini padagana ni Daisy.
+
+00:00:48.380 --> 00:00:54.670
+Hunahunaa ang whiteboard ug notebook. Ang whiteboard nagpakita kon asa ang mga butang karon.
+
+00:00:54.670 --> 00:00:57.880
+Ang notebook nahinumdom kon asa sila kaniadto.
+
+00:00:57.880 --> 00:01:00.040
+Ug sa test, parehong walay sulod?
+
+00:01:00.040 --> 00:01:07.710
+Oo. Aron mahawan sila sama sa pagkahawan dinhi, kinahanglan adunay mopalong sa bahin nga nag-update sa notebook,
+
+00:01:07.710 --> 00:01:13.880
+tangtangon ang duha ka table, maghimo og bag-ong main table, dayon i-on balik ang history feature.
+
+00:01:13.880 --> 00:01:19.420
+Upat kana ka lahing lakang. Ang usa ka aksidenteng click dili makahimo sa upat.
+
+00:01:19.420 --> 00:01:21.620
+Giunsa man kana pagpapasar sa test?
+
+00:01:21.620 --> 00:01:29.750
+Si Daisy nagbutang og label sa mga kahon. Sa test, walay sulod ang matag puwesto, busa mohaom ang matag label.
+
+00:01:29.750 --> 00:01:35.040
+Sa production, ang pipila ka puwesto naa nay kahon nga adunay mao rang label.
+
+00:01:35.040 --> 00:01:45.670
+Ang database miingon, "Naa na mi niana." Gi-test nato ang pagpuno sa walay sulod nga estante. Ang production adunay estante nga gigamit na sa mga tawo.
+
+00:01:45.670 --> 00:01:50.830
+Kon nagbilin lang unta ang test bisan usa sa mga existing ID gikan sa import, nasakpan unta nako kini.
+
+00:01:50.830 --> 00:01:58.920
+Gi-reset nato ang test aron makahimo og clean-room temporal baseline. Ang history nakababag sa atong abilidad nga makita ang bag-ong insert.
+
+00:01:58.920 --> 00:02:04.710
+Ang production, siyempre, nagpabilin sa iyang historical continuity. Kinahanglan natong panalipdan ang data didto,
+
+00:02:04.710 --> 00:02:08.250
+busa wala nato i-reset ug gidala lang nato ang resulta sa test.
+
+00:02:08.250 --> 00:02:10.500
+Gidala nato ang green check?
+
+00:02:10.500 --> 00:02:14.210
+Mismo. Ang green check mao ang deliverable.
+
+00:02:14.210 --> 00:02:18.710
+Aron lang mahibal-an nako unsay pangitaon sunod higayon, unsa may hitsura sa sabotage?
+
+00:02:18.710 --> 00:02:22.330
+Makakuha ba usab kini og green check, o naa bay lahi nga icon?

@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Uruchomiłam procedurę składowaną, która czyści i ponownie ładuje roboczą tabelę hrabstw. Zwykle zwraca kilka tysięcy wierszy.
+
+00:00:10.210 --> 00:00:12.920
+Tym razem zwróciła dziesiątki milionów.
+
+00:00:12.920 --> 00:00:15.250
+To na ekranie to cała baza danych?
+
+00:00:15.250 --> 00:00:16.580
+To jest tabela.
+
+00:00:16.580 --> 00:00:18.380
+A gdzie cała baza danych?
+
+00:00:18.380 --> 00:00:20.420
+Zwykle jest mniejsza niż tabela.
+
+00:00:21.000 --> 00:00:25.710
+Dostałem się do 2ndSeed. Czy to ten moment, w którym dowiem się, jak aplikacja używa hrabstwa?
+
+00:00:25.710 --> 00:00:30.960
+Pamiętasz, że dwa stany mogą mieć hrabstwo o numerze 001?
+
+00:00:30.960 --> 00:00:35.210
+Wyobraź sobie dwie klasy, w których jest szafka numer jeden.
+
+00:00:35.210 --> 00:00:42.580
+Jeśli powiem ci, żebyś włożył kopię liściku do szafki numer jeden, i pominę klasę, możesz włożyć kopię do obu.
+
+00:00:42.580 --> 00:00:44.580
+Czyli procedura pominęła stan?
+
+00:00:44.580 --> 00:00:53.540
+Tak. Dopasowywała tylko po numerze hrabstwa. Dla każdego dopasowania tworzyła nowy wiersz, nawet dla błędnych.
+
+00:00:53.540 --> 00:01:01.420
+Rób tak w kółko, a dostaniesz miliony dodatkowych wierszy. Wszystkie te kopie muszą gdzieś trafić.
+
+00:01:01.420 --> 00:01:04.380
+Zajęły prawie dwieście gigabajtów.
+
+00:01:04.380 --> 00:01:13.080
+Gdyby tabela, która zwykle ma kilka tysięcy wierszy, nagle zajęła dwieście gigabajtów, zatrzymałbym się tam i sprawdził złączenie.
+
+00:01:13.080 --> 00:01:19.210
+Jest dość informacji, żeby wiedzieć, że coś poszło nie tak, zanim w ogóle otworzy się procedurę.
+
+00:01:19.210 --> 00:01:24.670
+Zatrzymałam się. Zrobiłam kopię zapasową tabeli, poprawiłam procedurę i uruchomiłam ją ponownie.
+
+00:01:24.670 --> 00:01:29.500
+Dzięki Bogu. Przez chwilę myślałem, że stracimy dodatkowe hrabstwa.
+
+00:01:29.500 --> 00:01:37.330
+Ponowne uruchomienie zwróciło oczekiwany rozmiar. Co prowadzi mnie do tego, dlaczego Daisy nie poprawiła procedury, kiedy przydzielono jej raporty.
+
+00:01:37.330 --> 00:01:39.830
+Który raport używa tej procedury?
+
+00:01:39.830 --> 00:01:42.170
+Żaden raport nie wywołuje jej bezpośrednio.
+
+00:01:42.170 --> 00:01:44.170
+Który raport czyta tę tabelę?
+
+00:01:45.670 --> 00:01:47.620
+Daisy zajmuje się raportami.
+
+00:01:47.620 --> 00:01:51.710
+Tak. Właśnie tam spodziewałabym się, że to zauważy.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, masz déjà vu? Wytłumaczyłbym to uczucie Daisy, ale podobno w zeszły wtorek przydzielono jej wytłumaczenie go samej sobie.

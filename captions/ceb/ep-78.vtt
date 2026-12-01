@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Gipadagan nako ang stored procedure nga mo-truncate ug mo-reload sa county work table. Kasagaran pila ra ka libo ka row ang mobalik.
+
+00:00:10.210 --> 00:00:12.920
+Karon napulo ka milyon ang mibalik.
+
+00:00:12.920 --> 00:00:15.250
+Mao ba na ang tibuok database sa screen?
+
+00:00:15.250 --> 00:00:16.580
+Mao na ang table.
+
+00:00:16.580 --> 00:00:18.380
+Asa man ang tibuok database?
+
+00:00:18.380 --> 00:00:20.420
+Kasagaran mas gamay pa sa table.
+
+00:00:21.000 --> 00:00:25.710
+Nakasulod na ko sa 2ndSeed. Mao na ba ni ang parte nga mahibal-an nako kon giunsa paggamit sa app ang county?
+
+00:00:25.710 --> 00:00:30.960
+Nahinumdom ka nga duha ka estado puwede parehong adunay county nga numero 001?
+
+00:00:30.960 --> 00:00:35.210
+Hunahunaa ang duha ka klasrom nga parehong adunay cubby nga numero uno.
+
+00:00:35.210 --> 00:00:42.580
+Kon ingnon tika nga ibutang ang kopya sa sulat sa cubby uno, ug dili nako isulti ang klasrom, basin butangan nimo og kopya ang duha.
+
+00:00:42.580 --> 00:00:44.580
+Busa gibiyaan sa procedure ang estado?
+
+00:00:44.580 --> 00:00:53.540
+Oo. Nag-match lang kini sa numero sa county. Naghimo kini og bag-ong row sa matag match, bisan sa sayop.
+
+00:00:53.540 --> 00:01:01.420
+Buhata kana balik-balik ug makabaton ka og milyon-milyon nga sobra nga row. Kining tanang kopya kinahanglan adunay kabutangan.
+
+00:01:01.420 --> 00:01:04.380
+Mikuha sila og hapit duha ka gatos ka gigabyte.
+
+00:01:04.380 --> 00:01:13.080
+Kon ang table nga kasagaran pila ra ka libo ka row kalit mokuha og duha ka gatos ka gigabyte, mohunong ko didto ug susihon ang join.
+
+00:01:13.080 --> 00:01:19.210
+Igo na ang impormasyon aron mahibal-an nga naay sayop bisan sa wala pa abli-a ang procedure.
+
+00:01:19.210 --> 00:01:24.670
+Mihunong ko. Gi-backup nako ang table, gi-edit ang procedure, ug gipadagan pag-usab.
+
+00:01:24.670 --> 00:01:29.500
+Salamat sa Diyos. Sa makadiyot naghunahuna ko nga mawala nato ang sobra nga mga county.
+
+00:01:29.500 --> 00:01:37.330
+Ang pagpadagan pag-usab mibalik sa gipaabot nga gidak-on. Busa karon, nganong wala giayo ni Daisy ang procedure sa dihang gi-assign siya sa mga report.
+
+00:01:37.330 --> 00:01:39.830
+Unsang report ang mogamit anang procedure?
+
+00:01:39.830 --> 00:01:42.170
+Wala sa mga report ang direktang motawag niini.
+
+00:01:42.170 --> 00:01:44.170
+Unsang report ang mobasa sa table?
+
+00:01:45.670 --> 00:01:47.620
+Si Daisy ang nagtrabaho sa mga report.
+
+00:01:47.620 --> 00:01:51.710
+Oo. Didto unta nako gipaabot nga mamatikdan niya kini.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, nag-déjà vu ka ba? Ipasabot unta nako ang pagbati kang Daisy, pero murag gi-assign siya nga ipasabot kini sa iyang kaugalingon niadtong Martes.

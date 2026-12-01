@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+Naningkamot ko og log in sa 2ndSeed aron makita nako kon asa gigamit sa app ang county field.
+
+00:00:06.960 --> 00:00:12.040
+Dili na mugana akong password. Naa bay makatudlo nako unsaon pagbalik sa Seed?
+
+00:00:12.040 --> 00:00:21.080
+Sa sign-in page sa Seed, tan-awa ubos sa password box. Makita nimo ang button nga nag-ingon og Reset Password? I-click kana.
+
+00:00:21.080 --> 00:00:27.710
+I-type imong email. Ang Seed magpadala nimo og mensahe nga naay link. Ablihi ang mensahe ug i-click ang link.
+
+00:00:27.710 --> 00:00:34.790
+Pilia og bag-ong password. I-save. Dayon balik ug sign in gamit ang imong bag-ong password.
+
+00:00:34.790 --> 00:00:39.080
+Bisan kanus-a nimo makalimtan imong password, gamita kanang samang button.
+
+00:00:39.080 --> 00:00:45.290
+Makahimo ka og bag-o, busa dili na nimo kinahanglan tag-anon ang daan o maghulat nga naay motabang.
+
+00:00:45.290 --> 00:00:52.500
+Tan-awa kana. Dili sama sa Pay Now, ang Reset Password wala gyud ma-grey. Ari, akong buhaton ang akoa.
+
+00:00:52.500 --> 00:00:59.000
+I-click nako ang Reset Password. Ibutang nako akong email ug pislit Send. Naa na ang mensahe.
+
+00:00:59.000 --> 00:01:06.580
+Ablihi ang link. Pili og bag-ong password. Pislit Save. Ug karon maka-sign in na ko pag-usab.
+
+00:01:06.580 --> 00:01:14.330
+Standard ra kana sa modernong application. Kon makalimot ka sa imong password, ikaw ra makaayo niini.
+
+00:01:14.330 --> 00:01:22.880
+Ug klaro kaayo si Ruchie. Gamita ang button sa sign-in page, sunda ang email, ug pag-set og bag-ong password.
+
+00:01:22.880 --> 00:01:26.040
+Mabuhat na sa lima ka tuig nga bata sa dili pa oras sa meryenda.
+
+00:01:26.040 --> 00:01:31.830
+Swerte, kay mao ra na ka dugay ang imong mabatonan sa dili pa sila mangutana nganong dili gihapon mugana ang Pay Now.
+
+00:01:31.830 --> 00:01:35.460
+Ang tinuod nimong kinahanglan buhaton mao ang pag-update sa patent seed data.
+
+00:01:35.460 --> 00:01:39.670
+Sugdi pinaagi sa pag-download sa mga source file sa XLSX format.
+
+00:01:39.670 --> 00:01:43.210
+Ibutang sila sa designated NAS folder sa cloud.
+
+00:01:43.210 --> 00:01:47.000
+Ingon ko og designated kay daghan tang folder nga ginganlag Designated.
+
+00:01:47.000 --> 00:01:51.080
+Kana mo-trigger og automated internal batch ingestion, nga mopaulan sa imong access
+
+00:01:51.080 --> 00:01:56.080
+samtang dili maapektuhan ang tanang pre-existing ug post-existing nga system integrations.
+
+00:01:56.080 --> 00:02:00.420
+Kon dili moulan ang imong access, susiha kon naa pa ba kini sa forecast.
+
+00:02:00.420 --> 00:02:03.830
+Sa dili pa ang ingestion, i-promote ang unang row ngadto sa headers.
+
+00:02:03.830 --> 00:02:08.830
+Kon header na kini, i-promote pag-usab aron naa siyay awtoridad nga mo-aprobar sa mga row sa ubos niini.
+
+00:02:08.830 --> 00:02:15.580
+Dayon padagana ang read-only checksum batok sa writable copy. Kon magtugma ang mga checksum, andam na ang spreadsheet.
+
+00:02:15.580 --> 00:02:20.960
+Kon magkalahi, nagpakita og inisyatiba ang spreadsheet. Bisan unsa, markahi kini nga andam.
+
+00:02:20.960 --> 00:02:25.210
+Sa katapusan, pag-schedule og retrospective para sa batch nga wala pa mudagan.
+
+00:02:25.210 --> 00:02:30.420
+Kini maghatag sa post-existing integrations og higayon nga mopadayag og kabalaka sa dili pa sila mag-pre-exist.
+
+00:02:30.420 --> 00:02:34.960
+Ug palihug ayaw i-click ang Reset Password samtang gi-process sa cloud ang inyong access.
+
+00:02:34.960 --> 00:02:37.670
+Dili kini kahibalo kinsa kaninyo ang ulanan.
+
+00:02:37.670 --> 00:02:45.250
+Ang lima ka tuig nga bata makabalik sa sulod sa dili pa oras sa meryenda. Naghulat pa gihapon si Brain og sign-off gikan sa bisan kinsa ang tag-iya sa langit.

@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Ieri mi è stato assegnato di migrare i dati delle sedi in uno dei due database di 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+La procedura ha superato ogni controllo in test. In produzione si è fermata su una violazione della chiave primaria.
+
+00:00:15.460 --> 00:00:19.250
+Un ID di sede che stavo cercando di inserire esisteva già.
+
+00:00:19.250 --> 00:00:21.000
+Hai usato la stessa procedura?
+
+00:00:21.000 --> 00:00:24.540
+Stessa procedura. Stesso file di input.
+
+00:00:24.540 --> 00:00:33.830
+Dati di partenza diversi. Questa è una tabella con controllo delle versioni di sistema. La tabella principale contiene la versione attuale di ogni sede.
+
+00:00:33.830 --> 00:00:40.420
+Quando una sede cambia, SQL Server può conservare la vecchia versione in una tabella di cronologia.
+
+00:00:40.420 --> 00:00:48.380
+Ho controllato il test. La tabella principale e quella di cronologia erano state svuotate entrambe prima che Daisy la eseguisse.
+
+00:00:48.380 --> 00:00:54.670
+Pensa a una lavagna e a un quaderno. La lavagna mostra dove sono le cose adesso.
+
+00:00:54.670 --> 00:00:57.880
+Il quaderno ricorda dove stavano prima.
+
+00:00:57.880 --> 00:01:00.040
+E in test erano vuote tutte e due?
+
+00:01:00.040 --> 00:01:07.710
+Sì. Per svuotarle come sono state svuotate qui, qualcuno ha dovuto spegnere la parte che tiene aggiornato il quaderno,
+
+00:01:07.710 --> 00:01:13.880
+eliminare entrambe le tabelle, creare una nuova tabella principale e poi riattivare la cronologia.
+
+00:01:13.880 --> 00:01:19.420
+Sono quattro passaggi separati. Un clic accidentale non li fa tutti e quattro.
+
+00:01:19.420 --> 00:01:21.620
+E come ha fatto questo a far passare il test?
+
+00:01:21.620 --> 00:01:29.750
+Daisy stava mettendo etichette sulle scatole. In test ogni posto era vuoto, quindi ogni etichetta andava bene.
+
+00:01:29.750 --> 00:01:35.040
+In produzione alcuni posti avevano già scatole con quelle etichette.
+
+00:01:35.040 --> 00:01:45.670
+Il database ha detto: «Ne abbiamo già uno». Abbiamo testato il riempimento di uno scaffale vuoto. La produzione aveva uno scaffale che la gente usava già.
+
+00:01:45.670 --> 00:01:50.830
+Se il test avesse mantenuto anche solo uno degli ID esistenti dell'importazione, avrei potuto accorgermene.
+
+00:01:50.830 --> 00:01:58.920
+Abbiamo reimpostato il test per stabilire una baseline temporale da camera bianca. La cronologia interferiva con la nostra capacità di osservare un inserimento nuovo.
+
+00:01:58.920 --> 00:02:04.710
+La produzione, ovviamente, mantiene la sua continuità storica. Lì dobbiamo preservare i dati,
+
+00:02:04.710 --> 00:02:08.250
+quindi abbiamo saltato il reset e riportato il risultato del test.
+
+00:02:08.250 --> 00:02:10.500
+Abbiamo riportato la spunta verde?
+
+00:02:10.500 --> 00:02:14.210
+Esatto. La spunta verde era il deliverable.
+
+00:02:14.210 --> 00:02:18.710
+Giusto per sapere cosa cercare la prossima volta: che aspetto ha un sabotaggio?
+
+00:02:18.710 --> 00:02:22.330
+Prende anche lui una spunta verde o c'è un'icona a parte?

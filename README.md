@@ -16,12 +16,13 @@ Styled after the mid-century illustrated aesthetic of the series—featuring Bra
 
 ### Main Antagonist
 
-- **Brain** — The supremely confident self-proclaimed "full-stack developer" and sole account owner who refuses to delegate admin rights. Convinced every broken flow is just a clicking-technique issue, Brain champions 1997 shareware workarounds, midnight emails to every executive, write-only surveys, and "self-service" portals that quietly assign everything to Pinky. Brain is also the entire Governance team and reviews Brain's own approvals. Every failed hotfix comes with a long technobabble briefing about service meshes, north stars, and waivers for waivers.
+- **Brain** — The supremely confident self-proclaimed "full-stack developer" and sole account owner who refuses to delegate admin rights. Convinced every broken flow is just a clicking-technique issue, Brain champions 1997 shareware workarounds, midnight emails to every executive, write-only surveys, and "self-service" portals that quietly assign everything to Pinky. Brain is also the entire Governance team and reviews Brain's own approvals. Every failed hotfix comes with a long technobabble briefing about service meshes, north stars, and waivers for waivers, or about cloud batches that "rain down your access" (*EP. 77: Rain Down Your Access Remastered*). To Brain, a green check carried over from a wiped test database counts as the deliverable (*EP. 79: Passed With Flying Colors*).
 
 ### Supporting Cast
 
-- **Ruchie (Quality Assurance)** — The clear-eyed QA tester (*EP. 68: Two Buttons Two Jobs* onward) who writes test cases a five-year-old could follow, quietly fixes the Approve and Return buttons so they do what they say (*EP. 70: Simplest of Tasks*), and demonstrates that Copy and Paste worked fine (*EP. 73: Four to Zero*). Brain blames Ruchie for "not being clear" anyway.
-- **Will** — The new developer (*EP. 74: Fuzzy by Design*) handed a legacy Microsoft Access 1.0 migration and forty-five revisions to a script he never needed. He finishes the job with a single click (*EP. 75: Assigned Yesterday*).
+- **Ruchie (Quality Assurance)** — The clear-eyed QA tester (*EP. 68: Two Buttons Two Jobs* onward) who writes test cases a five-year-old could follow, quietly fixes the Approve and Return buttons so they do what they say (*EP. 70: Simplest of Tasks*), and demonstrates that Copy and Paste worked fine (*EP. 73: Four to Zero*). Ruchie explains databases with classroom cubbies, whiteboards, and notebooks (*EP. 78*, *EP. 79*). Brain blames Ruchie for "not being clear" anyway.
+- **Will** — The new developer (*EP. 74: Fuzzy by Design*) handed a legacy Microsoft Access 1.0 migration and forty-five revisions to a script he never needed. He finishes the job with a single click (*EP. 75: Assigned Yesterday*), then gets locked out of the 2ndSeed app and back in with one Reset Password button (*EP. 77*).
+- **Daisy** — The reports developer from the county-table "modernization" (*EP. 76*). Brain asks why she didn't catch a join that ballooned to two hundred gigabytes (*EP. 78: Two Hundred Gigabytes*). Her location migration passes in a test database someone had wiped clean, then fails in production (*EP. 79*). The decision meeting about her procedure is spent waiting for her, and for its author (*EP. 80: The Missing Player*).
 - **Valerie** — Will's supervisor, fully behind whatever Brain is about to announce, and on record that the migration was completed yesterday.
 - **P-Sizzle** — Valerie's other employee, out of the office on the day Brain addressed the task to Will. He comes back to find the assignment was his all along, along with an impact to his PEP.
 
@@ -29,7 +30,7 @@ Styled after the mid-century illustrated aesthetic of the series—featuring Bra
 
 - **Support (Vendor Support Rep)** — The calm, receipt-keeping support agent (*EP. 05: Friendly Reminder*) who politely quotes Brain's own ignored renewal warnings and replies back to the call.
 - **The Phone Menu (Automated IVR)** — The relentlessly polite automated voice system (*EP. 12: Press Three*, *EP. 13: Your Feedback Matters*) that routes every menu option straight to Pinky's desk, loops dissatisfied callers back onto hold, and hangs up once it logs a "yes."
-- **Stevie Wonder, Chevron & Daisy** — The three new developers drafted into rewriting every stored procedure, view, and report for the county-table "modernization" (*EP. 76: Two More Characters*).
+- **Stevie Wonder & Chevron** — Two of the three new developers drafted into rewriting every stored procedure and view for the county-table "modernization" (*EP. 76: Two More Characters*).
 - **Off-Screen Stakeholders & Systems** — The unseen forces driving each incident: lawyers waiting on an expired app license, customers trying to pay online, the director and the board reading the packet, Finance and its read-only incident log, the unverified `old-finance@example.test` inbox, and the greyed-out dead buttons themselves, which steadfastly decline to collaborate.
 
 ## Highlights
@@ -41,7 +42,7 @@ Styled after the mid-century illustrated aesthetic of the series—featuring Bra
   - **New Since Last Visit** — Automatically badges newly added episodes.
   - **The Parking Lot** — Slide-over drawer to bookmark favorite sketches for later.
   - **Today's Pick**, **Surprise Me** (`R`), **Binge Mode** auto-play, and deep-linkable episode URLs (`?ep=ep-19`).
-  - **Chronological Episode Flow** — Previous / Up Next and Binge Mode advance chronologically (`Origin` → `EP. 02` → … → `EP. 76`), while the gallery displays newest episodes first.
+  - **Chronological Episode Flow** — Previous / Up Next and Binge Mode advance chronologically (`Origin` → `EP. 02` → … → `EP. 80`), while the gallery displays newest episodes first.
   - **Interactive Dead Button** — A "Submit Feedback" button that faithfully accepts 0 clicks.
 - **Keyboard Shortcuts** — `Space` (play/pause), `[` / `]` (prev/next), `L` (Lights Out), `R` (random), `Esc` (close drawer / exit Lights Out).
 

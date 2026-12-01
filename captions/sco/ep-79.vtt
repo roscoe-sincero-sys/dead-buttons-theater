@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Yesterday A wis assigned tae migrate the location data intae ane o 2ndSeed's twa databases.
+
+00:00:08.580 --> 00:00:15.460
+The procedure passed ilka check in test. In production it stappit on a primary key violation.
+
+00:00:15.460 --> 00:00:19.250
+A location ID A wis tryin tae insert awready existit.
+
+00:00:19.250 --> 00:00:21.000
+Did ye uise the same procedure?
+
+00:00:21.000 --> 00:00:24.540
+Same procedure. Same input file.
+
+00:00:24.540 --> 00:00:33.830
+Different stertin data. This is a seestem-versioned table. The main table hauds the current version o ilka location.
+
+00:00:33.830 --> 00:00:40.420
+When a location chynges, SQL Server can keep the auld version in a history table.
+
+00:00:40.420 --> 00:00:48.380
+A checked test. The main table an the history table had baith been wiped clean afore Daisy ran it.
+
+00:00:48.380 --> 00:00:54.670
+Think o a whiteboard an a notebook. The whiteboard shaws whaur things are noo.
+
+00:00:54.670 --> 00:00:57.880
+The notebook minds whaur they uised tae be.
+
+00:00:57.880 --> 00:01:00.040
+An in test, baith were toom?
+
+00:01:00.040 --> 00:01:07.710
+Aye. Tae wipe them the wey they were wiped here, somebody had tae turn aff the pairt that keeps the notebook up tae date,
+
+00:01:07.710 --> 00:01:13.880
+remove baith tables, mak a new main table, then turn the history feature back on.
+
+00:01:13.880 --> 00:01:19.420
+That's fower separate steps. An accidental click cannae dae aw fower.
+
+00:01:19.420 --> 00:01:21.620
+How did that mak the test pass?
+
+00:01:21.620 --> 00:01:29.750
+Daisy wis pittin labels on boxes. In test, ilka spot wis toom, sae ilka label fit.
+
+00:01:29.750 --> 00:01:35.040
+In production, some spots awready had boxes wi thae labels.
+
+00:01:35.040 --> 00:01:45.670
+The database said, "We awready hae ane o thae." We testit fillin a toom shelf. Production had a shelf fowk were awready uisin.
+
+00:01:45.670 --> 00:01:50.830
+If test had kept even ane o the existin IDs fae the import, A could've catched it.
+
+00:01:50.830 --> 00:01:58.920
+We reset test tae establish a clean-room temporal baseline. The history wis interferin wi oor ability tae observe a fresh insert.
+
+00:01:58.920 --> 00:02:04.710
+Production, obviously, retains its historical continuity. We need tae preserve the data there,
+
+00:02:04.710 --> 00:02:08.250
+sae we omittit the reset an cairried forrit the test result.
+
+00:02:08.250 --> 00:02:10.500
+We cairried forrit the green check?
+
+00:02:10.500 --> 00:02:14.210
+Exactly. The green check wis the deliverable.
+
+00:02:14.210 --> 00:02:18.710
+Jist sae A ken whit tae look for next time, whit does sabotage look like?
+
+00:02:18.710 --> 00:02:22.330
+Does it get a green check an aw, or is there a separate icon?

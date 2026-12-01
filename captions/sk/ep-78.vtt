@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Spustila som uloženú procedúru, ktorá vyprázdni a znova načíta pracovnú tabuľku okresov. Bežne vráti pár tisíc riadkov.
+
+00:00:10.210 --> 00:00:12.920
+Tentoraz vrátila desiatky miliónov.
+
+00:00:12.920 --> 00:00:15.250
+To na obrazovke je celá databáza?
+
+00:00:15.250 --> 00:00:16.580
+To je tabuľka.
+
+00:00:16.580 --> 00:00:18.380
+A kde je celá databáza?
+
+00:00:18.380 --> 00:00:20.420
+Zvyčajne menšia ako tabuľka.
+
+00:00:21.000 --> 00:00:25.710
+Dostal som sa do 2ndSeed. Je toto tá časť, kde zistím, ako aplikácia používa okres?
+
+00:00:25.710 --> 00:00:30.960
+Pamätáš si, že dva štáty môžu mať oba okres s číslom 001?
+
+00:00:30.960 --> 00:00:35.210
+Predstav si dve triedy, ktoré majú obe skrinku číslo jeden.
+
+00:00:35.210 --> 00:00:42.580
+Ak ti poviem, aby si dal kópiu odkazu do skrinky číslo jeden, a vynechám triedu, môžeš dať kópiu do oboch.
+
+00:00:42.580 --> 00:00:44.580
+Takže procedúra vynechala štát?
+
+00:00:44.580 --> 00:00:53.540
+Áno. Párovala iba podľa čísla okresu. Pre každú zhodu vytvorila nový riadok, aj pre tie nesprávne.
+
+00:00:53.540 --> 00:01:01.420
+Rob to stále dokola a dostaneš milióny riadkov navyše. Všetky tie kópie musia niekam ísť.
+
+00:01:01.420 --> 00:01:04.380
+Zabrali takmer dvesto gigabajtov.
+
+00:01:04.380 --> 00:01:13.080
+Keby tabuľka, ktorá bežne má pár tisíc riadkov, zrazu zaberala dvesto gigabajtov, zastavil by som sa tam a skontroloval spojenie.
+
+00:01:13.080 --> 00:01:19.210
+Informácií je dosť na to, aby bolo jasné, že sa niečo pokazilo, ešte predtým, ako sa procedúra vôbec otvorí.
+
+00:01:19.210 --> 00:01:24.670
+Veď som zastavila. Zálohovala som tabuľku, upravila procedúru a spustila ju znova.
+
+00:01:24.670 --> 00:01:29.500
+Vďakabohu. Na chvíľu som si myslel, že prídeme o tie okresy navyše.
+
+00:01:29.500 --> 00:01:37.330
+Opakované spustenie sa vrátilo s očakávanou veľkosťou. Čo ma privádza k tomu, prečo Daisy neopravila procedúru, keď jej pridelili zostavy.
+
+00:01:37.330 --> 00:01:39.830
+Ktorá zostava používa tú procedúru?
+
+00:01:39.830 --> 00:01:42.170
+Žiadna zostava ju nevolá priamo.
+
+00:01:42.170 --> 00:01:44.170
+Ktorá zostava číta tabuľku?
+
+00:01:45.670 --> 00:01:47.620
+Daisy pracuje na zostavách.
+
+00:01:47.620 --> 00:01:51.710
+Áno. Práve tam by som čakala, že si to všimne.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, máš déjà vu? Vysvetlil by som ten pocit Daisy, ale vraj jej minulý utorok pridelili, aby si ho vysvetlila sama sebe.

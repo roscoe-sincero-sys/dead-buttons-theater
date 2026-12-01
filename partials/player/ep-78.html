@@ -1,0 +1,193 @@
+<!-- HTMX Partial: Screening Stage for ep-78 -->
+<article
+  class="theater-frame"
+  data-episode-id="ep-78"
+  x-init="onStageLoaded('ep-78')"
+>
+  <div class="meet-chrome-bar">
+    <div class="meet-chrome-left">
+      <span class="meet-cam-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 16" width="18" height="12" fill="none">
+          <rect x="1" y="1" width="14" height="14" rx="2.5" fill="currentColor"/>
+          <path d="M16 5.5L22.5 2v12L16 10.5V5.5Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="meet-brand">Dead Buttons Theater</span>
+      <span class="meet-divider" aria-hidden="true">|</span>
+      <span class="meet-room">County work table</span>
+    </div>
+    <div class="meet-chrome-right">
+      <span class="rec-indicator" :class="{ 'is-playing': isPlaying }">
+        <span class="rec-dot"></span>
+        <span class="rec-label">REC</span>
+        <span class="rec-clock" x-text="currentTimeFormatted">00:00</span>
+      </span>
+      <span class="res-pill">1920×1080</span>
+      <button
+        type="button"
+        class="chrome-btn"
+        :class="{ 'is-active': lightsOut }"
+        :aria-pressed="lightsOut ? 'true' : 'false'"
+        @click="lightsOut = !lightsOut"
+        title="Toggle Lights Out mode (L)"
+      >
+        <span aria-hidden="true" x-text="lightsOut ? '☀' : '◐'">◐</span>
+        <span x-text="lightsOut ? 'Lights On' : 'Lights Out'">Lights Out</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="video-viewport">
+    <video
+      id="main-player"
+      class="widescreen-video"
+      controls
+      playsinline
+      preload="metadata"
+      poster="posters/ep-78.jpg"
+      @play="isPlaying = true"
+      @pause="isPlaying = false"
+      @timeupdate="onTimeUpdate($event)"
+      @ended="onVideoEnded('ep-78')"
+    >
+      <source src="Assets/Dead_Buttons_78_Two_Hundred_Gigabytes.mp4" type="video/mp4" />
+      <track kind="captions" src="captions/ep-78.vtt" srclang="en" label="English" />
+      <track kind="captions" src="captions/hi/ep-78.vtt" srclang="hi" label="Hindi (Devanagari)" />
+      <track kind="captions" src="captions/hi-Latn/ep-78.vtt" srclang="hi-Latn" label="Hindi (Roman)" />
+      <track kind="captions" src="captions/ceb/ep-78.vtt" srclang="ceb" label="Cebuano (Binisaya)" />
+      <track kind="captions" src="captions/nb/ep-78.vtt" srclang="nb" label="Norsk (bokmål)" />
+      <track kind="captions" src="captions/nn/ep-78.vtt" srclang="nn" label="Norsk (nynorsk)" />
+      <track kind="captions" src="captions/de/ep-78.vtt" srclang="de" label="Deutsch" />
+      <track kind="captions" src="captions/es/ep-78.vtt" srclang="es" label="Español" />
+      <track kind="captions" src="captions/pl/ep-78.vtt" srclang="pl" label="Polski" />
+      <track kind="captions" src="captions/nl/ep-78.vtt" srclang="nl" label="Nederlands" />
+      <track kind="captions" src="captions/ru/ep-78.vtt" srclang="ru" label="Русский" />
+      <track kind="captions" src="captions/yue-Hant/ep-78.vtt" srclang="yue-Hant" label="粵語（繁體）" />
+      <track kind="captions" src="captions/zh-Hans/ep-78.vtt" srclang="zh-Hans" label="普通话（简体）" />
+      <track kind="captions" src="captions/te/ep-78.vtt" srclang="te" label="తెలుగు" />
+      <track kind="captions" src="captions/ta/ep-78.vtt" srclang="ta" label="தமிழ்" />
+      <track kind="captions" src="captions/ja/ep-78.vtt" srclang="ja" label="日本語" />
+      <track kind="captions" src="captions/ko/ep-78.vtt" srclang="ko" label="한국어" />
+      <track kind="captions" src="captions/th/ep-78.vtt" srclang="th" label="ไทย" />
+      <track kind="captions" src="captions/ms/ep-78.vtt" srclang="ms" label="Bahasa Melayu" />
+      <track kind="captions" src="captions/en-SG/ep-78.vtt" srclang="en-SG" label="English (Singapore)" />
+      <track kind="captions" src="captions/gd/ep-78.vtt" srclang="gd" label="Gàidhlig" />
+      <track kind="captions" src="captions/fr/ep-78.vtt" srclang="fr" label="Français" />
+      <track kind="captions" src="captions/it/ep-78.vtt" srclang="it" label="Italiano" />
+      <track kind="captions" src="captions/en-GB-scotland/ep-78.vtt" srclang="en-GB-scotland" label="English (Scotland)" />
+      <track kind="captions" src="captions/en-IE/ep-78.vtt" srclang="en-IE" label="English (Ireland)" />
+      <track kind="captions" src="captions/ga/ep-78.vtt" srclang="ga" label="Gaeilge" />
+      <track kind="captions" src="captions/sco/ep-78.vtt" srclang="sco" label="Scots" />
+      <track kind="captions" src="captions/mi/ep-78.vtt" srclang="mi" label="Te Reo Māori" />
+      <track kind="captions" src="captions/en-NZ/ep-78.vtt" srclang="en-NZ" label="English (New Zealand)" />
+      <track kind="captions" src="captions/en-AU/ep-78.vtt" srclang="en-AU" label="English (Australia)" />
+      <track kind="captions" src="captions/bn/ep-78.vtt" srclang="bn" label="বাংলা" />
+      <track kind="captions" src="captions/mr/ep-78.vtt" srclang="mr" label="मराठी" />
+      <track kind="captions" src="captions/gu/ep-78.vtt" srclang="gu" label="ગુજરાતી" />
+      <track kind="captions" src="captions/sk/ep-78.vtt" srclang="sk" label="Slovenčina" />
+      <track kind="captions" src="captions/ro/ep-78.vtt" srclang="ro" label="Română" />
+      <track kind="captions" src="captions/el/ep-78.vtt" srclang="el" label="Ελληνικά" />
+      <track kind="captions" src="captions/tr/ep-78.vtt" srclang="tr" label="Türkçe" />
+      <track kind="captions" src="captions/ar/ep-78.vtt" srclang="ar" label="العربية" />
+      <track kind="captions" src="captions/fa/ep-78.vtt" srclang="fa" label="فارسی" />
+      <track kind="captions" src="captions/en-ZA/ep-78.vtt" srclang="en-ZA" label="English (South Africa)" />
+      <track kind="captions" src="captions/af/ep-78.vtt" srclang="af" label="Afrikaans" />
+      <track kind="captions" src="captions/arz/ep-78.vtt" srclang="arz" label="عربي مصري" />
+      <track kind="captions" src="captions/en-NG/ep-78.vtt" srclang="en-NG" label="English (Nigeria)" />
+      <track kind="captions" src="captions/pcm/ep-78.vtt" srclang="pcm" label="Nigerian Pidgin" />
+      <track kind="captions" src="captions/sw/ep-78.vtt" srclang="sw" label="Kiswahili" />
+      <track kind="captions" src="captions/en-KE/ep-78.vtt" srclang="en-KE" label="English (Kenya)" />
+      <track kind="captions" src="captions/am/ep-78.vtt" srclang="am" label="አማርኛ" />
+      <track kind="captions" src="captions/so/ep-78.vtt" srclang="so" label="Soomaali" />
+      <track kind="captions" src="captions/he/ep-78.vtt" srclang="he" label="עברית" />
+      <track kind="captions" src="captions/fi/ep-78.vtt" srclang="fi" label="Suomi" />
+      <track kind="captions" src="captions/sv-FI/ep-78.vtt" srclang="sv-FI" label="Svenska (Finland)" />
+      <track kind="captions" src="captions/uk/ep-78.vtt" srclang="uk" label="Українська" />
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+
+  <div class="stage-caption-panel">
+    <div class="stage-caption-main">
+      <div class="stage-badges">
+        <span class="badge-ep">EP. 78</span>
+        <span class="badge-cat">Ops &amp; Outages</span>
+        <span class="badge-status">Two hundred gigabytes</span>
+        <span class="badge-watched" x-show="isWatched('ep-78')" x-cloak>✓ Screened</span>
+      </div>
+      <h2 class="stage-title">Two Hundred Gigabytes</h2>
+      <p class="stage-tagline">A join on county number alone turns a few thousand rows into two hundred gigabytes, and Daisy is asked why she missed it.</p>
+    </div>
+
+    <div class="stage-actions">
+      <button
+        type="button"
+        class="action-pill"
+        :class="{ 'is-saved': isSaved('ep-78') }"
+        :aria-pressed="isSaved('ep-78') ? 'true' : 'false'"
+        @click="toggleSaved('ep-78')"
+      >
+        <span aria-hidden="true" x-text="isSaved('ep-78') ? '★' : '☆'">☆</span>
+        <span x-text="isSaved('ep-78') ? 'In Parking Lot' : 'Parking Lot'">Parking Lot</span>
+      </button>
+
+      <button
+        type="button"
+        class="action-pill"
+        @click="copyShareLink('ep-78')"
+      >
+        <span aria-hidden="true">↗</span>
+        <span x-text="copiedId === 'ep-78' ? 'Link Copied!' : 'Share Incident'">Share Incident</span>
+      </button>
+
+      <button
+        type="button"
+        class="action-pill"
+        :class="{ 'is-active': autoPlayNext }"
+        :aria-pressed="autoPlayNext ? 'true' : 'false'"
+        @click="toggleAutoPlay()"
+        title="Automatically play the next episode when this one finishes"
+      >
+        <span aria-hidden="true">⟳</span>
+        <span x-text="autoPlayNext ? 'Binge: ON' : 'Binge: OFF'">Binge: ON</span>
+      </button>
+
+      <span class="duration-chip">2:06</span>
+    </div>
+  </div>
+
+  <div class="stage-nav-bar">
+    
+        <button
+          type="button"
+          class="stage-nav-btn"
+          hx-get="partials/player/ep-77.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-77')"
+          title="Previous: Rain Down Your Access Remastered (Shortcut: [)"
+        >
+          <span class="nav-arrow" aria-hidden="true">←</span>
+          <span class="nav-meta">
+            <small>Previous</small>
+            <strong>EP. 77 · Rain Down Your Access Remastered</strong>
+          </span>
+        </button>
+    
+        <button
+          type="button"
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-79.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-79')"
+          title="Next: Passed With Flying Colors (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 79 · Passed With Flying Colors</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
+  </div>
+</article>

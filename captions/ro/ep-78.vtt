@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Am rulat procedura stocată care golește și reîncarcă tabelul de lucru al comitatelor. De obicei întoarce câteva mii de rânduri.
+
+00:00:10.210 --> 00:00:12.920
+De data asta a întors zeci de milioane.
+
+00:00:12.920 --> 00:00:15.250
+Asta de pe ecran e toată baza de date?
+
+00:00:15.250 --> 00:00:16.580
+Asta e tabelul.
+
+00:00:16.580 --> 00:00:18.380
+Și unde e toată baza de date?
+
+00:00:18.380 --> 00:00:20.420
+De obicei mai mică decât tabelul.
+
+00:00:21.000 --> 00:00:25.710
+Am intrat în 2ndSeed. Asta e partea în care aflu cum folosește aplicația comitatul?
+
+00:00:25.710 --> 00:00:30.960
+Îți amintești că două state pot avea amândouă un comitat cu numărul 001?
+
+00:00:30.960 --> 00:00:35.210
+Gândește-te la două săli de clasă care au amândouă un dulăpior cu numărul unu.
+
+00:00:35.210 --> 00:00:42.580
+Dacă îți spun să pui o copie a unui bilet în dulăpiorul unu și omit sala, s-ar putea să pui câte o copie în amândouă.
+
+00:00:42.580 --> 00:00:44.580
+Deci procedura a omis statul?
+
+00:00:44.580 --> 00:00:53.540
+Da. A potrivit doar după numărul comitatului. A creat un rând nou pentru fiecare potrivire, chiar și pentru cele greșite.
+
+00:00:53.540 --> 00:01:01.420
+Fă asta iar și iar și ai milioane de rânduri în plus. Toate copiile alea trebuie să ajungă undeva.
+
+00:01:01.420 --> 00:01:04.380
+Au ocupat aproape două sute de gigaocteți.
+
+00:01:04.380 --> 00:01:13.080
+Dacă un tabel care are de obicei câteva mii de rânduri ocupă brusc două sute de gigaocteți, m-aș opri acolo și aș verifica join-ul.
+
+00:01:13.080 --> 00:01:19.210
+Ai destule informații ca să știi că ceva a mers prost înainte să deschizi măcar procedura.
+
+00:01:19.210 --> 00:01:24.670
+M-am oprit. Am făcut backup la tabel, am editat procedura și am rulat-o din nou.
+
+00:01:24.670 --> 00:01:29.500
+Slavă Domnului. Pentru o clipă am crezut că pierdem comitatele în plus.
+
+00:01:29.500 --> 00:01:37.330
+Rularea nouă a revenit la dimensiunea așteptată. Ceea ce mă aduce la de ce Daisy n-a reparat procedura când i s-au atribuit rapoartele.
+
+00:01:37.330 --> 00:01:39.830
+Ce raport folosește procedura aia?
+
+00:01:39.830 --> 00:01:42.170
+Niciun raport n-o apelează direct.
+
+00:01:42.170 --> 00:01:44.170
+Ce raport citește tabelul?
+
+00:01:45.670 --> 00:01:47.620
+Daisy lucrează la rapoarte.
+
+00:01:47.620 --> 00:01:51.710
+Da. Exact acolo m-aș fi așteptat să observe.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, ai un déjà vu? I-aș explica senzația lui Daisy, dar se pare că marțea trecută i s-a atribuit să și-o explice singură.

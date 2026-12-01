@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Ajoin tallennetun proseduurin, joka tyhjentää ja lataa uudelleen piirikuntien työtaulun. Yleensä se palauttaa muutaman tuhannen rivin.
+
+00:00:10.210 --> 00:00:12.920
+Tällä kertaa se palautti kymmeniä miljoonia.
+
+00:00:12.920 --> 00:00:15.250
+Onko tuo koko tietokanta ruudulla?
+
+00:00:15.250 --> 00:00:16.580
+Tuo on taulu.
+
+00:00:16.580 --> 00:00:18.380
+Missä koko tietokanta on?
+
+00:00:18.380 --> 00:00:20.420
+Yleensä taulua pienempi.
+
+00:00:21.000 --> 00:00:25.710
+Pääsin 2ndSeediin. Onko tämä se kohta, jossa selviää, miten sovellus käyttää piirikuntaa?
+
+00:00:25.710 --> 00:00:30.960
+Muistatko, että kahdella osavaltiolla voi molemmilla olla piirikunta numero 001?
+
+00:00:30.960 --> 00:00:35.210
+Ajattele kahta luokkahuonetta, joissa kummassakin on lokero numero yksi.
+
+00:00:35.210 --> 00:00:42.580
+Jos pyydän sinua laittamaan kopion lapusta lokeroon yksi enkä kerro luokkaa, saatat laittaa kopion molempiin.
+
+00:00:42.580 --> 00:00:44.580
+Eli proseduuri jätti osavaltion pois?
+
+00:00:44.580 --> 00:00:53.540
+Kyllä. Se täsmäsi pelkän piirikunnan numeron perusteella. Se teki uuden rivin jokaisesta osumasta, myös vääristä.
+
+00:00:53.540 --> 00:01:01.420
+Tee niin yhä uudelleen, niin saat miljoonia ylimääräisiä rivejä. Kaikkien niiden kopioiden on mentävä jonnekin.
+
+00:01:01.420 --> 00:01:04.380
+Ne veivät lähes kaksisataa gigatavua.
+
+00:01:04.380 --> 00:01:13.080
+Jos taulu, jossa on yleensä muutama tuhat riviä, yhtäkkiä vie kaksisataa gigatavua, pysähtyisin siihen ja tarkistaisin liitoksen.
+
+00:01:13.080 --> 00:01:19.210
+Tietoa on tarpeeksi sen tietämiseen, että jokin meni pieleen, jo ennen kuin proseduuria edes avaa.
+
+00:01:19.210 --> 00:01:24.670
+Pysähdyinhän minä. Varmuuskopioin taulun, muokkasin proseduuria ja ajoin sen uudelleen.
+
+00:01:24.670 --> 00:01:29.500
+Luojan kiitos. Hetken luulin, että menetämme ylimääräiset piirikunnat.
+
+00:01:29.500 --> 00:01:37.330
+Uusintaajo palasi odotetun kokoisena. Mikä tuo minut siihen, miksi Daisy ei korjannut proseduuria, kun hänelle annettiin raportit.
+
+00:01:37.330 --> 00:01:39.830
+Mikä raportti käyttää sitä proseduuria?
+
+00:01:39.830 --> 00:01:42.170
+Mikään raportti ei kutsu sitä suoraan.
+
+00:01:42.170 --> 00:01:44.170
+Mikä raportti lukee taulua?
+
+00:01:45.670 --> 00:01:47.620
+Daisy tekee raportteja.
+
+00:01:47.620 --> 00:01:51.710
+Niin. Juuri siellä olisin odottanut hänen huomaavan sen.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, tuleeko déjà vu? Selittäisin tunteen Daisylle, mutta ilmeisesti hänelle annettiin viime tiistaina tehtäväksi selittää se itselleen.
