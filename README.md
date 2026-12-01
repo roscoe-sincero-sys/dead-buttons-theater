@@ -4,25 +4,33 @@ A widescreen workplace satire video showcase built with **HTML, CSS, HTMX, and A
 
 **Live Site:** [https://roscoe-sincero-sys.github.io/dead-buttons-theater/](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)
 
-Styled after the mid-century illustrated aesthetic of the series—featuring Brain, Pinky, Harry, and Kumar—Dead Buttons Theater pairs a cinematic 16:9 screening stage with dynamic HTMX partial swaps and Alpine.js interactivity.
+Styled after the mid-century illustrated aesthetic of the series—featuring Brain, Pinky, Harry, Kumar, and Ruchie—Dead Buttons Theater pairs a cinematic 16:9 screening stage with dynamic HTMX partial swaps and Alpine.js interactivity.
 
 ## Cast & Characters
 
 ### Main Protagonists
 
-- **Pinky** — The long-suffering, perpetually screen-sharing operator ("Brain's wireless mouse"). Tasked with clicking greyed-out buttons, absorbing every rerouted support call, and trying to take lunch at noon, he counters impossible instructions with deadpan practicality.
-- **Harry** — The dry, unflappable meeting scribe and resident realist. Faithfully logs every absurd "proposed fix," coverage gap, and parking-lot item into the minutes while punctuating the chaos with understated one-liners.
-- **Kumar** — The methodical engineer and voice of technical reason. Consistently raises the inconvenient production questions—about SSL certificates, Kubernetes logins, scheduled jobs, and customer edge cases—and volunteers to test broken flows firsthand.
+- **Pinky** — The long-suffering, perpetually screen-sharing operator ("Brain's wireless mouse"). Tasked with clicking greyed-out buttons, absorbing every rerouted support call, and trying to take lunch at noon, he counters impossible instructions with deadpan practicality. Promoted to recovery lead *and* backup contact (*EP. 55: Primary Contact*), he is now the escalation path for himself and the only resource Jira can assign tickets to.
+- **Harry** — The dry, unflappable meeting scribe and resident realist. Faithfully logs every absurd "proposed fix," coverage gap, and parking-lot item into the minutes—"Approver present. At the time of roll call."—while punctuating the chaos with understated one-liners.
+- **Kumar** — The methodical engineer and voice of technical reason. Consistently raises the inconvenient production questions—about SSL certificates, Kubernetes logins, scheduled jobs, restart logs, and five-character FIPS codes—and volunteers to test broken flows firsthand.
 
 ### Main Antagonist
 
-- **Brain** — The supremely confident self-proclaimed "full-stack developer" and sole account owner who refuses to delegate admin rights. Convinced every broken flow is just a clicking-technique issue, Brain champions 1997 shareware workarounds, midnight emails, write-only surveys, and "self-service" portals that quietly assign everything to Pinky.
+- **Brain** — The supremely confident self-proclaimed "full-stack developer" and sole account owner who refuses to delegate admin rights. Convinced every broken flow is just a clicking-technique issue, Brain champions 1997 shareware workarounds, midnight emails to every executive, write-only surveys, and "self-service" portals that quietly assign everything to Pinky. Brain is also the entire Governance team and reviews Brain's own approvals. Every failed hotfix comes with a long technobabble briefing about service meshes, north stars, and waivers for waivers.
+
+### Supporting Cast
+
+- **Ruchie (Quality Assurance)** — The clear-eyed QA tester (*EP. 68: Two Buttons Two Jobs* onward) who writes test cases a five-year-old could follow, quietly fixes the Approve and Return buttons so they do what they say (*EP. 70: Simplest of Tasks*), and demonstrates that Copy and Paste worked fine (*EP. 73: Four to Zero*). Brain blames Ruchie for "not being clear" anyway.
+- **Will** — The new developer (*EP. 74: Fuzzy by Design*) handed a legacy Microsoft Access 1.0 migration and forty-five revisions to a script he never needed. He finishes the job with a single click (*EP. 75: Assigned Yesterday*).
+- **Valerie** — Will's supervisor, fully behind whatever Brain is about to announce, and on record that the migration was completed yesterday.
+- **P-Sizzle** — Valerie's other employee, out of the office on the day Brain addressed the task to Will. He comes back to find the assignment was his all along, along with an impact to his PEP.
 
 ### Minor & Recurring Characters
 
 - **Support (Vendor Support Rep)** — The calm, receipt-keeping support agent (*EP. 05: Friendly Reminder*) who politely quotes Brain's own ignored renewal warnings and replies back to the call.
 - **The Phone Menu (Automated IVR)** — The relentlessly polite automated voice system (*EP. 12: Press Three*, *EP. 13: Your Feedback Matters*) that routes every menu option straight to Pinky's desk, loops dissatisfied callers back onto hold, and hangs up once it logs a "yes."
-- **Off-Screen Stakeholders & Systems** — The unseen forces driving each incident: lawyers waiting on an expired app license, customers trying to pay online, the unverified `old-finance@example.test` inbox, and the greyed-out dead buttons themselves, which steadfastly decline to collaborate.
+- **Stevie Wonder, Chevron & Daisy** — The three new developers drafted into rewriting every stored procedure, view, and report for the county-table "modernization" (*EP. 76: Two More Characters*).
+- **Off-Screen Stakeholders & Systems** — The unseen forces driving each incident: lawyers waiting on an expired app license, customers trying to pay online, the director and the board reading the packet, Finance and its read-only incident log, the unverified `old-finance@example.test` inbox, and the greyed-out dead buttons themselves, which steadfastly decline to collaborate.
 
 ## Highlights
 
@@ -33,7 +41,7 @@ Styled after the mid-century illustrated aesthetic of the series—featuring Bra
   - **New Since Last Visit** — Automatically badges newly added episodes.
   - **The Parking Lot** — Slide-over drawer to bookmark favorite sketches for later.
   - **Today's Pick**, **Surprise Me** (`R`), **Binge Mode** auto-play, and deep-linkable episode URLs (`?ep=ep-19`).
-  - **Chronological Episode Flow** — Previous / Up Next and Binge Mode advance chronologically (`Origin` → `EP. 02` → … → `EP. 19`), while the gallery displays newest episodes first.
+  - **Chronological Episode Flow** — Previous / Up Next and Binge Mode advance chronologically (`Origin` → `EP. 02` → … → `EP. 76`), while the gallery displays newest episodes first.
   - **Interactive Dead Button** — A "Submit Feedback" button that faithfully accepts 0 clicks.
 - **Keyboard Shortcuts** — `Space` (play/pause), `[` / `]` (prev/next), `L` (Lights Out), `R` (random), `Esc` (close drawer / exit Lights Out).
 
