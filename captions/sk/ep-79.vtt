@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Včera mi pridelili migráciu údajov o lokalitách do jednej z dvoch databáz 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+Procedúra v teste prešla každou kontrolou. V produkcii sa zastavila na porušení primárneho kľúča.
+
+00:00:15.460 --> 00:00:19.250
+ID lokality, ktoré som sa snažila vložiť, už existovalo.
+
+00:00:19.250 --> 00:00:21.000
+Použila si tú istú procedúru?
+
+00:00:21.000 --> 00:00:24.540
+Tú istú procedúru. Ten istý vstupný súbor.
+
+00:00:24.540 --> 00:00:33.830
+Iné počiatočné dáta. Toto je systémovo verzovaná tabuľka. Hlavná tabuľka obsahuje aktuálnu verziu každej lokality.
+
+00:00:33.830 --> 00:00:40.420
+Keď sa lokalita zmení, SQL Server vie uchovať starú verziu v tabuľke histórie.
+
+00:00:40.420 --> 00:00:48.380
+Skontroloval som test. Hlavná tabuľka aj tabuľka histórie boli úplne vymazané predtým, ako ju Daisy spustila.
+
+00:00:48.380 --> 00:00:54.670
+Predstav si tabuľu a zápisník. Tabuľa ukazuje, kde sú veci teraz.
+
+00:00:54.670 --> 00:00:57.880
+Zápisník si pamätá, kde bývali.
+
+00:00:57.880 --> 00:01:00.040
+A v teste boli obe prázdne?
+
+00:01:00.040 --> 00:01:07.710
+Áno. Aby boli vymazané tak ako tu, niekto musel vypnúť časť, ktorá udržiava zápisník aktuálny,
+
+00:01:07.710 --> 00:01:13.880
+odstrániť obe tabuľky, vytvoriť novú hlavnú tabuľku a potom znova zapnúť históriu.
+
+00:01:13.880 --> 00:01:19.420
+To sú štyri samostatné kroky. Náhodné kliknutie nespraví všetky štyri.
+
+00:01:19.420 --> 00:01:21.620
+Ako to spôsobilo, že test prešiel?
+
+00:01:21.620 --> 00:01:29.750
+Daisy lepila štítky na krabice. V teste bolo každé miesto prázdne, takže každý štítok sedel.
+
+00:01:29.750 --> 00:01:35.040
+V produkcii na niektorých miestach už stáli krabice s tými štítkami.
+
+00:01:35.040 --> 00:01:45.670
+Databáza povedala: „Jeden taký už máme.“ Testovali sme plnenie prázdnej police. Produkcia mala policu, ktorú ľudia už používali.
+
+00:01:45.670 --> 00:01:50.830
+Keby test ponechal aspoň jedno z existujúcich ID z importu, mohla som to zachytiť.
+
+00:01:50.830 --> 00:01:58.920
+Test sme resetovali, aby sme vytvorili temporálnu základnú líniu ako v čistej miestnosti. História nám bránila pozorovať čerstvé vloženie.
+
+00:01:58.920 --> 00:02:04.710
+Produkcia si, samozrejme, zachováva historickú kontinuitu. Tam musíme dáta chrániť,
+
+00:02:04.710 --> 00:02:08.250
+takže sme reset vynechali a preniesli výsledok testu.
+
+00:02:08.250 --> 00:02:10.500
+Preniesli sme zelenú fajku?
+
+00:02:10.500 --> 00:02:14.210
+Presne tak. Zelená fajka bola výstupom.
+
+00:02:14.210 --> 00:02:18.710
+Len aby som vedel, čo hľadať nabudúce: ako vyzerá sabotáž?
+
+00:02:18.710 --> 00:02:22.330
+Dostane tiež zelenú fajku, alebo má samostatnú ikonu?

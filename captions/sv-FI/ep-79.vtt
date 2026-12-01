@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+I går fick jag i uppdrag att migrera platsdata till en av 2ndSeeds två databaser.
+
+00:00:08.580 --> 00:00:15.460
+Proceduren klarade alla kontroller i test. I produktion stoppade den på ett brott mot primärnyckeln.
+
+00:00:15.460 --> 00:00:19.250
+Ett plats-ID som jag försökte infoga fanns redan.
+
+00:00:19.250 --> 00:00:21.000
+Använde du samma procedur?
+
+00:00:21.000 --> 00:00:24.540
+Samma procedur. Samma indatafil.
+
+00:00:24.540 --> 00:00:33.830
+Olika startdata. Det här är en systemversionerad tabell. Huvudtabellen innehåller den aktuella versionen av varje plats.
+
+00:00:33.830 --> 00:00:40.420
+När en plats ändras kan SQL Server spara den gamla versionen i en historiktabell.
+
+00:00:40.420 --> 00:00:48.380
+Jag kollade test. Både huvudtabellen och historiktabellen hade tömts helt innan Daisy körde den.
+
+00:00:48.380 --> 00:00:54.670
+Tänk på en whiteboard och en anteckningsbok. Whiteboarden visar var saker finns nu.
+
+00:00:54.670 --> 00:00:57.880
+Anteckningsboken minns var de brukade vara.
+
+00:00:57.880 --> 00:01:00.040
+Och i test var båda tomma?
+
+00:01:00.040 --> 00:01:07.710
+Ja. För att tömma dem så som de tömdes här måste någon stänga av delen som håller anteckningsboken uppdaterad,
+
+00:01:07.710 --> 00:01:13.880
+ta bort båda tabellerna, skapa en ny huvudtabell och sedan slå på historikfunktionen igen.
+
+00:01:13.880 --> 00:01:19.420
+Det är fyra separata steg. Ett oavsiktligt klick kan inte göra alla fyra.
+
+00:01:19.420 --> 00:01:21.620
+Hur fick det testet att gå igenom?
+
+00:01:21.620 --> 00:01:29.750
+Daisy satte etiketter på lådor. I test var varje plats tom, så varje etikett passade.
+
+00:01:29.750 --> 00:01:35.040
+I produktion fanns det redan lådor med de etiketterna på vissa platser.
+
+00:01:35.040 --> 00:01:45.670
+Databasen sa: "En sådan har vi redan." Vi testade att fylla en tom hylla. Produktion hade en hylla som folk redan använde.
+
+00:01:45.670 --> 00:01:50.830
+Om test hade behållit ens ett av de befintliga ID:na från importen kunde jag ha upptäckt det.
+
+00:01:50.830 --> 00:01:58.920
+Vi återställde test för att etablera en temporal baslinje av renrumstyp. Historiken störde vår förmåga att observera en färsk infogning.
+
+00:01:58.920 --> 00:02:04.710
+Produktion behåller förstås sin historiska kontinuitet. Där måste vi bevara datan,
+
+00:02:04.710 --> 00:02:08.250
+så vi hoppade över återställningen och förde vidare testresultatet.
+
+00:02:08.250 --> 00:02:10.500
+Förde vi vidare den gröna bocken?
+
+00:02:10.500 --> 00:02:14.210
+Precis. Den gröna bocken var leveransen.
+
+00:02:14.210 --> 00:02:18.710
+Bara så att jag vet vad jag ska leta efter nästa gång: hur ser sabotage ut?
+
+00:02:18.710 --> 00:02:22.330
+Får det också en grön bock, eller finns det en egen ikon?

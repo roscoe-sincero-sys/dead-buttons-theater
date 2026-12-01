@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+J'ai lancé la procédure stockée qui vide et recharge la table de travail des comtés. D'habitude, elle renvoie quelques milliers de lignes.
+
+00:00:10.210 --> 00:00:12.920
+Cette fois, elle en a renvoyé des dizaines de millions.
+
+00:00:12.920 --> 00:00:15.250
+C'est toute la base de données à l'écran ?
+
+00:00:15.250 --> 00:00:16.580
+C'est la table.
+
+00:00:16.580 --> 00:00:18.380
+Où est toute la base de données ?
+
+00:00:18.380 --> 00:00:20.420
+D'habitude, plus petite que la table.
+
+00:00:21.000 --> 00:00:25.710
+Je suis entré dans 2ndSeed. C'est le moment où je découvre comment l'appli utilise le comté ?
+
+00:00:25.710 --> 00:00:30.960
+Tu te souviens que deux États peuvent tous les deux avoir un comté numéro 001 ?
+
+00:00:30.960 --> 00:00:35.210
+Pense à deux salles de classe qui ont chacune un casier numéro un.
+
+00:00:35.210 --> 00:00:42.580
+Si je te dis de mettre une copie d'un mot dans le casier un et que j'oublie la salle, tu risques d'en mettre une copie dans les deux.
+
+00:00:42.580 --> 00:00:44.580
+Donc la procédure a omis l'État ?
+
+00:00:44.580 --> 00:00:53.540
+Oui. Elle a fait la correspondance uniquement sur le numéro de comté. Elle a créé une nouvelle ligne pour chaque correspondance, même les mauvaises.
+
+00:00:53.540 --> 00:01:01.420
+Fais ça encore et encore, et tu obtiens des millions de lignes en trop. Toutes ces copies doivent bien aller quelque part.
+
+00:01:01.420 --> 00:01:04.380
+Elles ont pris presque deux cents gigaoctets.
+
+00:01:04.380 --> 00:01:13.080
+Si une table qui contient d'habitude quelques milliers de lignes prend soudain deux cents gigaoctets, je m'arrêterais là et je vérifierais la jointure.
+
+00:01:13.080 --> 00:01:19.210
+On a assez d'informations pour savoir que quelque chose a mal tourné avant même d'ouvrir la procédure.
+
+00:01:19.210 --> 00:01:24.670
+Je me suis bien arrêtée. J'ai sauvegardé la table, modifié la procédure et je l'ai relancée.
+
+00:01:24.670 --> 00:01:29.500
+Dieu merci. Un instant, j'ai cru qu'on allait perdre les comtés en trop.
+
+00:01:29.500 --> 00:01:37.330
+La relance est revenue à la taille prévue. Ce qui m'amène à la question de savoir pourquoi Daisy n'a pas corrigé la procédure quand on lui a confié les rapports.
+
+00:01:37.330 --> 00:01:39.830
+Quel rapport utilise cette procédure ?
+
+00:01:39.830 --> 00:01:42.170
+Aucun rapport ne l'appelle directement.
+
+00:01:42.170 --> 00:01:44.170
+Quel rapport lit la table ?
+
+00:01:45.670 --> 00:01:47.620
+Daisy s'occupe des rapports.
+
+00:01:47.620 --> 00:01:51.710
+Oui. C'est justement là que je m'attendais à ce qu'elle le remarque.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, tu as une impression de déjà-vu ? J'expliquerais bien le sentiment à Daisy, mais apparemment on lui a confié mardi dernier la tâche de se l'expliquer à elle-même.

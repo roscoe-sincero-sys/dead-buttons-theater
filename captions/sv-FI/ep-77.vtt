@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+Jag försöker logga in i 2ndSeed så att jag kan se var appen använder countyfältet.
+
+00:00:06.960 --> 00:00:12.040
+Mitt lösenord fungerar inte längre. Kan någon visa mig hur jag kommer in i Seed igen?
+
+00:00:12.040 --> 00:00:21.080
+På Seeds inloggningssida, titta under lösenordsrutan. Ser du knappen där det står Återställ lösenord? Klicka på den.
+
+00:00:21.080 --> 00:00:27.710
+Skriv in din e-post. Seed skickar ett meddelande med en länk till dig. Öppna meddelandet och klicka på länken.
+
+00:00:27.710 --> 00:00:34.790
+Välj ett nytt lösenord. Spara det. Gå sedan tillbaka och logga in med ditt nya lösenord.
+
+00:00:34.790 --> 00:00:39.080
+Varje gång du glömmer ditt lösenord använder du samma knapp.
+
+00:00:39.080 --> 00:00:45.290
+Med den kan du skapa ett nytt, så du behöver inte gissa det gamla eller vänta på att någon hjälper till.
+
+00:00:45.290 --> 00:00:52.500
+Titta på det. Till skillnad från Betala nu är Återställ lösenord aldrig gråtonat. Här, jag gör mitt.
+
+00:00:52.500 --> 00:00:59.000
+Jag klickar på Återställ lösenord. Jag skriver in min e-post och trycker på Skicka. Där är meddelandet.
+
+00:00:59.000 --> 00:01:06.580
+Öppna länken. Välj ett nytt lösenord. Tryck på Spara. Och nu kan jag logga in igen.
+
+00:01:06.580 --> 00:01:14.330
+Det är ganska standard i en modern applikation. Glömmer du lösenordet kan du fixa det själv.
+
+00:01:14.330 --> 00:01:22.880
+Och Ruchie var väldigt tydlig. Använd knappen på inloggningssidan, följ e-posten och ställ in ett nytt lösenord.
+
+00:01:22.880 --> 00:01:26.040
+En femåring kunde göra det före mellanmålet.
+
+00:01:26.040 --> 00:01:31.830
+Vilket är tur, för ungefär så länge får du innan någon frågar varför Betala nu fortfarande inte fungerar.
+
+00:01:31.830 --> 00:01:35.460
+Det du egentligen behöver göra är att uppdatera patent-seeddatan.
+
+00:01:35.460 --> 00:01:39.670
+Börja med att ladda ner källfilerna i XLSX-format.
+
+00:01:39.670 --> 00:01:43.210
+Lägg dem i den angivna NAS-mappen i molnet.
+
+00:01:43.210 --> 00:01:47.000
+Jag säger angivna eftersom vi har flera mappar som heter Angiven.
+
+00:01:47.000 --> 00:01:51.080
+Det utlöser automatiserat internt batchintag, som kommer att låta din åtkomst regna ner
+
+00:01:51.080 --> 00:01:56.080
+medan alla förexisterande och efterexisterande systemintegrationer förblir opåverkade.
+
+00:01:56.080 --> 00:02:00.420
+Om din åtkomst inte regnar ner, kolla om den fortfarande finns i väderprognosen.
+
+00:02:00.420 --> 00:02:03.830
+Före intaget, befordra första raden till rubriker.
+
+00:02:03.830 --> 00:02:08.830
+Om den redan är en rubrik, befordra den igen så att den har befogenhet att godkänna raderna under sig.
+
+00:02:08.830 --> 00:02:15.580
+Kör sedan en skrivskyddad kontrollsumma mot den skrivbara kopian. Om kontrollsummorna stämmer är kalkylbladet klart.
+
+00:02:15.580 --> 00:02:20.960
+Om de skiljer sig visar kalkylbladet initiativförmåga. Hur som helst, markera det som klart.
+
+00:02:20.960 --> 00:02:25.210
+Boka till sist en retrospektiv för batchen som inte har körts än.
+
+00:02:25.210 --> 00:02:30.420
+Det ger de efterexisterande integrationerna en chans att lyfta farhågor innan de förexisterar.
+
+00:02:30.420 --> 00:02:34.960
+Och snälla, klicka inte på Återställ lösenord medan molnet behandlar er åtkomst.
+
+00:02:34.960 --> 00:02:37.670
+Det kan inte avgöra vem av er det ska regna på.
+
+00:02:37.670 --> 00:02:45.250
+En femåring är inne igen före mellanmålet. Brain väntar fortfarande på godkännande från den som äger himlen.

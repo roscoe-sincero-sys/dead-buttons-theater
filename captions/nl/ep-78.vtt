@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Ik heb de stored procedure gedraaid die de county-werktabel leegmaakt en opnieuw laadt. Normaal komt die terug met een paar duizend rijen.
+
+00:00:10.210 --> 00:00:12.920
+Deze keer kwam hij terug met tientallen miljoenen.
+
+00:00:12.920 --> 00:00:15.250
+Is dat de hele database op het scherm?
+
+00:00:15.250 --> 00:00:16.580
+Dat is de tabel.
+
+00:00:16.580 --> 00:00:18.380
+Waar is de hele database?
+
+00:00:18.380 --> 00:00:20.420
+Meestal kleiner dan de tabel.
+
+00:00:21.000 --> 00:00:25.710
+Ik ben binnen in 2ndSeed. Is dit het deel waar ik ontdek hoe de app het county gebruikt?
+
+00:00:25.710 --> 00:00:30.960
+Weet je nog dat twee staten allebei een county met nummer 001 kunnen hebben?
+
+00:00:30.960 --> 00:00:35.210
+Denk aan twee klaslokalen die allebei een vakje met nummer één hebben.
+
+00:00:35.210 --> 00:00:42.580
+Als ik zeg dat je een kopie van een briefje in vakje één moet leggen, en ik het klaslokaal weglaat, leg je misschien in allebei een kopie.
+
+00:00:42.580 --> 00:00:44.580
+Dus de procedure liet de staat weg?
+
+00:00:44.580 --> 00:00:53.540
+Ja. Hij koppelde alleen op countynummer. Voor elke match maakte hij een nieuwe rij, zelfs voor de verkeerde.
+
+00:00:53.540 --> 00:01:01.420
+Doe dat steeds opnieuw en je krijgt miljoenen extra rijen. Al die kopieën moeten ergens heen.
+
+00:01:01.420 --> 00:01:04.380
+Ze namen bijna tweehonderd gigabyte in beslag.
+
+00:01:04.380 --> 00:01:13.080
+Als een tabel die normaal een paar duizend rijen bevat ineens tweehonderd gigabyte inneemt, zou ik daar stoppen en de join controleren.
+
+00:01:13.080 --> 00:01:19.210
+Er is genoeg informatie om te weten dat er iets misging voordat je de procedure zelfs maar opent.
+
+00:01:19.210 --> 00:01:24.670
+Ik ben wel gestopt. Ik heb een back-up van de tabel gemaakt, de procedure aangepast en hem opnieuw gedraaid.
+
+00:01:24.670 --> 00:01:29.500
+Godzijdank. Even dacht ik dat we de extra county's zouden kwijtraken.
+
+00:01:29.500 --> 00:01:37.330
+De nieuwe run kwam terug met de verwachte grootte. Wat me brengt bij waarom Daisy de procedure niet heeft gerepareerd toen zij de rapporten toegewezen kreeg.
+
+00:01:37.330 --> 00:01:39.830
+Welk rapport gebruikt die procedure?
+
+00:01:39.830 --> 00:01:42.170
+Geen van de rapporten roept hem direct aan.
+
+00:01:42.170 --> 00:01:44.170
+Welk rapport leest de tabel?
+
+00:01:45.670 --> 00:01:47.620
+Daisy werkt aan rapporten.
+
+00:01:47.620 --> 00:01:51.710
+Ja. Daar had ik verwacht dat ze het zou opmerken.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, krijg je een déjà vu? Ik zou het gevoel aan Daisy uitleggen, maar blijkbaar kreeg ze vorige dinsdag de taak het aan zichzelf uit te leggen.

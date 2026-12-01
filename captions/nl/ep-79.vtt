@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Gisteren kreeg ik de taak om de locatiegegevens te migreren naar een van de twee databases van 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+De procedure doorstond elke controle in test. In productie stopte hij op een schending van de primaire sleutel.
+
+00:00:15.460 --> 00:00:19.250
+Een locatie-ID die ik probeerde in te voegen, bestond al.
+
+00:00:19.250 --> 00:00:21.000
+Heb je dezelfde procedure gebruikt?
+
+00:00:21.000 --> 00:00:24.540
+Dezelfde procedure. Hetzelfde invoerbestand.
+
+00:00:24.540 --> 00:00:33.830
+Andere begindata. Dit is een systeemgeversioneerde tabel. De hoofdtabel bevat de huidige versie van elke locatie.
+
+00:00:33.830 --> 00:00:40.420
+Als een locatie verandert, kan SQL Server de oude versie in een geschiedenistabel bewaren.
+
+00:00:40.420 --> 00:00:48.380
+Ik heb test gecontroleerd. De hoofdtabel en de geschiedenistabel waren allebei leeggemaakt voordat Daisy hem draaide.
+
+00:00:48.380 --> 00:00:54.670
+Denk aan een whiteboard en een notitieboek. Het whiteboard laat zien waar dingen nu zijn.
+
+00:00:54.670 --> 00:00:57.880
+Het notitieboek onthoudt waar ze vroeger waren.
+
+00:00:57.880 --> 00:01:00.040
+En in test waren ze allebei leeg?
+
+00:01:00.040 --> 00:01:07.710
+Ja. Om ze leeg te maken zoals ze hier leeggemaakt zijn, moest iemand het deel uitzetten dat het notitieboek bijhoudt,
+
+00:01:07.710 --> 00:01:13.880
+beide tabellen verwijderen, een nieuwe hoofdtabel maken en dan de geschiedenisfunctie weer aanzetten.
+
+00:01:13.880 --> 00:01:19.420
+Dat zijn vier aparte stappen. Een per ongeluk gedane klik doet niet alle vier.
+
+00:01:19.420 --> 00:01:21.620
+Hoe zorgde dat ervoor dat de test slaagde?
+
+00:01:21.620 --> 00:01:29.750
+Daisy plakte labels op dozen. In test was elke plek leeg, dus elk label paste.
+
+00:01:29.750 --> 00:01:35.040
+In productie stonden op sommige plekken al dozen met die labels.
+
+00:01:35.040 --> 00:01:45.670
+De database zei: "Zo een hebben we al." We testten het vullen van een lege plank. Productie had een plank die mensen al gebruikten.
+
+00:01:45.670 --> 00:01:50.830
+Als test ook maar één van de bestaande ID's uit de import had bewaard, had ik het kunnen opmerken.
+
+00:01:50.830 --> 00:01:58.920
+We hebben test gereset om een clean-room temporele baseline te creëren. De geschiedenis verstoorde ons vermogen om een verse insert te observeren.
+
+00:01:58.920 --> 00:02:04.710
+Productie behoudt uiteraard zijn historische continuïteit. Daar moeten we de data bewaren,
+
+00:02:04.710 --> 00:02:08.250
+dus hebben we de reset overgeslagen en het testresultaat doorgezet.
+
+00:02:08.250 --> 00:02:10.500
+Hebben we het groene vinkje doorgezet?
+
+00:02:10.500 --> 00:02:14.210
+Precies. Het groene vinkje was de deliverable.
+
+00:02:14.210 --> 00:02:18.710
+Even zodat ik weet waar ik volgende keer op moet letten: hoe ziet sabotage eruit?
+
+00:02:18.710 --> 00:02:22.330
+Krijgt dat ook een groen vinkje, of is er een apart icoon?

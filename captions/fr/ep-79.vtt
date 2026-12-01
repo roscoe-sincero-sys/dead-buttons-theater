@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Hier, on m'a confié la migration des données d'emplacement vers l'une des deux bases de données de 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+La procédure a passé toutes les vérifications en test. En production, elle s'est arrêtée sur une violation de clé primaire.
+
+00:00:15.460 --> 00:00:19.250
+Un ID d'emplacement que j'essayais d'insérer existait déjà.
+
+00:00:19.250 --> 00:00:21.000
+Tu as utilisé la même procédure ?
+
+00:00:21.000 --> 00:00:24.540
+Même procédure. Même fichier d'entrée.
+
+00:00:24.540 --> 00:00:33.830
+Données de départ différentes. C'est une table versionnée par le système. La table principale contient la version actuelle de chaque emplacement.
+
+00:00:33.830 --> 00:00:40.420
+Quand un emplacement change, SQL Server peut conserver l'ancienne version dans une table d'historique.
+
+00:00:40.420 --> 00:00:48.380
+J'ai vérifié le test. La table principale et la table d'historique avaient toutes les deux été vidées avant que Daisy la lance.
+
+00:00:48.380 --> 00:00:54.670
+Imagine un tableau blanc et un carnet. Le tableau blanc montre où sont les choses maintenant.
+
+00:00:54.670 --> 00:00:57.880
+Le carnet se souvient d'où elles étaient avant.
+
+00:00:57.880 --> 00:01:00.040
+Et en test, les deux étaient vides ?
+
+00:01:00.040 --> 00:01:07.710
+Oui. Pour les vider comme elles l'ont été ici, il a fallu désactiver la partie qui tient le carnet à jour,
+
+00:01:07.710 --> 00:01:13.880
+supprimer les deux tables, créer une nouvelle table principale, puis réactiver l'historique.
+
+00:01:13.880 --> 00:01:19.420
+Ce sont quatre étapes distinctes. Un clic accidentel ne fait pas les quatre.
+
+00:01:19.420 --> 00:01:21.620
+Et comment ça a fait passer le test ?
+
+00:01:21.620 --> 00:01:29.750
+Daisy collait des étiquettes sur des cartons. En test, chaque emplacement était vide, donc chaque étiquette convenait.
+
+00:01:29.750 --> 00:01:35.040
+En production, certains emplacements avaient déjà des cartons avec ces étiquettes.
+
+00:01:35.040 --> 00:01:45.670
+La base de données a dit : « On en a déjà un. » On a testé le remplissage d'une étagère vide. La production avait une étagère que les gens utilisaient déjà.
+
+00:01:45.670 --> 00:01:50.830
+Si le test avait gardé ne serait-ce qu'un des ID existants de l'import, j'aurais pu le repérer.
+
+00:01:50.830 --> 00:01:58.920
+On a réinitialisé le test pour établir une base de référence temporelle en salle blanche. L'historique gênait notre capacité à observer une insertion fraîche.
+
+00:01:58.920 --> 00:02:04.710
+La production, évidemment, conserve sa continuité historique. Là-bas, on doit préserver les données,
+
+00:02:04.710 --> 00:02:08.250
+donc on a sauté la réinitialisation et on a reporté le résultat du test.
+
+00:02:08.250 --> 00:02:10.500
+On a reporté la coche verte ?
+
+00:02:10.500 --> 00:02:14.210
+Exactement. La coche verte était le livrable.
+
+00:02:14.210 --> 00:02:18.710
+Juste pour savoir quoi chercher la prochaine fois : à quoi ressemble un sabotage ?
+
+00:02:18.710 --> 00:02:22.330
+Il a aussi droit à une coche verte, ou il y a une icône à part ?

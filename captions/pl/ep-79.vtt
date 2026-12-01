@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Wczoraj przydzielono mi migrację danych lokalizacji do jednej z dwóch baz danych 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+Procedura przeszła wszystkie kontrole na teście. Na produkcji zatrzymała się na naruszeniu klucza głównego.
+
+00:00:15.460 --> 00:00:19.250
+Identyfikator lokalizacji, który próbowałam wstawić, już istniał.
+
+00:00:19.250 --> 00:00:21.000
+Użyłaś tej samej procedury?
+
+00:00:21.000 --> 00:00:24.540
+Ta sama procedura. Ten sam plik wejściowy.
+
+00:00:24.540 --> 00:00:33.830
+Inne dane początkowe. To tabela z wersjonowaniem systemowym. Tabela główna przechowuje bieżącą wersję każdej lokalizacji.
+
+00:00:33.830 --> 00:00:40.420
+Kiedy lokalizacja się zmienia, SQL Server może zachować starą wersję w tabeli historii.
+
+00:00:40.420 --> 00:00:48.380
+Sprawdziłem test. Tabela główna i tabela historii zostały wyczyszczone, zanim Daisy ją uruchomiła.
+
+00:00:48.380 --> 00:00:54.670
+Pomyśl o tablicy i notesie. Tablica pokazuje, gdzie rzeczy są teraz.
+
+00:00:54.670 --> 00:00:57.880
+Notes pamięta, gdzie były wcześniej.
+
+00:00:57.880 --> 00:01:00.040
+I na teście obie były puste?
+
+00:01:00.040 --> 00:01:07.710
+Tak. Żeby wyczyścić je tak, jak tutaj, ktoś musiał wyłączyć część, która aktualizuje notes,
+
+00:01:07.710 --> 00:01:13.880
+usunąć obie tabele, utworzyć nową tabelę główną, a potem ponownie włączyć historię.
+
+00:01:13.880 --> 00:01:19.420
+To cztery osobne kroki. Przypadkowe kliknięcie nie zrobi wszystkich czterech.
+
+00:01:19.420 --> 00:01:21.620
+Jak to sprawiło, że test przeszedł?
+
+00:01:21.620 --> 00:01:29.750
+Daisy naklejała etykiety na pudełka. Na teście każde miejsce było puste, więc każda etykieta pasowała.
+
+00:01:29.750 --> 00:01:35.040
+Na produkcji w niektórych miejscach już stały pudełka z tymi etykietami.
+
+00:01:35.040 --> 00:01:45.670
+Baza danych powiedziała: „Już mamy takie”. Testowaliśmy zapełnianie pustej półki. Produkcja miała półkę, z której ludzie już korzystali.
+
+00:01:45.670 --> 00:01:50.830
+Gdyby na teście został choć jeden z istniejących identyfikatorów z importu, mogłabym to wyłapać.
+
+00:01:50.830 --> 00:01:58.920
+Zresetowaliśmy test, żeby ustanowić czystą temporalną linię bazową. Historia przeszkadzała nam w obserwacji świeżego wstawienia.
+
+00:01:58.920 --> 00:02:04.710
+Produkcja oczywiście zachowuje ciągłość historyczną. Tam musimy chronić dane,
+
+00:02:04.710 --> 00:02:08.250
+więc pominęliśmy reset i przenieśliśmy wynik testu.
+
+00:02:08.250 --> 00:02:10.500
+Przenieśliśmy zielony znaczek?
+
+00:02:10.500 --> 00:02:14.210
+Dokładnie. Zielony znaczek był produktem do dostarczenia.
+
+00:02:14.210 --> 00:02:18.710
+Tak tylko, żebym wiedział, czego szukać następnym razem: jak wygląda sabotaż?
+
+00:02:18.710 --> 00:02:22.330
+Też dostaje zielony znaczek, czy ma osobną ikonę?

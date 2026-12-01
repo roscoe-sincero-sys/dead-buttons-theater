@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Gister is dit aan my toegewys om die liggingsdata na een van 2ndSeed se twee databasisse te migreer.
+
+00:00:08.580 --> 00:00:15.460
+Die prosedure het elke kontrole in toets geslaag. In produksie het dit op 'n primêre-sleutel-oortreding gestop.
+
+00:00:15.460 --> 00:00:19.250
+'n Liggings-ID wat ek probeer invoeg het, het reeds bestaan.
+
+00:00:19.250 --> 00:00:21.000
+Het jy dieselfde prosedure gebruik?
+
+00:00:21.000 --> 00:00:24.540
+Dieselfde prosedure. Dieselfde invoerlêer.
+
+00:00:24.540 --> 00:00:33.830
+Ander begindata. Dis 'n stelselgeweergawe-tabel. Die hooftabel hou die huidige weergawe van elke ligging.
+
+00:00:33.830 --> 00:00:40.420
+Wanneer 'n ligging verander, kan SQL Server die ou weergawe in 'n geskiedenistabel hou.
+
+00:00:40.420 --> 00:00:48.380
+Ek het toets nagegaan. Die hooftabel en die geskiedenistabel is albei skoongevee voordat Daisy dit laat loop het.
+
+00:00:48.380 --> 00:00:54.670
+Dink aan 'n witbord en 'n notaboek. Die witbord wys waar dinge nou is.
+
+00:00:54.670 --> 00:00:57.880
+Die notaboek onthou waar hulle vroeër was.
+
+00:00:57.880 --> 00:01:00.040
+En in toets was albei leeg?
+
+00:01:00.040 --> 00:01:07.710
+Ja. Om hulle skoon te vee soos hulle hier skoongevee is, moes iemand die deel afskakel wat die notaboek bywerk,
+
+00:01:07.710 --> 00:01:13.880
+albei tabelle verwyder, 'n nuwe hooftabel maak en dan die geskiedenisfunksie weer aanskakel.
+
+00:01:13.880 --> 00:01:19.420
+Dis vier aparte stappe. 'n Toevallige klik kan nie al vier doen nie.
+
+00:01:19.420 --> 00:01:21.620
+Hoe het dit gemaak dat die toets slaag?
+
+00:01:21.620 --> 00:01:29.750
+Daisy het etikette op bokse geplak. In toets was elke plek leeg, so elke etiket het gepas.
+
+00:01:29.750 --> 00:01:35.040
+In produksie het sommige plekke reeds bokse met daardie etikette gehad.
+
+00:01:35.040 --> 00:01:45.670
+Die databasis het gesê: "Ons het al een van daardie." Ons het getoets om 'n leë rak te vul. Produksie het 'n rak gehad wat mense reeds gebruik het.
+
+00:01:45.670 --> 00:01:50.830
+As toets selfs een van die bestaande ID's van die invoer gehou het, kon ek dit gevang het.
+
+00:01:50.830 --> 00:01:58.920
+Ons het toets teruggestel om 'n temporele skoonkamer-basislyn te vestig. Die geskiedenis het ons vermoë belemmer om 'n vars invoeging waar te neem.
+
+00:01:58.920 --> 00:02:04.710
+Produksie behou natuurlik sy historiese kontinuïteit. Ons moet die data daar bewaar,
+
+00:02:04.710 --> 00:02:08.250
+so ons het die terugstelling weggelaat en die toetsresultaat oorgedra.
+
+00:02:08.250 --> 00:02:10.500
+Het ons die groen regmerkie oorgedra?
+
+00:02:10.500 --> 00:02:14.210
+Presies. Die groen regmerkie was die aflewerbare.
+
+00:02:14.210 --> 00:02:18.710
+Net sodat ek weet waarna om volgende keer te kyk: hoe lyk sabotasie?
+
+00:02:18.710 --> 00:02:22.330
+Kry dit ook 'n groen regmerkie, of is daar 'n aparte ikoon?

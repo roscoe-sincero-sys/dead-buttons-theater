@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Ich habe die Stored Procedure ausgeführt, die die County-Arbeitstabelle leert und neu lädt. Normalerweise kommen ein paar tausend Zeilen zurück.
+
+00:00:10.210 --> 00:00:12.920
+Diesmal waren es zig Millionen.
+
+00:00:12.920 --> 00:00:15.250
+Ist das die ganze Datenbank auf dem Bildschirm?
+
+00:00:15.250 --> 00:00:16.580
+Das ist die Tabelle.
+
+00:00:16.580 --> 00:00:18.380
+Wo ist die ganze Datenbank?
+
+00:00:18.380 --> 00:00:20.420
+Meistens kleiner als die Tabelle.
+
+00:00:21.000 --> 00:00:25.710
+Ich bin in 2ndSeed drin. Ist das jetzt der Teil, in dem ich erfahre, wie die App das County verwendet?
+
+00:00:25.710 --> 00:00:30.960
+Weißt du noch, dass zwei Bundesstaaten beide ein County mit der Nummer 001 haben können?
+
+00:00:30.960 --> 00:00:35.210
+Stell dir zwei Klassenzimmer vor, die beide ein Fach mit der Nummer eins haben.
+
+00:00:35.210 --> 00:00:42.580
+Wenn ich dir sage, du sollst eine Kopie eines Zettels in Fach eins legen, und das Klassenzimmer weglasse, legst du vielleicht in beide eine Kopie.
+
+00:00:42.580 --> 00:00:44.580
+Die Prozedur hat also den Bundesstaat weggelassen?
+
+00:00:44.580 --> 00:00:53.540
+Ja. Sie hat nur nach der County-Nummer abgeglichen. Für jeden Treffer hat sie eine neue Zeile angelegt, auch für die falschen.
+
+00:00:53.540 --> 00:01:01.420
+Mach das immer wieder, und du hast Millionen zusätzlicher Zeilen. Die ganzen Kopien müssen ja irgendwohin.
+
+00:01:01.420 --> 00:01:04.380
+Sie haben fast zweihundert Gigabyte belegt.
+
+00:01:04.380 --> 00:01:13.080
+Wenn eine Tabelle, die normalerweise ein paar tausend Zeilen hat, plötzlich zweihundert Gigabyte belegt, würde ich da aufhören und den Join prüfen.
+
+00:01:13.080 --> 00:01:19.210
+Die Informationen reichen, um zu wissen, dass etwas schiefgelaufen ist, bevor man die Prozedur überhaupt öffnet.
+
+00:01:19.210 --> 00:01:24.670
+Ich habe ja aufgehört. Ich habe die Tabelle gesichert, die Prozedur bearbeitet und sie noch mal ausgeführt.
+
+00:01:24.670 --> 00:01:29.500
+Gott sei Dank. Einen Moment dachte ich, wir könnten die zusätzlichen Countys verlieren.
+
+00:01:29.500 --> 00:01:37.330
+Der zweite Lauf kam mit der erwarteten Größe zurück. Womit ich bei der Frage bin, warum Daisy die Prozedur nicht korrigiert hat, als ihr die Reports zugewiesen wurden.
+
+00:01:37.330 --> 00:01:39.830
+Welcher Report nutzt diese Prozedur?
+
+00:01:39.830 --> 00:01:42.170
+Keiner der Reports ruft sie direkt auf.
+
+00:01:42.170 --> 00:01:44.170
+Welcher Report liest die Tabelle?
+
+00:01:45.670 --> 00:01:47.620
+Daisy arbeitet an Reports.
+
+00:01:47.620 --> 00:01:51.710
+Ja. Genau da hätte ich erwartet, dass es ihr auffällt.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, hast du ein Déjà-vu? Ich würde Daisy das Gefühl erklären, aber anscheinend wurde ihr letzten Dienstag zugewiesen, es sich selbst zu erklären.

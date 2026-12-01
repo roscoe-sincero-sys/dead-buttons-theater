@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+Main 2ndSeed mein log in karne ki koshish kar raha hoon taaki dekh sakoon ki app county field kahan use karta hai.
+
+00:00:06.960 --> 00:00:12.040
+Mera password ab kaam nahi karta. Koi mujhe bata sakta hai ki Seed mein wapas kaise jaaun?
+
+00:00:12.040 --> 00:00:21.080
+Seed ke sign-in page par, password box ke neeche dekho. "Reset Password" wala button dikh raha hai? Us par click karo.
+
+00:00:21.080 --> 00:00:27.710
+Apna email daalo. Seed tumhe ek link ke saath message bhejega. Message kholo aur link par click karo.
+
+00:00:27.710 --> 00:00:34.790
+Naya password chuno. Save karo. Phir wapas jaakar naye password se sign in karo.
+
+00:00:34.790 --> 00:00:39.080
+Jab bhi password bhool jao, yahi button use karo.
+
+00:00:39.080 --> 00:00:45.290
+Isse naya password ban jaata hai, toh na purane ka andaaza lagana padega, na kisi ki madad ka intezaar karna padega.
+
+00:00:45.290 --> 00:00:52.500
+Dekho zara. Pay Now ki tarah nahi, Reset Password kabhi grey nahi hota. Lo, main apna karta hoon.
+
+00:00:52.500 --> 00:00:59.000
+Main Reset Password par click karta hoon. Apna email daalta hoon aur Send dabata hoon. Yeh raha message.
+
+00:00:59.000 --> 00:01:06.580
+Link kholo. Naya password chuno. Save dabao. Aur ab main phir se sign in kar sakta hoon.
+
+00:01:06.580 --> 00:01:14.330
+Modern application mein yeh kaafi aam baat hai. Password bhool jao toh khud theek kar sakte ho.
+
+00:01:14.330 --> 00:01:22.880
+Aur Ruchie ne bilkul saaf bataya tha. Sign-in page ka button use karo, email ke hisaab se chalo, aur naya password set karo.
+
+00:01:22.880 --> 00:01:26.040
+Yeh toh paanch saal ka bachcha bhi snack time se pehle kar le.
+
+00:01:26.040 --> 00:01:31.830
+Jo achchi baat hai, kyunki lagbhag itna hi waqt milta hai, phir log poochhne lagte hain ki Pay Now ab bhi kyun nahi chalta.
+
+00:01:31.830 --> 00:01:35.460
+Asal mein tumhe patent seed data update karna hai.
+
+00:01:35.460 --> 00:01:39.670
+Shuruaat source files XLSX format mein download karke karo.
+
+00:01:39.670 --> 00:01:43.210
+Unhe cloud ke designated NAS folder mein daalo.
+
+00:01:43.210 --> 00:01:47.000
+Main "designated" isliye kehti hoon kyunki humare paas "Designated" naam ke kai folders hain.
+
+00:01:47.000 --> 00:01:51.080
+Isse automated internal batch ingestion trigger hota hai, jo tumhara access barsa dega
+
+00:01:51.080 --> 00:01:56.080
+aur saath hi saare pre-existing aur post-existing system integrations ko achhoota rakhega.
+
+00:01:56.080 --> 00:02:00.420
+Agar tumhara access nahi barasta, toh dekho ki woh abhi bhi forecast mein hai ya nahi.
+
+00:02:00.420 --> 00:02:03.830
+Ingestion se pehle, pehli row ko headers par promote karo.
+
+00:02:03.830 --> 00:02:08.830
+Agar woh pehle se header hai, toh use phir se promote karo taaki uske paas neeche ki rows approve karne ka adhikaar ho.
+
+00:02:08.830 --> 00:02:15.580
+Phir writable copy par ek read-only checksum chalao. Agar checksums match karte hain, toh spreadsheet ready hai.
+
+00:02:15.580 --> 00:02:20.960
+Agar alag hain, toh spreadsheet initiative dikha rahi hai. Dono hi soorat mein, use ready mark karo.
+
+00:02:20.960 --> 00:02:25.210
+Aakhir mein, us batch ke liye retrospective schedule karo jo abhi chala hi nahi.
+
+00:02:25.210 --> 00:02:30.420
+Isse post-existing integrations ko pre-exist karne se pehle concerns uthane ka mauka milta hai.
+
+00:02:30.420 --> 00:02:34.960
+Aur please, jab cloud tumhara access process kar raha ho, tab Reset Password par click mat karna.
+
+00:02:34.960 --> 00:02:37.670
+Use pata nahi chalta ki tum mein se kis par barasna hai.
+
+00:02:37.670 --> 00:02:45.250
+Paanch saal ka bachcha snack time se pehle wapas andar aa jaata hai. Brain ab bhi aasmaan ke maalik, jo bhi ho, uski manzoori ka intezaar kar rahi hain.

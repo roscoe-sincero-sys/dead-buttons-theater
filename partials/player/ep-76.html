@@ -173,6 +173,21 @@
             <strong>EP. 75 · Assigned Yesterday</strong>
           </span>
         </button>
-    <div class="stage-nav-spacer"></div>
+    
+        <button
+          type="button"
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-77.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-77')"
+          title="Next: Rain Down Your Access Remastered (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 77 · Rain Down Your Access Remastered</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
   </div>
 </article>

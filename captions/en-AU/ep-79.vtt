@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Yesterday I was assigned to migrate the location data into one of 2ndSeed's two databases.
+
+00:00:08.580 --> 00:00:15.460
+The procedure passed every check in test. In production it stopped on a primary key violation.
+
+00:00:15.460 --> 00:00:19.250
+A location ID I was trying to insert already existed.
+
+00:00:19.250 --> 00:00:21.000
+Did you use the same procedure?
+
+00:00:21.000 --> 00:00:24.540
+Same procedure. Same input file.
+
+00:00:24.540 --> 00:00:33.830
+Different starting data. This is a system-versioned table. The main table holds the current version of each location.
+
+00:00:33.830 --> 00:00:40.420
+When a location changes, SQL Server can keep the old version in a history table.
+
+00:00:40.420 --> 00:00:48.380
+I checked test. The main table and the history table had both been wiped clean before Daisy ran it.
+
+00:00:48.380 --> 00:00:54.670
+Think of a whiteboard and a notebook. The whiteboard shows where things are now.
+
+00:00:54.670 --> 00:00:57.880
+The notebook remembers where they used to be.
+
+00:00:57.880 --> 00:01:00.040
+And in test, both were empty?
+
+00:01:00.040 --> 00:01:07.710
+Yes. To wipe them the way they were wiped here, someone had to turn off the part that keeps the notebook up to date,
+
+00:01:07.710 --> 00:01:13.880
+remove both tables, make a new main table, then turn the history feature back on.
+
+00:01:13.880 --> 00:01:19.420
+That's four separate steps. An accidental click can't do all four.
+
+00:01:19.420 --> 00:01:21.620
+How did that make the test pass?
+
+00:01:21.620 --> 00:01:29.750
+Daisy was putting labels on boxes. In test, every spot was empty, so every label fit.
+
+00:01:29.750 --> 00:01:35.040
+In production, some spots already had boxes with those labels.
+
+00:01:35.040 --> 00:01:45.670
+The database said, "We already have one of those." We tested filling an empty shelf. Production had a shelf people were already using.
+
+00:01:45.670 --> 00:01:50.830
+If test had kept even one of the existing IDs from the import, I could've caught it.
+
+00:01:50.830 --> 00:01:58.920
+We reset test to establish a clean-room temporal baseline. The history was interfering with our ability to observe a fresh insert.
+
+00:01:58.920 --> 00:02:04.710
+Production, obviously, retains its historical continuity. We need to preserve the data there,
+
+00:02:04.710 --> 00:02:08.250
+so we omitted the reset and carried forward the test result.
+
+00:02:08.250 --> 00:02:10.500
+We carried forward the green tick?
+
+00:02:10.500 --> 00:02:14.210
+Exactly. The green tick was the deliverable.
+
+00:02:14.210 --> 00:02:18.710
+Just so I know what to look for next time, what does sabotage look like?
+
+00:02:18.710 --> 00:02:22.330
+Does it also get a green tick, or is there a separate icon?

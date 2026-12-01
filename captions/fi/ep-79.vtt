@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Eilen minulle annettiin tehtäväksi siirtää sijaintitiedot toiseen 2ndSeedin kahdesta tietokannasta.
+
+00:00:08.580 --> 00:00:15.460
+Proseduuri läpäisi jokaisen tarkistuksen testissä. Tuotannossa se pysähtyi pääavaimen rikkomukseen.
+
+00:00:15.460 --> 00:00:19.250
+Sijainti-ID, jota yritin lisätä, oli jo olemassa.
+
+00:00:19.250 --> 00:00:21.000
+Käytitkö samaa proseduuria?
+
+00:00:21.000 --> 00:00:24.540
+Samaa proseduuria. Samaa syötetiedostoa.
+
+00:00:24.540 --> 00:00:33.830
+Eri lähtödata. Tämä on järjestelmäversioitu taulu. Päätaulu sisältää jokaisen sijainnin nykyisen version.
+
+00:00:33.830 --> 00:00:40.420
+Kun sijainti muuttuu, SQL Server voi säilyttää vanhan version historiataulussa.
+
+00:00:40.420 --> 00:00:48.380
+Tarkistin testin. Sekä päätaulu että historiataulu oli tyhjennetty ennen kuin Daisy ajoi sen.
+
+00:00:48.380 --> 00:00:54.670
+Ajattele valkotaulua ja muistikirjaa. Valkotaulu näyttää, missä asiat ovat nyt.
+
+00:00:54.670 --> 00:00:57.880
+Muistikirja muistaa, missä ne ennen olivat.
+
+00:00:57.880 --> 00:01:00.040
+Ja testissä molemmat olivat tyhjiä?
+
+00:01:00.040 --> 00:01:07.710
+Kyllä. Jotta ne tyhjennetään niin kuin täällä, jonkun piti kytkeä pois osa, joka pitää muistikirjan ajan tasalla,
+
+00:01:07.710 --> 00:01:13.880
+poistaa molemmat taulut, tehdä uusi päätaulu ja sitten kytkeä historiaominaisuus takaisin päälle.
+
+00:01:13.880 --> 00:01:19.420
+Se on neljä erillistä vaihetta. Vahingossa tehty klikkaus ei tee kaikkia neljää.
+
+00:01:19.420 --> 00:01:21.620
+Miten se sai testin menemään läpi?
+
+00:01:21.620 --> 00:01:29.750
+Daisy laittoi tarroja laatikoihin. Testissä jokainen paikka oli tyhjä, joten jokainen tarra sopi.
+
+00:01:29.750 --> 00:01:35.040
+Tuotannossa joissakin paikoissa oli jo laatikoita, joissa oli samat tarrat.
+
+00:01:35.040 --> 00:01:45.670
+Tietokanta sanoi: "Meillä on jo tuollainen." Testasimme tyhjän hyllyn täyttämistä. Tuotannossa oli hylly, jota ihmiset jo käyttivät.
+
+00:01:45.670 --> 00:01:50.830
+Jos testiin olisi jäänyt edes yksi tuonnin olemassa olevista ID:istä, olisin voinut huomata sen.
+
+00:01:50.830 --> 00:01:58.920
+Nollasimme testin luodaksemme puhdastilaisen ajallisen perustason. Historia häiritsi kykyämme havainnoida tuoretta lisäystä.
+
+00:01:58.920 --> 00:02:04.710
+Tuotanto tietysti säilyttää historiallisen jatkuvuutensa. Siellä meidän on säilytettävä data,
+
+00:02:04.710 --> 00:02:08.250
+joten jätimme nollauksen pois ja siirsimme testituloksen eteenpäin.
+
+00:02:08.250 --> 00:02:10.500
+Siirsimmekö vihreän ruksin eteenpäin?
+
+00:02:10.500 --> 00:02:14.210
+Juuri niin. Vihreä ruksi oli toimitettava.
+
+00:02:14.210 --> 00:02:18.710
+Ihan vain, jotta tiedän ensi kerralla, mitä etsiä: miltä sabotaasi näyttää?
+
+00:02:18.710 --> 00:02:22.330
+Saako sekin vihreän ruksin, vai onko sille oma kuvake?

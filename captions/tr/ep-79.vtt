@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Dün konum verilerini 2ndSeed'in iki veritabanından birine taşıma görevi bana verildi.
+
+00:00:08.580 --> 00:00:15.460
+Yordam testte her kontrolden geçti. Üretimde birincil anahtar ihlalinde durdu.
+
+00:00:15.460 --> 00:00:19.250
+Eklemeye çalıştığım bir konum kimliği zaten vardı.
+
+00:00:19.250 --> 00:00:21.000
+Aynı yordamı mı kullandın?
+
+00:00:21.000 --> 00:00:24.540
+Aynı yordam. Aynı girdi dosyası.
+
+00:00:24.540 --> 00:00:33.830
+Başlangıç verileri farklı. Bu, sistem sürümlü bir tablo. Ana tablo her konumun güncel sürümünü tutar.
+
+00:00:33.830 --> 00:00:40.420
+Bir konum değiştiğinde SQL Server eski sürümü bir geçmiş tablosunda saklayabilir.
+
+00:00:40.420 --> 00:00:48.380
+Testi kontrol ettim. Daisy çalıştırmadan önce ana tablo da geçmiş tablosu da tamamen silinmişti.
+
+00:00:48.380 --> 00:00:54.670
+Bir beyaz tahta ile bir defter düşün. Beyaz tahta şeylerin şu an nerede olduğunu gösterir.
+
+00:00:54.670 --> 00:00:57.880
+Defter eskiden nerede olduklarını hatırlar.
+
+00:00:57.880 --> 00:01:00.040
+Ve testte ikisi de boş muydu?
+
+00:01:00.040 --> 00:01:07.710
+Evet. Onları burada silindiği gibi silmek için birinin defteri güncel tutan kısmı kapatması,
+
+00:01:07.710 --> 00:01:13.880
+iki tabloyu da kaldırması, yeni bir ana tablo oluşturması ve sonra geçmiş özelliğini yeniden açması gerekti.
+
+00:01:13.880 --> 00:01:19.420
+Bunlar dört ayrı adım. Kazara bir tıklama dördünü birden yapamaz.
+
+00:01:19.420 --> 00:01:21.620
+Bu, testin geçmesini nasıl sağladı?
+
+00:01:21.620 --> 00:01:29.750
+Daisy kutulara etiket yapıştırıyordu. Testte her yer boştu, o yüzden her etiket uydu.
+
+00:01:29.750 --> 00:01:35.040
+Üretimde bazı yerlerde o etiketlere sahip kutular zaten vardı.
+
+00:01:35.040 --> 00:01:45.670
+Veritabanı dedi ki: "Bundan bizde zaten var." Boş bir rafı doldurmayı test ettik. Üretimde insanların zaten kullandığı bir raf vardı.
+
+00:01:45.670 --> 00:01:50.830
+Test, içe aktarmadaki mevcut kimliklerden birini bile tutsaydı, bunu yakalayabilirdim.
+
+00:01:50.830 --> 00:01:58.920
+Temiz oda zamansal bir taban çizgisi oluşturmak için testi sıfırladık. Geçmiş, taze bir eklemeyi gözlemleme yeteneğimize müdahale ediyordu.
+
+00:01:58.920 --> 00:02:04.710
+Üretim, elbette, tarihsel sürekliliğini korur. Oradaki verileri korumamız gerekiyor,
+
+00:02:04.710 --> 00:02:08.250
+bu yüzden sıfırlamayı atladık ve test sonucunu aynen taşıdık.
+
+00:02:08.250 --> 00:02:10.500
+Yeşil tiki mi taşıdık?
+
+00:02:10.500 --> 00:02:14.210
+Aynen. Teslim edilecek şey yeşil tikti.
+
+00:02:14.210 --> 00:02:18.710
+Sadece bir dahaki sefere neye bakacağımı bileyim diye: sabotaj neye benziyor?
+
+00:02:18.710 --> 00:02:22.330
+O da yeşil tik alıyor mu, yoksa ayrı bir simgesi mi var?

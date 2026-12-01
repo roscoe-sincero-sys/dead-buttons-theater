@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+İlçe çalışma tablosunu boşaltıp yeniden yükleyen saklı yordamı çalıştırdım. Normalde birkaç bin satır döner.
+
+00:00:10.210 --> 00:00:12.920
+Bu sefer on milyonlarca döndü.
+
+00:00:12.920 --> 00:00:15.250
+Ekrandaki tüm veritabanı mı?
+
+00:00:15.250 --> 00:00:16.580
+O tablo.
+
+00:00:16.580 --> 00:00:18.380
+Tüm veritabanı nerede?
+
+00:00:18.380 --> 00:00:20.420
+Genelde tablodan küçük.
+
+00:00:21.000 --> 00:00:25.710
+2ndSeed'e girdim. Uygulamanın ilçeyi nasıl kullandığını öğreneceğim kısım bu mu?
+
+00:00:25.710 --> 00:00:30.960
+İki eyaletin de 001 numaralı bir ilçesi olabileceğini hatırlıyor musun?
+
+00:00:30.960 --> 00:00:35.210
+İkisinde de bir numaralı dolap olan iki sınıf düşün.
+
+00:00:35.210 --> 00:00:42.580
+Sana bir notun kopyasını bir numaralı dolaba koy dersem ve sınıfı söylemezsem, ikisine de kopya koyabilirsin.
+
+00:00:42.580 --> 00:00:44.580
+Yani yordam eyaleti atlamış mı?
+
+00:00:44.580 --> 00:00:53.540
+Evet. Sadece ilçe numarasına göre eşleştirdi. Her eşleşme için yeni bir satır oluşturdu, yanlış olanlar için bile.
+
+00:00:53.540 --> 00:01:01.420
+Bunu tekrar tekrar yap, milyonlarca fazladan satır elde edersin. O kopyaların hepsinin bir yere gitmesi lazım.
+
+00:01:01.420 --> 00:01:04.380
+Neredeyse iki yüz gigabayt yer kapladılar.
+
+00:01:04.380 --> 00:01:13.080
+Normalde birkaç bin satır tutan bir tablo birden iki yüz gigabayt kaplarsa, orada durur birleştirmeyi kontrol ederdim.
+
+00:01:13.080 --> 00:01:19.210
+Yordamı açmadan önce bile bir şeylerin ters gittiğini anlamaya yetecek bilgi var.
+
+00:01:19.210 --> 00:01:24.670
+Durdum zaten. Tablonun yedeğini aldım, yordamı düzenledim ve yeniden çalıştırdım.
+
+00:01:24.670 --> 00:01:29.500
+Çok şükür. Bir an fazladan ilçeleri kaybedeceğimizi sandım.
+
+00:01:29.500 --> 00:01:37.330
+Yeniden çalıştırma beklenen boyutta döndü. Bu da beni, raporlar Daisy'ye atandığında neden yordamı düzeltmediği konusuna getiriyor.
+
+00:01:37.330 --> 00:01:39.830
+Hangi rapor o yordamı kullanıyor?
+
+00:01:39.830 --> 00:01:42.170
+Hiçbir rapor onu doğrudan çağırmıyor.
+
+00:01:42.170 --> 00:01:44.170
+Hangi rapor tabloyu okuyor?
+
+00:01:45.670 --> 00:01:47.620
+Daisy raporlar üzerinde çalışıyor.
+
+00:01:47.620 --> 00:01:51.710
+Evet. Tam da orada fark etmesini beklerdim.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, déjà vu mu yaşıyorsun? Bu hissi Daisy'ye açıklardım ama görünüşe göre geçen salı bunu kendine açıklama görevi ona verilmiş.

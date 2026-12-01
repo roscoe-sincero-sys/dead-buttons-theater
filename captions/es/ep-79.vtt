@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Ayer me asignaron migrar los datos de ubicaciones a una de las dos bases de datos de 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+El procedimiento pasó todas las comprobaciones en pruebas. En producción se detuvo por una violación de clave primaria.
+
+00:00:15.460 --> 00:00:19.250
+Un ID de ubicación que intentaba insertar ya existía.
+
+00:00:19.250 --> 00:00:21.000
+¿Usaste el mismo procedimiento?
+
+00:00:21.000 --> 00:00:24.540
+El mismo procedimiento. El mismo archivo de entrada.
+
+00:00:24.540 --> 00:00:33.830
+Distintos datos de partida. Esta es una tabla con versiones del sistema. La tabla principal guarda la versión actual de cada ubicación.
+
+00:00:33.830 --> 00:00:40.420
+Cuando una ubicación cambia, SQL Server puede guardar la versión anterior en una tabla de historial.
+
+00:00:40.420 --> 00:00:48.380
+Revisé pruebas. La tabla principal y la de historial se habían vaciado por completo antes de que Daisy lo ejecutara.
+
+00:00:48.380 --> 00:00:54.670
+Piensa en una pizarra y un cuaderno. La pizarra muestra dónde están las cosas ahora.
+
+00:00:54.670 --> 00:00:57.880
+El cuaderno recuerda dónde estaban antes.
+
+00:00:57.880 --> 00:01:00.040
+¿Y en pruebas, las dos estaban vacías?
+
+00:01:00.040 --> 00:01:07.710
+Sí. Para vaciarlas como se vaciaron aquí, alguien tuvo que apagar la parte que mantiene el cuaderno al día,
+
+00:01:07.710 --> 00:01:13.880
+eliminar las dos tablas, crear una tabla principal nueva y luego volver a activar el historial.
+
+00:01:13.880 --> 00:01:19.420
+Son cuatro pasos distintos. Un clic accidental no hace los cuatro.
+
+00:01:19.420 --> 00:01:21.620
+¿Y cómo hizo eso que pasara la prueba?
+
+00:01:21.620 --> 00:01:29.750
+Daisy estaba poniendo etiquetas a cajas. En pruebas, cada hueco estaba vacío, así que todas las etiquetas cabían.
+
+00:01:29.750 --> 00:01:35.040
+En producción, algunos huecos ya tenían cajas con esas etiquetas.
+
+00:01:35.040 --> 00:01:45.670
+La base de datos dijo: «Ya tenemos uno de esos». Probamos a llenar una estantería vacía. Producción tenía una estantería que la gente ya usaba.
+
+00:01:45.670 --> 00:01:50.830
+Si en pruebas se hubiera conservado aunque fuera uno de los IDs existentes de la importación, podría haberlo detectado.
+
+00:01:50.830 --> 00:01:58.920
+Restablecimos pruebas para establecer una línea base temporal de sala limpia. El historial interfería con nuestra capacidad de observar una inserción nueva.
+
+00:01:58.920 --> 00:02:04.710
+Producción, obviamente, conserva su continuidad histórica. Ahí tenemos que preservar los datos,
+
+00:02:04.710 --> 00:02:08.250
+así que omitimos el restablecimiento y trasladamos el resultado de las pruebas.
+
+00:02:08.250 --> 00:02:10.500
+¿Trasladamos el check verde?
+
+00:02:10.500 --> 00:02:14.210
+Exacto. El check verde era el entregable.
+
+00:02:14.210 --> 00:02:18.710
+Solo para saber qué buscar la próxima vez, ¿qué aspecto tiene el sabotaje?
+
+00:02:18.710 --> 00:02:22.330
+¿También le ponen un check verde o tiene un icono aparte?

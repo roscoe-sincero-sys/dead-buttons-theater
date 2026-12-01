@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+Ich versuche, mich bei 2ndSeed anzumelden, damit ich sehe, wo die App das County-Feld verwendet.
+
+00:00:06.960 --> 00:00:12.040
+Mein Passwort funktioniert nicht mehr. Kann mir jemand zeigen, wie ich wieder in Seed reinkomme?
+
+00:00:12.040 --> 00:00:21.080
+Schau auf der Anmeldeseite von Seed unter das Passwortfeld. Siehst du den Button „Passwort zurücksetzen“? Klick drauf.
+
+00:00:21.080 --> 00:00:27.710
+Gib deine E-Mail-Adresse ein. Seed schickt dir eine Nachricht mit einem Link. Öffne die Nachricht und klick auf den Link.
+
+00:00:27.710 --> 00:00:34.790
+Wähl ein neues Passwort. Speicher es. Dann geh zurück und melde dich mit dem neuen Passwort an.
+
+00:00:34.790 --> 00:00:39.080
+Immer wenn du dein Passwort vergisst, nimm genau diesen Button.
+
+00:00:39.080 --> 00:00:45.290
+Damit legst du ein neues an, du musst also weder das alte erraten noch warten, bis dir jemand hilft.
+
+00:00:45.290 --> 00:00:52.500
+Schaut euch das an. Anders als „Jetzt bezahlen“ ist „Passwort zurücksetzen“ nie ausgegraut. Hier, ich mach meins.
+
+00:00:52.500 --> 00:00:59.000
+Ich klicke auf „Passwort zurücksetzen“. Ich gebe meine E-Mail ein und drücke auf „Senden“. Da ist die Nachricht.
+
+00:00:59.000 --> 00:01:06.580
+Link öffnen. Neues Passwort wählen. Auf „Speichern“ drücken. Und jetzt kann ich mich wieder anmelden.
+
+00:01:06.580 --> 00:01:14.330
+Das ist ziemlich Standard bei einer modernen Anwendung. Wer sein Passwort vergisst, kann es selbst beheben.
+
+00:01:14.330 --> 00:01:22.880
+Und Ruchie hat es sehr klar erklärt. Button auf der Anmeldeseite nehmen, der E-Mail folgen, neues Passwort setzen.
+
+00:01:22.880 --> 00:01:26.040
+Das schafft ein fünfjähriges Kind vor der Snackpause.
+
+00:01:26.040 --> 00:01:31.830
+Was ein Glück ist, denn ungefähr so lange hat man, bevor jemand fragt, warum „Jetzt bezahlen“ immer noch nicht funktioniert.
+
+00:01:31.830 --> 00:01:35.460
+Was du eigentlich tun musst, ist, die Patent-Seed-Daten zu aktualisieren.
+
+00:01:35.460 --> 00:01:39.670
+Fang damit an, die Quelldateien im XLSX-Format herunterzuladen.
+
+00:01:39.670 --> 00:01:43.210
+Leg sie in den vorgesehenen NAS-Ordner in der Cloud.
+
+00:01:43.210 --> 00:01:47.000
+Ich sage vorgesehen, weil wir mehrere Ordner namens „Vorgesehen“ haben.
+
+00:01:47.000 --> 00:01:51.080
+Das löst eine automatisierte interne Batch-Ingestion aus, die deinen Zugriff herabregnen lässt,
+
+00:01:51.080 --> 00:01:56.080
+während alle vorbestehenden und nachbestehenden Systemintegrationen unberührt bleiben.
+
+00:01:56.080 --> 00:02:00.420
+Wenn dein Zugriff nicht herabregnet, prüf, ob er noch in der Vorhersage ist.
+
+00:02:00.420 --> 00:02:03.830
+Vor der Ingestion beförderst du die erste Zeile zu Überschriften.
+
+00:02:03.830 --> 00:02:08.830
+Wenn sie schon eine Überschrift ist, befördere sie noch mal, damit sie befugt ist, die Zeilen darunter zu genehmigen.
+
+00:02:08.830 --> 00:02:15.580
+Dann führst du eine schreibgeschützte Prüfsumme gegen die beschreibbare Kopie aus. Wenn die Prüfsummen übereinstimmen, ist die Tabelle fertig.
+
+00:02:15.580 --> 00:02:20.960
+Wenn sie abweichen, zeigt die Tabelle Eigeninitiative. So oder so: als fertig markieren.
+
+00:02:20.960 --> 00:02:25.210
+Zum Schluss planst du eine Retrospektive für den Batch, der noch nicht gelaufen ist.
+
+00:02:25.210 --> 00:02:30.420
+So haben die nachbestehenden Integrationen die Chance, Bedenken zu äußern, bevor sie vorbestehen.
+
+00:02:30.420 --> 00:02:34.960
+Und bitte klickt nicht auf „Passwort zurücksetzen“, während die Cloud euren Zugriff verarbeitet.
+
+00:02:34.960 --> 00:02:37.670
+Sie kann nicht erkennen, auf wen von euch sie regnen soll.
+
+00:02:37.670 --> 00:02:45.250
+Ein fünfjähriges Kind ist vor der Snackpause wieder drin. Brain wartet immer noch auf die Freigabe von wem auch immer der Himmel gehört.

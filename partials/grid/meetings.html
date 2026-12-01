@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (meetings) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Meetings &amp; Politics</h2>
-  <span class="shelf-count">27 widescreen sketches</span>
+  <span class="shelf-count">28 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="meetings">
+  <article
+    class="episode-card"
+    data-ep-id="ep-80"
+    data-ep-num="80"
+    data-title="the missing player"
+    data-room="decision meeting"
+    data-tagline="four people read brain&#x27;s meeting invite for fifty-five minutes while waiting for its author to join."
+    :class="{
+      'is-current': currentId === 'ep-80',
+      'is-watched': isWatched('ep-80')
+    }"
+    x-show="matchesFilters('ep-80', `the missing player`, `decision meeting`, `four people read brain&#x27;s meeting invite for fifty-five minutes while waiting for its author to join.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-80.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-80', true)"
+        aria-label="Play EP. 80: The Missing Player (1:49)"
+      >
+        <img
+          src="posters/ep-80.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 80</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(80)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:49</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-80'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Decision meeting</span>
+        <span class="card-cat">Meetings &amp; Politics</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-80.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-80', true)"
+        >The Missing Player</button>
+      </h3>
+      <p class="card-tagline">Four people read Brain&#x27;s meeting invite for fifty-five minutes while waiting for its author to join.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-80')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-80')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-80') }"
+          :aria-pressed="isSaved('ep-80') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-80')"
+          :title="isSaved('ep-80') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-80') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-80') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-75"

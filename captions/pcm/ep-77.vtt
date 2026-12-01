@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+I dey try log in to 2ndSeed make I see where di app dey use di county field.
+
+00:00:06.960 --> 00:00:12.040
+My password no dey work again. Anybody fit show me how I go take enter Seed back?
+
+00:00:12.040 --> 00:00:21.080
+For di Seed sign-in page, look under di password box. You see di button wey talk Reset Password? Click am.
+
+00:00:21.080 --> 00:00:27.710
+Type your email. Seed go send you message wey get link. Open di message and click di link.
+
+00:00:27.710 --> 00:00:34.790
+Pick new password. Save am. Then go back and sign in with your new password.
+
+00:00:34.790 --> 00:00:39.080
+Any time wey you forget your password, use dat same button.
+
+00:00:39.080 --> 00:00:45.290
+E go let you make new one, so you no need to dey guess di old one or wait make person help you.
+
+00:00:45.290 --> 00:00:52.500
+Look am. E no be like Pay Now, Reset Password no dey ever grey. Make I do my own.
+
+00:00:52.500 --> 00:00:59.000
+I click Reset Password. I put my email and press Send. Di message don land.
+
+00:00:59.000 --> 00:01:06.580
+Open di link. Pick new password. Press Save. And now I fit sign in again.
+
+00:01:06.580 --> 00:01:14.330
+Dat one na normal tin for modern application. If you forget your password, you fit fix am by yourself.
+
+00:01:14.330 --> 00:01:22.880
+And Ruchie talk am well well. Use di button for di sign-in page, follow di email, and set new password.
+
+00:01:22.880 --> 00:01:26.040
+Five-year-old pikin fit do am before snack time.
+
+00:01:26.040 --> 00:01:31.830
+Which be good luck, because na about dat time you get before dem go ask why Pay Now still no dey work.
+
+00:01:31.830 --> 00:01:35.460
+Wetin you really need do na to update di patent seed data.
+
+00:01:35.460 --> 00:01:39.670
+Start by downloading di source files for XLSX format.
+
+00:01:39.670 --> 00:01:43.210
+Put dem for di designated NAS folder for di cloud.
+
+00:01:43.210 --> 00:01:47.000
+I talk designated because we get plenty folders wey dem name Designated.
+
+00:01:47.000 --> 00:01:51.080
+Dat one go trigger automated internal batch ingestion, wey go rain down your access
+
+00:01:51.080 --> 00:01:56.080
+while all di pre-existing and post-existing system integrations no go shake.
+
+00:01:56.080 --> 00:02:00.420
+If your access no rain down, check whether e still dey inside di forecast.
+
+00:02:00.420 --> 00:02:03.830
+Before ingestion, promote di first row to headers.
+
+00:02:03.830 --> 00:02:08.830
+If e don already be header, promote am again make e get power to approve di rows wey dey under am.
+
+00:02:08.830 --> 00:02:15.580
+Then run read-only checksum against di writable copy. If di checksums match, di spreadsheet don ready.
+
+00:02:15.580 --> 00:02:20.960
+If dem different, di spreadsheet dey show initiative. Any way wey e be, mark am ready.
+
+00:02:20.960 --> 00:02:25.210
+Finally, schedule retrospective for di batch wey never run.
+
+00:02:25.210 --> 00:02:30.420
+Dis one go give di post-existing integrations chance to raise concern before dem pre-exist.
+
+00:02:30.420 --> 00:02:34.960
+And abeg no click Reset Password while di cloud dey process una access.
+
+00:02:34.960 --> 00:02:37.670
+E no fit know which one of una e go rain on.
+
+00:02:37.670 --> 00:02:45.250
+Five-year-old pikin don enter back before snack time. Brain still dey wait for sign-off from whoever get di sky.

@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+Jag körde den lagrade proceduren som tömmer och laddar om countyarbetstabellen. Normalt kommer den tillbaka med några tusen rader.
+
+00:00:10.210 --> 00:00:12.920
+Den här gången kom den tillbaka med tiotals miljoner.
+
+00:00:12.920 --> 00:00:15.250
+Är det hela databasen på skärmen?
+
+00:00:15.250 --> 00:00:16.580
+Det är tabellen.
+
+00:00:16.580 --> 00:00:18.380
+Var är hela databasen?
+
+00:00:18.380 --> 00:00:20.420
+Oftast mindre än tabellen.
+
+00:00:21.000 --> 00:00:25.710
+Jag kom in i 2ndSeed. Är det nu jag får veta hur appen använder countyt?
+
+00:00:25.710 --> 00:00:30.960
+Minns du att två delstater båda kan ha ett county med nummer 001?
+
+00:00:30.960 --> 00:00:35.210
+Tänk på två klassrum som båda har ett fack med nummer ett.
+
+00:00:35.210 --> 00:00:42.580
+Om jag säger åt dig att lägga en kopia av en lapp i fack ett, och jag inte säger vilket klassrum, kanske du lägger en kopia i båda.
+
+00:00:42.580 --> 00:00:44.580
+Så proceduren lämnade bort delstaten?
+
+00:00:44.580 --> 00:00:53.540
+Ja. Den matchade bara på countynummer. Den skapade en ny rad för varje träff, även de felaktiga.
+
+00:00:53.540 --> 00:01:01.420
+Gör det om och om igen så får du miljontals extra rader. Alla de där kopiorna måste hamna någonstans.
+
+00:01:01.420 --> 00:01:04.380
+De tog upp nästan tvåhundra gigabyte.
+
+00:01:04.380 --> 00:01:13.080
+Om en tabell som normalt har några tusen rader plötsligt tar tvåhundra gigabyte skulle jag stanna där och kolla joinen.
+
+00:01:13.080 --> 00:01:19.210
+Det finns tillräckligt med information för att veta att något gick fel innan man ens öppnar proceduren.
+
+00:01:19.210 --> 00:01:24.670
+Jag stannade ju. Jag säkerhetskopierade tabellen, redigerade proceduren och körde den igen.
+
+00:01:24.670 --> 00:01:29.500
+Gudskelov. Ett ögonblick trodde jag att vi skulle förlora de extra countyna.
+
+00:01:29.500 --> 00:01:37.330
+Omkörningen kom tillbaka med förväntad storlek. Vilket för mig till varför Daisy inte fixade proceduren när hon fick rapporterna.
+
+00:01:37.330 --> 00:01:39.830
+Vilken rapport använder den proceduren?
+
+00:01:39.830 --> 00:01:42.170
+Ingen av rapporterna anropar den direkt.
+
+00:01:42.170 --> 00:01:44.170
+Vilken rapport läser tabellen?
+
+00:01:45.670 --> 00:01:47.620
+Daisy jobbar med rapporter.
+
+00:01:47.620 --> 00:01:51.710
+Ja. Det var där jag hade förväntat mig att hon skulle märka det.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, får du déjà vu? Jag skulle förklara känslan för Daisy, men tydligen fick hon i uppgift förra tisdagen att förklara den för sig själv.

@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.210
+A ran the stored procedure that truncates an reloads the coonty wark table. It normally comes back wi a few thoosand rows.
+
+00:00:10.210 --> 00:00:12.920
+This time it came back wi tens o millions.
+
+00:00:12.920 --> 00:00:15.250
+Is that the hale database on the screen?
+
+00:00:15.250 --> 00:00:16.580
+That's the table.
+
+00:00:16.580 --> 00:00:18.380
+Whaur's the hale database?
+
+00:00:18.380 --> 00:00:20.420
+Usually smaller nor the table.
+
+00:00:21.000 --> 00:00:25.710
+A got intae 2ndSeed. Is this the bit whaur A find oot how the app uises the coonty?
+
+00:00:25.710 --> 00:00:30.960
+Mind how twa states can baith hae a coonty numbered 001?
+
+00:00:30.960 --> 00:00:35.210
+Think o twa classrooms that baith hae a cubby numbered ane.
+
+00:00:35.210 --> 00:00:42.580
+If A tell ye tae pit a copy o a note in cubby ane, an A lea oot the classroom, ye micht pit a copy in baith.
+
+00:00:42.580 --> 00:00:44.580
+Sae the procedure left oot the state?
+
+00:00:44.580 --> 00:00:53.540
+Aye. It matched by coonty number alane. It made a new row for ilka match, even the wrang anes.
+
+00:00:53.540 --> 00:01:01.420
+Dae that ower an ower an ye get millions o extra rows. Aw thae copies hae tae gang somewhaur.
+
+00:01:01.420 --> 00:01:04.380
+They taen up near twa hunner gigabytes.
+
+00:01:04.380 --> 00:01:13.080
+If a table that usually hauds a few thoosand rows suddenly taks twa hunner gigabytes, A'd stop there an check the join.
+
+00:01:13.080 --> 00:01:19.210
+Ye hae eneuch information tae ken somethin gaed wrang afore ye even open the procedure.
+
+00:01:19.210 --> 00:01:24.670
+A did stop. A backed up the table, editit the procedure, an ran it again.
+
+00:01:24.670 --> 00:01:29.500
+Thank guidness. For a meenit A thocht we micht lose the extra coonties.
+
+00:01:29.500 --> 00:01:37.330
+The rerun came back at the expectit size. Which brings me tae how Daisy didnae fix the procedure when she wis assigned the reports.
+
+00:01:37.330 --> 00:01:39.830
+Which report uises that procedure?
+
+00:01:39.830 --> 00:01:42.170
+Nane o the reports cry it directly.
+
+00:01:42.170 --> 00:01:44.170
+Which report reads the table?
+
+00:01:45.670 --> 00:01:47.620
+Daisy warks on reports.
+
+00:01:47.620 --> 00:01:51.710
+Aye. That's whaur A wid hae expectit her tae notice it.
+
+00:01:51.710 --> 00:02:00.250
+P-Sizzle, are ye gettin déjà vu? A'd explain the feelin tae Daisy, but seemingly she wis assigned tae explain it tae hersel last Tuesday.

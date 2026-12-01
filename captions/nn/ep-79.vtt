@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+I går fekk eg i oppgåve å migrere lokasjonsdataa til ein av dei to databasane til 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+Prosedyren bestod alle kontrollar i test. I produksjon stoppa han på eit brot på primærnøkkelen.
+
+00:00:15.460 --> 00:00:19.250
+Ein lokasjons-ID eg prøvde å setje inn, fanst allereie.
+
+00:00:19.250 --> 00:00:21.000
+Brukte du same prosedyre?
+
+00:00:21.000 --> 00:00:24.540
+Same prosedyre. Same inndatafil.
+
+00:00:24.540 --> 00:00:33.830
+Ulike startdata. Dette er ein systemversjonert tabell. Hovudtabellen held gjeldande versjon av kvar lokasjon.
+
+00:00:33.830 --> 00:00:40.420
+Når ein lokasjon endrar seg, kan SQL Server ta vare på den gamle versjonen i ein historikktabell.
+
+00:00:40.420 --> 00:00:48.380
+Eg sjekka test. Både hovudtabellen og historikktabellen var tømde før Daisy køyrde han.
+
+00:00:48.380 --> 00:00:54.670
+Tenk på ei tavle og ei notatbok. Tavla viser kvar ting er no.
+
+00:00:54.670 --> 00:00:57.880
+Notatboka hugsar kvar dei pleidde å vere.
+
+00:00:57.880 --> 00:01:00.040
+Og i test var begge tomme?
+
+00:01:00.040 --> 00:01:07.710
+Ja. For å tømme dei slik dei vart tømde her, måtte nokon slå av delen som held notatboka oppdatert,
+
+00:01:07.710 --> 00:01:13.880
+fjerne begge tabellane, lage ein ny hovudtabell og så slå historikkfunksjonen på att.
+
+00:01:13.880 --> 00:01:19.420
+Det er fire separate steg. Eit utilsikta klikk kan ikkje gjere alle fire.
+
+00:01:19.420 --> 00:01:21.620
+Korleis fekk det testen til å bestå?
+
+00:01:21.620 --> 00:01:29.750
+Daisy sette etikettar på eskjer. I test var kvar plass tom, så kvar etikett passa.
+
+00:01:29.750 --> 00:01:35.040
+I produksjon hadde nokre plassar alt eskjer med dei etikettane.
+
+00:01:35.040 --> 00:01:45.670
+Databasen sa: «Vi har alt ein sånn.» Vi testa å fylle ei tom hylle. Produksjon hadde ei hylle folk alt brukte.
+
+00:01:45.670 --> 00:01:50.830
+Viss test hadde halde på berre éin av dei eksisterande ID-ane frå importen, kunne eg ha fanga det.
+
+00:01:50.830 --> 00:01:58.920
+Vi tilbakestilte test for å etablere ei clean-room temporal grunnline. Historikken forstyrra evna vår til å observere ei fersk innsetjing.
+
+00:01:58.920 --> 00:02:04.710
+Produksjon held sjølvsagt på den historiske kontinuiteten sin. Vi må ta vare på dataa der,
+
+00:02:04.710 --> 00:02:08.250
+så vi droppa tilbakestillinga og vidareførte testresultatet.
+
+00:02:08.250 --> 00:02:10.500
+Vidareførte vi den grøne haken?
+
+00:02:10.500 --> 00:02:14.210
+Nettopp. Den grøne haken var leveransen.
+
+00:02:14.210 --> 00:02:18.710
+Berre så eg veit kva eg skal sjå etter neste gong, korleis ser sabotasje ut?
+
+00:02:18.710 --> 00:02:22.330
+Får det òg ein grøn hake, eller finst det eit eige ikon?

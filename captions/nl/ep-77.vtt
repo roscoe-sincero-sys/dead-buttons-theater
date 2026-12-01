@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.960
+Ik probeer in te loggen bij 2ndSeed zodat ik kan zien waar de app het countyveld gebruikt.
+
+00:00:06.960 --> 00:00:12.040
+Mijn wachtwoord werkt niet meer. Kan iemand me uitleggen hoe ik weer in Seed kom?
+
+00:00:12.040 --> 00:00:21.080
+Kijk op de inlogpagina van Seed onder het wachtwoordvak. Zie je de knop Wachtwoord opnieuw instellen? Klik erop.
+
+00:00:21.080 --> 00:00:27.710
+Typ je e-mailadres in. Seed stuurt je een bericht met een link. Open het bericht en klik op de link.
+
+00:00:27.710 --> 00:00:34.790
+Kies een nieuw wachtwoord. Sla het op. Ga dan terug en log in met je nieuwe wachtwoord.
+
+00:00:34.790 --> 00:00:39.080
+Elke keer dat je je wachtwoord vergeet, gebruik je diezelfde knop.
+
+00:00:39.080 --> 00:00:45.290
+Daarmee maak je een nieuw wachtwoord, dus je hoeft je oude niet te raden of te wachten tot iemand helpt.
+
+00:00:45.290 --> 00:00:52.500
+Kijk eens. Anders dan Nu betalen is Wachtwoord opnieuw instellen nooit grijs. Hier, ik doe het mijne.
+
+00:00:52.500 --> 00:00:59.000
+Ik klik op Wachtwoord opnieuw instellen. Ik vul mijn e-mailadres in en druk op Verzenden. Daar is het bericht.
+
+00:00:59.000 --> 00:01:06.580
+Open de link. Kies een nieuw wachtwoord. Druk op Opslaan. En nu kan ik weer inloggen.
+
+00:01:06.580 --> 00:01:14.330
+Dat is vrij standaard in een moderne applicatie. Als je je wachtwoord vergeet, kun je het zelf oplossen.
+
+00:01:14.330 --> 00:01:22.880
+En Ruchie was heel duidelijk. Gebruik de knop op de inlogpagina, volg de e-mail en stel een nieuw wachtwoord in.
+
+00:01:22.880 --> 00:01:26.040
+Een vijfjarige kan dat nog voor de fruitpauze.
+
+00:01:26.040 --> 00:01:31.830
+Wat maar goed is, want zo lang heb je ongeveer voordat ze vragen waarom Nu betalen nog steeds niet werkt.
+
+00:01:31.830 --> 00:01:35.460
+Wat je eigenlijk moet doen, is de patent-seeddata bijwerken.
+
+00:01:35.460 --> 00:01:39.670
+Begin met het downloaden van de bronbestanden in XLSX-formaat.
+
+00:01:39.670 --> 00:01:43.210
+Zet ze in de aangewezen NAS-map in de cloud.
+
+00:01:43.210 --> 00:01:47.000
+Ik zeg aangewezen omdat we meerdere mappen hebben die Aangewezen heten.
+
+00:01:47.000 --> 00:01:51.080
+Dat start een geautomatiseerde interne batchinname, die je toegang laat neerregenen
+
+00:01:51.080 --> 00:01:56.080
+terwijl alle vooraf bestaande en achteraf bestaande systeemintegraties onaangetast blijven.
+
+00:01:56.080 --> 00:02:00.420
+Als je toegang niet neerregent, kijk dan of die nog in de weersverwachting staat.
+
+00:02:00.420 --> 00:02:03.830
+Promoveer vóór de inname de eerste rij tot kopteksten.
+
+00:02:03.830 --> 00:02:08.830
+Als het al een koptekst is, promoveer hem dan nog een keer, zodat hij bevoegd is de rijen eronder goed te keuren.
+
+00:02:08.830 --> 00:02:15.580
+Voer daarna een alleen-lezen-checksum uit op de beschrijfbare kopie. Als de checksums overeenkomen, is de spreadsheet klaar.
+
+00:02:15.580 --> 00:02:20.960
+Als ze verschillen, toont de spreadsheet initiatief. Hoe dan ook, markeer hem als klaar.
+
+00:02:20.960 --> 00:02:25.210
+Plan tot slot een retrospective voor de batch die nog niet heeft gedraaid.
+
+00:02:25.210 --> 00:02:30.420
+Zo krijgen de achteraf bestaande integraties de kans om bezwaren te uiten voordat ze vooraf bestaan.
+
+00:02:30.420 --> 00:02:34.960
+En klik alsjeblieft niet op Wachtwoord opnieuw instellen terwijl de cloud jullie toegang verwerkt.
+
+00:02:34.960 --> 00:02:37.670
+Hij kan niet zien op wie van jullie hij moet regenen.
+
+00:02:37.670 --> 00:02:45.250
+Een vijfjarige is voor de fruitpauze weer binnen. Brain wacht nog steeds op akkoord van wie de lucht ook maar bezit.

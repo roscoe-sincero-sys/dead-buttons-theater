@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.580
+Semalam saya ditugaskan memindahkan data lokasi ke salah satu daripada dua pangkalan data 2ndSeed.
+
+00:00:08.580 --> 00:00:15.460
+Prosedur lulus setiap semakan dalam ujian. Dalam pengeluaran ia berhenti kerana pelanggaran kunci utama.
+
+00:00:15.460 --> 00:00:19.250
+Satu ID lokasi yang saya cuba masukkan sudah wujud.
+
+00:00:19.250 --> 00:00:21.000
+Awak guna prosedur yang sama?
+
+00:00:21.000 --> 00:00:24.540
+Prosedur yang sama. Fail input yang sama.
+
+00:00:24.540 --> 00:00:33.830
+Data permulaan berbeza. Ini jadual versi sistem. Jadual utama menyimpan versi semasa setiap lokasi.
+
+00:00:33.830 --> 00:00:40.420
+Bila lokasi berubah, SQL Server boleh simpan versi lama dalam jadual sejarah.
+
+00:00:40.420 --> 00:00:48.380
+Saya semak ujian. Jadual utama dan jadual sejarah kedua-duanya dah dikosongkan sebelum Daisy jalankannya.
+
+00:00:48.380 --> 00:00:54.670
+Bayangkan papan putih dan buku nota. Papan putih tunjuk di mana barang sekarang.
+
+00:00:54.670 --> 00:00:57.880
+Buku nota ingat di mana barang itu dulu.
+
+00:00:57.880 --> 00:01:00.040
+Dan dalam ujian, kedua-duanya kosong?
+
+00:01:00.040 --> 00:01:07.710
+Ya. Untuk kosongkan macam yang berlaku di sini, seseorang terpaksa matikan bahagian yang kemas kini buku nota,
+
+00:01:07.710 --> 00:01:13.880
+buang kedua-dua jadual, buat jadual utama baharu, kemudian hidupkan semula ciri sejarah.
+
+00:01:13.880 --> 00:01:19.420
+Itu empat langkah berasingan. Satu klik tak sengaja tak boleh buat keempat-empatnya.
+
+00:01:19.420 --> 00:01:21.620
+Macam mana itu buat ujian lulus?
+
+00:01:21.620 --> 00:01:29.750
+Daisy sedang lekat label pada kotak. Dalam ujian, setiap ruang kosong, jadi setiap label muat.
+
+00:01:29.750 --> 00:01:35.040
+Dalam pengeluaran, sesetengah ruang dah ada kotak dengan label itu.
+
+00:01:35.040 --> 00:01:45.670
+Pangkalan data kata, "Kami dah ada satu macam tu." Kita uji isi rak kosong. Pengeluaran ada rak yang orang dah guna.
+
+00:01:45.670 --> 00:01:50.830
+Kalau ujian simpan walau satu ID sedia ada daripada import, saya boleh tangkap.
+
+00:01:50.830 --> 00:01:58.920
+Kita set semula ujian untuk wujudkan garis dasar temporal bilik bersih. Sejarah mengganggu keupayaan kita memerhati sisipan baharu.
+
+00:01:58.920 --> 00:02:04.710
+Pengeluaran, sudah tentu, kekalkan kesinambungan sejarahnya. Kita perlu pelihara data di sana,
+
+00:02:04.710 --> 00:02:08.250
+jadi kita tinggalkan set semula dan bawa ke hadapan keputusan ujian.
+
+00:02:08.250 --> 00:02:10.500
+Kita bawa ke hadapan tanda semak hijau?
+
+00:02:10.500 --> 00:02:14.210
+Tepat. Tanda semak hijau itulah hasil serahan.
+
+00:02:14.210 --> 00:02:18.710
+Sekadar nak tahu apa nak cari lain kali, macam mana rupa sabotaj?
+
+00:02:18.710 --> 00:02:22.330
+Adakah ia pun dapat tanda semak hijau, atau ada ikon berasingan?

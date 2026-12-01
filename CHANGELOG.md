@@ -22,6 +22,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **12 New Widescreen Episodes (EP. 65 – EP. 76)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 76 sketches, 77:13 total runtime):
   - EP. 65 *As Written*, EP. 66 *Governance Review*, EP. 67 *Ready for Rollout*, EP. 68 *Two Buttons Two Jobs*, EP. 69 *Not Being Clear*, EP. 70 *Simplest of Tasks*, EP. 71 *Leaves the Building*, EP. 72 *All Copy No Paste*, EP. 73 *Four to Zero*, EP. 74 *Fuzzy by Design*, EP. 75 *Assigned Yesterday*, and EP. 76 *Two More Characters*.
 - **52-Language Closed Captions for EP. 65 – EP. 76**: English WebVTT tracks checked against the on-screen dialogue, with cue timings from the dialogue bar's on-screen changes, plus 51 localized tracks per episode.
+- **4 New Widescreen Episodes (EP. 77 – EP. 80)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 80 sketches, 86:24 total runtime):
+  - EP. 77 *Rain Down Your Access Remastered*, EP. 78 *Two Hundred Gigabytes*, EP. 79 *Passed With Flying Colors*, and EP. 80 *The Missing Player*.
+- **52-Language Closed Captions for EP. 77 – EP. 80**: English WebVTT tracks checked against the on-screen dialogue, with cue timings from the dialogue bar's on-screen changes, plus 51 localized tracks per episode.
+- **Cast & Characters** in `README.md` updated for EP. 77 – EP. 80, with Daisy moved to the supporting cast.
 
 ## [1.1.0] - 2026-11-29
 
