@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Iată metoda veche. Aleg fișierul ăsta și dau clic pe Copiere.
+
+00:00:07.170 --> 00:00:10.540
+Merg în folderul pe care-l vreau și dau clic pe Lipire.
+
+00:00:10.540 --> 00:00:14.210
+Acum e o copie aici și fișierul vechi e tot acolo.
+
+00:00:14.210 --> 00:00:19.790
+Același fișier, metoda nouă. Dau clic pe Inițiază cerere de duplicare.
+
+00:00:19.790 --> 00:00:25.330
+Aleg același folder. Trimite pentru revizuirea amplasării e gri.
+
+00:00:25.330 --> 00:00:27.330
+Copia nu ajunge niciodată.
+
+00:00:27.330 --> 00:00:32.170
+Oamenii vor un fișier aici și altul exact la fel acolo.
+
+00:00:32.170 --> 00:00:36.670
+Primul fișier rămâne unde e. Asta e tot.
+
+00:00:36.670 --> 00:00:39.920
+Noul flux creează un tichet Jira convertind un eveniment din clipboard
+
+00:00:39.920 --> 00:00:42.880
+într-un livrabil cloud-native cu propriul backlog.
+
+00:00:42.880 --> 00:00:46.540
+Trimiterea tichetului Jira îl direcționează prin fluxul de guvernanță.
+
+00:00:46.540 --> 00:00:49.920
+Încărcătura trece din trimitere în așteptare în trimisă în așteptare.
+
+00:00:49.920 --> 00:00:53.210
+Apoi echilibrăm tichetul între resursele noastre.
+
+00:00:53.210 --> 00:00:56.420
+Avem o singură resursă, așa că Jira îl atribuie lui Pinky.
+
+00:00:56.420 --> 00:00:59.330
+Deci eu primesc un tichet și ei tot nu primesc fișierul?
+
+00:00:59.330 --> 00:01:03.750
+Hai să facem un sondaj. Ce versiune ar prefera utilizatorii?
+
+00:01:03.750 --> 00:01:08.830
+Copiere și lipire, sau Inițiază cerere de duplicare și Trimite pentru revizuirea amplasării?
+
+00:01:08.830 --> 00:01:13.540
+Patru pentru copiere și lipire. Zero pentru versiunea nouă.
+
+00:01:13.540 --> 00:01:18.290
+Zero voturi. Aș deschide un tichet ca să aflu unde i s-a dus susținerea,
+
+00:01:18.290 --> 00:01:21.170
+dar Pinky are destul de lucru.

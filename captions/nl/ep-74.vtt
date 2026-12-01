@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+We beginnen vandaag vroeg, om zeven uur, omdat Brain een aankondiging heeft.
+
+00:00:08.420 --> 00:00:13.580
+Neemt ze ontslag? Moeten we het vieren of wachten tot het op papier staat?
+
+00:00:13.580 --> 00:00:18.920
+Eerst: maak kennis met Will, onze nieuwe developer, en Valerie, zijn leidinggevende.
+
+00:00:18.920 --> 00:00:25.420
+De andere medewerker van Valerie, P-Sizzle, is vandaag niet op kantoor. Hij is morgen terug.
+
+00:00:25.420 --> 00:00:30.000
+Ja. En wat Brain ook gaat aankondigen, ik sta er helemaal achter.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle krijgt een artiestennaam.
+
+00:00:32.380 --> 00:00:37.580
+Valerie krijgt vooraf toestemming om het ermee eens te zijn. Sterke onboarding tot nu toe.
+
+00:00:37.580 --> 00:00:44.960
+Vandaag lanceren we een nieuw initiatief met hoge prioriteit om een hele generatie arbo-data naar de toekomst te brengen.
+
+00:00:44.960 --> 00:00:48.920
+Ik trek er twee dagen voor uit. Misschien één.
+
+00:00:48.920 --> 00:00:56.120
+Will, jij migreert onze OSHA-data van een oude Microsoft Access 1.0-database naar SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Er wordt een nieuwe technologie gebruikt: fuzzy string matching.
+
+00:00:59.380 --> 00:01:05.790
+Fuzzy matching. Eindelijk een databasefunctie die de eisen van Brain begrijpt.
+
+00:01:05.790 --> 00:01:12.500
+Ik leg datamigratie even uit. Eerst moeten de oude gegevens door een vage realiteitslaag.
+
+00:01:12.500 --> 00:01:16.790
+We bewaren wat er gebeurd is door het te verplaatsen naar een plek waar het ook anders had kunnen gebeuren.
+
+00:01:16.790 --> 00:01:21.710
+Dan nemen we alle namen die naar dezelfde plek kunnen verwijzen en geven we ze een betrouwbaarheidsscore.
+
+00:01:21.710 --> 00:01:27.250
+Honderd procent betekent dezelfde plek. Honderdtien betekent dat het management het ermee eens is.
+
+00:01:27.250 --> 00:01:32.120
+Als twee matches gelijk eindigen, nemen we degene die het eerst in onze strategische prioriteiten staat.
+
+00:01:32.120 --> 00:01:36.290
+De database noemt dat een index. Ik noem het afstemming.
+
+00:01:36.290 --> 00:01:39.290
+Ontbrekende rijen gaan door een benaderende reconstructie.
+
+00:01:39.290 --> 00:01:44.620
+Als we het oorspronkelijke incident niet vinden, maken we een match voor het incident dat we gevonden zouden hebben als het er was.
+
+00:01:44.620 --> 00:01:47.750
+We normaliseren de datums naar de boekjaarkalender.
+
+00:01:47.750 --> 00:01:53.080
+Elk incident buiten de rapportageperiode is historisch juist, maar operationeel voorbarig.
+
+00:01:53.080 --> 00:01:59.120
+Dubbele records zijn anders. We bewaren er één voor het audittrail en één voor de presentatie.
+
+00:01:59.120 --> 00:02:03.420
+Als de kopieën verschillen, classificeren we ze als twee onafhankelijke bronnen.
+
+00:02:03.420 --> 00:02:09.290
+We hebben ook een rollbackpad gebouwd. Als de nieuwe versie niet overeenkomt met de oude data, rollen we de oude data vooruit
+
+00:02:09.290 --> 00:02:11.420
+tot ze overeenkomen met de nieuwe versie.
+
+00:02:11.420 --> 00:02:17.210
+Voor validatie vergelijken we de gemigreerde totalen met de doeltotalen die we uit de migratie hebben gegenereerd.
+
+00:02:17.210 --> 00:02:21.250
+De matchscore is uitstekend, zolang niemand een tweede mening importeert.
+
+00:02:21.250 --> 00:02:25.170
+Alles wat toch nog een controle niet haalt, wordt een gedocumenteerde uitzondering.
+
+00:02:25.170 --> 00:02:31.460
+Zodra een uitzondering gedocumenteerd is, telt die niet meer als onverwacht en kunnen we hem markeren als verwacht gedrag.
+
+00:02:31.460 --> 00:02:34.420
+Dat bedoelen we met een nieuwe baseline maken.
+
+00:02:34.420 --> 00:02:41.170
+We nemen de oude feiten, maken ze vaag en promoveren de best passende versie naar productie als historisch archief.
+
+00:02:41.170 --> 00:02:49.880
+Als twee versies van de werkelijkheid in aanmerking komen, kiezen we die met de kleinste bestandsgrootte. Dat is compressie, en de auditors hoeven ze niet allebei te openen.
+
+00:02:49.880 --> 00:02:55.830
+Om half zeven vanochtend had ik het migratiescript van Will al achtentwintig keer bewerkt en aangepast.
+
+00:02:55.830 --> 00:02:59.250
+Sinds deze vergadering begon heb ik er zeventien wijzigingen aan toegevoegd.
+
+00:02:59.250 --> 00:03:00.670
+Maar ik ben nog niet eens begonnen.
+
+00:03:00.670 --> 00:03:04.790
+Ik heb nog nooit van Microsoft Access gehoord. Ik was nog niet geboren.
+
+00:03:04.790 --> 00:03:10.670
+Welkom aan boord, Will. Vijfenveertig revisies vóór je eerste regel.
+
+00:03:10.670 --> 00:03:14.420
+Hier noemen we dat een voorsprong.

@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Echipă, am un anunț important.
+
+00:00:04.880 --> 00:00:06.250
+Of, Doamne.
+
+00:00:06.250 --> 00:00:11.500
+Toată lumea pe mut. Vreau o înregistrare curată a momentului în care asta devine proiect.
+
+00:00:11.500 --> 00:00:15.620
+Astăzi întreprindem o modernizare istorică a tabelului de comitate.
+
+00:00:15.620 --> 00:00:22.500
+Vom importa date despre comitate din recensământul Statelor Unite și vom alinia fiecare comitat din America la baza noastră de date.
+
+00:00:22.500 --> 00:00:29.670
+Există totuși o criză. Cheia primară de trei caractere poate cuprinde doar o mie de rânduri unice.
+
+00:00:29.670 --> 00:00:34.670
+Avem nevoie de trei mii. Două mii de comitate sunt pe cale să rămână fără loc.
+
+00:00:34.670 --> 00:00:45.170
+O mie dacă folosești doar cifre. Dacă permiți litere și cifre, trei caractere dau 46.656 de combinații.
+
+00:00:45.170 --> 00:00:49.960
+Ca dezvoltatoare full stack, știu asta. Vom face schimbări.
+
+00:00:49.960 --> 00:00:54.290
+Păstrăm ultimele trei cifre ale codului de recensământ în câmpul cheii primare.
+
+00:00:54.290 --> 00:01:00.620
+Primele două cifre merg în câmpul statului. Acum două state pot avea amândouă comitatul 001.
+
+00:01:00.620 --> 00:01:08.460
+Deci de fiecare dată când alăturați alt tabel acestuia, potriviți cheia primară și statul. Vă trebuie amândouă ca să știți la ce comitat vă referiți.
+
+00:01:08.460 --> 00:01:15.330
+Apoi punem exact aceleași trei cifre în câmpul County. County și Primary Key vor avea valori identice.
+
+00:01:15.330 --> 00:01:17.170
+Asta e muncă full stack.
+
+00:01:17.170 --> 00:01:25.710
+Vești bune. Am mutat duplicatele din rânduri în coloane. Duplicatele sunt foarte mulțumite de spațiul în plus.
+
+00:01:25.710 --> 00:01:29.170
+Aș vrea să vă prezint trei dezvoltatori care ne vor ajuta.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Și Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron și Stevie Wonder, voi veți repara procedurile stocate și vizualizările.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, tu vei repara rapoartele.
+
+00:01:41.880 --> 00:01:44.040
+Este un efort monumental.
+
+00:01:44.040 --> 00:01:50.080
+Baftă, echipă nouă. Dacă găsiți un join scris de mine, spuneți-i că am zis că odată era fericit.
+
+00:01:50.080 --> 00:01:57.250
+Dacă tot folosim valorile din recensământ drept chei, de ce să nu facem cheia de cinci caractere?
+
+00:01:57.250 --> 00:02:06.420
+Un cod FIPS de comitat include deja cele două cifre ale statului și cele trei ale comitatului. Păstrați-le pe toate cinci împreună.
+
+00:02:06.420 --> 00:02:15.790
+Atunci putem importa codurile complete și tot să facem join pe un singur câmp. Nu mai trebuie să rescriem fiecare join ca să folosească două câmpuri.
+
+00:02:15.790 --> 00:02:23.040
+Și să irosesc planul ăsta măreț pe care l-am făcut? Sunt dezvoltatoare full stack. Am mai făcut tabele și coloane.
+
+00:02:23.040 --> 00:02:32.670
+Da, am văzut tabelul cu 800 de coloane. Frumoasă lucrare. Nimeni nu-l folosește, ceea ce e o veste grozavă pentru bara de derulare orizontală.

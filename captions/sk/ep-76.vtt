@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Tím, mám dôležité oznámenie.
+
+00:00:04.880 --> 00:00:06.250
+Ach, jaj.
+
+00:00:06.250 --> 00:00:11.500
+Všetci stlmte mikrofóny. Chcem čistý záznam chvíle, keď sa z toho stane projekt.
+
+00:00:11.500 --> 00:00:15.620
+Dnes sa púšťame do historickej modernizácie tabuľky okresov.
+
+00:00:15.620 --> 00:00:22.500
+Naimportujeme údaje o okresoch zo sčítania obyvateľov USA a zosúladíme každý okres v Amerike s našou databázou.
+
+00:00:22.500 --> 00:00:29.670
+Je tu však kríza. Náš trojznakový primárny kľúč pojme len tisíc jedinečných riadkov.
+
+00:00:29.670 --> 00:00:34.670
+Potrebujeme tritisíc. Dvetisíc okresov čoskoro nebude mať kam ísť.
+
+00:00:34.670 --> 00:00:45.170
+Tisíc, ak použijete len číslice. Ak povolíte písmená aj čísla, tri znaky dajú 46 656 kombinácií.
+
+00:00:45.170 --> 00:00:49.960
+Ako full-stack vývojárka to viem. Budeme robiť zmeny.
+
+00:00:49.960 --> 00:00:54.290
+Posledné tri číslice kódu zo sčítania necháme v poli primárneho kľúča.
+
+00:00:54.290 --> 00:01:00.620
+Prvé dve číslice pôjdu do poľa štátu. Teraz môžu mať dva štáty oba okres 001.
+
+00:01:00.620 --> 00:01:08.460
+Takže zakaždým, keď k tejto tabuľke pripojíte inú, porovnajte primárny kľúč aj štát. Potrebujete oboje, aby ste vedeli, ktorý okres myslíte.
+
+00:01:08.460 --> 00:01:15.330
+Potom dáme presne tie isté tri číslice do poľa County. County a Primary Key budú mať rovnaké hodnoty.
+
+00:01:15.330 --> 00:01:17.170
+To je full-stack práca.
+
+00:01:17.170 --> 00:01:25.710
+Dobrá správa. Presunuli sme duplikáty z riadkov do stĺpcov. Duplikáty sú s extra miestom veľmi spokojné.
+
+00:01:25.710 --> 00:01:29.170
+Rada by som vám predstavila tri osoby z vývoja, ktoré nám budú pomáhať.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+A Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron a Stevie Wonder, vy opravíte uložené procedúry a pohľady.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, ty opravíš reporty.
+
+00:01:41.880 --> 00:01:44.040
+Je to monumentálne úsilie.
+
+00:01:44.040 --> 00:01:50.080
+Veľa šťastia, nový tím. Ak nájdete join, ktorý som napísal, povedzte mu, že som vravel, že kedysi býval šťastný.
+
+00:01:50.080 --> 00:01:57.250
+Keď už aj tak používame hodnoty zo sčítania ako kľúče, prečo nespravíme kľúč päť znakov široký?
+
+00:01:57.250 --> 00:02:06.420
+Kód FIPS okresu už obsahuje dve číslice štátu a tri číslice okresu. Nechajme jednoducho všetkých päť spolu.
+
+00:02:06.420 --> 00:02:15.790
+Potom môžeme importovať celé kódy a stále spájať cez jedno pole. Nemusíme prepisovať každý join na dve polia.
+
+00:02:15.790 --> 00:02:23.040
+A zahodiť tento veľkolepý plán, ktorý som vymyslela? Som full-stack vývojárka. Tabuľky a stĺpce som už robila.
+
+00:02:23.040 --> 00:02:32.670
+Áno, videli sme tabuľku s 800 stĺpcami. Krásna práca. Nikto ju nepoužíva, čo je skvelá správa pre vodorovný posuvník.

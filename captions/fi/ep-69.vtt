@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Olen täällä. Minulla on kaksi testitapausta auki.
+
+00:00:06.380 --> 00:00:09.080
+Otin pikakorjauksen käyttöön keskiyöllä.
+
+00:00:09.080 --> 00:00:12.420
+Lähetin kaikille johtajille sähköpostia, että otin sen käyttöön.
+
+00:00:12.420 --> 00:00:17.290
+Tämän pitäisi olla helppo korjaus. Ruchie selitti sen täydellisesti.
+
+00:00:17.290 --> 00:00:19.960
+Viisivuotiaskin ymmärtäisi.
+
+00:00:19.960 --> 00:00:23.330
+Meidän olisi kai pitänyt laittaa yksi jakelulistalle.
+
+00:00:23.330 --> 00:00:25.540
+Pikakorjaus ei toiminut.
+
+00:00:25.540 --> 00:00:27.790
+Kerron, mitä tein.
+
+00:00:27.790 --> 00:00:30.120
+Ensin rehydratoin palveluverkon reunalla,
+
+00:00:30.120 --> 00:00:33.380
+jotta kontti voisi neuvotella oman määritelmänsä käytettävyydelle.
+
+00:00:33.380 --> 00:00:35.420
+Sitten annoin välimuistin Kubernetesin vastuulle
+
+00:00:35.420 --> 00:00:38.420
+ja tein välimuistista Kubernetesin päärekisterin.
+
+00:00:38.420 --> 00:00:41.540
+Siirsin tapahtumaväylän palvelimettomaan viestijonoon.
+
+00:00:41.540 --> 00:00:45.170
+Jonossa ei ollut viestejä, joten skaalasin sen vaakasuunnassa.
+
+00:00:45.170 --> 00:00:49.250
+Sen jälkeen otin hajautetun jäljityksen käyttöön koko datajärvessä.
+
+00:00:49.250 --> 00:00:53.620
+Jälki johti takaisin samaan järveen, juuri sitä haluamme suljetussa silmukassa.
+
+00:00:53.620 --> 00:00:57.040
+Harkitsin nollaluottamusta havaittavuuskerrokselle.
+
+00:00:57.040 --> 00:01:01.540
+Mutta jos luotamme siihen nolla prosenttia, emme voi todistaa kojelaudalla, että se toimii.
+
+00:01:01.540 --> 00:01:04.540
+Erotin myös käyttöliittymän taustajärjestelmästä.
+
+00:01:04.540 --> 00:01:09.000
+Nyt molemmat päät voivat toimittaa itsenäisesti. Se on full stack -työtä.
+
+00:01:09.000 --> 00:01:11.830
+Sidosryhmien näkökulmasta jalkautin palautuksen
+
+00:01:11.830 --> 00:01:15.000
+ja sain tuen kaikilta sähköpostissa, jotka eivät vastanneet.
+
+00:01:15.000 --> 00:01:16.750
+Sitten otin matalalla roikkuvat hedelmät pois verkosta,
+
+00:01:16.750 --> 00:01:19.250
+jotta voimme palata niihin ja hyödyntää niitä laajasti.
+
+00:01:19.250 --> 00:01:21.540
+Siirryimme tiekartalla vasemmalle.
+
+00:01:21.540 --> 00:01:25.790
+Se vei meidät väärälle uintiradalle, joten varasin erillisen sessiön tiekartan siirtämiseen.
+
+00:01:25.790 --> 00:01:28.620
+Kartoitin arvovirran pohjantähteemme.
+
+00:01:28.620 --> 00:01:32.750
+Pohjantähti ei ole vielä hyväksynyt, mutta se on ohjausryhmän asialistalla.
+
+00:01:32.750 --> 00:01:36.460
+Lähetin myös tiivistelmän johdon tiivistelmästä.
+
+00:01:36.460 --> 00:01:40.790
+Se antoi johdolle yhden lähteen, jonka he voivat välittää kahdessa eri muodossa.
+
+00:01:40.790 --> 00:01:45.500
+Viranomaispuolella avasin julkisen kommentointijakson sisäiselle työnkululle.
+
+00:01:45.500 --> 00:01:48.500
+Odotamme ohjeistusta siitä, pitäisikö sen olla julkinen.
+
+00:01:48.500 --> 00:01:52.710
+Tarkistin määrärahojen sanamuodon arkistointisuunnitelmaa vasten.
+
+00:01:52.710 --> 00:01:56.790
+Niillä on eri tilikaudet, joten eskaloin asian kalenterin omistajalle.
+
+00:01:56.790 --> 00:02:00.170
+On myös virastojen välinen yhteisymmärryspöytäkirja.
+
+00:02:00.170 --> 00:02:04.540
+Kokouksessa on vain yksi virasto, joten laadin sen meiltä itsellemme.
+
+00:02:04.540 --> 00:02:09.080
+Laitoin luonnoksen hallinnon putkeen odottamaan toimivaltapäätöstä.
+
+00:02:09.080 --> 00:02:12.210
+Hallinto palautti sen minulle riippumattomaan tarkastukseen.
+
+00:02:12.210 --> 00:02:15.540
+Lopuksi hain väliaikaista poikkeusta poikkeukselle.
+
+00:02:15.540 --> 00:02:19.120
+Sen ansiosta voimme jatkaa tarkastusta siitä, voimmeko aloittaa tarkastuksen.
+
+00:02:19.120 --> 00:02:24.210
+Ja kaiken tämän jälkeen, Ruchie, tämä on sinun vastuullasi, koska et ollut selkeä.

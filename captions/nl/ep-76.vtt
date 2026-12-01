@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, ik heb een belangrijke aankondiging.
+
+00:00:04.880 --> 00:00:06.250
+O jee.
+
+00:00:06.250 --> 00:00:11.500
+Iedereen op stil. Ik wil een zuivere opname van het moment dat dit een project wordt.
+
+00:00:11.500 --> 00:00:15.620
+Vandaag beginnen we aan een historische modernisering van de county-tabel.
+
+00:00:15.620 --> 00:00:22.500
+We importeren countygegevens uit de Amerikaanse volkstelling en brengen elk county in Amerika in lijn met onze database.
+
+00:00:22.500 --> 00:00:29.670
+Er is echter een crisis. Onze primaire sleutel van drie tekens kan maar duizend unieke rijen bevatten.
+
+00:00:29.670 --> 00:00:34.670
+We hebben er drieduizend nodig. Tweeduizend county's dreigen nergens meer heen te kunnen.
+
+00:00:34.670 --> 00:00:45.170
+Duizend als je alleen cijfers gebruikt. Als je letters en cijfers toestaat, geven drie tekens 46.656 combinaties.
+
+00:00:45.170 --> 00:00:49.960
+Als fullstackdeveloper weet ik dat. We gaan wijzigingen doorvoeren.
+
+00:00:49.960 --> 00:00:54.290
+We houden de laatste drie cijfers van de volkstellingscode in het primaire-sleutelveld.
+
+00:00:54.290 --> 00:01:00.620
+De eerste twee cijfers gaan in het staatveld. Nu kunnen twee staten allebei county 001 hebben.
+
+00:01:00.620 --> 00:01:08.460
+Dus elke keer dat je een andere tabel aan deze koppelt, match je de primaire sleutel en de staat. Je hebt beide nodig om te weten welk county je bedoelt.
+
+00:01:08.460 --> 00:01:15.330
+Dan zetten we diezelfde drie cijfers in het veld County. County en Primary Key krijgen identieke waarden.
+
+00:01:15.330 --> 00:01:17.170
+Dat is fullstackwerk.
+
+00:01:17.170 --> 00:01:25.710
+Goed nieuws. We hebben de duplicaten uit de rijen naar de kolommen verplaatst. De duplicaten zijn heel blij met de extra ruimte.
+
+00:01:25.710 --> 00:01:29.170
+Ik wil jullie drie developers voorstellen die ons gaan helpen.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+En Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron en Stevie Wonder, jullie repareren de stored procedures en views.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, jij repareert de rapporten.
+
+00:01:41.880 --> 00:01:44.040
+Dit is een monumentale inspanning.
+
+00:01:44.040 --> 00:01:50.080
+Succes, nieuw team. Als je een join vindt die ik heb geschreven, zeg hem dan dat ik zei dat hij vroeger gelukkig was.
+
+00:01:50.080 --> 00:01:57.250
+Als we de volkstellingswaarden toch als sleutels gebruiken, waarom maken we de sleutel dan niet vijf tekens breed?
+
+00:01:57.250 --> 00:02:06.420
+Een FIPS-code voor county bevat al de twee staatcijfers en de drie countycijfers. Houd gewoon alle vijf bij elkaar.
+
+00:02:06.420 --> 00:02:15.790
+Dan kunnen we de volledige codes importeren en toch op één veld koppelen. We hoeven niet elke join te herschrijven voor twee velden.
+
+00:02:15.790 --> 00:02:23.040
+En dit grootse plan dat ik heb gemaakt verspillen? Ik ben fullstackdeveloper. Ik heb al eerder tabellen en kolommen gemaakt.
+
+00:02:23.040 --> 00:02:32.670
+Ja, we hebben de tabel met 800 kolommen gezien. Prachtig werk. Niemand gebruikt hem, wat geweldig nieuws is voor de horizontale schuifbalk.

@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Equipo, tengo un anuncio importante.
+
+00:00:04.880 --> 00:00:06.250
+Ay, madre.
+
+00:00:06.250 --> 00:00:11.500
+Todos en silencio. Quiero una grabación limpia del momento en que esto se convierte en un proyecto.
+
+00:00:11.500 --> 00:00:15.620
+Hoy emprendemos una modernización histórica de la tabla de condados.
+
+00:00:15.620 --> 00:00:22.500
+Importaremos datos de condados del censo de Estados Unidos y alinearemos cada condado de Estados Unidos con nuestra base de datos.
+
+00:00:22.500 --> 00:00:29.670
+Sin embargo, hay una crisis. Nuestra clave primaria de tres caracteres solo admite mil filas únicas.
+
+00:00:29.670 --> 00:00:34.670
+Necesitamos tres mil. Dos mil condados están a punto de quedarse sin sitio.
+
+00:00:34.670 --> 00:00:45.170
+Mil si solo usas dígitos. Si permites letras y números, tres caracteres dan 46.656 combinaciones.
+
+00:00:45.170 --> 00:00:49.960
+Como desarrolladora full stack, lo sé. Vamos a hacer cambios.
+
+00:00:49.960 --> 00:00:54.290
+Conservaremos los tres últimos dígitos del código del censo en el campo de clave primaria.
+
+00:00:54.290 --> 00:01:00.620
+Los dos primeros dígitos van al campo del estado. Ahora dos estados pueden tener el condado 001.
+
+00:01:00.620 --> 00:01:08.460
+Así que cada vez que unáis otra tabla a esta, haced coincidir la clave primaria y el estado. Necesitaréis ambos para saber a qué condado os referís.
+
+00:01:08.460 --> 00:01:15.330
+Luego ponemos esos mismos tres dígitos en el campo County. County y Primary Key tendrán valores idénticos.
+
+00:01:15.330 --> 00:01:17.170
+Eso es trabajo full stack.
+
+00:01:17.170 --> 00:01:25.710
+Buenas noticias. Hemos sacado los duplicados de las filas y los hemos pasado a las columnas. Los duplicados están encantados con el espacio extra.
+
+00:01:25.710 --> 00:01:29.170
+Quiero presentaros a tres desarrolladores que nos van a ayudar.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Y Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron y Stevie Wonder, vosotros arreglaréis los procedimientos almacenados y las vistas.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, tú arreglarás los informes.
+
+00:01:41.880 --> 00:01:44.040
+Es un esfuerzo monumental.
+
+00:01:44.040 --> 00:01:50.080
+Suerte, equipo nuevo. Si encontráis un join que escribí yo, decidle que yo dije que antes era feliz.
+
+00:01:50.080 --> 00:01:57.250
+Si de todos modos vamos a usar los valores del censo como claves, ¿por qué no hacemos la clave de cinco caracteres?
+
+00:01:57.250 --> 00:02:06.420
+Un código FIPS de condado ya incluye los dos dígitos del estado y los tres del condado. Mantened los cinco juntos.
+
+00:02:06.420 --> 00:02:15.790
+Así podemos importar los códigos completos y seguir uniendo por un solo campo. Nos ahorramos reescribir cada join para usar dos campos.
+
+00:02:15.790 --> 00:02:23.040
+¿Y desperdiciar este gran plan que he hecho? Soy desarrolladora full stack. Ya he hecho tablas y columnas antes.
+
+00:02:23.040 --> 00:02:32.670
+Sí, vimos la tabla de 800 columnas. Un trabajo precioso. Nadie la usa, lo cual es una gran noticia para la barra de desplazamiento horizontal.

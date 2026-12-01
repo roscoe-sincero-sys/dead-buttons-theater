@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, jag har ett viktigt tillkännagivande.
+
+00:00:04.880 --> 00:00:06.250
+Åh, nej.
+
+00:00:06.250 --> 00:00:11.500
+Alla stänger av ljudet. Jag vill ha en ren inspelning av ögonblicket då det här blir ett projekt.
+
+00:00:11.500 --> 00:00:15.620
+I dag tar vi oss an en historisk modernisering av countytabellen.
+
+00:00:15.620 --> 00:00:22.500
+Vi ska importera countydata från USA:s folkräkning och föra in varje county i Amerika i linje med vår databas.
+
+00:00:22.500 --> 00:00:29.670
+Det finns dock en kris. Vår primärnyckel på tre tecken rymmer bara tusen unika rader.
+
+00:00:29.670 --> 00:00:34.670
+Vi behöver tretusen. Tvåtusen countyn håller på att bli utan plats.
+
+00:00:34.670 --> 00:00:45.170
+Tusen om du bara använder siffror. Om du tillåter bokstäver och siffror ger tre tecken 46 656 kombinationer.
+
+00:00:45.170 --> 00:00:49.960
+Som fullstackutvecklare vet jag det. Vi kommer att göra ändringar.
+
+00:00:49.960 --> 00:00:54.290
+Vi behåller de tre sista siffrorna i folkräkningskoden i primärnyckelfältet.
+
+00:00:54.290 --> 00:01:00.620
+De två första siffrorna går i delstatsfältet. Nu kan två delstater båda ha county 001.
+
+00:01:00.620 --> 00:01:08.460
+Så varje gång du joinar en annan tabell mot den här matchar du primärnyckeln och delstaten. Du behöver båda för att veta vilket county du menar.
+
+00:01:08.460 --> 00:01:15.330
+Sedan lägger vi exakt samma tre siffror i fältet County. County och Primary Key får identiska värden.
+
+00:01:15.330 --> 00:01:17.170
+Det är fullstackarbete.
+
+00:01:17.170 --> 00:01:25.710
+Goda nyheter. Vi har flyttat dubbletterna ut ur raderna och in i kolumnerna. Dubbletterna är mycket nöjda med det extra utrymmet.
+
+00:01:25.710 --> 00:01:29.170
+Jag vill presentera tre utvecklare som ska hjälpa oss.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Och Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron och Stevie Wonder, ni fixar de lagrade procedurerna och vyerna.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, du fixar rapporterna.
+
+00:01:41.880 --> 00:01:44.040
+Det här är en monumental insats.
+
+00:01:44.040 --> 00:01:50.080
+Lycka till, nytt team. Om ni hittar en join som jag skrev, säg till den att jag sa att den brukade vara lycklig.
+
+00:01:50.080 --> 00:01:57.250
+Om vi ändå använder folkräkningsvärdena som nycklar, varför gör vi inte nyckeln fem tecken bred?
+
+00:01:57.250 --> 00:02:06.420
+En FIPS-kod för county innehåller redan de två delstatssiffrorna och de tre countysiffrorna. Behåll bara alla fem tillsammans.
+
+00:02:06.420 --> 00:02:15.790
+Då kan vi importera de fullständiga koderna och ändå joina på ett fält. Vi slipper skriva om varje join till två fält.
+
+00:02:15.790 --> 00:02:23.040
+Och slösa bort den här storslagna planen jag har gjort? Jag är fullstackutvecklare. Jag har gjort tabeller och kolumner förut.
+
+00:02:23.040 --> 00:02:32.670
+Ja, vi såg tabellen med 800 kolumner. Vackert arbete. Ingen använder den, vilket är goda nyheter för den vågräta rullningslisten.

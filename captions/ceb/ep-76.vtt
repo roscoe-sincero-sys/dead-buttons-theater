@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, naa koy importante nga pahibalo.
+
+00:00:04.880 --> 00:00:06.250
+Ay, Diyos ko.
+
+00:00:06.250 --> 00:00:11.500
+Tanan i-mute. Gusto nako og limpyo nga recording sa higayon nga mahimo kining proyekto.
+
+00:00:11.500 --> 00:00:15.620
+Karon, magsugod ta og makasaysayanong modernisasyon sa county table.
+
+00:00:15.620 --> 00:00:22.500
+Mag-import ta og county data gikan sa United States Census ug ipahiuyon ang matag county sa America sa atong database.
+
+00:00:22.500 --> 00:00:29.670
+Apan naay krisis. Ang atong three-character primary key makaapil lang og usa ka libo ka talagsaon nga row.
+
+00:00:29.670 --> 00:00:34.670
+Kinahanglan ta og tulo ka libo. Duha ka libo ka county ang mawad-an og kadtoan.
+
+00:00:34.670 --> 00:00:45.170
+Usa ka libo kon digits ra ang gamiton. Kon tugotan ang letra ug numero, ang tulo ka character mohatag og 46,656 ka kombinasyon.
+
+00:00:45.170 --> 00:00:49.960
+Isip full stack developer, kahibalo ko ana. Mag-usab ta.
+
+00:00:49.960 --> 00:00:54.290
+Ibutang nato ang katapusang tulo ka digit sa Census code sa primary key field.
+
+00:00:54.290 --> 00:01:00.620
+Ang unang duha ka digit moadto sa state field. Karon ang duha ka estado pareho nang makabaton og county 001.
+
+00:01:00.620 --> 00:01:08.460
+Busa matag join nimo og laing table niini, i-match ang primary key ug ang estado. Kinahanglan nimo ang duha aron mahibal-an kon unsang county.
+
+00:01:08.460 --> 00:01:15.330
+Dayon ibutang nato kadtong samang tulo ka digit sa County field. Ang County ug Primary Key adunay parehas nga value.
+
+00:01:15.330 --> 00:01:17.170
+Mao na ang full stack nga trabaho.
+
+00:01:17.170 --> 00:01:25.710
+Maayong balita. Gibalhin nato ang mga duplicate gikan sa rows ngadto sa columns. Malipayon kaayo ang mga duplicate sa dugang luna.
+
+00:01:25.710 --> 00:01:29.170
+Gusto nakong ipaila ang tulo ka developer nga motabang nato.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Ug Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron, ug Stevie Wonder, kamo ang moayo sa stored procedures ug views.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, ikaw ang sa reports.
+
+00:01:41.880 --> 00:01:44.040
+Dako kaayo kini nga paningkamot.
+
+00:01:44.040 --> 00:01:50.080
+Good luck, bag-ong team. Kon makakita mo og join nga akong gisulat, ingna nga ako miingon nga malipayon unta kini kaniadto.
+
+00:01:50.080 --> 00:01:57.250
+Kon gamiton man lang nato ang Census values isip keys, nganong dili nato himoong lima ka character ang key?
+
+00:01:57.250 --> 00:02:06.420
+Ang county FIPS code naa nay duha ka digit sa estado ug tulo ka digit sa county. Ibutang na lang tanang lima nga magkauban.
+
+00:02:06.420 --> 00:02:15.790
+Dayon ma-import nato ang tibuok code ug maka-join gihapon sa usa ka field. Dili na nato kinahanglan isulat pag-usab ang matag join para sa duha ka field.
+
+00:02:15.790 --> 00:02:23.040
+Ug usikan kining dakong plano nga akong gihimo? Full stack developer ko. Nakahimo na ko og tables ug columns kaniadto.
+
+00:02:23.040 --> 00:02:32.670
+Oo, nakita namo ang table nga 800 ka column. Nindot nga trabaho. Walay migamit niini, nga maayong balita para sa horizontal scroll bar.

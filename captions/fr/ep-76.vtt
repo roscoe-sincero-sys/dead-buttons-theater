@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+L'équipe, j'ai une annonce importante.
+
+00:00:04.880 --> 00:00:06.250
+Oh là là.
+
+00:00:06.250 --> 00:00:11.500
+Tout le monde en sourdine. Je veux un enregistrement propre du moment où ça devient un projet.
+
+00:00:11.500 --> 00:00:15.620
+Aujourd'hui, nous entreprenons une modernisation historique de la table des comtés.
+
+00:00:15.620 --> 00:00:22.500
+Nous allons importer les données des comtés du recensement américain et aligner chaque comté d'Amérique sur notre base de données.
+
+00:00:22.500 --> 00:00:29.670
+Il y a cependant une crise. Notre clé primaire de trois caractères ne peut contenir que mille lignes uniques.
+
+00:00:29.670 --> 00:00:34.670
+Il nous en faut trois mille. Deux mille comtés sont sur le point de n'avoir nulle part où aller.
+
+00:00:34.670 --> 00:00:45.170
+Mille si on n'utilise que des chiffres. Si on autorise lettres et chiffres, trois caractères donnent 46 656 combinaisons.
+
+00:00:45.170 --> 00:00:49.960
+En tant que développeuse full stack, je le sais. Nous allons faire des changements.
+
+00:00:49.960 --> 00:00:54.290
+Nous garderons les trois derniers chiffres du code du recensement dans le champ de clé primaire.
+
+00:00:54.290 --> 00:01:00.620
+Les deux premiers chiffres vont dans le champ de l'État. Maintenant, deux États peuvent tous deux avoir le comté 001.
+
+00:01:00.620 --> 00:01:08.460
+Donc, chaque fois que vous joignez une autre table à celle-ci, faites correspondre la clé primaire et l'État. Il vous faudra les deux pour savoir de quel comté il s'agit.
+
+00:01:08.460 --> 00:01:15.330
+Ensuite, on met exactement ces trois mêmes chiffres dans le champ County. County et Primary Key auront des valeurs identiques.
+
+00:01:15.330 --> 00:01:17.170
+C'est du travail full stack.
+
+00:01:17.170 --> 00:01:25.710
+Bonne nouvelle. On a sorti les doublons des lignes pour les mettre dans les colonnes. Les doublons sont ravis de l'espace supplémentaire.
+
+00:01:25.710 --> 00:01:29.170
+J'aimerais vous présenter trois développeurs qui vont nous aider.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Et Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron et Stevie Wonder, vous corrigerez les procédures stockées et les vues.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, tu corrigeras les rapports.
+
+00:01:41.880 --> 00:01:44.040
+C'est un effort monumental.
+
+00:01:44.040 --> 00:01:50.080
+Bonne chance, nouvelle équipe. Si vous trouvez une jointure que j'ai écrite, dites-lui que j'ai dit qu'elle était heureuse autrefois.
+
+00:01:50.080 --> 00:01:57.250
+Si on utilise de toute façon les valeurs du recensement comme clés, pourquoi ne pas faire une clé de cinq caractères ?
+
+00:01:57.250 --> 00:02:06.420
+Un code FIPS de comté contient déjà les deux chiffres de l'État et les trois chiffres du comté. Gardez simplement les cinq ensemble.
+
+00:02:06.420 --> 00:02:15.790
+Ensuite, on peut importer les codes complets et toujours joindre sur un seul champ. On évite de réécrire chaque jointure pour utiliser deux champs.
+
+00:02:15.790 --> 00:02:23.040
+Et gâcher ce grand projet que j'ai conçu ? Je suis développeuse full stack. J'ai déjà fait des tables et des colonnes.
+
+00:02:23.040 --> 00:02:32.670
+Oui, on a vu la table à 800 colonnes. Du beau travail. Personne ne l'utilise, ce qui est une excellente nouvelle pour la barre de défilement horizontale.

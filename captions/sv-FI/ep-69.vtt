@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Jag är här. Jag har de två testfallen öppna.
+
+00:00:06.380 --> 00:00:09.080
+Jag driftsatte snabbfixen vid midnatt.
+
+00:00:09.080 --> 00:00:12.420
+Jag mejlade alla chefer att jag hade driftsatt den.
+
+00:00:12.420 --> 00:00:17.290
+Det borde vara en enkel fix. Ruchie förklarade det perfekt.
+
+00:00:17.290 --> 00:00:19.960
+En femåring kunde förstå det.
+
+00:00:19.960 --> 00:00:23.330
+Vi borde nog ha satt en på distributionslistan.
+
+00:00:23.330 --> 00:00:25.540
+Snabbfixen fungerade inte.
+
+00:00:25.540 --> 00:00:27.790
+Låt mig gå igenom vad jag gjorde.
+
+00:00:27.790 --> 00:00:30.120
+Först rehydrerade jag tjänstenätet vid kanten
+
+00:00:30.120 --> 00:00:33.380
+så att containern kunde förhandla fram sin egen definition av drifttid.
+
+00:00:33.380 --> 00:00:35.420
+Sedan gav jag Kubernetes ansvaret för cachen
+
+00:00:35.420 --> 00:00:38.420
+och gjorde cachen till huvudsystemet för Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Jag flyttade händelsebussen till en serverlös meddelandekö.
+
+00:00:41.540 --> 00:00:45.170
+Kön hade inga meddelanden, så jag skalade den horisontellt.
+
+00:00:45.170 --> 00:00:49.250
+Efter det slog jag på distribuerad spårning över hela datasjön.
+
+00:00:49.250 --> 00:00:53.620
+Den spårade tillbaka till samma sjö, precis vad vi vill ha i en sluten slinga.
+
+00:00:53.620 --> 00:00:57.040
+Jag övervägde nollförtroende för observerbarhetslagret.
+
+00:00:57.040 --> 00:01:01.540
+Men om vi litar på det noll procent kan vi inte använda instrumentpanelen för att bevisa att det fungerar.
+
+00:01:01.540 --> 00:01:04.540
+Jag frikopplade också frontend från backend.
+
+00:01:04.540 --> 00:01:09.000
+Nu kan båda ändarna leverera oberoende. Det är fullstackarbete.
+
+00:01:09.000 --> 00:01:11.830
+Ur ett intressentperspektiv förankrade jag återställningen
+
+00:01:11.830 --> 00:01:15.000
+och fick uppslutning från alla på mejlet som inte svarade.
+
+00:01:15.000 --> 00:01:16.750
+Sedan tog jag de lågt hängande frukterna offline
+
+00:01:16.750 --> 00:01:19.250
+så att vi kunde återkomma och utnyttja dem i stor skala.
+
+00:01:19.250 --> 00:01:21.540
+Vi flyttade vänster på färdplanen.
+
+00:01:21.540 --> 00:01:25.790
+Det satte oss i fel simbana, så jag bokade ett grupppass för att flytta färdplanen.
+
+00:01:25.790 --> 00:01:28.620
+Jag kartlade värdeflödet mot vår ledstjärna.
+
+00:01:28.620 --> 00:01:32.750
+Ledstjärnan har inte godkänt än, men det står på styrgruppens agenda.
+
+00:01:32.750 --> 00:01:36.460
+Jag skickade också en sammanfattning av ledningssammanfattningen.
+
+00:01:36.460 --> 00:01:40.790
+Det gav ledningen en enda källa som de kunde vidarebefordra i två olika format.
+
+00:01:40.790 --> 00:01:45.500
+På myndighetssidan öppnade jag en offentlig remisstid för det interna arbetsflödet.
+
+00:01:45.500 --> 00:01:48.500
+Vi väntar på vägledning om huruvida det ska vara offentligt.
+
+00:01:48.500 --> 00:01:52.710
+Jag jämförde anslagstexten med gallringsplanen.
+
+00:01:52.710 --> 00:01:56.790
+De följer olika räkenskapsår, så jag eskalerade det till kalenderns ägare.
+
+00:01:56.790 --> 00:02:00.170
+Det finns också samförståndsavtalet mellan myndigheterna.
+
+00:02:00.170 --> 00:02:04.540
+Vi har bara en myndighet i mötet, så jag skrev det från oss till oss själva.
+
+00:02:04.540 --> 00:02:09.080
+Jag lade utkastet i styrningsflödet i väntan på ett beslut om behörighet.
+
+00:02:09.080 --> 00:02:12.210
+Styrningen skickade tillbaka det till mig för en oberoende granskning.
+
+00:02:12.210 --> 00:02:15.540
+Till sist ansökte jag om ett tillfälligt undantag för undantaget.
+
+00:02:15.540 --> 00:02:19.120
+Det låter oss gå vidare med granskningen av om vi kan börja granskningen.
+
+00:02:19.120 --> 00:02:24.210
+Och efter allt det här, Ruchie, är det ditt fel eftersom du inte var tydlig.

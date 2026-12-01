@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Saya di sini. Saya dah buka dua kes ujian itu.
+
+00:00:06.380 --> 00:00:09.080
+Saya lancarkan hotfix pada tengah malam.
+
+00:00:09.080 --> 00:00:12.420
+Saya e-mel setiap eksekutif untuk beritahu saya dah lancarkannya.
+
+00:00:12.420 --> 00:00:17.290
+Patutnya senang dibaiki. Ruchie terangkan dengan sempurna.
+
+00:00:17.290 --> 00:00:19.960
+Budak lima tahun pun boleh faham.
+
+00:00:19.960 --> 00:00:23.330
+Mungkin kita patut masukkan seorang dalam senarai edaran.
+
+00:00:23.330 --> 00:00:25.540
+Hotfix itu tak berjaya.
+
+00:00:25.540 --> 00:00:27.790
+Biar saya terangkan apa yang saya buat.
+
+00:00:27.790 --> 00:00:30.120
+Pertama, saya rehidratkan service mesh di pinggir
+
+00:00:30.120 --> 00:00:33.380
+supaya kontena boleh berunding definisi masa operasinya sendiri.
+
+00:00:33.380 --> 00:00:35.420
+Kemudian saya serahkan cache kepada Kubernetes
+
+00:00:35.420 --> 00:00:38.420
+dan jadikan cache sistem rekod untuk Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Saya pindahkan bas peristiwa ke baris gilir mesej tanpa pelayan.
+
+00:00:41.540 --> 00:00:45.170
+Baris gilir itu tiada mesej, jadi saya skalakannya secara mendatar.
+
+00:00:45.170 --> 00:00:49.250
+Selepas itu, saya aktifkan pengesanan teragih di seluruh tasik data.
+
+00:00:49.250 --> 00:00:53.620
+Ia kesan balik ke tasik yang sama, tepat seperti yang kita mahu dalam gelung tertutup.
+
+00:00:53.620 --> 00:00:57.040
+Saya ada pertimbangkan sifar kepercayaan untuk lapisan kebolehcerapan.
+
+00:00:57.040 --> 00:01:01.540
+Tapi kalau kita percaya sifar peratus, kita tak boleh guna papan pemuka untuk buktikan ia berfungsi.
+
+00:01:01.540 --> 00:01:04.540
+Saya juga asingkan bahagian hadapan daripada bahagian belakang.
+
+00:01:04.540 --> 00:01:09.000
+Sekarang kedua-dua hujung boleh menyampai secara bebas. Itu kerja full stack.
+
+00:01:09.000 --> 00:01:11.830
+Dari perspektif pihak berkepentingan, saya sebarkan rollback itu
+
+00:01:11.830 --> 00:01:15.000
+dan dapat sokongan semua orang dalam e-mel yang tak balas.
+
+00:01:15.000 --> 00:01:16.750
+Kemudian saya ambil buah yang rendah tergantung ke luar talian
+
+00:01:16.750 --> 00:01:19.250
+supaya kita boleh kembali dan memanfaatkannya secara besar-besaran.
+
+00:01:19.250 --> 00:01:21.540
+Kita anjak ke kiri dalam peta hala tuju.
+
+00:01:21.540 --> 00:01:25.790
+Itu letak kita dalam lorong yang salah, jadi saya jadualkan sesi kecil untuk alihkan peta hala tuju.
+
+00:01:25.790 --> 00:01:28.620
+Saya petakan aliran nilai kepada bintang utara kita.
+
+00:01:28.620 --> 00:01:32.750
+Bintang utara belum lagi beri kelulusan, tapi ia dalam agenda jawatankuasa pemandu.
+
+00:01:32.750 --> 00:01:36.460
+Saya juga hantar ringkasan eksekutif bagi ringkasan eksekutif.
+
+00:01:36.460 --> 00:01:40.790
+Itu beri pimpinan satu sumber yang boleh dimajukan dalam dua format berbeza.
+
+00:01:40.790 --> 00:01:45.500
+Di pihak kerajaan, saya buka tempoh ulasan awam untuk aliran kerja dalaman.
+
+00:01:45.500 --> 00:01:48.500
+Kita tunggu panduan sama ada ia patut awam.
+
+00:01:48.500 --> 00:01:52.710
+Saya semak bahasa peruntukan dengan jadual penyimpanan rekod.
+
+00:01:52.710 --> 00:01:56.790
+Ia ikut tahun kewangan yang berbeza, jadi saya bawa kepada pemilik kalendar.
+
+00:01:56.790 --> 00:02:00.170
+Ada juga memorandum persefahaman antara agensi.
+
+00:02:00.170 --> 00:02:04.540
+Kita cuma ada satu agensi dalam mesyuarat, jadi saya draf daripada kita kepada diri kita sendiri.
+
+00:02:04.540 --> 00:02:09.080
+Saya letak draf dalam saluran tadbir urus sementara menunggu penentuan bidang kuasa.
+
+00:02:09.080 --> 00:02:12.210
+Tadbir Urus pulangkannya kepada saya untuk semakan bebas.
+
+00:02:12.210 --> 00:02:15.540
+Akhir sekali, saya failkan pengecualian sementara untuk pengecualian itu.
+
+00:02:15.540 --> 00:02:19.120
+Itu benarkan kita teruskan semakan tentang sama ada kita boleh mulakan semakan.
+
+00:02:19.120 --> 00:02:24.210
+Dan selepas semua itu, Ruchie, ini salah awak sebab tak jelas.

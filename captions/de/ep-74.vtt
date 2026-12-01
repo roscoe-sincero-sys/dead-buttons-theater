@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Wir fangen heute früh an, um sieben Uhr, weil Brain etwas verkünden will.
+
+00:00:08.420 --> 00:00:13.580
+Kündigt sie? Sollen wir feiern oder warten, bis es schriftlich ist?
+
+00:00:13.580 --> 00:00:18.920
+Zuerst: Das ist Will, unser neuer Entwickler, und Valerie, seine Führungskraft.
+
+00:00:18.920 --> 00:00:25.420
+Valeries anderer Mitarbeiter, P-Sizzle, ist heute nicht im Büro. Er ist morgen wieder da.
+
+00:00:25.420 --> 00:00:30.000
+Ja. Und was auch immer Brain gleich verkündet, ich stehe voll dahinter.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle bekommt einen Künstlernamen.
+
+00:00:32.380 --> 00:00:37.580
+Valerie bekommt eine Vorabfreigabe zum Zustimmen. Starkes Onboarding bisher.
+
+00:00:37.580 --> 00:00:44.960
+Heute starten wir eine neue, hochpriorisierte Initiative, um eine ganze Generation von Arbeitsschutzdaten in die Zukunft zu bringen.
+
+00:00:44.960 --> 00:00:48.920
+Ich plane zwei Tage ein. Vielleicht einen.
+
+00:00:48.920 --> 00:00:56.120
+Will, du migrierst unsere OSHA-Daten aus einer alten Microsoft-Access-1.0-Datenbank nach SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Dabei kommt eine neue Technologie namens Fuzzy String Matching zum Einsatz.
+
+00:00:59.380 --> 00:01:05.790
+Fuzzy Matching. Endlich ein Datenbank-Feature, das Brains Anforderungen versteht.
+
+00:01:05.790 --> 00:01:12.500
+Ich erkläre euch Datenmigration. Zuerst müssen die Altdaten durch eine unscharfe Realitätsschicht.
+
+00:01:12.500 --> 00:01:16.790
+Wir bewahren, was passiert ist, indem wir es an einen Ort verschieben, wo es anders hätte passieren können.
+
+00:01:16.790 --> 00:01:21.710
+Dann nehmen wir alle Namen, die denselben Ort meinen könnten, und geben ihnen einen Konfidenzwert.
+
+00:01:21.710 --> 00:01:27.250
+Hundert Prozent heißt, es ist derselbe Ort. Hundertzehn heißt, die Führung stimmt zu.
+
+00:01:27.250 --> 00:01:32.120
+Wenn zwei Treffer gleichauf liegen, nehmen wir den, der in unseren strategischen Prioritäten zuerst steht.
+
+00:01:32.120 --> 00:01:36.290
+Die Datenbank nennt das einen Index. Ich nenne es Alignment.
+
+00:01:36.290 --> 00:01:39.290
+Fehlende Zeilen durchlaufen eine näherungsweise Rekonstruktion.
+
+00:01:39.290 --> 00:01:44.620
+Wenn wir den ursprünglichen Vorfall nicht finden, erzeugen wir einen Treffer für den Vorfall, den wir gefunden hätten, wenn er da wäre.
+
+00:01:44.620 --> 00:01:47.750
+Wir normalisieren die Daten anhand des Geschäftskalenders.
+
+00:01:47.750 --> 00:01:53.080
+Jeder Vorfall außerhalb des Berichtszeitraums ist historisch korrekt, aber operativ verfrüht.
+
+00:01:53.080 --> 00:01:59.120
+Duplikate sind etwas anderes. Eins behalten wir für den Prüfpfad und eins für die Präsentation.
+
+00:01:59.120 --> 00:02:03.420
+Wenn die Kopien sich widersprechen, stufen wir sie als zwei unabhängige Quellen ein.
+
+00:02:03.420 --> 00:02:09.290
+Wir haben auch einen Rollback-Pfad gebaut. Wenn die neue Version nicht zu den Altdaten passt, rollen wir die Altdaten vorwärts,
+
+00:02:09.290 --> 00:02:11.420
+bis sie zur neuen Version passen.
+
+00:02:11.420 --> 00:02:17.210
+Zur Validierung vergleichen wir die migrierten Summen mit den Zielsummen, die wir aus der Migration erzeugt haben.
+
+00:02:17.210 --> 00:02:21.250
+Die Trefferquote ist hervorragend, solange niemand eine zweite Meinung importiert.
+
+00:02:21.250 --> 00:02:25.170
+Alles, was eine Prüfung trotzdem nicht besteht, wird eine dokumentierte Ausnahme.
+
+00:02:25.170 --> 00:02:31.460
+Ist eine Ausnahme einmal dokumentiert, gilt sie nicht mehr als unerwartet, und wir können sie als erwartetes Verhalten markieren.
+
+00:02:31.460 --> 00:02:34.420
+Das meinen wir mit einer neuen Baseline.
+
+00:02:34.420 --> 00:02:41.170
+Wir nehmen die alten Fakten, machen sie unscharf und befördern die am besten passende Version als historische Aufzeichnung in die Produktion.
+
+00:02:41.170 --> 00:02:49.880
+Wenn zwei Versionen der Realität infrage kommen, nehmen wir die mit der kleineren Dateigröße. Das ist Kompression, und den Prüfern bleibt erspart, beide zu öffnen.
+
+00:02:49.880 --> 00:02:55.830
+Bis halb sieben heute Morgen hatte ich Wills Migrationsskript schon achtundzwanzigmal bearbeitet und geändert.
+
+00:02:55.830 --> 00:02:59.250
+Seit Beginn dieses Meetings habe ich siebzehn weitere Änderungen hinzugefügt.
+
+00:02:59.250 --> 00:03:00.670
+Aber ich habe noch gar nicht angefangen.
+
+00:03:00.670 --> 00:03:04.790
+Ich habe noch nie von Microsoft Access gehört. Da war ich noch nicht geboren.
+
+00:03:04.790 --> 00:03:10.670
+Willkommen an Bord, Will. Fünfundvierzig Überarbeitungen vor deiner ersten Zeile.
+
+00:03:10.670 --> 00:03:14.420
+Hier nennen wir das einen Vorsprung.

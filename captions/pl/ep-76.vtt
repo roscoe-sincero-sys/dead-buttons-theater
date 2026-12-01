@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Zespole, mam ważne ogłoszenie.
+
+00:00:04.880 --> 00:00:06.250
+O rany.
+
+00:00:06.250 --> 00:00:11.500
+Wszyscy wyciszcie. Chcę czystego nagrania chwili, w której to staje się projektem.
+
+00:00:11.500 --> 00:00:15.620
+Dziś podejmujemy historyczną modernizację tabeli hrabstw.
+
+00:00:15.620 --> 00:00:22.500
+Zaimportujemy dane hrabstw ze spisu ludności USA i dostosujemy każde hrabstwo w Ameryce do naszej bazy danych.
+
+00:00:22.500 --> 00:00:29.670
+Jest jednak kryzys. Nasz trzyznakowy klucz główny mieści tylko tysiąc unikalnych wierszy.
+
+00:00:29.670 --> 00:00:34.670
+Potrzebujemy trzech tysięcy. Dwóm tysiącom hrabstw zaraz zabraknie miejsca.
+
+00:00:34.670 --> 00:00:45.170
+Tysiąc, jeśli używasz tylko cyfr. Jeśli dopuścisz litery i cyfry, trzy znaki dają 46 656 kombinacji.
+
+00:00:45.170 --> 00:00:49.960
+Jako programistka full stack wiem to. Będziemy wprowadzać zmiany.
+
+00:00:49.960 --> 00:00:54.290
+Ostatnie trzy cyfry kodu spisowego zostawimy w polu klucza głównego.
+
+00:00:54.290 --> 00:01:00.620
+Pierwsze dwie cyfry trafią do pola stanu. Teraz dwa stany mogą oba mieć hrabstwo 001.
+
+00:01:00.620 --> 00:01:08.460
+Więc za każdym razem, gdy łączycie inną tabelę z tą, dopasujcie klucz główny i stan. Potrzebujecie obu, żeby wiedzieć, o które hrabstwo chodzi.
+
+00:01:08.460 --> 00:01:15.330
+Potem wpisujemy te same trzy cyfry do pola County. County i Primary Key będą miały identyczne wartości.
+
+00:01:15.330 --> 00:01:17.170
+To jest praca full stack.
+
+00:01:17.170 --> 00:01:25.710
+Dobra wiadomość. Przenieśliśmy duplikaty z wierszy do kolumn. Duplikaty są bardzo zadowolone z dodatkowego miejsca.
+
+00:01:25.710 --> 00:01:29.170
+Chcę przedstawić trzy osoby programujące, które będą nam pomagać.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+I Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron i Stevie Wonder, wy poprawicie procedury składowane i widoki.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, ty poprawisz raporty.
+
+00:01:41.880 --> 00:01:44.040
+To monumentalny wysiłek.
+
+00:01:44.040 --> 00:01:50.080
+Powodzenia, nowy zespole. Jeśli znajdziecie join, który napisałem, powiedzcie mu, że mówiłem, że kiedyś był szczęśliwy.
+
+00:01:50.080 --> 00:01:57.250
+Skoro i tak używamy wartości ze spisu jako kluczy, czemu nie zrobić klucza na pięć znaków?
+
+00:01:57.250 --> 00:02:06.420
+Kod FIPS hrabstwa już zawiera dwie cyfry stanu i trzy cyfry hrabstwa. Trzymajmy po prostu wszystkie pięć razem.
+
+00:02:06.420 --> 00:02:15.790
+Wtedy możemy zaimportować pełne kody i nadal łączyć po jednym polu. Nie musimy przepisywać każdego joina na dwa pola.
+
+00:02:15.790 --> 00:02:23.040
+I zmarnować ten wspaniały plan, który zrobiłam? Jestem programistką full stack. Robiłam już tabele i kolumny.
+
+00:02:23.040 --> 00:02:32.670
+Tak, widzieliśmy tabelę z 800 kolumnami. Piękna robota. Nikt jej nie używa, co jest świetną wiadomością dla poziomego paska przewijania.

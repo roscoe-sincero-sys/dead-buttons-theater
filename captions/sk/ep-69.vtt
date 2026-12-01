@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Som tu. Mám otvorené oba testovacie prípady.
+
+00:00:06.380 --> 00:00:09.080
+Hotfix som nasadila o polnoci.
+
+00:00:09.080 --> 00:00:12.420
+Napísala som všetkým vedúcim, že som ho nasadila.
+
+00:00:12.420 --> 00:00:17.290
+Mala by to byť jednoduchá oprava. Vysvetlenie od Ruchie bolo dokonalé.
+
+00:00:17.290 --> 00:00:19.960
+Pochopilo by to aj päťročné dieťa.
+
+00:00:19.960 --> 00:00:23.330
+Asi sme mali jedno dať do distribučného zoznamu.
+
+00:00:23.330 --> 00:00:25.540
+Hotfix nefungoval.
+
+00:00:25.540 --> 00:00:27.790
+Dovoľte, aby som vám vysvetlila, čo som urobila.
+
+00:00:27.790 --> 00:00:30.120
+Najprv som rehydratovala service mesh na okraji,
+
+00:00:30.120 --> 00:00:33.380
+aby si kontajner mohol vyjednať vlastnú definíciu dostupnosti.
+
+00:00:33.380 --> 00:00:35.420
+Potom som zverila cache Kubernetesu
+
+00:00:35.420 --> 00:00:38.420
+a urobila som z cache zdrojový systém pre Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Presunula som zbernicu udalostí do bezserverovej frontu správ.
+
+00:00:41.540 --> 00:00:45.170
+Front nemal žiadne správy, tak som ho škálovala horizontálne.
+
+00:00:45.170 --> 00:00:49.250
+Potom som zapla distribuované trasovanie v celom dátovom jazere.
+
+00:00:49.250 --> 00:00:53.620
+Viedlo späť do toho istého jazera, presne to chceme v uzavretej slučke.
+
+00:00:53.620 --> 00:00:57.040
+Zvažovala som zero trust pre vrstvu pozorovateľnosti.
+
+00:00:57.040 --> 00:01:01.540
+Ale ak jej veríme na nula percent, nemôžeme dashboardom dokázať, že funguje.
+
+00:01:01.540 --> 00:01:04.540
+Oddelila som aj frontend od backendu.
+
+00:01:04.540 --> 00:01:09.000
+Teraz môžu oba konce dodávať nezávisle. To je full-stack práca.
+
+00:01:09.000 --> 00:01:11.830
+Z pohľadu zainteresovaných strán som rozšírila rollback
+
+00:01:11.830 --> 00:01:15.000
+a získala súhlas všetkých z mailu, ktorí neodpísali.
+
+00:01:15.000 --> 00:01:16.750
+Potom som odpojila ľahko dosiahnuteľné výsledky,
+
+00:01:16.750 --> 00:01:19.250
+aby sme sa k nim mohli vrátiť a využiť ich vo veľkom.
+
+00:01:19.250 --> 00:01:21.540
+Posunuli sme sa na roadmape doľava.
+
+00:01:21.540 --> 00:01:25.790
+To nás dostalo do zlého pruhu, tak som naplánovala samostatné stretnutie, aby sme posunuli roadmapu.
+
+00:01:25.790 --> 00:01:28.620
+Namapovala som hodnotový tok na našu polárku.
+
+00:01:28.620 --> 00:01:32.750
+Polárka ešte neschválila, ale je to v programe riadiaceho výboru.
+
+00:01:32.750 --> 00:01:36.460
+Poslala som aj zhrnutie manažérskeho zhrnutia.
+
+00:01:36.460 --> 00:01:40.790
+Vedenie tak malo jeden zdroj, ktorý mohlo preposlať v dvoch rôznych formátoch.
+
+00:01:40.790 --> 00:01:45.500
+Na vládnej strane som otvorila verejné pripomienkové konanie k internému procesu.
+
+00:01:45.500 --> 00:01:48.500
+Čakáme na usmernenie, či má byť verejný.
+
+00:01:48.500 --> 00:01:52.710
+Porovnala som znenie rozpočtových prostriedkov s plánom uchovávania záznamov.
+
+00:01:52.710 --> 00:01:56.790
+Majú rôzne fiškálne roky, tak som to eskalovala vlastníkovi kalendára.
+
+00:01:56.790 --> 00:02:00.170
+Je tu aj medzirezortné memorandum o porozumení.
+
+00:02:00.170 --> 00:02:04.540
+Na porade máme len jeden úrad, tak som ho spísala od nás pre nás samých.
+
+00:02:04.540 --> 00:02:09.080
+Návrh som dala do procesu Riadenia, kým sa neurčí príslušnosť.
+
+00:02:09.080 --> 00:02:12.210
+Riadenie mi ho vrátilo na nezávislú kontrolu.
+
+00:02:12.210 --> 00:02:15.540
+Nakoniec som podala dočasnú výnimku z výnimky.
+
+00:02:15.540 --> 00:02:19.120
+Vďaka tomu môžeme pokračovať v kontrole toho, či môžeme začať kontrolu.
+
+00:02:19.120 --> 00:02:24.210
+A po tom všetkom, Ruchie, je to na tebe, lebo vysvetlenie nebolo jasné.

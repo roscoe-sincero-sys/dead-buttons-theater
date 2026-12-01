@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Ekip, önemli bir duyurum var.
+
+00:00:04.880 --> 00:00:06.250
+Eyvah.
+
+00:00:06.250 --> 00:00:11.500
+Herkes sesini kapatsın. Bunun bir projeye dönüştüğü anın temiz bir kaydını istiyorum.
+
+00:00:11.500 --> 00:00:15.620
+Bugün, ilçe tablosunun tarihî bir modernizasyonuna girişiyoruz.
+
+00:00:15.620 --> 00:00:22.500
+ABD Nüfus Sayımı'ndan ilçe verilerini içe aktaracağız ve Amerika'daki her ilçeyi veritabanımızla uyumlu hâle getireceğiz.
+
+00:00:22.500 --> 00:00:29.670
+Ancak bir kriz var. Üç karakterlik birincil anahtarımız sadece bin benzersiz satır alabiliyor.
+
+00:00:29.670 --> 00:00:34.670
+Üç bine ihtiyacımız var. İki bin ilçe gidecek yer bulamayacak.
+
+00:00:34.670 --> 00:00:45.170
+Sadece rakam kullanırsan bin. Harf ve rakam kullanırsan, üç karakter 46.656 kombinasyon verir.
+
+00:00:45.170 --> 00:00:49.960
+Bir full stack geliştirici olarak bunu biliyorum. Değişiklikler yapacağız.
+
+00:00:49.960 --> 00:00:54.290
+Nüfus sayımı kodunun son üç hanesini birincil anahtar alanında tutacağız.
+
+00:00:54.290 --> 00:01:00.620
+İlk iki hane eyalet alanına gidecek. Artık iki eyaletin ikisinde de ilçe 001 olabilir.
+
+00:01:00.620 --> 00:01:08.460
+Yani bu tabloya her başka bir tablo birleştirdiğinizde, birincil anahtarı ve eyaleti eşleştirin. Hangi ilçeyi kastettiğinizi söylemek için ikisi de gerekecek.
+
+00:01:08.460 --> 00:01:15.330
+Sonra aynı üç haneyi County alanına koyuyoruz. County ve Primary Key aynı değerlere sahip olacak.
+
+00:01:15.330 --> 00:01:17.170
+Bu, full stack iştir.
+
+00:01:17.170 --> 00:01:25.710
+İyi haber. Kopyaları satırlardan çıkarıp sütunlara taşıdık. Kopyalar ekstra alandan çok memnun.
+
+00:01:25.710 --> 00:01:29.170
+Bize yardım edecek üç geliştiriciyi tanıtmak istiyorum.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Ve Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron ve Stevie Wonder, saklı yordamları ve görünümleri siz düzelteceksiniz.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, raporları sen düzelteceksin.
+
+00:01:41.880 --> 00:01:44.040
+Bu anıtsal bir çaba.
+
+00:01:44.040 --> 00:01:50.080
+Bol şans, yeni ekip. Benim yazdığım bir join bulursanız, ona bir zamanlar mutlu olduğunu söylediğimi iletin.
+
+00:01:50.080 --> 00:01:57.250
+Madem nüfus sayımı değerlerini zaten anahtar olarak kullanıyoruz, anahtarı neden beş karakter genişliğinde yapmıyoruz?
+
+00:01:57.250 --> 00:02:06.420
+Bir ilçe FIPS kodu zaten iki eyalet hanesini ve üç ilçe hanesini içeriyor. Beşini birlikte tutun yeter.
+
+00:02:06.420 --> 00:02:15.790
+O zaman kodların tamamını içe aktarıp yine tek alan üzerinden birleştirebiliriz. Her join'i iki alan kullanacak şekilde yeniden yazmaktan kurtuluruz.
+
+00:02:15.790 --> 00:02:23.040
+Ve yaptığım bu muhteşem planı çöpe mi atalım? Ben full stack geliştiriciyim. Daha önce tablo ve sütun yaptım.
+
+00:02:23.040 --> 00:02:32.670
+Evet, 800 sütunlu tabloyu gördük. Harika iş. Kimse kullanmıyor, bu da yatay kaydırma çubuğu için harika bir haber.

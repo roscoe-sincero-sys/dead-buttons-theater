@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+So ging's früher. Ich wähle diese Datei und klicke auf Kopieren.
+
+00:00:07.170 --> 00:00:10.540
+Ich gehe in den Ordner, den ich will, und klicke auf Einfügen.
+
+00:00:10.540 --> 00:00:14.210
+Jetzt ist hier eine Kopie, und die alte Datei ist immer noch dort.
+
+00:00:14.210 --> 00:00:19.790
+Dieselbe Datei, neue Methode. Ich klicke auf Duplizierungsanfrage einleiten.
+
+00:00:19.790 --> 00:00:25.330
+Ich wähle denselben Ordner. Zur Platzierungsprüfung einreichen ist grau.
+
+00:00:25.330 --> 00:00:27.330
+Die Kopie kommt nie an.
+
+00:00:27.330 --> 00:00:32.170
+Die Leute wollen eine Datei hier und eine genau gleiche dort drüben.
+
+00:00:32.170 --> 00:00:36.670
+Die erste Datei bleibt, wo sie ist. Das ist alles.
+
+00:00:36.670 --> 00:00:39.920
+Der neue Workflow erstellt ein Jira-Ticket, indem er ein Zwischenablage-Ereignis
+
+00:00:39.920 --> 00:00:42.880
+in ein Cloud-natives Deliverable mit eigenem Backlog umwandelt.
+
+00:00:42.880 --> 00:00:46.540
+Wird das Jira-Ticket eingereicht, läuft es durch die Governance-Pipeline.
+
+00:00:46.540 --> 00:00:49.920
+Die Nutzlast wechselt von Einreichung ausstehend zu eingereicht, ausstehend.
+
+00:00:49.920 --> 00:00:53.210
+Dann verteilen wir das Ticket per Load Balancing auf unsere Ressourcen.
+
+00:00:53.210 --> 00:00:56.420
+Es gibt eine Ressource, also weist Jira es Pinky zu.
+
+00:00:56.420 --> 00:00:59.330
+Ich kriege also ein Ticket, und die kriegen immer noch keine Datei?
+
+00:00:59.330 --> 00:01:03.750
+Machen wir eine Umfrage. Welche Version würden die Nutzer bevorzugen?
+
+00:01:03.750 --> 00:01:08.830
+Kopieren und Einfügen oder Duplizierungsanfrage einleiten und Zur Platzierungsprüfung einreichen?
+
+00:01:08.830 --> 00:01:13.540
+Vier für Kopieren und Einfügen. Null für die neue Version.
+
+00:01:13.540 --> 00:01:18.290
+Null Stimmen. Ich würde ein Ticket aufmachen, um herauszufinden, wo die Unterstützung geblieben ist,
+
+00:01:18.290 --> 00:01:21.170
+aber Pinky hat genug zu tun.

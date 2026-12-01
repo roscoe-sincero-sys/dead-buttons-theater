@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Voici l'ancienne méthode. Je choisis ce fichier et je clique sur Copier.
+
+00:00:07.170 --> 00:00:10.540
+Je vais dans le dossier voulu et je clique sur Coller.
+
+00:00:10.540 --> 00:00:14.210
+Maintenant, il y a une copie ici et l'ancien fichier est toujours là-bas.
+
+00:00:14.210 --> 00:00:19.790
+Même fichier, nouvelle méthode. Je clique sur Lancer une demande de duplication.
+
+00:00:19.790 --> 00:00:25.330
+Je choisis le même dossier. Soumettre à l'examen d'emplacement est grisé.
+
+00:00:25.330 --> 00:00:27.330
+La copie n'arrive jamais.
+
+00:00:27.330 --> 00:00:32.170
+Les gens veulent un fichier ici et un autre identique là-bas.
+
+00:00:32.170 --> 00:00:36.670
+Le premier fichier reste où il est. C'est tout.
+
+00:00:36.670 --> 00:00:39.920
+Le nouveau flux crée un ticket Jira en convertissant un événement du presse-papiers
+
+00:00:39.920 --> 00:00:42.880
+en livrable cloud natif avec son propre backlog.
+
+00:00:42.880 --> 00:00:46.540
+Soumettre le ticket Jira l'achemine dans le circuit de gouvernance.
+
+00:00:46.540 --> 00:00:49.920
+La charge utile passe de soumission en attente à soumis en attente.
+
+00:00:49.920 --> 00:00:53.210
+Ensuite, on répartit la charge du ticket entre nos ressources.
+
+00:00:53.210 --> 00:00:56.420
+Il n'y a qu'une ressource, donc Jira l'attribue à Pinky.
+
+00:00:56.420 --> 00:00:59.330
+Donc moi, j'ai un ticket, et eux n'ont toujours pas de fichier ?
+
+00:00:59.330 --> 00:01:03.750
+Faisons un sondage. Quelle version les utilisateurs préféreraient-ils ?
+
+00:01:03.750 --> 00:01:08.830
+Copier-coller, ou Lancer une demande de duplication et Soumettre à l'examen d'emplacement ?
+
+00:01:08.830 --> 00:01:13.540
+Quatre pour copier-coller. Zéro pour la nouvelle version.
+
+00:01:13.540 --> 00:01:18.290
+Zéro voix. J'ouvrirais bien un ticket pour savoir où est passé son soutien,
+
+00:01:18.290 --> 00:01:21.170
+mais Pinky a déjà assez à faire.

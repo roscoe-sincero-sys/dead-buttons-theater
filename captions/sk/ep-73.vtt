@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Takto to bolo kedysi. Vyberiem tento súbor a kliknem na Kopírovať.
+
+00:00:07.170 --> 00:00:10.540
+Prejdem do priečinka, ktorý chcem, a kliknem na Prilepiť.
+
+00:00:10.540 --> 00:00:14.210
+Teraz je tu kópia a starý súbor je stále tam.
+
+00:00:14.210 --> 00:00:19.790
+Ten istý súbor, nový spôsob. Kliknem na Iniciovať žiadosť o duplikáciu.
+
+00:00:19.790 --> 00:00:25.330
+Vyberiem ten istý priečinok. Odoslať na kontrolu umiestnenia je sivé.
+
+00:00:25.330 --> 00:00:27.330
+Kópia sa tam nikdy nedostane.
+
+00:00:27.330 --> 00:00:32.170
+Ľudia chcú jeden súbor tu a druhý presne taký istý tam.
+
+00:00:32.170 --> 00:00:36.670
+Prvý súbor zostane, kde je. To je všetko.
+
+00:00:36.670 --> 00:00:39.920
+Nový proces vytvorí tiket v Jire tak, že udalosť schránky premení
+
+00:00:39.920 --> 00:00:42.880
+na cloudový výstup s vlastným backlogom.
+
+00:00:42.880 --> 00:00:46.540
+Odoslanie tiketu v Jire ho nasmeruje cez proces Riadenia.
+
+00:00:46.540 --> 00:00:49.920
+Dátový obsah prejde zo stavu čaká na odoslanie do stavu odoslané, čaká.
+
+00:00:49.920 --> 00:00:53.210
+Potom tiket rozložíme na naše zdroje.
+
+00:00:53.210 --> 00:00:56.420
+Je tu jeden zdroj, takže ho Jira priradí Pinkymu.
+
+00:00:56.420 --> 00:00:59.330
+Takže ja dostanem tiket a oni stále nedostanú súbor?
+
+00:00:59.330 --> 00:01:03.750
+Dajme o tom hlasovať. Ktorú verziu by používatelia uprednostnili?
+
+00:01:03.750 --> 00:01:08.830
+Kopírovať a prilepiť, alebo Iniciovať žiadosť o duplikáciu a Odoslať na kontrolu umiestnenia?
+
+00:01:08.830 --> 00:01:13.540
+Štyri za kopírovať a prilepiť. Nula za novú verziu.
+
+00:01:13.540 --> 00:01:18.290
+Nula hlasov. Založil by som tiket, aby som zistil, kam sa podela jej podpora,
+
+00:01:18.290 --> 00:01:21.170
+ale Pinky má dosť roboty.

@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, ho un annuncio importante.
+
+00:00:04.880 --> 00:00:06.250
+Oh, mamma.
+
+00:00:06.250 --> 00:00:11.500
+Tutti in muto. Voglio una registrazione pulita del momento in cui questo diventa un progetto.
+
+00:00:11.500 --> 00:00:15.620
+Oggi intraprendiamo una storica modernizzazione della tabella delle contee.
+
+00:00:15.620 --> 00:00:22.500
+Importeremo i dati delle contee dal censimento degli Stati Uniti e allineeremo ogni contea d'America al nostro database.
+
+00:00:22.500 --> 00:00:29.670
+C'è però una crisi. La nostra chiave primaria di tre caratteri può contenere solo mille righe univoche.
+
+00:00:29.670 --> 00:00:34.670
+Ce ne servono tremila. Duemila contee stanno per restare senza posto.
+
+00:00:34.670 --> 00:00:45.170
+Mille se usi solo cifre. Se ammetti lettere e numeri, tre caratteri danno 46.656 combinazioni.
+
+00:00:45.170 --> 00:00:49.960
+Da sviluppatrice full stack, lo so. Faremo delle modifiche.
+
+00:00:49.960 --> 00:00:54.290
+Terremo le ultime tre cifre del codice del censimento nel campo della chiave primaria.
+
+00:00:54.290 --> 00:01:00.620
+Le prime due cifre vanno nel campo dello stato. Ora due stati possono avere entrambi la contea 001.
+
+00:01:00.620 --> 00:01:08.460
+Quindi ogni volta che unite un'altra tabella a questa, fate corrispondere la chiave primaria e lo stato. Vi servono entrambi per sapere di quale contea si tratta.
+
+00:01:08.460 --> 00:01:15.330
+Poi mettiamo quelle stesse identiche tre cifre nel campo County. County e Primary Key avranno valori identici.
+
+00:01:15.330 --> 00:01:17.170
+Questo è lavoro full stack.
+
+00:01:17.170 --> 00:01:25.710
+Buone notizie. Abbiamo spostato i duplicati dalle righe alle colonne. I duplicati sono molto contenti dello spazio extra.
+
+00:01:25.710 --> 00:01:29.170
+Vorrei presentarvi tre sviluppatori che ci aiuteranno.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+E Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron e Stevie Wonder, voi sistemerete le stored procedure e le viste.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, tu sistemerai i report.
+
+00:01:41.880 --> 00:01:44.040
+È uno sforzo monumentale.
+
+00:01:44.040 --> 00:01:50.080
+Buona fortuna, nuovo team. Se trovate una join che ho scritto io, ditele che ho detto che un tempo era felice.
+
+00:01:50.080 --> 00:01:57.250
+Se comunque usiamo i valori del censimento come chiavi, perché non facciamo la chiave larga cinque caratteri?
+
+00:01:57.250 --> 00:02:06.420
+Un codice FIPS di contea include già le due cifre dello stato e le tre della contea. Teniamole tutte e cinque insieme.
+
+00:02:06.420 --> 00:02:15.790
+Così possiamo importare i codici completi e continuare a unire su un solo campo. Evitiamo di riscrivere ogni join per usare due campi.
+
+00:02:15.790 --> 00:02:23.040
+E sprecare questo grandioso progetto che ho ideato? Sono una sviluppatrice full stack. Ho già fatto tabelle e colonne.
+
+00:02:23.040 --> 00:02:32.670
+Sì, abbiamo visto la tabella da 800 colonne. Bellissimo lavoro. Nessuno la usa, il che è un'ottima notizia per la barra di scorrimento orizzontale.

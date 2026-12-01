@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+A fhoireann, tá fógra tábhachtach agam.
+
+00:00:04.880 --> 00:00:06.250
+Ó, a thiarcais.
+
+00:00:06.250 --> 00:00:11.500
+Gach duine ar balbh. Teastaíonn taifeadadh glan uaim den nóiméad a éiríonn sé seo ina thionscadal.
+
+00:00:11.500 --> 00:00:15.620
+Inniu, tugaimid faoi nuachóiriú stairiúil ar thábla na gcontaetha.
+
+00:00:15.620 --> 00:00:22.500
+Iompórtálfaimid sonraí contae ó Dhaonáireamh na Stát Aontaithe agus tabharfaimid gach contae i Meiriceá ar aon dul lenár mbunachar.
+
+00:00:22.500 --> 00:00:29.670
+Tá géarchéim ann, áfach. Ní féidir lenár bpríomheochair trí charachtar ach míle ró uathúil a choinneáil.
+
+00:00:29.670 --> 00:00:34.670
+Teastaíonn trí mhíle uainn. Tá dhá mhíle contae ar tí a bheith gan áit le dul.
+
+00:00:34.670 --> 00:00:45.170
+Míle má úsáideann tú digití amháin. Má cheadaíonn tú litreacha agus uimhreacha, tugann trí charachtar 46,656 teaglaim.
+
+00:00:45.170 --> 00:00:49.960
+Mar fhorbróir lánchruachta, tá a fhios agam é sin. Beimid ag déanamh athruithe.
+
+00:00:49.960 --> 00:00:54.290
+Coinneoimid na trí dhigit dheireanacha de chód an daonáirimh sa réimse príomheochrach.
+
+00:00:54.290 --> 00:01:00.620
+Téann an chéad dá dhigit i réimse an stáit. Anois is féidir contae 001 a bheith ag dhá stát.
+
+00:01:00.620 --> 00:01:08.460
+Mar sin gach uair a nascann tú tábla eile leis an gceann seo, meaitseáil an phríomheochair agus an stát. Beidh an dá cheann ag teastáil chun a rá cén contae atá i gceist.
+
+00:01:08.460 --> 00:01:15.330
+Ansin cuirimid na trí dhigit chéanna sin sa réimse County. Beidh luachanna comhionanna ag County agus Primary Key.
+
+00:01:15.330 --> 00:01:17.170
+Sin obair lánchruachta.
+
+00:01:17.170 --> 00:01:25.710
+Dea-scéal. Bhogamar na dúblaigh amach as na rónna agus isteach sna colúin. Tá na dúblaigh an-sásta leis an spás breise.
+
+00:01:25.710 --> 00:01:29.170
+Ba mhaith liom triúr forbróirí a chur in aithne daoibh a bheidh ag cabhrú linn.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Agus Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron, agus Stevie Wonder, deiseoidh sibhse na nósanna imeachta stóráilte agus na hamhairc.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, deiseoidh tusa na tuarascálacha.
+
+00:01:41.880 --> 00:01:44.040
+Is iarracht ollmhór í seo.
+
+00:01:44.040 --> 00:01:50.080
+Ádh mór, a fhoireann nua. Má aimsíonn sibh nasc a scríobh mise, abair leis go ndúirt mé go mbíodh sé sona tráth.
+
+00:01:50.080 --> 00:01:57.250
+Má táimid ag úsáid luachanna an daonáirimh mar eochracha ar aon nós, cén fáth nach ndéanaimid an eochair cúig charachtar ar leithead?
+
+00:01:57.250 --> 00:02:06.420
+Tá dhá dhigit an stáit agus trí dhigit an chontae i gcód FIPS contae cheana. Coinnigh na cúig cinn le chéile.
+
+00:02:06.420 --> 00:02:15.790
+Ansin is féidir linn na cóid iomlána a iompórtáil agus fós nascadh ar réimse amháin. Ní gá dúinn gach nasc a athscríobh chun dhá réimse a úsáid.
+
+00:02:15.790 --> 00:02:23.040
+Agus an scéim mhór seo a rinne mé a chur amú? Is forbróir lánchruachta mé. Rinne mé táblaí agus colúin cheana.
+
+00:02:23.040 --> 00:02:32.670
+Sea, chonaiceamar an tábla 800 colún. Obair álainn. Ní úsáideann aon duine é, rud atá ina dhea-scéal don bharra scrollaithe cothrománach.

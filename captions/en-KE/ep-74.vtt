@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+We're starting early today, at seven A.M., because Brain has an announcement.
+
+00:00:08.420 --> 00:00:13.580
+Is she quitting? Should we celebrate, or wait until it's in writing?
+
+00:00:13.580 --> 00:00:18.920
+First, meet Will, our new developer, and Valerie, his supervisor.
+
+00:00:18.920 --> 00:00:25.420
+Valerie's other employee, P-Sizzle, is out of the office today. He'll be back tomorrow.
+
+00:00:25.420 --> 00:00:30.000
+Yes. And whatever Brain's about to announce, I'm fully behind it.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle gets a stage name.
+
+00:00:32.380 --> 00:00:37.580
+Valerie gets advance clearance to agree. Strong onboarding so far.
+
+00:00:37.580 --> 00:00:44.960
+Today we launch a new, high-priority initiative to bring an entire generation of workplace safety data into the future.
+
+00:00:44.960 --> 00:00:48.920
+I'm allocating two days. Possibly one.
+
+00:00:48.920 --> 00:00:56.120
+Will, you'll migrate our OSHA data from a legacy Microsoft Access 1.0 database to SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+It uses a new technology called fuzzy string matching.
+
+00:00:59.380 --> 00:01:05.790
+Fuzzy matching. Finally, a database feature that understands Brain's requirements.
+
+00:01:05.790 --> 00:01:12.500
+Let me explain data migration. First, the legacy data needs to pass through a fuzzy reality layer.
+
+00:01:12.500 --> 00:01:16.790
+We preserve what happened by moving it into a place where it could have happened differently.
+
+00:01:16.790 --> 00:01:21.710
+Then we take all the names that might refer to the same place and give them a confidence score.
+
+00:01:21.710 --> 00:01:27.250
+A hundred percent means it's the same place. A hundred and ten means leadership agrees.
+
+00:01:27.250 --> 00:01:32.120
+If two matches tie, we use the one that appears first in our strategic priorities.
+
+00:01:32.120 --> 00:01:36.290
+The database calls that an index. I call it alignment.
+
+00:01:36.290 --> 00:01:39.290
+Missing rows go through approximate reconstruction.
+
+00:01:39.290 --> 00:01:44.620
+If we can't find the original incident, we create a match for the incident we would have found if it were there.
+
+00:01:44.620 --> 00:01:47.750
+We normalize the dates against the fiscal calendar.
+
+00:01:47.750 --> 00:01:53.080
+Any incident outside the reporting period is historically accurate, but operationally premature.
+
+00:01:53.080 --> 00:01:59.120
+Duplicate records are different. We retain one for the audit trail and one for the presentation.
+
+00:01:59.120 --> 00:02:03.420
+If the copies disagree, we classify them as two independent sources.
+
+00:02:03.420 --> 00:02:09.290
+We also built a rollback path. If the new version doesn't match the old data, we roll the old data forward
+
+00:02:09.290 --> 00:02:11.420
+until it agrees with the new version.
+
+00:02:11.420 --> 00:02:17.210
+For validation, we compare the migrated totals to the target totals we generated from the migration.
+
+00:02:17.210 --> 00:02:21.250
+The match rate is excellent, assuming nobody imports a second opinion.
+
+00:02:21.250 --> 00:02:25.170
+Anything that still fails a check becomes a documented exception.
+
+00:02:25.170 --> 00:02:31.460
+Once an exception is documented, it no longer counts as unexpected, and we can mark it as expected behavior.
+
+00:02:31.460 --> 00:02:34.420
+That's what we mean by creating a new baseline.
+
+00:02:34.420 --> 00:02:41.170
+We take the legacy facts, make them fuzzy, and promote the best-fitting version to production as the historical record.
+
+00:02:41.170 --> 00:02:49.880
+If two versions of reality qualify, we pick whichever has the smaller file size. That's compression, and it saves the auditors from opening both.
+
+00:02:49.880 --> 00:02:55.830
+By six thirty this morning, I'd already edited and modified Will's migration script twenty-eight times.
+
+00:02:55.830 --> 00:02:59.250
+I've added seventeen more changes since this meeting started.
+
+00:02:59.250 --> 00:03:00.670
+But I have not even started yet.
+
+00:03:00.670 --> 00:03:04.790
+I've never heard of Microsoft Access. I wasn't born yet.
+
+00:03:04.790 --> 00:03:10.670
+Welcome aboard, Will. Forty-five revisions before your first line.
+
+00:03:10.670 --> 00:03:14.420
+Around here, we call that a head start.

@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Zaczynamy dziś wcześnie, o siódmej rano, bo Brain ma ogłoszenie.
+
+00:00:08.420 --> 00:00:13.580
+Odchodzi? Świętujemy czy czekamy, aż będzie na piśmie?
+
+00:00:13.580 --> 00:00:18.920
+Najpierw poznajcie Willa, naszego nowego programistę, i Valerie, osobę, która nim kieruje.
+
+00:00:18.920 --> 00:00:25.420
+Drugi pracownik Valerie, P-Sizzle, jest dziś poza biurem. Wróci jutro.
+
+00:00:25.420 --> 00:00:30.000
+Tak. I cokolwiek Brain zaraz ogłosi, w pełni to popieram.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle ma pseudonim sceniczny.
+
+00:00:32.380 --> 00:00:37.580
+Valerie ma wcześniejszą zgodę na zgadzanie się. Mocny onboarding jak na razie.
+
+00:00:37.580 --> 00:00:44.960
+Dziś startujemy z nową, priorytetową inicjatywą, by przenieść w przyszłość całe pokolenie danych o bezpieczeństwie pracy.
+
+00:00:44.960 --> 00:00:48.920
+Przeznaczam na to dwa dni. Może jeden.
+
+00:00:48.920 --> 00:00:56.120
+Will, zmigrujesz nasze dane OSHA ze starej bazy Microsoft Access 1.0 do SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Używa się do tego nowej technologii zwanej rozmytym dopasowywaniem ciągów.
+
+00:00:59.380 --> 00:01:05.790
+Rozmyte dopasowanie. Wreszcie funkcja bazy danych, która rozumie wymagania Brain.
+
+00:01:05.790 --> 00:01:12.500
+Wyjaśnię migrację danych. Najpierw stare dane muszą przejść przez rozmytą warstwę rzeczywistości.
+
+00:01:12.500 --> 00:01:16.790
+Zachowujemy to, co się wydarzyło, przenosząc to w miejsce, gdzie mogło wydarzyć się inaczej.
+
+00:01:16.790 --> 00:01:21.710
+Potem bierzemy wszystkie nazwy, które mogą oznaczać to samo miejsce, i dajemy im wskaźnik pewności.
+
+00:01:21.710 --> 00:01:27.250
+Sto procent znaczy, że to samo miejsce. Sto dziesięć znaczy, że kierownictwo się zgadza.
+
+00:01:27.250 --> 00:01:32.120
+Jeśli dwa dopasowania remisują, bierzemy to, które jest pierwsze w naszych priorytetach strategicznych.
+
+00:01:32.120 --> 00:01:36.290
+Baza danych nazywa to indeksem. Ja nazywam to uzgodnieniem.
+
+00:01:36.290 --> 00:01:39.290
+Brakujące wiersze przechodzą przybliżoną rekonstrukcję.
+
+00:01:39.290 --> 00:01:44.620
+Jeśli nie znajdziemy pierwotnego zdarzenia, tworzymy dopasowanie do zdarzenia, które byśmy znaleźli, gdyby tam było.
+
+00:01:44.620 --> 00:01:47.750
+Normalizujemy daty według kalendarza budżetowego.
+
+00:01:47.750 --> 00:01:53.080
+Każde zdarzenie spoza okresu sprawozdawczego jest historycznie dokładne, ale operacyjnie przedwczesne.
+
+00:01:53.080 --> 00:01:59.120
+Duplikaty to co innego. Jeden zostawiamy do ścieżki audytu, a drugi do prezentacji.
+
+00:01:59.120 --> 00:02:03.420
+Jeśli kopie się różnią, klasyfikujemy je jako dwa niezależne źródła.
+
+00:02:03.420 --> 00:02:09.290
+Zbudowaliśmy też ścieżkę wycofania. Jeśli nowa wersja nie zgadza się ze starymi danymi, przesuwamy stare dane do przodu,
+
+00:02:09.290 --> 00:02:11.420
+aż zgodzą się z nową wersją.
+
+00:02:11.420 --> 00:02:17.210
+Do walidacji porównujemy zmigrowane sumy z sumami docelowymi, które wygenerowaliśmy z migracji.
+
+00:02:17.210 --> 00:02:21.250
+Wskaźnik dopasowania jest znakomity, o ile nikt nie zaimportuje drugiej opinii.
+
+00:02:21.250 --> 00:02:25.170
+Wszystko, co nadal nie przejdzie kontroli, staje się udokumentowanym wyjątkiem.
+
+00:02:25.170 --> 00:02:31.460
+Gdy wyjątek jest udokumentowany, przestaje być nieoczekiwany i możemy oznaczyć go jako oczekiwane zachowanie.
+
+00:02:31.460 --> 00:02:34.420
+To właśnie mamy na myśli, mówiąc o nowej linii bazowej.
+
+00:02:34.420 --> 00:02:41.170
+Bierzemy stare fakty, rozmywamy je i promujemy najlepiej pasującą wersję na produkcję jako zapis historyczny.
+
+00:02:41.170 --> 00:02:49.880
+Jeśli kwalifikują się dwie wersje rzeczywistości, wybieramy tę o mniejszym rozmiarze pliku. To kompresja, a audytorzy nie muszą otwierać obu.
+
+00:02:49.880 --> 00:02:55.830
+Do szóstej trzydzieści rano zdążyłam już dwadzieścia osiem razy edytować i zmieniać skrypt migracyjny Willa.
+
+00:02:55.830 --> 00:02:59.250
+Od początku tego spotkania dodałam siedemnaście kolejnych zmian.
+
+00:02:59.250 --> 00:03:00.670
+Ale ja jeszcze nawet nie zacząłem.
+
+00:03:00.670 --> 00:03:04.790
+Nigdy nie słyszałem o Microsoft Access. Nie było mnie jeszcze na świecie.
+
+00:03:04.790 --> 00:03:10.670
+Witaj na pokładzie, Will. Czterdzieści pięć poprawek przed twoją pierwszą linijką.
+
+00:03:10.670 --> 00:03:14.420
+U nas nazywa się to fory na starcie.

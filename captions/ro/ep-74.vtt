@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Începem devreme azi, la șapte dimineața, pentru că Brain are un anunț.
+
+00:00:08.420 --> 00:00:13.580
+Își dă demisia? Sărbătorim sau așteptăm să fie în scris?
+
+00:00:13.580 --> 00:00:18.920
+Mai întâi, faceți cunoștință cu Will, noul nostru programator, și cu Valerie, care îl coordonează.
+
+00:00:18.920 --> 00:00:25.420
+Celălalt angajat al lui Valerie, P-Sizzle, nu e azi la birou. Revine mâine.
+
+00:00:25.420 --> 00:00:30.000
+Da. Și orice ar urma să anunțe Brain, susțin pe deplin.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle are nume de scenă.
+
+00:00:32.380 --> 00:00:37.580
+Valerie are aprobare prealabilă să fie de acord. Integrare solidă până acum.
+
+00:00:37.580 --> 00:00:44.960
+Azi lansăm o nouă inițiativă prioritară ca să aducem în viitor o întreagă generație de date despre securitatea muncii.
+
+00:00:44.960 --> 00:00:48.920
+Aloc două zile. Poate una.
+
+00:00:48.920 --> 00:00:56.120
+Will, vei migra datele noastre OSHA dintr-o veche bază Microsoft Access 1.0 în SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Folosește o tehnologie nouă numită potrivire aproximativă a șirurilor.
+
+00:00:59.380 --> 00:01:05.790
+Potrivire aproximativă. În sfârșit, o funcție de bază de date care înțelege cerințele lui Brain.
+
+00:01:05.790 --> 00:01:12.500
+Să vă explic migrarea datelor. Mai întâi, datele vechi trebuie să treacă printr-un strat de realitate aproximativă.
+
+00:01:12.500 --> 00:01:16.790
+Păstrăm ce s-a întâmplat mutându-l într-un loc unde s-ar fi putut întâmpla altfel.
+
+00:01:16.790 --> 00:01:21.710
+Apoi luăm toate numele care s-ar putea referi la același loc și le dăm un scor de încredere.
+
+00:01:21.710 --> 00:01:27.250
+O sută la sută înseamnă același loc. O sută zece înseamnă că și conducerea e de acord.
+
+00:01:27.250 --> 00:01:32.120
+Dacă două potriviri sunt la egalitate, o folosim pe cea care apare prima în prioritățile noastre strategice.
+
+00:01:32.120 --> 00:01:36.290
+Baza de date numește asta index. Eu îi spun aliniere.
+
+00:01:36.290 --> 00:01:39.290
+Rândurile lipsă trec printr-o reconstrucție aproximativă.
+
+00:01:39.290 --> 00:01:44.620
+Dacă nu găsim incidentul original, creăm o potrivire pentru incidentul pe care l-am fi găsit dacă ar fi fost acolo.
+
+00:01:44.620 --> 00:01:47.750
+Normalizăm datele după calendarul fiscal.
+
+00:01:47.750 --> 00:01:53.080
+Orice incident din afara perioadei de raportare e exact din punct de vedere istoric, dar prematur din punct de vedere operațional.
+
+00:01:53.080 --> 00:01:59.120
+Înregistrările duplicate sunt altceva. Păstrăm una pentru pista de audit și una pentru prezentare.
+
+00:01:59.120 --> 00:02:03.420
+Dacă copiile nu concordă, le clasificăm drept două surse independente.
+
+00:02:03.420 --> 00:02:09.290
+Am construit și o cale de rollback. Dacă versiunea nouă nu se potrivește cu datele vechi, împingem datele vechi înainte
+
+00:02:09.290 --> 00:02:11.420
+până când concordă cu versiunea nouă.
+
+00:02:11.420 --> 00:02:17.210
+Pentru validare, comparăm totalurile migrate cu totalurile țintă pe care le-am generat din migrare.
+
+00:02:17.210 --> 00:02:21.250
+Rata de potrivire e excelentă, cu condiția ca nimeni să nu importe o a doua opinie.
+
+00:02:21.250 --> 00:02:25.170
+Tot ce încă pică o verificare devine o excepție documentată.
+
+00:02:25.170 --> 00:02:31.460
+Odată documentată, o excepție nu mai e considerată neașteptată și o putem marca drept comportament așteptat.
+
+00:02:31.460 --> 00:02:34.420
+Asta înțelegem prin crearea unei noi linii de bază.
+
+00:02:34.420 --> 00:02:41.170
+Luăm faptele vechi, le facem aproximative și promovăm în producție versiunea care se potrivește cel mai bine, ca înregistrare istorică.
+
+00:02:41.170 --> 00:02:49.880
+Dacă se califică două versiuni ale realității, o alegem pe cea cu fișierul mai mic. Asta e compresie și îi scutește pe auditori să le deschidă pe amândouă.
+
+00:02:49.880 --> 00:02:55.830
+Până la șase și jumătate dimineața, editasem și modificasem deja scriptul de migrare al lui Will de douăzeci și opt de ori.
+
+00:02:55.830 --> 00:02:59.250
+Am mai adăugat șaptesprezece modificări de când a început ședința asta.
+
+00:02:59.250 --> 00:03:00.670
+Dar eu încă n-am început.
+
+00:03:00.670 --> 00:03:04.790
+N-am auzit niciodată de Microsoft Access. Nu mă născusem încă.
+
+00:03:04.790 --> 00:03:10.670
+Bun venit la bord, Will. Patruzeci și cinci de revizii înainte de primul tău rând.
+
+00:03:10.670 --> 00:03:14.420
+Pe aici, asta se numește un avans.

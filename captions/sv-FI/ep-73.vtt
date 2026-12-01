@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Här är det gamla sättet. Jag väljer den här filen och klickar på Kopiera.
+
+00:00:07.170 --> 00:00:10.540
+Jag går till mappen jag vill ha och klickar på Klistra in.
+
+00:00:10.540 --> 00:00:14.210
+Nu finns det en kopia här och den gamla filen finns kvar där.
+
+00:00:14.210 --> 00:00:19.790
+Samma fil, nytt sätt. Jag klickar på Initiera dupliceringsbegäran.
+
+00:00:19.790 --> 00:00:25.330
+Jag väljer samma mapp. Skicka till placeringsgranskning är grå.
+
+00:00:25.330 --> 00:00:27.330
+Kopian kommer aldrig fram.
+
+00:00:27.330 --> 00:00:32.170
+Folk vill ha en fil här och en precis likadan där borta.
+
+00:00:32.170 --> 00:00:36.670
+Den första filen stannar där den är. Det är allt.
+
+00:00:36.670 --> 00:00:39.920
+Det nya arbetsflödet skapar ett Jira-ärende genom att omvandla en urklippshändelse
+
+00:00:39.920 --> 00:00:42.880
+till en molnbaserad leverans med egen backlogg.
+
+00:00:42.880 --> 00:00:46.540
+När Jira-ärendet skickas in går det genom styrningsflödet.
+
+00:00:46.540 --> 00:00:49.920
+Nyttolasten går från väntar på inlämning till inlämnad, väntar.
+
+00:00:49.920 --> 00:00:53.210
+Sedan lastbalanserar vi ärendet över våra resurser.
+
+00:00:53.210 --> 00:00:56.420
+Det finns en resurs, så Jira tilldelar det till Pinky.
+
+00:00:56.420 --> 00:00:59.330
+Så jag får ett ärende och de får fortfarande ingen fil?
+
+00:00:59.330 --> 00:01:03.750
+Låt oss ta en omröstning. Vilken version skulle användarna föredra?
+
+00:01:03.750 --> 00:01:08.830
+Kopiera och klistra in, eller Initiera dupliceringsbegäran och Skicka till placeringsgranskning?
+
+00:01:08.830 --> 00:01:13.540
+Fyra för kopiera och klistra in. Noll för den nya versionen.
+
+00:01:13.540 --> 00:01:18.290
+Noll röster. Jag skulle öppna ett ärende för att ta reda på vart stödet tog vägen,
+
+00:01:18.290 --> 00:01:21.170
+men Pinky har nog att göra.

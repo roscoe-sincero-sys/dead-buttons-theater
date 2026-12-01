@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Team, ich habe eine wichtige Ankündigung.
+
+00:00:04.880 --> 00:00:06.250
+Oh, Mann.
+
+00:00:06.250 --> 00:00:11.500
+Alle stummschalten. Ich will eine saubere Aufnahme von dem Moment, in dem das zum Projekt wird.
+
+00:00:11.500 --> 00:00:15.620
+Heute nehmen wir eine historische Modernisierung der County-Tabelle in Angriff.
+
+00:00:15.620 --> 00:00:22.500
+Wir importieren County-Daten aus der US-Volkszählung und bringen jedes County in Amerika in Einklang mit unserer Datenbank.
+
+00:00:22.500 --> 00:00:29.670
+Es gibt jedoch eine Krise. Unser dreistelliger Primärschlüssel fasst nur tausend eindeutige Zeilen.
+
+00:00:29.670 --> 00:00:34.670
+Wir brauchen dreitausend. Zweitausend Countys stehen gleich ohne Platz da.
+
+00:00:34.670 --> 00:00:45.170
+Tausend, wenn man nur Ziffern nimmt. Wenn man Buchstaben und Zahlen erlaubt, ergeben drei Zeichen 46.656 Kombinationen.
+
+00:00:45.170 --> 00:00:49.960
+Als Full-Stack-Entwicklerin weiß ich das. Wir werden Änderungen vornehmen.
+
+00:00:49.960 --> 00:00:54.290
+Wir behalten die letzten drei Ziffern des Census-Codes im Primärschlüsselfeld.
+
+00:00:54.290 --> 00:01:00.620
+Die ersten zwei Ziffern kommen ins Bundesstaatfeld. Jetzt können zwei Staaten beide County 001 haben.
+
+00:01:00.620 --> 00:01:08.460
+Jedes Mal, wenn ihr eine andere Tabelle mit dieser verknüpft, müsst ihr also Primärschlüssel und Bundesstaat abgleichen. Ihr braucht beides, um zu sagen, welches County gemeint ist.
+
+00:01:08.460 --> 00:01:15.330
+Dann tragen wir genau dieselben drei Ziffern ins Feld County ein. County und Primary Key haben identische Werte.
+
+00:01:15.330 --> 00:01:17.170
+Das ist Full-Stack-Arbeit.
+
+00:01:17.170 --> 00:01:25.710
+Gute Nachricht. Wir haben die Duplikate aus den Zeilen in die Spalten verschoben. Die Duplikate sind sehr zufrieden mit dem zusätzlichen Platz.
+
+00:01:25.710 --> 00:01:29.170
+Ich möchte euch drei Entwickler vorstellen, die uns helfen werden.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Und Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron und Stevie Wonder, ihr korrigiert die Stored Procedures und Views.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, du korrigierst die Berichte.
+
+00:01:41.880 --> 00:01:44.040
+Das ist ein monumentaler Kraftakt.
+
+00:01:44.040 --> 00:01:50.080
+Viel Glück, neues Team. Wenn ihr einen Join findet, den ich geschrieben habe, sagt ihm, ich hätte gesagt, er war mal glücklich.
+
+00:01:50.080 --> 00:01:57.250
+Wenn wir die Census-Werte sowieso als Schlüssel nehmen, warum machen wir den Schlüssel nicht fünf Zeichen breit?
+
+00:01:57.250 --> 00:02:06.420
+Ein County-FIPS-Code enthält schon die zwei Ziffern des Bundesstaats und die drei des Countys. Lasst einfach alle fünf zusammen.
+
+00:02:06.420 --> 00:02:15.790
+Dann können wir die vollständigen Codes importieren und trotzdem über ein Feld verknüpfen. Wir müssen nicht jeden Join auf zwei Felder umschreiben.
+
+00:02:15.790 --> 00:02:23.040
+Und diesen großartigen Plan verschwenden, den ich gemacht habe? Ich bin Full-Stack-Entwicklerin. Ich habe schon Tabellen und Spalten angelegt.
+
+00:02:23.040 --> 00:02:32.670
+Ja, wir haben die Tabelle mit 800 Spalten gesehen. Wunderschöne Arbeit. Niemand benutzt sie, was eine tolle Nachricht für die horizontale Bildlaufleiste ist.

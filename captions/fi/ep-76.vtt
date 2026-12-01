@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Tiimi, minulla on tärkeä ilmoitus.
+
+00:00:04.880 --> 00:00:06.250
+Voi ei.
+
+00:00:06.250 --> 00:00:11.500
+Kaikki mykistykselle. Haluan puhtaan tallenteen hetkestä, jolloin tästä tulee projekti.
+
+00:00:11.500 --> 00:00:15.620
+Tänään aloitamme piirikuntataulun historiallisen modernisoinnin.
+
+00:00:15.620 --> 00:00:22.500
+Tuomme piirikuntadataa Yhdysvaltain väestönlaskennasta ja sovitamme jokaisen Amerikan piirikunnan tietokantaamme.
+
+00:00:22.500 --> 00:00:29.670
+On kuitenkin kriisi. Kolmen merkin pääavaimeemme mahtuu vain tuhat yksilöllistä riviä.
+
+00:00:29.670 --> 00:00:34.670
+Tarvitsemme kolmetuhatta. Kahdeltatuhannelta piirikunnalta on loppumassa paikka.
+
+00:00:34.670 --> 00:00:45.170
+Tuhat, jos käytät vain numeroita. Jos sallit kirjaimet ja numerot, kolmella merkillä saat 46 656 yhdistelmää.
+
+00:00:45.170 --> 00:00:49.960
+Full stack -kehittäjänä tiedän sen. Teemme muutoksia.
+
+00:00:49.960 --> 00:00:54.290
+Pidämme väestönlaskentakoodin kolme viimeistä numeroa pääavainkentässä.
+
+00:00:54.290 --> 00:01:00.620
+Kaksi ensimmäistä numeroa menevät osavaltiokenttään. Nyt kahdella osavaltiolla voi molemmilla olla piirikunta 001.
+
+00:01:00.620 --> 00:01:08.460
+Joten aina kun liität toisen taulun tähän, täsmää pääavain ja osavaltio. Tarvitset molemmat kertoaksesi, mitä piirikuntaa tarkoitat.
+
+00:01:08.460 --> 00:01:15.330
+Sitten laitamme täsmälleen samat kolme numeroa County-kenttään. Countylla ja Primary Keyllä on identtiset arvot.
+
+00:01:15.330 --> 00:01:17.170
+Se on full stack -työtä.
+
+00:01:17.170 --> 00:01:25.710
+Hyviä uutisia. Siirsimme kaksoiskappaleet riveiltä sarakkeisiin. Kaksoiskappaleet ovat todella tyytyväisiä lisätilaan.
+
+00:01:25.710 --> 00:01:29.170
+Haluan esitellä kolme kehittäjää, jotka auttavat meitä.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Ja Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron ja Stevie Wonder, te korjaatte tallennetut proseduurit ja näkymät.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, sinä korjaat raportit.
+
+00:01:41.880 --> 00:01:44.040
+Tämä on monumentaalinen ponnistus.
+
+00:01:44.040 --> 00:01:50.080
+Onnea, uusi tiimi. Jos löydätte kirjoittamani joinin, kertokaa sille, että sanoin sen olleen ennen onnellinen.
+
+00:01:50.080 --> 00:01:57.250
+Jos käytämme väestönlaskennan arvoja avaimina joka tapauksessa, miksi emme tee avaimesta viiden merkin levyistä?
+
+00:01:57.250 --> 00:02:06.420
+Piirikunnan FIPS-koodi sisältää jo osavaltion kaksi numeroa ja piirikunnan kolme numeroa. Pitäkää vain kaikki viisi yhdessä.
+
+00:02:06.420 --> 00:02:15.790
+Silloin voimme tuoda täydet koodit ja silti liittää yhdellä kentällä. Säästymme kirjoittamasta jokaista joinia uudelleen kahdelle kentälle.
+
+00:02:15.790 --> 00:02:23.040
+Ja hukata tämän suurenmoisen suunnitelman, jonka tein? Olen full stack -kehittäjä. Olen tehnyt tauluja ja sarakkeita ennenkin.
+
+00:02:23.040 --> 00:02:32.670
+Niin, näimme 800 sarakkeen taulun. Kaunista työtä. Kukaan ei käytä sitä, mikä on loistava uutinen vaakavierityspalkille.

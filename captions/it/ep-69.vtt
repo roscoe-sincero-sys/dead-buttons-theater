@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Ci sono. Ho aperti i due casi di test.
+
+00:00:06.380 --> 00:00:09.080
+Ho rilasciato l'hotfix a mezzanotte.
+
+00:00:09.080 --> 00:00:12.420
+Ho scritto a tutti i dirigenti per dire che l'avevo rilasciato.
+
+00:00:12.420 --> 00:00:17.290
+Dovrebbe essere una correzione facile. Ruchie l'ha spiegata perfettamente.
+
+00:00:17.290 --> 00:00:19.960
+Lo capirebbe un bambino di cinque anni.
+
+00:00:19.960 --> 00:00:23.330
+Forse dovevamo metterne uno nella lista di distribuzione.
+
+00:00:23.330 --> 00:00:25.540
+L'hotfix non ha funzionato.
+
+00:00:25.540 --> 00:00:27.790
+Vi spiego cosa ho fatto.
+
+00:00:27.790 --> 00:00:30.120
+Prima ho reidratato il service mesh sull'edge
+
+00:00:30.120 --> 00:00:33.380
+così il container poteva negoziare la propria definizione di uptime.
+
+00:00:33.380 --> 00:00:35.420
+Poi ho messo Kubernetes a capo della cache
+
+00:00:35.420 --> 00:00:38.420
+e ho reso la cache il sistema di riferimento di Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Ho spostato l'event bus su una coda di messaggi serverless.
+
+00:00:41.540 --> 00:00:45.170
+La coda non aveva messaggi, quindi l'ho scalata orizzontalmente.
+
+00:00:45.170 --> 00:00:49.250
+Dopo, ho attivato il tracciamento distribuito su tutto il data lake.
+
+00:00:49.250 --> 00:00:53.620
+Riportava allo stesso lago, esattamente ciò che vogliamo in un circuito chiuso.
+
+00:00:53.620 --> 00:00:57.040
+Ho considerato lo zero trust per il livello di osservabilità.
+
+00:00:57.040 --> 00:01:01.540
+Ma se ci fidiamo zero per cento, non possiamo usare la dashboard per dimostrare che funziona.
+
+00:01:01.540 --> 00:01:04.540
+Ho anche disaccoppiato il front end dal back end.
+
+00:01:04.540 --> 00:01:09.000
+Ora entrambe le estremità possono consegnare in modo indipendente. Questo è lavoro full stack.
+
+00:01:09.000 --> 00:01:11.830
+Dal punto di vista degli stakeholder, ho condiviso il rollback
+
+00:01:11.830 --> 00:01:15.000
+e ho ottenuto l'adesione di tutti quelli della mail che non hanno risposto.
+
+00:01:15.000 --> 00:01:16.750
+Poi ho messo offline i frutti a portata di mano
+
+00:01:16.750 --> 00:01:19.250
+così possiamo riprenderli e sfruttarli su larga scala.
+
+00:01:19.250 --> 00:01:21.540
+Abbiamo fatto shift left sulla roadmap.
+
+00:01:21.540 --> 00:01:25.790
+Ci ha messi nella corsia sbagliata, quindi ho fissato una sessione separata per spostare la roadmap.
+
+00:01:25.790 --> 00:01:28.620
+Ho mappato il flusso di valore sulla nostra stella polare.
+
+00:01:28.620 --> 00:01:32.750
+La stella polare non ha ancora approvato, ma è all'ordine del giorno del comitato direttivo.
+
+00:01:32.750 --> 00:01:36.460
+Ho anche mandato una sintesi della sintesi per la direzione.
+
+00:01:36.460 --> 00:01:40.790
+Così la dirigenza aveva un'unica fonte da inoltrare in due formati diversi.
+
+00:01:40.790 --> 00:01:45.500
+Sul fronte pubblico, ho aperto una consultazione pubblica sul flusso di lavoro interno.
+
+00:01:45.500 --> 00:01:48.500
+Aspettiamo indicazioni sul fatto che debba essere pubblico.
+
+00:01:48.500 --> 00:01:52.710
+Ho confrontato il testo degli stanziamenti con il piano di conservazione dei documenti.
+
+00:01:52.710 --> 00:01:56.790
+Seguono esercizi finanziari diversi, quindi ho fatto escalation a chi gestisce il calendario.
+
+00:01:56.790 --> 00:02:00.170
+C'è anche il protocollo d'intesa tra agenzie.
+
+00:02:00.170 --> 00:02:04.540
+Alla riunione c'è una sola agenzia, quindi l'ho redatto da noi a noi stessi.
+
+00:02:04.540 --> 00:02:09.080
+Ho messo la bozza nella pipeline di governance in attesa di una decisione sulla competenza.
+
+00:02:09.080 --> 00:02:12.210
+La Governance me l'ha rimandata per una revisione indipendente.
+
+00:02:12.210 --> 00:02:15.540
+Infine, ho presentato una deroga provvisoria per la deroga.
+
+00:02:15.540 --> 00:02:19.120
+Così possiamo procedere con la revisione per stabilire se possiamo iniziare la revisione.
+
+00:02:19.120 --> 00:02:24.210
+E dopo tutto questo, Ruchie, la colpa è tua perché la spiegazione non era chiara.

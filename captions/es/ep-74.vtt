@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.420
+Hoy empezamos temprano, a las siete de la mañana, porque Brain tiene un anuncio.
+
+00:00:08.420 --> 00:00:13.580
+¿Se va? ¿Lo celebramos o esperamos a que esté por escrito?
+
+00:00:13.580 --> 00:00:18.920
+Primero, os presento a Will, nuestro nuevo desarrollador, y a Valerie, que lo supervisa.
+
+00:00:18.920 --> 00:00:25.420
+El otro empleado de Valerie, P-Sizzle, no está hoy en la oficina. Vuelve mañana.
+
+00:00:25.420 --> 00:00:30.000
+Sí. Y sea lo que sea que vaya a anunciar Brain, lo apoyo totalmente.
+
+00:00:30.000 --> 00:00:32.380
+P-Sizzle tiene nombre artístico.
+
+00:00:32.380 --> 00:00:37.580
+Valerie tiene autorización previa para estar de acuerdo. Una incorporación sólida hasta ahora.
+
+00:00:37.580 --> 00:00:44.960
+Hoy lanzamos una nueva iniciativa de alta prioridad para llevar al futuro a toda una generación de datos de seguridad laboral.
+
+00:00:44.960 --> 00:00:48.920
+Le asigno dos días. Quizá uno.
+
+00:00:48.920 --> 00:00:56.120
+Will, migrarás nuestros datos de OSHA desde una antigua base de datos de Microsoft Access 1.0 a SQL Server 2025.
+
+00:00:56.120 --> 00:00:59.380
+Usa una nueva tecnología llamada coincidencia difusa de cadenas.
+
+00:00:59.380 --> 00:01:05.790
+Coincidencia difusa. Por fin, una función de base de datos que entiende los requisitos de Brain.
+
+00:01:05.790 --> 00:01:12.500
+Os explico la migración de datos. Primero, los datos heredados tienen que pasar por una capa de realidad difusa.
+
+00:01:12.500 --> 00:01:16.790
+Preservamos lo que ocurrió trasladándolo a un lugar donde podría haber ocurrido de otra manera.
+
+00:01:16.790 --> 00:01:21.710
+Luego tomamos todos los nombres que podrían referirse al mismo lugar y les damos una puntuación de confianza.
+
+00:01:21.710 --> 00:01:27.250
+Cien por cien significa que es el mismo lugar. Ciento diez significa que la dirección está de acuerdo.
+
+00:01:27.250 --> 00:01:32.120
+Si dos coincidencias empatan, usamos la que aparece primero en nuestras prioridades estratégicas.
+
+00:01:32.120 --> 00:01:36.290
+La base de datos lo llama índice. Yo lo llamo alineamiento.
+
+00:01:36.290 --> 00:01:39.290
+Las filas que faltan pasan por una reconstrucción aproximada.
+
+00:01:39.290 --> 00:01:44.620
+Si no encontramos el incidente original, creamos una coincidencia para el incidente que habríamos encontrado si estuviera ahí.
+
+00:01:44.620 --> 00:01:47.750
+Normalizamos las fechas según el calendario fiscal.
+
+00:01:47.750 --> 00:01:53.080
+Cualquier incidente fuera del periodo de informe es históricamente exacto, pero operativamente prematuro.
+
+00:01:53.080 --> 00:01:59.120
+Los registros duplicados son distintos. Conservamos uno para la pista de auditoría y otro para la presentación.
+
+00:01:59.120 --> 00:02:03.420
+Si las copias no coinciden, las clasificamos como dos fuentes independientes.
+
+00:02:03.420 --> 00:02:09.290
+También creamos una ruta de reversión. Si la versión nueva no coincide con los datos antiguos, llevamos los datos antiguos hacia delante
+
+00:02:09.290 --> 00:02:11.420
+hasta que coincidan con la versión nueva.
+
+00:02:11.420 --> 00:02:17.210
+Para validar, comparamos los totales migrados con los totales objetivo que generamos a partir de la migración.
+
+00:02:17.210 --> 00:02:21.250
+La tasa de coincidencia es excelente, siempre que nadie importe una segunda opinión.
+
+00:02:21.250 --> 00:02:25.170
+Todo lo que aún falle una comprobación se convierte en una excepción documentada.
+
+00:02:25.170 --> 00:02:31.460
+Una vez documentada, la excepción ya no cuenta como inesperada, y podemos marcarla como comportamiento esperado.
+
+00:02:31.460 --> 00:02:34.420
+Eso es lo que queremos decir con crear una nueva línea base.
+
+00:02:34.420 --> 00:02:41.170
+Tomamos los hechos heredados, los volvemos difusos y pasamos a producción la versión que mejor encaja como registro histórico.
+
+00:02:41.170 --> 00:02:49.880
+Si dos versiones de la realidad cumplen los requisitos, elegimos la que pese menos. Eso es compresión, y evita que los auditores tengan que abrir ambas.
+
+00:02:49.880 --> 00:02:55.830
+A las seis y media de esta mañana ya había editado y modificado el script de migración de Will veintiocho veces.
+
+00:02:55.830 --> 00:02:59.250
+He añadido diecisiete cambios más desde que empezó esta reunión.
+
+00:02:59.250 --> 00:03:00.670
+Pero si aún no he empezado.
+
+00:03:00.670 --> 00:03:04.790
+Nunca he oído hablar de Microsoft Access. Aún no había nacido.
+
+00:03:04.790 --> 00:03:10.670
+Bienvenido a bordo, Will. Cuarenta y cinco revisiones antes de tu primera línea.
+
+00:03:10.670 --> 00:03:14.420
+Aquí lo llamamos ventaja inicial.

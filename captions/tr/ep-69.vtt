@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Buradayım. İki test senaryosunu da açtım.
+
+00:00:06.380 --> 00:00:09.080
+Acil düzeltmeyi gece yarısı yayına aldım.
+
+00:00:09.080 --> 00:00:12.420
+Tüm yöneticilere yayına aldığımı e-postayla bildirdim.
+
+00:00:12.420 --> 00:00:17.290
+Kolay bir düzeltme olmalı. Ruchie mükemmel anlattı.
+
+00:00:17.290 --> 00:00:19.960
+Beş yaşındaki bir çocuk bile anlar.
+
+00:00:19.960 --> 00:00:23.330
+Dağıtım listesine bir tane koymalıydık galiba.
+
+00:00:23.330 --> 00:00:25.540
+Acil düzeltme işe yaramadı.
+
+00:00:25.540 --> 00:00:27.790
+Ne yaptığımı anlatayım.
+
+00:00:27.790 --> 00:00:30.120
+Önce, uçtaki servis ağını yeniden nemlendirdim
+
+00:00:30.120 --> 00:00:33.380
+ki konteyner kendi çalışma süresi tanımını kendisi müzakere edebilsin.
+
+00:00:33.380 --> 00:00:35.420
+Sonra önbelleği Kubernetes'e devrettim
+
+00:00:35.420 --> 00:00:38.420
+ve önbelleği Kubernetes'in kayıt sistemi yaptım.
+
+00:00:38.420 --> 00:00:41.540
+Olay veriyolunu sunucusuz bir mesaj kuyruğuna taşıdım.
+
+00:00:41.540 --> 00:00:45.170
+Kuyrukta hiç mesaj yoktu, ben de yatay ölçeklendirdim.
+
+00:00:45.170 --> 00:00:49.250
+Ondan sonra tüm veri gölünde dağıtık izlemeyi açtım.
+
+00:00:49.250 --> 00:00:53.620
+İz aynı göle çıktı; kapalı döngüde tam istediğimiz şey.
+
+00:00:53.620 --> 00:00:57.040
+Gözlemlenebilirlik katmanı için sıfır güveni düşündüm.
+
+00:00:57.040 --> 00:01:01.540
+Ama ona yüzde sıfır güvenirsek, çalıştığını gösterge paneliyle kanıtlayamayız.
+
+00:01:01.540 --> 00:01:04.540
+Ön yüzü arka yüzden de ayırdım.
+
+00:01:04.540 --> 00:01:09.000
+Artık iki uç da bağımsız teslim edebilir. Bu, full-stack iştir.
+
+00:01:09.000 --> 00:01:11.830
+Paydaş perspektifinden geri almayı herkese duyurdum
+
+00:01:11.830 --> 00:01:15.000
+ve e-postada yanıt vermeyen herkesten destek aldım.
+
+00:01:15.000 --> 00:01:16.750
+Sonra kolay kazanımları çevrimdışı yaptım
+
+00:01:16.750 --> 00:01:19.250
+ki sonra dönüp ölçekte değerlendirebilelim.
+
+00:01:19.250 --> 00:01:21.540
+Yol haritasında sola kaydık.
+
+00:01:21.540 --> 00:01:25.790
+Bu bizi yanlış kulvara soktu, ben de yol haritasını taşımak için ayrı bir oturum planladım.
+
+00:01:25.790 --> 00:01:28.620
+Değer akışını kutup yıldızımıza eşledim.
+
+00:01:28.620 --> 00:01:32.750
+Kutup yıldızı henüz onaylamadı ama yönlendirme komitesinin gündeminde.
+
+00:01:32.750 --> 00:01:36.460
+Yönetici özetinin yönetici özetini de gönderdim.
+
+00:01:36.460 --> 00:01:40.790
+Bu, liderliğe iki farklı formatta iletebilecekleri tek bir kaynak verdi.
+
+00:01:40.790 --> 00:01:45.500
+Kamu tarafında, iç iş akışı için kamuoyu görüşü dönemi açtım.
+
+00:01:45.500 --> 00:01:48.500
+Kamuya açık olup olmaması gerektiği konusunda yönlendirme bekliyoruz.
+
+00:01:48.500 --> 00:01:52.710
+Ödenek metnini kayıt saklama takvimiyle karşılaştırdım.
+
+00:01:52.710 --> 00:01:56.790
+Farklı mali yıllara bağlılar, ben de takvim sahibine ilettim.
+
+00:01:56.790 --> 00:02:00.170
+Bir de kurumlar arası mutabakat zaptı var.
+
+00:02:00.170 --> 00:02:04.540
+Toplantıda tek bir kurum var, ben de bizden kendimize yazdım.
+
+00:02:04.540 --> 00:02:09.080
+Yetki belirlenene kadar taslağı yönetişim hattına koydum.
+
+00:02:09.080 --> 00:02:12.210
+Yönetişim bağımsız inceleme için bana geri yolladı.
+
+00:02:12.210 --> 00:02:15.540
+Son olarak, muafiyet için geçici bir muafiyet başvurusu yaptım.
+
+00:02:15.540 --> 00:02:19.120
+Bu sayede incelemeye başlayıp başlayamayacağımızın incelemesine devam edebiliyoruz.
+
+00:02:19.120 --> 00:02:24.210
+Ve tüm bunlardan sonra Ruchie, net olmadığın için bu senin suçun.

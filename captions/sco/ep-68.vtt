@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.920
+Ruchie fae Quality Assurance testit the new minutes screen.
+
+00:00:05.920 --> 00:00:10.120
+A tried baith buttons. Here's whit they should dae.
+
+00:00:10.120 --> 00:00:13.620
+If the notes are richt, click Approve as written.
+
+00:00:13.620 --> 00:00:16.000
+Save the notes an shaw Approved.
+
+00:00:16.000 --> 00:00:19.960
+If the notes need fixin, click Return tae chynges.
+
+00:00:19.960 --> 00:00:23.330
+Send them back tae Harry sae he can fix them.
+
+00:00:23.330 --> 00:00:27.500
+The first button is grey. The seicont ane keeps me here.
+
+00:00:27.500 --> 00:00:31.500
+Let the body that checks the notes click the first button.
+
+00:00:31.500 --> 00:00:34.620
+Mak the seicont ane open Harry's draft.
+
+00:00:34.620 --> 00:00:39.330
+When we test again, we should see Approved or see Harry's draft.
+
+00:00:39.330 --> 00:00:43.960
+Aye. Click the button an see if it dis its job.
+
+00:00:43.960 --> 00:00:47.120
+A'll write that doon. Wha's fixin it?
+
+00:00:47.120 --> 00:00:49.420
+A'll dae a hotfix.

@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.880
+Pasukan, saya ada pengumuman penting.
+
+00:00:04.880 --> 00:00:06.250
+Alamak.
+
+00:00:06.250 --> 00:00:11.500
+Semua senyapkan mikrofon. Saya nak rakaman jelas saat ini jadi projek.
+
+00:00:11.500 --> 00:00:15.620
+Hari ini, kita mulakan pemodenan bersejarah jadual daerah.
+
+00:00:15.620 --> 00:00:22.500
+Kita akan import data daerah daripada Bancian Amerika Syarikat dan selaraskan setiap daerah di Amerika dengan pangkalan data kita.
+
+00:00:22.500 --> 00:00:29.670
+Namun, ada krisis. Kunci utama tiga aksara kita cuma boleh muat seribu baris unik.
+
+00:00:29.670 --> 00:00:34.670
+Kita perlukan tiga ribu. Dua ribu daerah akan hilang tempat.
+
+00:00:34.670 --> 00:00:45.170
+Seribu kalau guna digit sahaja. Kalau benarkan huruf dan nombor, tiga aksara beri 46,656 gabungan.
+
+00:00:45.170 --> 00:00:49.960
+Sebagai pembangun full stack, saya tahu itu. Kita akan buat perubahan.
+
+00:00:49.960 --> 00:00:54.290
+Kita simpan tiga digit terakhir kod Bancian dalam medan kunci utama.
+
+00:00:54.290 --> 00:01:00.620
+Dua digit pertama masuk medan negeri. Sekarang dua negeri boleh sama-sama ada daerah 001.
+
+00:01:00.620 --> 00:01:08.460
+Jadi setiap kali awak join jadual lain dengan jadual ini, padankan kunci utama dan negeri. Awak perlukan kedua-duanya untuk tahu daerah mana yang dimaksudkan.
+
+00:01:08.460 --> 00:01:15.330
+Kemudian kita letak tiga digit yang sama itu dalam medan County. County dan Primary Key akan ada nilai yang sama.
+
+00:01:15.330 --> 00:01:17.170
+Itulah kerja full stack.
+
+00:01:17.170 --> 00:01:25.710
+Berita baik. Kita dah pindahkan pendua keluar dari baris ke dalam lajur. Pendua sangat gembira dengan ruang tambahan.
+
+00:01:25.710 --> 00:01:29.170
+Saya nak perkenalkan tiga pembangun yang akan bantu kita.
+
+00:01:29.170 --> 00:01:30.880
+Stevie Wonder.
+
+00:01:30.880 --> 00:01:32.330
+Chevron.
+
+00:01:32.330 --> 00:01:34.210
+Dan Daisy.
+
+00:01:34.210 --> 00:01:39.330
+Ruchie, Chevron, dan Stevie Wonder, kamu akan betulkan prosedur tersimpan dan paparan.
+
+00:01:39.330 --> 00:01:41.880
+Daisy, awak akan betulkan laporan.
+
+00:01:41.880 --> 00:01:44.040
+Ini usaha yang monumental.
+
+00:01:44.040 --> 00:01:50.080
+Semoga berjaya, pasukan baharu. Kalau jumpa join yang saya tulis, beritahu ia saya kata dulu ia pernah gembira.
+
+00:01:50.080 --> 00:01:57.250
+Kalau kita memang guna nilai Bancian sebagai kunci, kenapa tak buat kunci lima aksara lebar?
+
+00:01:57.250 --> 00:02:06.420
+Kod FIPS daerah dah ada dua digit negeri dan tiga digit daerah. Simpan saja kelima-limanya bersama.
+
+00:02:06.420 --> 00:02:15.790
+Kemudian kita boleh import kod penuh dan masih join pada satu medan. Tak perlu tulis semula setiap join untuk guna dua medan.
+
+00:02:15.790 --> 00:02:23.040
+Dan bazirkan rancangan hebat yang saya dah buat ini? Saya pembangun full stack. Saya pernah buat jadual dan lajur.
+
+00:02:23.040 --> 00:02:32.670
+Ya, kami dah tengok jadual 800 lajur itu. Kerja yang cantik. Tiada siapa guna, dan itu berita baik untuk bar tatal mendatar.

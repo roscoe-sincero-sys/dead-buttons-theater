@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Dit is de oude manier. Ik kies dit bestand en klik op Kopiëren.
+
+00:00:07.170 --> 00:00:10.540
+Ik ga naar de map die ik wil en klik op Plakken.
+
+00:00:10.540 --> 00:00:14.210
+Nu staat hier een kopie en het oude bestand staat er nog.
+
+00:00:14.210 --> 00:00:19.790
+Zelfde bestand, nieuwe manier. Ik klik op Duplicatieverzoek starten.
+
+00:00:19.790 --> 00:00:25.330
+Ik kies dezelfde map. Indienen voor plaatsingsbeoordeling is grijs.
+
+00:00:25.330 --> 00:00:27.330
+De kopie komt nooit aan.
+
+00:00:27.330 --> 00:00:32.170
+Ze willen één bestand hier en een precies zo'n ander daar.
+
+00:00:32.170 --> 00:00:36.670
+Het eerste bestand blijft waar het is. Dat is alles.
+
+00:00:36.670 --> 00:00:39.920
+De nieuwe workflow maakt een Jira-ticket door een klembordgebeurtenis om te zetten
+
+00:00:39.920 --> 00:00:42.880
+in een cloud-native opleverpunt met een eigen backlog.
+
+00:00:42.880 --> 00:00:46.540
+Door het Jira-ticket in te dienen, gaat het door de governance-pijplijn.
+
+00:00:46.540 --> 00:00:49.920
+De payload gaat van indiening in behandeling naar ingediend in behandeling.
+
+00:00:49.920 --> 00:00:53.210
+Dan verdelen we het ticket met load balancing over onze resources.
+
+00:00:53.210 --> 00:00:56.420
+Er is één resource, dus Jira wijst het toe aan Pinky.
+
+00:00:56.420 --> 00:00:59.330
+Dus ik krijg een ticket en zij krijgen nog steeds geen bestand?
+
+00:00:59.330 --> 00:01:03.750
+Laten we er een poll over doen. Welke versie hebben de gebruikers liever?
+
+00:01:03.750 --> 00:01:08.830
+Kopiëren en plakken, of Duplicatieverzoek starten en Indienen voor plaatsingsbeoordeling?
+
+00:01:08.830 --> 00:01:13.540
+Vier voor kopiëren en plakken. Nul voor de nieuwe versie.
+
+00:01:13.540 --> 00:01:18.290
+Nul stemmen. Ik zou een ticket aanmaken om uit te zoeken waar de steun gebleven is,
+
+00:01:18.290 --> 00:01:21.170
+maar Pinky heeft genoeg te doen.

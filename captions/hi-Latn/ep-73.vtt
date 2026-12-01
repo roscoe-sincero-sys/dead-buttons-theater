@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.170
+Yeh purana tareeka hai. Maine yeh file chuni aur Copy dabaya.
+
+00:00:07.170 --> 00:00:10.540
+Phir jo folder chahiye, use khola aur Paste dabaya.
+
+00:00:10.540 --> 00:00:14.210
+Ab yahan ek copy hai aur purani file ab bhi wahin hai.
+
+00:00:14.210 --> 00:00:19.790
+Wahi file, naya tareeka. Maine Initiate Duplication Request dabaya.
+
+00:00:19.790 --> 00:00:25.330
+Maine wahi folder chuna. Submit for Placement Review grey hai.
+
+00:00:25.330 --> 00:00:27.330
+Copy wahan kabhi pahunchti hi nahi.
+
+00:00:27.330 --> 00:00:32.170
+Log chahte hain ki ek file yahan ho aur bilkul waisi hi doosri wahan.
+
+00:00:32.170 --> 00:00:36.670
+Pehli file apni jagah rahe. Bas itna hi.
+
+00:00:36.670 --> 00:00:39.920
+Naya workflow ek clipboard event ko badal ke Jira ticket banata hai
+
+00:00:39.920 --> 00:00:42.880
+ek cloud-native deliverable mein, jiska apna backlog hota hai.
+
+00:00:42.880 --> 00:00:46.540
+Jira ticket submit karne pe woh governance pipeline se guzarta hai.
+
+00:00:46.540 --> 00:00:49.920
+Payload "pending submission" se "submitted pending" mein chala jaata hai.
+
+00:00:49.920 --> 00:00:53.210
+Phir hum ticket ko apne resources mein load-balance karte hain.
+
+00:00:53.210 --> 00:00:56.420
+Resource ek hi hai, toh Jira use Pinky ko assign kar deta hai.
+
+00:00:56.420 --> 00:00:59.330
+Yaani mujhe ticket milta hai aur unhe phir bhi file nahi milti?
+
+00:00:59.330 --> 00:01:03.750
+Chalo is pe poll karte hain. Users kaunsa version pasand karenge?
+
+00:01:03.750 --> 00:01:08.830
+Copy-paste, ya Initiate Duplication Request aur Submit for Placement Review?
+
+00:01:08.830 --> 00:01:13.540
+Copy-paste ke liye chaar. Naye version ke liye zero.
+
+00:01:13.540 --> 00:01:18.290
+Zero votes. Main yeh pata lagane ke liye ticket daalta ki uska support kahan gaya,
+
+00:01:18.290 --> 00:01:21.170
+par Pinky ke paas pehle hi kaafi kaam hai.

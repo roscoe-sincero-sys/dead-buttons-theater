@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.380
+Jeg er her. Jeg har de to testtilfellene åpne.
+
+00:00:06.380 --> 00:00:09.080
+Jeg rullet ut hurtigfiksen ved midnatt.
+
+00:00:09.080 --> 00:00:12.420
+Jeg sendte e-post til alle ledere for å si at jeg hadde rullet den ut.
+
+00:00:12.420 --> 00:00:17.290
+Det burde være en enkel fiks. Ruchie forklarte det perfekt.
+
+00:00:17.290 --> 00:00:19.960
+En femåring kunne forstått det.
+
+00:00:19.960 --> 00:00:23.330
+Vi burde nok ha satt en femåring på distribusjonslisten.
+
+00:00:23.330 --> 00:00:25.540
+Hurtigfiksen virket ikke.
+
+00:00:25.540 --> 00:00:27.790
+La meg gå gjennom hva jeg gjorde.
+
+00:00:27.790 --> 00:00:30.120
+Først rehydrerte jeg tjenestenettet i kanten
+
+00:00:30.120 --> 00:00:33.380
+så containeren kunne forhandle fram sin egen definisjon av oppetid.
+
+00:00:33.380 --> 00:00:35.420
+Så satte jeg Kubernetes til å styre cachen
+
+00:00:35.420 --> 00:00:38.420
+og gjorde cachen til hovedkilden for Kubernetes.
+
+00:00:38.420 --> 00:00:41.540
+Jeg flyttet hendelsesbussen til en serverløs meldingskø.
+
+00:00:41.540 --> 00:00:45.170
+Køen hadde ingen meldinger, så jeg skalerte den horisontalt.
+
+00:00:45.170 --> 00:00:49.250
+Etter det slo jeg på distribuert sporing over hele datasjøen.
+
+00:00:49.250 --> 00:00:53.620
+Den sporet tilbake til samme sjø, som er akkurat det vi vil ha i en lukket sløyfe.
+
+00:00:53.620 --> 00:00:57.040
+Jeg vurderte nulltillit for observerbarhetslaget.
+
+00:00:57.040 --> 00:01:01.540
+Men hvis vi stoler null prosent på det, kan vi ikke bruke dashbordet til å bevise at det virker.
+
+00:01:01.540 --> 00:01:04.540
+Jeg frikoblet også frontend fra backend.
+
+00:01:04.540 --> 00:01:09.000
+Nå kan begge ender levere uavhengig. Det er fullstack-arbeid.
+
+00:01:09.000 --> 00:01:11.830
+Fra et interessentperspektiv forankret jeg tilbakerullingen
+
+00:01:11.830 --> 00:01:15.000
+og fikk tilslutning fra alle på e-posten som ikke svarte.
+
+00:01:15.000 --> 00:01:16.750
+Så tok jeg de lavthengende fruktene offline
+
+00:01:16.750 --> 00:01:19.250
+så vi kunne komme tilbake og utnytte dem i stor skala.
+
+00:01:19.250 --> 00:01:21.540
+Vi flyttet til venstre på veikartet.
+
+00:01:21.540 --> 00:01:25.790
+Det satte oss i feil svømmebane, så jeg satte opp en gruppeøkt for å flytte veikartet.
+
+00:01:25.790 --> 00:01:28.620
+Jeg kartla verdistrømmen mot ledestjernen vår.
+
+00:01:28.620 --> 00:01:32.750
+Ledestjernen har ikke godkjent ennå, men den står på styringskomiteens agenda.
+
+00:01:32.750 --> 00:01:36.460
+Jeg sendte også et sammendrag av ledersammendraget.
+
+00:01:36.460 --> 00:01:40.790
+Det ga ledelsen én kilde de kunne videresende i to ulike formater.
+
+00:01:40.790 --> 00:01:45.500
+På myndighetssiden åpnet jeg en offentlig høring for den interne arbeidsflyten.
+
+00:01:45.500 --> 00:01:48.500
+Vi venter på veiledning om hvorvidt den skal være offentlig.
+
+00:01:48.500 --> 00:01:52.710
+Jeg sjekket bevilgningsteksten mot arkivplanen.
+
+00:01:52.710 --> 00:01:56.790
+De følger ulike regnskapsår, så jeg eskalerte det til kalendereieren.
+
+00:01:56.790 --> 00:02:00.170
+Det er også samarbeidsavtalen mellom etatene.
+
+00:02:00.170 --> 00:02:04.540
+Vi har bare én etat i møtet, så jeg skrev den fra oss til oss selv.
+
+00:02:04.540 --> 00:02:09.080
+Jeg la utkastet i styringsløypa i påvente av en avgjørelse om myndighet.
+
+00:02:09.080 --> 00:02:12.210
+Styringen sendte det tilbake til meg for en uavhengig gjennomgang.
+
+00:02:12.210 --> 00:02:15.540
+Til slutt søkte jeg om et midlertidig unntak for unntaket.
+
+00:02:15.540 --> 00:02:19.120
+Det lar oss gå videre med gjennomgangen av om vi kan starte gjennomgangen.
+
+00:02:19.120 --> 00:02:24.210
+Og etter alt dette, Ruchie, er dette ditt ansvar fordi du ikke var tydelig.
