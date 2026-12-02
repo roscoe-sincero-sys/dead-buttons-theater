@@ -27,6 +27,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **52-Language Closed Captions for EP. 77 – EP. 80**: English WebVTT tracks checked against the on-screen dialogue, with cue timings from the dialogue bar's on-screen changes, plus 51 localized tracks per episode.
 - **Cast & Characters** in `README.md` updated for EP. 77 – EP. 80, with Daisy moved to the supporting cast.
 
+### Fixed
+- **Blink Animation in EP. 77 – EP. 80**: Replaced the four videos with re-rendered versions whose closed-eye frames use skin-toned eyelids. This removes the dark eye sockets on Will, the striped patches on Daisy, the grey lids on Ruchie and Pinky, and the streaks behind Harry's glasses. Posters were regenerated; captions and timings are unchanged.
+
 ## [1.1.0] - 2026-11-29
 
 ### Added
