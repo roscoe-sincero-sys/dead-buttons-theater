@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Good morning. We are spearheading the HenNovice Modernization
+
+00:00:06.290 --> 00:00:09.880
+Project, a cloud-native transformation powered by Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. We're converting legacy HenNovice into Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+an AI-accelerated web platform with an enterprise-grade front
+
+00:00:18.000 --> 00:00:18.620
+door.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, I assigned you the conversion so we'd have something
+
+00:00:21.750 --> 00:00:24.960
+ready to show the users. Where are we?
+
+00:00:24.960 --> 00:00:28.710
+I built LandMimesDemo with the Little Stevie model in TWS. I
+
+00:00:28.710 --> 00:00:32.420
+put a fair bit of work into it. I can take the users through
+
+00:00:32.420 --> 00:00:33.750
+the whole workflow this afternoon.
+
+00:00:33.750 --> 00:00:38.500
+That's a good demo, Stevie. For the user showcase, though, we
+
+00:00:38.500 --> 00:00:42.420
+need enterprise-grade prompt governance. I've calibrated the
+
+00:00:42.420 --> 00:00:46.540
+AI's confidence against my own. It agrees with me before I've
+
+00:00:46.540 --> 00:00:51.460
+finished typing. That's predictive alignment. You need someone
+
+00:00:51.460 --> 00:00:54.420
+with that level of AI expertise driving the build.
+
+00:00:54.420 --> 00:00:57.170
+Right. So what do you want me to change?
+
+00:00:57.170 --> 00:01:01.290
+I've already taken over the build. I used Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 and ran seventy-four prototypes. We used all
+
+00:01:05.670 --> 00:01:09.540
+ten thousand free monthly credits again. We're now ready to
+
+00:01:09.540 --> 00:01:12.830
+showcase the Pre-Draft Final Post-Revision Draft Final.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, you spent all that time making a working demo. You
+
+00:01:17.420 --> 00:01:20.000
+could've saved yourself the trouble and just told us you were
+
+00:01:20.000 --> 00:01:22.040
+uniquely qualified to build one.
+
+00:01:22.040 --> 00:01:27.580
+I see Log In and Sign In. Then Register and Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Which button are we supposed to click?
+
+00:01:29.710 --> 00:01:35.120
+That's four points of entry. It's called redundancy. If a user
+
+00:01:35.120 --> 00:01:38.080
+hesitates at one button, we have a second button right there to
+
+00:01:38.080 --> 00:01:39.040
+catch them.
+
+00:01:39.040 --> 00:01:44.170
+I've booked the user showcase for two. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, you're all on the invite. Everyone, please test
+
+00:01:48.920 --> 00:01:51.420
+this link beforehand and bring your comments.
+
+00:01:57.750 --> 00:02:02.920
+Hi. We tried the link before the call. It's been saying service
+
+00:02:02.920 --> 00:02:06.670
+unavailable all afternoon. Is Brain joining?
+
+00:02:06.670 --> 00:02:10.880
+I'm still getting a 503. I never even got to find out
+
+00:02:10.880 --> 00:02:12.960
+which Log In button was the real one.
+
+00:02:12.960 --> 00:02:18.790
+Same here. The browser gets an error before the login page. Has
+
+00:02:18.790 --> 00:02:20.460
+anyone heard from Brain?
+
+00:02:20.460 --> 00:02:26.620
+I checked IIS. The app pool is stopped. The change log says
+
+00:02:26.620 --> 00:02:31.540
+Brain stopped it after she sent the invite. I don't see a
+
+00:02:31.540 --> 00:02:32.960
+notice anywhere.
+
+00:02:32.960 --> 00:02:36.380
+My demo still runs locally, but the link in the invite points
+
+00:02:36.380 --> 00:02:38.710
+to Brain's build. We can't review that one today.
+
+00:02:38.710 --> 00:02:43.580
+All right. Send us a working link when you've got one. I'll
+
+00:02:43.580 --> 00:02:45.290
+give everyone their time back.
+
+00:02:45.960 --> 00:02:49.920
+Seventy-four prototypes, ten thousand credits, four ways into
+
+00:02:49.920 --> 00:02:54.380
+the app. Then Brain turned it off, skipped her own demo, and
+
+00:02:54.380 --> 00:02:58.580
+left us holding the baby. At least the baby was available.

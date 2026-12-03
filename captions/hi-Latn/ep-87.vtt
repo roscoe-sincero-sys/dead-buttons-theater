@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Good morning. Hum HenNovice Modernization
+
+00:00:06.290 --> 00:00:09.880
+Project ki aguvaai kar rahe hain, ek cloud-native transformation jo Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service se chalta hai. Hum purane HenNovice ko Land Mimes mein badal rahe hain,
+
+00:00:14.620 --> 00:00:18.000
+ek AI-accelerated web platform, jiska enterprise-grade front
+
+00:00:18.000 --> 00:00:18.620
+door hai.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, maine conversion tumhe isliye saunpa tha taaki humare paas kuch
+
+00:00:21.750 --> 00:00:24.960
+users ko dikhaane laayak taiyaar ho. Hum kahaan tak pahunche?
+
+00:00:24.960 --> 00:00:28.710
+Maine TWS mein Little Stevie model se LandMimesDemo banaaya hai. Maine
+
+00:00:28.710 --> 00:00:32.420
+ismein achhi-khaasi mehnat ki hai. Aaj dopahar main users ko
+
+00:00:32.420 --> 00:00:33.750
+poora workflow karwa sakta hoon.
+
+00:00:33.750 --> 00:00:38.500
+Achha demo hai, Stevie. Lekin user showcase ke liye humein
+
+00:00:38.500 --> 00:00:42.420
+enterprise-grade prompt governance chahiye. Maine AI ke confidence ko
+
+00:00:42.420 --> 00:00:46.540
+apne confidence se calibrate kiya hai. Mere typing khatam karne se pehle hi
+
+00:00:46.540 --> 00:00:51.460
+woh mujhse sehmat ho jaata hai. Ise predictive alignment kehte hain. Build chalaane ke liye
+
+00:00:51.460 --> 00:00:54.420
+tumhe usi level ki AI expertise waala koi chahiye.
+
+00:00:54.420 --> 00:00:57.170
+Theek hai. Toh aap mujhse kya badalwaana chahti hain?
+
+00:00:57.170 --> 00:01:01.290
+Main build pehle hi apne haath mein le chuki hoon. Maine Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 use kiya aur chauhattar prototype chalaaye. Humne phir se saare
+
+00:01:05.670 --> 00:01:09.540
+das hazaar free monthly credit kharch kar diye. Ab hum
+
+00:01:09.540 --> 00:01:12.830
+Pre-Draft Final Post-Revision Draft Final dikhaane ke liye taiyaar hain.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, tumne itna saara waqt ek chalta hua demo banaane mein laga diya. Tum
+
+00:01:17.420 --> 00:01:20.000
+yeh jhanjhat bacha sakte the aur bas humein bata dete ki tum
+
+00:01:20.000 --> 00:01:22.040
+ise banaane ke liye anokhe taur par qualified ho.
+
+00:01:22.040 --> 00:01:27.580
+Mujhe Log In aur Sign In dikh rahe hain. Phir Register aur Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Humein kaunsa button click karna hai?
+
+00:01:29.710 --> 00:01:35.120
+Yeh chaar entry points hain. Ise redundancy kehte hain. Agar koi user
+
+00:01:35.120 --> 00:01:38.080
+ek button par hichkichaaye, toh use thaamne ke liye theek wahin
+
+00:01:38.080 --> 00:01:39.040
+doosra button maujood hai.
+
+00:01:39.040 --> 00:01:44.170
+Maine user showcase do baje ka book kiya hai. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, tum sab invite mein ho. Sab log, please yeh link
+
+00:01:48.920 --> 00:01:51.420
+pehle se test karke apne comments lekar aaiye.
+
+00:01:57.750 --> 00:02:02.920
+Namaste. Humne call se pehle link try kiya. Woh poori dopahar service
+
+00:02:02.920 --> 00:02:06.670
+unavailable dikha raha hai. Kya Brain join kar rahi hain?
+
+00:02:06.670 --> 00:02:10.880
+Mujhe ab bhi 503 mil raha hai. Main yeh tak nahin jaan paaya
+
+00:02:10.880 --> 00:02:12.960
+ki asli Log In button kaunsa tha.
+
+00:02:12.960 --> 00:02:18.790
+Mere saath bhi yahi hai. Login page se pehle hi browser mein error aa jaata hai. Kya
+
+00:02:18.790 --> 00:02:20.460
+kisi ki Brain se baat hui?
+
+00:02:20.460 --> 00:02:26.620
+Maine IIS check kiya. App pool ruka hua hai. Change log kehta hai
+
+00:02:26.620 --> 00:02:31.540
+ki invite bhejne ke baad Brain ne use rok diya. Mujhe kahin koi
+
+00:02:31.540 --> 00:02:32.960
+notice nahin dikh raha.
+
+00:02:32.960 --> 00:02:36.380
+Mera demo ab bhi local par chalta hai, lekin invite waala link
+
+00:02:36.380 --> 00:02:38.710
+Brain ke build par jaata hai. Use hum aaj review nahin kar sakte.
+
+00:02:38.710 --> 00:02:43.580
+Theek hai. Jab chalta hua link mil jaaye, toh humein bhej dena. Chaliye,
+
+00:02:43.580 --> 00:02:45.290
+sabka time waapas karte hain.
+
+00:02:45.960 --> 00:02:49.920
+Chauhattar prototype, das hazaar credit, app mein ghusne ke chaar
+
+00:02:49.920 --> 00:02:54.380
+raaste. Phir Brain ne use band kar diya, apna hi demo chhod diya, aur
+
+00:02:54.380 --> 00:02:58.580
+saara bojh hum par daal gayi. Kam se kam bojh toh available tha.

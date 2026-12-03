@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Bună dimineața. Conducem Proiectul de Modernizare
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, o transformare cloud-native alimentată de Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Convertim vechiul HenNovice în Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+o platformă web accelerată de AI, cu o ușă de intrare
+
+00:00:18.000 --> 00:00:18.620
+de nivel enterprise.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, ți-am dat conversia ca să avem ceva
+
+00:00:21.750 --> 00:00:24.960
+gata de arătat utilizatorilor. Unde suntem?
+
+00:00:24.960 --> 00:00:28.710
+Am construit LandMimesDemo cu modelul Little Stevie în TWS.
+
+00:00:28.710 --> 00:00:32.420
+Am muncit destul la el. În după-amiaza asta pot să-i trec pe utilizatori
+
+00:00:32.420 --> 00:00:33.750
+prin tot fluxul de lucru.
+
+00:00:33.750 --> 00:00:38.500
+E un demo bun, Stevie. Pentru prezentarea către utilizatori, însă,
+
+00:00:38.500 --> 00:00:42.420
+avem nevoie de guvernanță a prompturilor de nivel enterprise. Am calibrat
+
+00:00:42.420 --> 00:00:46.540
+încrederea AI-ului după a mea. Îmi dă dreptate înainte să
+
+00:00:46.540 --> 00:00:51.460
+termin de tastat. Asta e aliniere predictivă. Ai nevoie de cineva
+
+00:00:51.460 --> 00:00:54.420
+cu nivelul ăsta de expertiză în AI care să conducă build-ul.
+
+00:00:54.420 --> 00:00:57.170
+Bine. Deci ce vrei să schimb?
+
+00:00:57.170 --> 00:01:01.290
+Am preluat deja build-ul. Am folosit Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 și am rulat șaptezeci și patru de prototipuri. Am consumat din nou toate
+
+00:01:05.670 --> 00:01:09.540
+cele zece mii de credite lunare gratuite. Acum suntem gata să
+
+00:01:09.540 --> 00:01:12.830
+prezentăm Pre-Ciornă Finală Post-Revizie Ciornă Finală.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, ai petrecut atâta timp făcând un demo care merge. Ai
+
+00:01:17.420 --> 00:01:20.000
+fi putut să-ți scutești efortul și să ne spui pur și simplu că erai
+
+00:01:20.000 --> 00:01:22.040
+calificat în mod unic să construiești unul.
+
+00:01:22.040 --> 00:01:27.580
+Văd Log In și Sign In. Apoi Register și Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Pe ce buton ar trebui să dăm clic?
+
+00:01:29.710 --> 00:01:35.120
+Sunt patru puncte de intrare. Se numește redundanță. Dacă un utilizator
+
+00:01:35.120 --> 00:01:38.080
+ezită la un buton, avem un al doilea buton chiar acolo ca să
+
+00:01:38.080 --> 00:01:39.040
+îl prindă.
+
+00:01:39.040 --> 00:01:44.170
+Am programat prezentarea către utilizatori la ora două. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, sunteți toți în invitație. Toată lumea, vă rog să testați
+
+00:01:48.920 --> 00:01:51.420
+linkul ăsta dinainte și să veniți cu comentariile voastre.
+
+00:01:57.750 --> 00:02:02.920
+Bună ziua. Am încercat linkul înainte de apel. Toată după-amiaza a afișat serviciu
+
+00:02:02.920 --> 00:02:06.670
+indisponibil. Se conectează Brain?
+
+00:02:06.670 --> 00:02:10.880
+Tot primesc 503. Nici n-am apucat să aflu
+
+00:02:10.880 --> 00:02:12.960
+care buton Log In era cel adevărat.
+
+00:02:12.960 --> 00:02:18.790
+La fel și la mine. Browserul dă eroare înainte de pagina de autentificare. A
+
+00:02:18.790 --> 00:02:20.460
+auzit cineva ceva de la Brain?
+
+00:02:20.460 --> 00:02:26.620
+Am verificat IIS. Application pool-ul e oprit. Jurnalul de modificări spune că
+
+00:02:26.620 --> 00:02:31.540
+Brain l-a oprit după ce a trimis invitația. Nu văd
+
+00:02:31.540 --> 00:02:32.960
+niciun anunț nicăieri.
+
+00:02:32.960 --> 00:02:36.380
+Demo-ul meu încă rulează local, dar linkul din invitație duce
+
+00:02:36.380 --> 00:02:38.710
+la build-ul lui Brain. Pe ăla nu-l putem evalua azi.
+
+00:02:38.710 --> 00:02:43.580
+Bine. Trimiteți-ne un link funcțional când aveți unul. Vă
+
+00:02:43.580 --> 00:02:45.290
+dau tuturor timpul înapoi.
+
+00:02:45.960 --> 00:02:49.920
+Șaptezeci și patru de prototipuri, zece mii de credite, patru căi de intrare
+
+00:02:49.920 --> 00:02:54.380
+în aplicație. Apoi Brain a oprit-o, și-a sărit propriul demo și
+
+00:02:54.380 --> 00:02:58.580
+ne-a lăsat pe noi să plătim oalele sparte. Măcar oalele erau disponibile.

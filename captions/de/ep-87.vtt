@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Guten Morgen. Wir leiten das HenNovice-Modernisierungs-
+
+00:00:06.290 --> 00:00:09.880
+projekt, eine Cloud-native Transformation auf Basis von Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Wir überführen das alte HenNovice in Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+eine KI-beschleunigte Webplattform mit einer Eingangstür
+
+00:00:18.000 --> 00:00:18.620
+auf Enterprise-Niveau.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, ich habe dir die Umstellung gegeben, damit wir etwas
+
+00:00:21.750 --> 00:00:24.960
+haben, das wir den Usern zeigen können. Wie weit sind wir?
+
+00:00:24.960 --> 00:00:28.710
+Ich habe LandMimesDemo mit dem Little-Stevie-Modell in TWS gebaut. Ich
+
+00:00:28.710 --> 00:00:32.420
+habe einiges an Arbeit reingesteckt. Ich kann die User heute Nachmittag
+
+00:00:32.420 --> 00:00:33.750
+durch den ganzen Workflow führen.
+
+00:00:33.750 --> 00:00:38.500
+Gute Demo, Stevie. Für die User-Präsentation brauchen wir
+
+00:00:38.500 --> 00:00:42.420
+allerdings Prompt-Governance auf Enterprise-Niveau. Ich habe das
+
+00:00:42.420 --> 00:00:46.540
+Selbstvertrauen der KI an meinem eigenen kalibriert. Sie stimmt mir zu, bevor ich
+
+00:00:46.540 --> 00:00:51.460
+fertig getippt habe. Das ist prädiktives Alignment. Du brauchst jemanden
+
+00:00:51.460 --> 00:00:54.420
+mit diesem Maß an KI-Expertise, der den Build steuert.
+
+00:00:54.420 --> 00:00:57.170
+Okay. Was soll ich also ändern?
+
+00:00:57.170 --> 00:01:01.290
+Ich habe den Build schon übernommen. Ich habe Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 benutzt und vierundsiebzig Prototypen laufen lassen. Wir haben wieder alle
+
+00:01:05.670 --> 00:01:09.540
+zehntausend kostenlosen Monats-Credits verbraucht. Jetzt sind wir bereit,
+
+00:01:09.540 --> 00:01:12.830
+Vorentwurf Final Nachrevision Entwurf Final zu präsentieren.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, du hast so viel Zeit in eine funktionierende Demo gesteckt. Du
+
+00:01:17.420 --> 00:01:20.000
+hättest dir die Mühe sparen und uns einfach sagen können, dass du
+
+00:01:20.000 --> 00:01:22.040
+einzigartig qualifiziert bist, eine zu bauen.
+
+00:01:22.040 --> 00:01:27.580
+Ich sehe Log In und Sign In. Dann Register und Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Welchen Button sollen wir denn klicken?
+
+00:01:29.710 --> 00:01:35.120
+Das sind vier Einstiegspunkte. Das nennt man Redundanz. Wenn ein User
+
+00:01:35.120 --> 00:01:38.080
+bei einem Button zögert, ist gleich daneben ein zweiter Button, der
+
+00:01:38.080 --> 00:01:39.040
+ihn auffängt.
+
+00:01:39.040 --> 00:01:44.170
+Ich habe die User-Präsentation für zwei Uhr gebucht. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, ihr seid alle eingeladen. Bitte testet alle
+
+00:01:48.920 --> 00:01:51.420
+diesen Link vorher und bringt eure Kommentare mit.
+
+00:01:57.750 --> 00:02:02.920
+Hallo. Wir haben den Link vor dem Call ausprobiert. Da steht den ganzen Nachmittag
+
+00:02:02.920 --> 00:02:06.670
+„Service Unavailable“. Kommt Brain noch dazu?
+
+00:02:06.670 --> 00:02:10.880
+Ich bekomme immer noch einen 503. Ich konnte nicht mal rausfinden,
+
+00:02:10.880 --> 00:02:12.960
+welcher Log-In-Button der echte war.
+
+00:02:12.960 --> 00:02:18.790
+Bei mir auch. Der Browser zeigt schon vor der Login-Seite einen Fehler. Hat
+
+00:02:18.790 --> 00:02:20.460
+irgendwer was von Brain gehört?
+
+00:02:20.460 --> 00:02:26.620
+Ich habe IIS geprüft. Der App-Pool ist gestoppt. Laut Änderungsprotokoll
+
+00:02:26.620 --> 00:02:31.540
+hat Brain ihn gestoppt, nachdem sie die Einladung verschickt hat. Ich sehe nirgends
+
+00:02:31.540 --> 00:02:32.960
+einen Hinweis.
+
+00:02:32.960 --> 00:02:36.380
+Meine Demo läuft lokal immer noch, aber der Link in der Einladung zeigt
+
+00:02:36.380 --> 00:02:38.710
+auf Brains Build. Den können wir heute nicht reviewen.
+
+00:02:38.710 --> 00:02:43.580
+Alles klar. Schick uns einen funktionierenden Link, wenn du einen hast. Ich
+
+00:02:43.580 --> 00:02:45.290
+gebe allen ihre Zeit zurück.
+
+00:02:45.960 --> 00:02:49.920
+Vierundsiebzig Prototypen, zehntausend Credits, vier Wege in
+
+00:02:49.920 --> 00:02:54.380
+die App. Dann hat Brain sie abgeschaltet, ihre eigene Demo geschwänzt und
+
+00:02:54.380 --> 00:02:58.580
+uns den Schwarzen Peter zugeschoben. Wenigstens war der Schwarze Peter verfügbar.

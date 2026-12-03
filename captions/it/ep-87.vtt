@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Buongiorno. Stiamo guidando il Progetto di Modernizzazione
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, una trasformazione cloud-native basata su Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Stiamo convertendo il vecchio HenNovice in Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+una piattaforma web accelerata dall'IA con una porta d'ingresso
+
+00:00:18.000 --> 00:00:18.620
+di livello enterprise.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, ti ho assegnato la conversione per avere qualcosa
+
+00:00:21.750 --> 00:00:24.960
+di pronto da mostrare agli utenti. A che punto siamo?
+
+00:00:24.960 --> 00:00:28.710
+Ho costruito LandMimesDemo con il modello Little Stevie in TWS. Ci
+
+00:00:28.710 --> 00:00:32.420
+ho messo parecchio lavoro. Oggi pomeriggio posso guidare gli utenti
+
+00:00:32.420 --> 00:00:33.750
+attraverso tutto il flusso di lavoro.
+
+00:00:33.750 --> 00:00:38.500
+È una bella demo, Stevie. Per la presentazione agli utenti, però,
+
+00:00:38.500 --> 00:00:42.420
+ci serve una governance dei prompt di livello enterprise. Ho calibrato la
+
+00:00:42.420 --> 00:00:46.540
+sicurezza dell'IA sulla mia. Mi dà ragione prima che io abbia
+
+00:00:46.540 --> 00:00:51.460
+finito di scrivere. Questo è allineamento predittivo. Ti serve qualcuno
+
+00:00:51.460 --> 00:00:54.420
+con quel livello di competenza in IA alla guida della build.
+
+00:00:54.420 --> 00:00:57.170
+Va bene. Allora cosa vuoi che cambi?
+
+00:00:57.170 --> 00:01:01.290
+Ho già preso in mano la build. Ho usato Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 e ho eseguito settantaquattro prototipi. Abbiamo usato di nuovo tutti
+
+00:01:05.670 --> 00:01:09.540
+i diecimila crediti mensili gratuiti. Ora siamo pronti a
+
+00:01:09.540 --> 00:01:12.830
+presentare Pre-Bozza Finale Post-Revisione Bozza Finale.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, hai passato tutto quel tempo a fare una demo funzionante. Potevi
+
+00:01:17.420 --> 00:01:20.000
+risparmiarti la fatica e dirci semplicemente che eri
+
+00:01:20.000 --> 00:01:22.040
+particolarmente qualificato per costruirne una.
+
+00:01:22.040 --> 00:01:27.580
+Vedo Log In e Sign In. Poi Register e Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Quale pulsante dovremmo cliccare?
+
+00:01:29.710 --> 00:01:35.120
+Sono quattro punti di accesso. Si chiama ridondanza. Se un utente
+
+00:01:35.120 --> 00:01:38.080
+esita davanti a un pulsante, c'è un secondo pulsante proprio lì per
+
+00:01:38.080 --> 00:01:39.040
+prenderlo al volo.
+
+00:01:39.040 --> 00:01:44.170
+Ho prenotato la presentazione agli utenti per le due. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, siete tutti nell'invito. Tutti quanti, per favore, provate
+
+00:01:48.920 --> 00:01:51.420
+questo link in anticipo e portate i vostri commenti.
+
+00:01:57.750 --> 00:02:02.920
+Salve. Abbiamo provato il link prima della chiamata. Per tutto il pomeriggio ha dato servizio
+
+00:02:02.920 --> 00:02:06.670
+non disponibile. Brain si collega?
+
+00:02:06.670 --> 00:02:10.880
+Continuo a ricevere un 503. Non sono nemmeno riuscito a scoprire
+
+00:02:10.880 --> 00:02:12.960
+quale pulsante Log In fosse quello vero.
+
+00:02:12.960 --> 00:02:18.790
+Anche a me. Il browser dà errore prima della pagina di accesso. Qualcuno
+
+00:02:18.790 --> 00:02:20.460
+ha avuto notizie di Brain?
+
+00:02:20.460 --> 00:02:26.620
+Ho controllato IIS. L'application pool è fermo. Il registro delle modifiche dice che
+
+00:02:26.620 --> 00:02:31.540
+Brain l'ha fermato dopo aver inviato l'invito. Non vedo
+
+00:02:31.540 --> 00:02:32.960
+nessun avviso da nessuna parte.
+
+00:02:32.960 --> 00:02:36.380
+La mia demo funziona ancora in locale, ma il link nell'invito punta
+
+00:02:36.380 --> 00:02:38.710
+alla build di Brain. Quella oggi non possiamo esaminarla.
+
+00:02:38.710 --> 00:02:43.580
+D'accordo. Mandateci un link funzionante quando ne avete uno. Restituisco
+
+00:02:43.580 --> 00:02:45.290
+a tutti il loro tempo.
+
+00:02:45.960 --> 00:02:49.920
+Settantaquattro prototipi, diecimila crediti, quattro modi per entrare
+
+00:02:49.920 --> 00:02:54.380
+nell'app. Poi Brain l'ha spenta, ha saltato la sua stessa demo e
+
+00:02:54.380 --> 00:02:58.580
+ci ha lasciati col cerino in mano. Almeno il cerino era disponibile.

@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Bonjour. Nous pilotons le Projet de Modernisation
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, une transformation cloud-native propulsée par Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Nous convertissons l'ancien HenNovice en Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+une plateforme web accélérée par l'IA avec une porte d'entrée
+
+00:00:18.000 --> 00:00:18.620
+de niveau entreprise.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, je t'ai confié la conversion pour qu'on ait quelque chose
+
+00:00:21.750 --> 00:00:24.960
+de prêt à montrer aux utilisateurs. On en est où ?
+
+00:00:24.960 --> 00:00:28.710
+J'ai construit LandMimesDemo avec le modèle Little Stevie dans TWS. J'y
+
+00:00:28.710 --> 00:00:32.420
+ai mis pas mal de travail. Je peux faire parcourir aux utilisateurs
+
+00:00:32.420 --> 00:00:33.750
+tout le workflow cet après-midi.
+
+00:00:33.750 --> 00:00:38.500
+C'est une bonne démo, Stevie. Mais pour la présentation aux utilisateurs,
+
+00:00:38.500 --> 00:00:42.420
+il nous faut une gouvernance des prompts de niveau entreprise. J'ai calibré la
+
+00:00:42.420 --> 00:00:46.540
+confiance de l'IA sur la mienne. Elle est d'accord avec moi avant que j'aie
+
+00:00:46.540 --> 00:00:51.460
+fini de taper. C'est de l'alignement prédictif. Il te faut quelqu'un
+
+00:00:51.460 --> 00:00:54.420
+avec ce niveau d'expertise en IA aux commandes du build.
+
+00:00:54.420 --> 00:00:57.170
+D'accord. Alors, qu'est-ce que tu veux que je change ?
+
+00:00:57.170 --> 00:01:01.290
+J'ai déjà repris le build. J'ai utilisé Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 et lancé soixante-quatorze prototypes. On a encore utilisé les
+
+00:01:05.670 --> 00:01:09.540
+dix mille crédits mensuels gratuits. Nous sommes maintenant prêts à
+
+00:01:09.540 --> 00:01:12.830
+présenter Pré-Brouillon Final Post-Révision Brouillon Final.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, tu as passé tout ce temps à faire une démo qui marche. Tu
+
+00:01:17.420 --> 00:01:20.000
+aurais pu t'épargner la peine et nous dire simplement que tu étais
+
+00:01:20.000 --> 00:01:22.040
+particulièrement qualifié pour en construire une.
+
+00:01:22.040 --> 00:01:27.580
+Je vois Log In et Sign In. Puis Register et Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+On est censés cliquer sur quel bouton ?
+
+00:01:29.710 --> 00:01:35.120
+Ça fait quatre points d'entrée. Ça s'appelle la redondance. Si un utilisateur
+
+00:01:35.120 --> 00:01:38.080
+hésite devant un bouton, on a un deuxième bouton juste là pour
+
+00:01:38.080 --> 00:01:39.040
+le rattraper.
+
+00:01:39.040 --> 00:01:44.170
+J'ai réservé la présentation aux utilisateurs pour quatorze heures. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, vous êtes tous dans l'invitation. Tout le monde, testez
+
+00:01:48.920 --> 00:01:51.420
+ce lien à l'avance et apportez vos commentaires.
+
+00:01:57.750 --> 00:02:02.920
+Bonjour. On a essayé le lien avant l'appel. Ça affiche service
+
+00:02:02.920 --> 00:02:06.670
+indisponible depuis tout l'après-midi. Est-ce que Brain nous rejoint ?
+
+00:02:06.670 --> 00:02:10.880
+J'ai toujours une 503. Je n'ai même pas pu savoir
+
+00:02:10.880 --> 00:02:12.960
+quel bouton Log In était le vrai.
+
+00:02:12.960 --> 00:02:18.790
+Pareil pour moi. Le navigateur affiche une erreur avant la page de connexion. Est-ce que
+
+00:02:18.790 --> 00:02:20.460
+quelqu'un a des nouvelles de Brain ?
+
+00:02:20.460 --> 00:02:26.620
+J'ai vérifié IIS. Le pool d'applications est arrêté. Le journal des modifications indique que
+
+00:02:26.620 --> 00:02:31.540
+Brain l'a arrêté après avoir envoyé l'invitation. Je ne vois
+
+00:02:31.540 --> 00:02:32.960
+aucun avis nulle part.
+
+00:02:32.960 --> 00:02:36.380
+Ma démo tourne toujours en local, mais le lien dans l'invitation pointe
+
+00:02:36.380 --> 00:02:38.710
+vers le build de Brain. Celui-là, on ne peut pas le passer en revue aujourd'hui.
+
+00:02:38.710 --> 00:02:43.580
+D'accord. Envoyez-nous un lien qui marche quand vous en aurez un. Je
+
+00:02:43.580 --> 00:02:45.290
+vous rends à tous votre temps.
+
+00:02:45.960 --> 00:02:49.920
+Soixante-quatorze prototypes, dix mille crédits, quatre façons d'entrer dans
+
+00:02:49.920 --> 00:02:54.380
+l'appli. Puis Brain l'a coupée, a séché sa propre démo et
+
+00:02:54.380 --> 00:02:58.580
+nous a laissé porter le chapeau. Au moins, le chapeau était disponible.

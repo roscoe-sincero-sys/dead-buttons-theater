@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Hyvää huomenta. Johdamme HenNovicen modernisointi-
+
+00:00:06.290 --> 00:00:09.880
+projektia, Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Servicen voimin toteutettavaa pilvinatiivia muutosta. Muunnamme vanhan HenNovicen Land Mimesiksi,
+
+00:00:14.620 --> 00:00:18.000
+tekoälyllä kiihdytetyksi verkkoalustaksi, jossa on yritystason etu-
+
+00:00:18.000 --> 00:00:18.620
+ovi.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, annoin muunnoksen sinulle, jotta meillä olisi jotain
+
+00:00:21.750 --> 00:00:24.960
+valmista näytettäväksi käyttäjille. Missä mennään?
+
+00:00:24.960 --> 00:00:28.710
+Rakensin LandMimesDemon Little Stevie -mallilla TWS:ssä.
+
+00:00:28.710 --> 00:00:32.420
+Panin siihen aika paljon työtä. Voin viedä käyttäjät tänä iltapäivänä
+
+00:00:32.420 --> 00:00:33.750
+läpi koko työnkulun.
+
+00:00:33.750 --> 00:00:38.500
+Hyvä demo, Stevie. Käyttäjäesittelyä varten me
+
+00:00:38.500 --> 00:00:42.420
+kuitenkin tarvitsemme yritystason promptien hallintaa. Olen kalibroinut
+
+00:00:42.420 --> 00:00:46.540
+tekoälyn itsevarmuuden omaani vasten. Se on samaa mieltä kanssani ennen kuin olen
+
+00:00:46.540 --> 00:00:51.460
+ehtinyt kirjoittaa loppuun. Se on ennakoivaa linjausta. Tarvitset jonkun,
+
+00:00:51.460 --> 00:00:54.420
+jolla on sen tason tekoälyosaaminen, ohjaamaan buildia.
+
+00:00:54.420 --> 00:00:57.170
+Selvä. Mitä sitten haluat minun muuttavan?
+
+00:00:57.170 --> 00:01:01.290
+Otin buildin jo hoitaakseni. Käytin Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5:tä ja ajoin seitsemänkymmentäneljä prototyyppiä. Käytimme taas kaikki
+
+00:01:05.670 --> 00:01:09.540
+kymmenentuhatta ilmaista kuukausikrediittiä. Nyt olemme valmiita
+
+00:01:09.540 --> 00:01:12.830
+esittelemään version Esiluonnos Lopullinen Jälkitarkistus Luonnos Lopullinen.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, käytit kaiken sen ajan toimivan demon tekemiseen. Olisit
+
+00:01:17.420 --> 00:01:20.000
+voinut säästää itsesi vaivalta ja vain kertoa meille, että olit
+
+00:01:20.000 --> 00:01:22.040
+ainutlaatuisen pätevä rakentamaan sellaisen.
+
+00:01:22.040 --> 00:01:27.580
+Näen Log In ja Sign In. Sitten Register ja Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Mitä nappia meidän pitäisi klikata?
+
+00:01:29.710 --> 00:01:35.120
+Ne ovat neljä sisäänkäyntiä. Sitä kutsutaan redundanssiksi. Jos käyttäjä
+
+00:01:35.120 --> 00:01:38.080
+epäröi yhden napin kohdalla, siinä on heti toinen nappi
+
+00:01:38.080 --> 00:01:39.040
+ottamassa hänet kiinni.
+
+00:01:39.040 --> 00:01:44.170
+Varasin käyttäjäesittelyn kello kahdeksi. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, olette kaikki kutsussa. Kaikki, testatkaa
+
+00:01:48.920 --> 00:01:51.420
+tämä linkki etukäteen ja tuokaa kommenttinne.
+
+00:01:57.750 --> 00:02:02.920
+Hei. Kokeilimme linkkiä ennen puhelua. Se on koko iltapäivän sanonut, että palvelu
+
+00:02:02.920 --> 00:02:06.670
+ei ole käytettävissä. Liittyykö Brain mukaan?
+
+00:02:06.670 --> 00:02:10.880
+Saan yhä 503:n. En edes ehtinyt saada selville,
+
+00:02:10.880 --> 00:02:12.960
+mikä Log In -nappi oli se oikea.
+
+00:02:12.960 --> 00:02:18.790
+Sama täällä. Selain antaa virheen jo ennen kirjautumissivua. Onko
+
+00:02:18.790 --> 00:02:20.460
+kukaan kuullut Brainista?
+
+00:02:20.460 --> 00:02:26.620
+Tarkistin IIS:n. Sovelluspooli on pysäytetty. Muutoslokin mukaan
+
+00:02:26.620 --> 00:02:31.540
+Brain pysäytti sen lähetettyään kutsun. En näe
+
+00:02:31.540 --> 00:02:32.960
+ilmoitusta missään.
+
+00:02:32.960 --> 00:02:36.380
+Demoni toimii yhä paikallisesti, mutta kutsun linkki osoittaa
+
+00:02:36.380 --> 00:02:38.710
+Brainin buildiin. Sitä emme voi käydä läpi tänään.
+
+00:02:38.710 --> 00:02:43.580
+Selvä. Lähetä meille toimiva linkki, kun sinulla on sellainen. Annan
+
+00:02:43.580 --> 00:02:45.290
+kaikille heidän aikansa takaisin.
+
+00:02:45.960 --> 00:02:49.920
+Seitsemänkymmentäneljä prototyyppiä, kymmenentuhatta krediittiä, neljä tietä
+
+00:02:49.920 --> 00:02:54.380
+sovellukseen. Sitten Brain sammutti sen, jätti oman deminsä väliin ja
+
+00:02:54.380 --> 00:02:58.580
+jätti meidät maksumiehiksi. Maksumies sentään oli saatavilla.

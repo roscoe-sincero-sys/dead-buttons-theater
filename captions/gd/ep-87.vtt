@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Madainn mhath. Tha sinn a' stiùireadh Pròiseact Ùrachaidh
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, cruth-atharrachadh cloud-native le cumhachd bho Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Tha sinn ag atharrachadh seann HenNovice gu Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+àrd-ùrlar lìn air a luathachadh le AI le doras aghaidh
+
+00:00:18.000 --> 00:00:18.620
+aig ìre iomairt.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, thug mi an tionndadh dhut gus am biodh rudeigin againn
+
+00:00:21.750 --> 00:00:24.960
+deiseil airson a shealltainn dhan luchd-cleachdaidh. Càite a bheil sinn?
+
+00:00:24.960 --> 00:00:28.710
+Thog mi LandMimesDemo leis a' mhodail Little Stevie ann an TWS.
+
+00:00:28.710 --> 00:00:32.420
+Chuir mi tòrr obrach ann. Is urrainn dhomh an luchd-cleachdaidh a thoirt tron
+
+00:00:32.420 --> 00:00:33.750
+t-sruth-obrach gu lèir feasgar an-diugh.
+
+00:00:33.750 --> 00:00:38.500
+Sin demo math, Stevie. Ach airson taisbeanadh an luchd-cleachdaidh,
+
+00:00:38.500 --> 00:00:42.420
+feumaidh sinn riaghladh prompt aig ìre iomairt. Rinn mi calibration air
+
+00:00:42.420 --> 00:00:46.540
+misneachd an AI an aghaidh na misneachd agam fhìn. Bidh e ag aontachadh leam mus
+
+00:00:46.540 --> 00:00:51.460
+bi mi deiseil a' taipeadh. Sin co-thaobhadh ro-innseach. Feumaidh tu cuideigin
+
+00:00:51.460 --> 00:00:54.420
+leis an ìre sin de eòlas AI a' stiùireadh an togail.
+
+00:00:54.420 --> 00:00:57.170
+Ceart. Dè tha thu airson gun atharraich mi, ma-thà?
+
+00:00:57.170 --> 00:01:01.290
+Ghabh mi thairis an togail mu thràth. Chleachd mi Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 agus ruith mi seachdad 's a ceithir prototaipean. Chleachd sinn na
+
+00:01:05.670 --> 00:01:09.540
+deich mìle creideas mìosail an-asgaid uile a-rithist. Tha sinn deiseil a-nis gus
+
+00:01:09.540 --> 00:01:12.830
+Ro-Dhreachd Deireannach Iar-Ath-sgrùdaidh Dreachd Deireannach a thaisbeanadh.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, chuir thu seachad an ùine sin uile a' dèanamh demo a dh'obraicheas. Dh'fhaodadh
+
+00:01:17.420 --> 00:01:20.000
+tu an trioblaid a sheachnadh agus dìreach innse dhuinn gun robh thu
+
+00:01:20.000 --> 00:01:22.040
+air leth teisteanasach airson fear a thogail.
+
+00:01:22.040 --> 00:01:27.580
+Chì mi Log In agus Sign In. An uairsin Register agus Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Dè am putan a tha còir againn a bhriogadh?
+
+00:01:29.710 --> 00:01:35.120
+Sin ceithir puingean inntrigidh. 'S e iomarcachd a chanar ris. Ma bhios neach-cleachdaidh
+
+00:01:35.120 --> 00:01:38.080
+an teagamh aig aon phutan, tha dàrna putan againn dìreach an sin gus
+
+00:01:38.080 --> 00:01:39.040
+breith orra.
+
+00:01:39.040 --> 00:01:44.170
+Ghlèidh mi taisbeanadh an luchd-cleachdaidh airson dà uair. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, tha sibh uile air a' chuireadh. A h-uile duine, feuchaibh
+
+00:01:48.920 --> 00:01:51.420
+an ceangal seo ro-làimh agus thoiribh ur beachdan leibh.
+
+00:01:57.750 --> 00:02:02.920
+Hàidh. Dh'fheuch sinn an ceangal ron ghairm. Tha e air a bhith ag ràdh nach eil an t-seirbheis
+
+00:02:02.920 --> 00:02:06.670
+ri fhaighinn fad an fheasgair. A bheil Brain a' tighinn a-steach?
+
+00:02:06.670 --> 00:02:10.880
+Tha mi fhathast a' faighinn 503. Cha d' fhuair mi eadhon a-mach
+
+00:02:10.880 --> 00:02:12.960
+dè am putan Log In a bha fìor.
+
+00:02:12.960 --> 00:02:18.790
+Mise cuideachd. Tha am brabhsair a' faighinn mearachd ron duilleag logaidh a-steach. An cuala
+
+00:02:18.790 --> 00:02:20.460
+duine sam bith bho Brain?
+
+00:02:20.460 --> 00:02:26.620
+Thug mi sùil air IIS. Tha an app pool air stad. Tha an loga atharrachaidh ag ràdh
+
+00:02:26.620 --> 00:02:31.540
+gun do chuir Brain stad air an dèidh dhi an cuireadh a chur. Chan fhaic mi
+
+00:02:31.540 --> 00:02:32.960
+fios an àite sam bith.
+
+00:02:32.960 --> 00:02:36.380
+Tha an demo agam fhathast a' ruith gu h-ionadail, ach tha an ceangal sa chuireadh a' comharrachadh
+
+00:02:36.380 --> 00:02:38.710
+togail Brain. Chan urrainn dhuinn sùil a thoirt air an-diugh.
+
+00:02:38.710 --> 00:02:43.580
+Ceart ma-thà. Cuir ceangal a dh'obraicheas thugainn nuair a bhios fear agad. Bheir
+
+00:02:43.580 --> 00:02:45.290
+mi an ùine air ais do na h-uile.
+
+00:02:45.960 --> 00:02:49.920
+Seachdad 's a ceithir prototaipean, deich mìle creideas, ceithir dòighean a-steach dhan
+
+00:02:49.920 --> 00:02:54.380
+aplacaid. An uairsin chuir Brain dheth i, leum i thairis air an demo aice fhèin, agus
+
+00:02:54.380 --> 00:02:58.580
+dh'fhàg i sinne leis an eallach. Co-dhiù bha an t-eallach ri fhaighinn.

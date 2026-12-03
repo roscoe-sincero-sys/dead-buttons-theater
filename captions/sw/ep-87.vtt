@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Habari za asubuhi. Tunaongoza Mradi wa Kuboresha
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, mageuzi ya cloud-native yanayoendeshwa na Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Tunabadilisha HenNovice ya zamani kuwa Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+jukwaa la wavuti lililoharakishwa na AI lenye mlango wa mbele
+
+00:00:18.000 --> 00:00:18.620
+wa kiwango cha biashara kubwa.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, nilikupa kazi ya kubadilisha ili tuwe na kitu
+
+00:00:21.750 --> 00:00:24.960
+tayari kuwaonyesha watumiaji. Tumefika wapi?
+
+00:00:24.960 --> 00:00:28.710
+Nilitengeneza LandMimesDemo kwa modeli ya Little Stevie ndani ya TWS.
+
+00:00:28.710 --> 00:00:32.420
+Niliweka kazi nyingi ndani yake. Mchana huu naweza kuwapitisha watumiaji
+
+00:00:32.420 --> 00:00:33.750
+katika mtiririko mzima wa kazi.
+
+00:00:33.750 --> 00:00:38.500
+Ni demo nzuri, Stevie. Lakini kwa maonyesho ya watumiaji,
+
+00:00:38.500 --> 00:00:42.420
+tunahitaji usimamizi wa prompt wa kiwango cha biashara kubwa. Nimerekebisha
+
+00:00:42.420 --> 00:00:46.540
+imani ya AI ilingane na yangu. Inakubaliana nami hata kabla
+
+00:00:46.540 --> 00:00:51.460
+sijamaliza kuandika. Huo ni upatanisho wa kitabiri. Unahitaji mtu
+
+00:00:51.460 --> 00:00:54.420
+mwenye kiwango hicho cha utaalamu wa AI kuongoza ujenzi.
+
+00:00:54.420 --> 00:00:57.170
+Sawa. Kwa hiyo unataka nibadilishe nini?
+
+00:00:57.170 --> 00:01:01.290
+Tayari nimechukua ujenzi. Nilitumia Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 na kuendesha prototaipu sabini na nne. Tumetumia tena salio lote
+
+00:01:05.670 --> 00:01:09.540
+la krediti elfu kumi za bure za kila mwezi. Sasa tuko tayari
+
+00:01:09.540 --> 00:01:12.830
+kuonyesha Rasimu-Kabla Mwisho Baada-ya-Marekebisho Rasimu Mwisho.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, ulitumia muda wote huo kutengeneza demo inayofanya kazi.
+
+00:01:17.420 --> 00:01:20.000
+Ungejiepushia usumbufu na kutuambia tu kwamba
+
+00:01:20.000 --> 00:01:22.040
+una sifa za kipekee za kutengeneza moja.
+
+00:01:22.040 --> 00:01:27.580
+Naona Log In na Sign In. Kisha Register na Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Tunatakiwa kubofya kitufe kipi?
+
+00:01:29.710 --> 00:01:35.120
+Hizo ni njia nne za kuingia. Inaitwa urudufu. Mtumiaji
+
+00:01:35.120 --> 00:01:38.080
+akisita kwenye kitufe kimoja, tuna kitufe cha pili hapo hapo
+
+00:01:38.080 --> 00:01:39.040
+kumdaka.
+
+00:01:39.040 --> 00:01:44.170
+Nimepanga maonyesho ya watumiaji saa nane mchana. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, nyote mko kwenye mwaliko. Kila mtu, tafadhali jaribuni
+
+00:01:48.920 --> 00:01:51.420
+kiungo hiki mapema na mlete maoni yenu.
+
+00:01:57.750 --> 00:02:02.920
+Habari. Tulijaribu kiungo kabla ya simu. Kimekuwa kikisema huduma
+
+00:02:02.920 --> 00:02:06.670
+haipatikani mchana mzima. Brain anajiunga?
+
+00:02:06.670 --> 00:02:10.880
+Bado napata 503. Sikupata hata nafasi ya kujua
+
+00:02:10.880 --> 00:02:12.960
+kitufe kipi cha Log In kilikuwa halisi.
+
+00:02:12.960 --> 00:02:18.790
+Mimi pia. Kivinjari kinaleta hitilafu kabla ya ukurasa wa kuingia. Kuna
+
+00:02:18.790 --> 00:02:20.460
+mtu aliyesikia kutoka kwa Brain?
+
+00:02:20.460 --> 00:02:26.620
+Nimeangalia IIS. App pool imesimamishwa. Kumbukumbu ya mabadiliko inasema
+
+00:02:26.620 --> 00:02:31.540
+Brain aliisimamisha baada ya kutuma mwaliko. Sioni
+
+00:02:31.540 --> 00:02:32.960
+tangazo lolote popote.
+
+00:02:32.960 --> 00:02:36.380
+Demo yangu bado inaendeshwa kwenye kompyuta yangu, lakini kiungo kwenye mwaliko kinaelekeza
+
+00:02:36.380 --> 00:02:38.710
+kwenye ujenzi wa Brain. Hatuwezi kuukagua huo leo.
+
+00:02:38.710 --> 00:02:43.580
+Sawa. Tutumie kiungo kinachofanya kazi ukiwa nacho.
+
+00:02:43.580 --> 00:02:45.290
+Nawarudishia wote muda wenu.
+
+00:02:45.960 --> 00:02:49.920
+Prototaipu sabini na nne, krediti elfu kumi, njia nne za kuingia
+
+00:02:49.920 --> 00:02:54.380
+kwenye programu. Kisha Brain akaizima, akaruka demo yake mwenyewe, na
+
+00:02:54.380 --> 00:02:58.580
+akatuacha tubebe mzigo. Angalau mzigo ulipatikana.

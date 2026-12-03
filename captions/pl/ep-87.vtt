@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Dzień dobry. Prowadzimy Projekt Modernizacji
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, transformację cloud-native napędzaną przez Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Przekształcamy stary HenNovice w Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+platformę webową przyspieszoną przez AI, z frontowymi drzwiami
+
+00:00:18.000 --> 00:00:18.620
+klasy enterprise.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, przydzieliłam ci konwersję, żebyśmy mieli coś
+
+00:00:21.750 --> 00:00:24.960
+gotowego do pokazania użytkownikom. Na jakim jesteśmy etapie?
+
+00:00:24.960 --> 00:00:28.710
+Zbudowałem LandMimesDemo na modelu Little Stevie w TWS.
+
+00:00:28.710 --> 00:00:32.420
+Włożyłem w to sporo pracy. Dziś po południu mogę przeprowadzić użytkowników
+
+00:00:32.420 --> 00:00:33.750
+przez cały proces.
+
+00:00:33.750 --> 00:00:38.500
+Dobre demo, Stevie. Ale na prezentację dla użytkowników
+
+00:00:38.500 --> 00:00:42.420
+potrzebujemy nadzoru nad promptami klasy enterprise. Skalibrowałam
+
+00:00:42.420 --> 00:00:46.540
+pewność siebie AI według mojej własnej. Zgadza się ze mną, zanim
+
+00:00:46.540 --> 00:00:51.460
+skończę pisać. To predykcyjne dopasowanie. Potrzebujesz kogoś
+
+00:00:51.460 --> 00:00:54.420
+z takim poziomem wiedzy o AI, kto pokieruje buildem.
+
+00:00:54.420 --> 00:00:57.170
+Jasne. To co mam zmienić?
+
+00:00:57.170 --> 00:01:01.290
+Już przejęłam build. Użyłam Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 i uruchomiłam siedemdziesiąt cztery prototypy. Znowu zużyliśmy wszystkie
+
+00:01:05.670 --> 00:01:09.540
+dziesięć tysięcy darmowych miesięcznych kredytów. Teraz jesteśmy gotowi
+
+00:01:09.540 --> 00:01:12.830
+zaprezentować Przedwstępną Ostateczną Porewizyjną Wersję Roboczą Ostateczną.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, spędziłeś tyle czasu na robieniu działającego demo. Mogłeś
+
+00:01:17.420 --> 00:01:20.000
+oszczędzić sobie fatygi i po prostu nam powiedzieć, że jesteś
+
+00:01:20.000 --> 00:01:22.040
+wyjątkowo wykwalifikowany, żeby je zbudować.
+
+00:01:22.040 --> 00:01:27.580
+Widzę Log In i Sign In. Potem Register i Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Który przycisk mamy kliknąć?
+
+00:01:29.710 --> 00:01:35.120
+To cztery punkty wejścia. To się nazywa redundancja. Jeśli użytkownik
+
+00:01:35.120 --> 00:01:38.080
+zawaha się przy jednym przycisku, mamy tuż obok drugi przycisk, który
+
+00:01:38.080 --> 00:01:39.040
+go złapie.
+
+00:01:39.040 --> 00:01:44.170
+Zarezerwowałam prezentację dla użytkowników na drugą. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, wszyscy jesteście w zaproszeniu. Proszę, przetestujcie
+
+00:01:48.920 --> 00:01:51.420
+ten link wcześniej i przynieście swoje uwagi.
+
+00:01:57.750 --> 00:02:02.920
+Cześć. Sprawdziliśmy link przed spotkaniem. Przez całe popołudnie pokazuje
+
+00:02:02.920 --> 00:02:06.670
+„usługa niedostępna”. Czy Brain dołączy?
+
+00:02:06.670 --> 00:02:10.880
+Dalej dostaję 503. Nawet nie zdążyłem się dowiedzieć,
+
+00:02:10.880 --> 00:02:12.960
+który przycisk Log In był tym prawdziwym.
+
+00:02:12.960 --> 00:02:18.790
+U mnie to samo. Przeglądarka wyrzuca błąd jeszcze przed stroną logowania. Czy
+
+00:02:18.790 --> 00:02:20.460
+ktoś miał wiadomość od Brain?
+
+00:02:20.460 --> 00:02:26.620
+Sprawdziłem IIS. Pula aplikacji jest zatrzymana. Dziennik zmian mówi,
+
+00:02:26.620 --> 00:02:31.540
+że Brain ją zatrzymała, gdy wysłała zaproszenie. Nigdzie nie widzę
+
+00:02:31.540 --> 00:02:32.960
+żadnego komunikatu.
+
+00:02:32.960 --> 00:02:36.380
+Moje demo dalej działa lokalnie, ale link w zaproszeniu prowadzi
+
+00:02:36.380 --> 00:02:38.710
+do buildu Brain. Tego nie możemy dziś przejrzeć.
+
+00:02:38.710 --> 00:02:43.580
+Dobrze. Prześlij nam działający link, kiedy go będziesz mieć. Oddam
+
+00:02:43.580 --> 00:02:45.290
+wszystkim ich czas.
+
+00:02:45.960 --> 00:02:49.920
+Siedemdziesiąt cztery prototypy, dziesięć tysięcy kredytów, cztery wejścia
+
+00:02:49.920 --> 00:02:54.380
+do aplikacji. Potem Brain ją wyłączyła, olała własne demo i
+
+00:02:54.380 --> 00:02:58.580
+zostawiła nas na lodzie. Przynajmniej lód był dostępny.
