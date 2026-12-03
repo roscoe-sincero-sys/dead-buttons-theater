@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Ku soo dhowaada postmortem-ka TWS. Waxaan ku bilownay toban kun oo credit oo bilaash ah.
+
+00:00:09.040 --> 00:00:13.620
+Haraagu waa eber. Waxaan idin tusi doonaa meesha aan qiimaha ku kordhiyay.
+
+00:00:14.120 --> 00:00:18.080
+Waxaan sameeyay afar iyo labaatan nooc oo tijaabo ah oo badhanka oggolaanshaha.
+
+00:00:18.080 --> 00:00:22.000
+Taasi waxay i siisay xog isdhexgal oo ku filan si aan u dhammaystiro Pre-Draft Final
+
+00:00:22.000 --> 00:00:27.040
+Version Three C. Waa nuqulka kama dambaysta ah ee qabyada ka horreysa qabyada.
+
+00:00:27.380 --> 00:00:31.580
+Waa cajiib, Brain. Dadka badankiisu waxay ku qancaan hal nuqul oo kama dambays ah.
+
+00:00:31.960 --> 00:00:36.000
+Afar iyo labaatan badhan, kii aan helnayna weli lama riixi karin.
+
+00:00:36.000 --> 00:00:39.170
+Xataa credit-yada way u fududaatay inay shaashadda ka baxaan.
+
+00:00:39.710 --> 00:00:43.420
+Wax ka beddel kasta oo aan ku sameeyay qoraalkaas guuritaanka xogta OSHA ee habaarka leh,
+
+00:00:43.420 --> 00:00:46.290
+waxaan sameeyay laba iyo soddon nooc oo tijaabo ah.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching waxay u baahan tahay xaqiijin isbarbar socota oo noocaas ah.
+
+00:00:50.210 --> 00:00:52.380
+Xataa faallooyinka ayaan nooc tijaabo ah u sameeyay.
+
+00:00:52.380 --> 00:00:57.290
+Taasi waa cajiib. Waxaad dib u eegtay hab kasta oo suurtagal ah oo guuritaanku u dhici karay.
+
+00:00:57.670 --> 00:01:00.620
+Will wuxuu riixay Import, kadibna wuxuu aaday qadada.
+
+00:01:00.620 --> 00:01:03.040
+Qoraaladaadu, si kastaba ha ahaatee, waxay heleen guuritaan iyaga u gaar ah,
+
+00:01:03.040 --> 00:01:07.620
+runtii. Laga soo bilaabo galka qabyada ilaa lifaaqa aan qofna furin.
+
+00:01:08.210 --> 00:01:11.880
+Maalmo ayaan AI-ga kula doodayay in miis kasta oo leh in ka badan konton
+
+00:01:11.880 --> 00:01:14.750
+tiir loo tirinayo shaqo full-stack ah.
+
+00:01:14.750 --> 00:01:17.620
+Marka schema-gu dhaafo cidhifka shaashadda,
+
+00:01:17.620 --> 00:01:19.830
+waxaad u gudubtay injineernimada front-end.
+
+00:01:20.170 --> 00:01:24.830
+Waa cajiib. Waxaad u dejisay xad la qiyaasi karo khibradda full-stack.
+
+00:01:25.210 --> 00:01:27.500
+Tiirka konton iyo kowaad waa front end,
+
+00:01:27.500 --> 00:01:33.670
+sida muuqata. Xawaarahan, warqad Excel ah ayaa is-deploy-garayn karta Jimcaha.
+
+00:01:34.210 --> 00:01:38.120
+Kadib toddobaadyo ayaan AI-ga kula doodayay tirtiridda miisaska nuqullada
+
+00:01:38.120 --> 00:01:41.710
+ka hor tijaabada iyo in aan cidna waxba loo sheegin.
+
+00:01:41.710 --> 00:01:47.000
+Taasi waa pre-QA tayo sare leh. Waxay dhistaa saldhig nadiif ah waxayna meesha ka saartaa
+
+00:01:47.000 --> 00:01:49.420
+eexda tijaabiyayaasha ee ku saabsan wixii hore halkaas u yaallay.
+
+00:01:49.750 --> 00:01:54.750
+Waa cajiib, Brain. QA waxay ku bilaabi kartaa maskax gebi ahaanba furan.
+
+00:01:55.120 --> 00:01:59.960
+Iyo taariikh gebi ahaanba madhan. Ruchie waxay diiwaangelin kartaa regression-ka marka
+
+00:01:59.960 --> 00:02:03.080
+ay hesho qof xasuusta waxa uu dib uga dhacay.
+
+00:02:03.620 --> 00:02:07.670
+Oo ammaan heer sare ah awgeed, waxaan naqshadeeyay hab gelitaan oo aad ku soo dejinayso
+
+00:02:07.670 --> 00:02:12.420
+xogta abuurka patent-ka ee 2ndSeed ka hor intaadan gelin 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Reset Password waa single point of clicking.
+
+00:02:15.920 --> 00:02:18.460
+Waxaan ku daray ku tiirsanaan xog si aan u adkeeyo.
+
+00:02:18.790 --> 00:02:22.460
+Waa cajiib. Waxaad lakab labaad ku dartay gelitaanka.
+
+00:02:22.830 --> 00:02:26.330
+Waa inaad gudaha dhismaha joogtaa si aad u qaadato furaha aad ku galayso
+
+00:02:26.330 --> 00:02:32.170
+dhismaha. Badhanka Reset Password waa waxa kaliya ee halkan dhab ahaan albaabka fura.
+
+00:02:32.710 --> 00:02:37.330
+Harry, fadlan ku qor warbixinta kulanka in aan qiimo buuxa ka helnay credit kasta oo bilaash ah.
+
+00:02:37.880 --> 00:02:41.420
+Horay ayaan u sameeyay. Toban kun oo credit,
+
+00:02:41.420 --> 00:02:45.380
+shan horumar oo waaweyn, badhanka kaliya ee Brain waligeed ka dhigtay inuu shaqeeyo waa Select
+
+00:02:45.380 --> 00:02:46.920
+All ee qaansheegadka.

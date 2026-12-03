@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Welcome tae the TWS postmortem. We stertit wi ten thoosand free credits.
+
+00:00:09.040 --> 00:00:13.620
+The balance is zero. A'll walk ye through whaur A added value.
+
+00:00:14.120 --> 00:00:18.080
+A generatit twinty-fower prototypes o the approval button.
+
+00:00:18.080 --> 00:00:22.000
+That gied me eneuch interaction telemetry tae finalise Pre-Draft Final
+
+00:00:22.000 --> 00:00:27.040
+Version Three C. It's the final version o the draft afore the draft.
+
+00:00:27.380 --> 00:00:31.580
+Braw, Brain. Maist fowk settle for ae final version.
+
+00:00:31.960 --> 00:00:36.000
+Twinty-fower buttons an the ane we got still widnae click.
+
+00:00:36.000 --> 00:00:39.170
+Even the credits haed an easier time leavin the screen.
+
+00:00:39.710 --> 00:00:43.420
+For ilka edit A made tae that daurned OSHA data migration script,
+
+00:00:43.420 --> 00:00:46.290
+A generatit thirty-twa prototypes.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matchin demands that kind o parallel validation.
+
+00:00:50.210 --> 00:00:52.380
+A even prototyped the comments.
+
+00:00:52.380 --> 00:00:57.290
+That's braw. Ye reviewed ilka possible wey the migration coud gang.
+
+00:00:57.670 --> 00:01:00.620
+Will clickit Import an gaed tae his lunch.
+
+00:01:00.620 --> 00:01:03.040
+Yer scripts did get a migration o thair ain,
+
+00:01:03.040 --> 00:01:07.620
+mind. Fae the drafts folder tae the attachment naebody opened.
+
+00:01:08.210 --> 00:01:11.880
+A spent days arguin wi the AI that ony table wi mair nor fifty
+
+00:01:11.880 --> 00:01:14.750
+columns coonts as full-stack wark.
+
+00:01:14.750 --> 00:01:17.620
+Ance the schema scrolls past the edge o the screen,
+
+00:01:17.620 --> 00:01:19.830
+ye've crossed intae front-end engineerin.
+
+00:01:20.170 --> 00:01:24.830
+Braw. Ye've pit a measurable threshold on full-stack expertise.
+
+00:01:25.210 --> 00:01:27.500
+Column fifty-ane is the front end,
+
+00:01:27.500 --> 00:01:33.670
+seemingly. At this rate, an Excel sheet will be able tae deploy itsel by Friday.
+
+00:01:34.210 --> 00:01:38.120
+Syne A spent weeks arguin wi the AI aboot wipin the versionin tables
+
+00:01:38.120 --> 00:01:41.710
+afore testin an tellin abody naethin.
+
+00:01:41.710 --> 00:01:47.000
+That's tap-quality pre-QA. It sets a clean baseline an gets rid o
+
+00:01:47.000 --> 00:01:49.420
+tester bias aboot whit uised tae be there.
+
+00:01:49.750 --> 00:01:54.750
+Braw, Brain. QA gets tae stert wi a hale open mind.
+
+00:01:55.120 --> 00:01:59.960
+An a hale empty history. Ruchie can file the regression as suin as
+
+00:01:59.960 --> 00:02:03.080
+she finds onybody that minds whit it's regressed fae.
+
+00:02:03.620 --> 00:02:07.670
+An for tap-notch security, A designed a login flow whaur ye download the
+
+00:02:07.670 --> 00:02:12.420
+patent seed data fae 2ndSeed afore ye can log in tae 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Reset Password is a single point o clickin.
+
+00:02:15.920 --> 00:02:18.460
+A added a data dependency tae harden it.
+
+00:02:18.790 --> 00:02:22.460
+Braw. Ye've added a second layer tae the login.
+
+00:02:22.830 --> 00:02:26.330
+Ye hae tae be inside the biggin tae pick up the key tae get inside the
+
+00:02:26.330 --> 00:02:32.170
+biggin. The Reset Password button is the ae thing here that actually opens the door.
+
+00:02:32.710 --> 00:02:37.330
+Harry, please pit in the minutes that we got full value oot o ilka free credit.
+
+00:02:37.880 --> 00:02:41.420
+Awready did. Ten thoosand credits,
+
+00:02:41.420 --> 00:02:45.380
+five breakthroughs, an the only button Brain ever got tae wark wis Select
+
+00:02:45.380 --> 00:02:46.920
+All on the invoice.

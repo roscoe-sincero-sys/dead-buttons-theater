@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+TWS postmortem mein aapka swagat hai. Humne das hazaar free credits se shuruaat ki thi.
+
+00:00:09.040 --> 00:00:13.620
+Balance zero hai. Main aapko dikhaungi ki maine kahan-kahan value jodi.
+
+00:00:14.120 --> 00:00:18.080
+Maine approval button ke chaubees prototype banaye.
+
+00:00:18.080 --> 00:00:22.000
+Usse mujhe itni interaction telemetry mili ki main Pre-Draft Final
+
+00:00:22.000 --> 00:00:27.040
+Version Three C final kar saki. Ye draft se pehle wale draft ka final version hai.
+
+00:00:27.380 --> 00:00:31.580
+Shandaar, Brain. Zyaadatar log ek hi final version par ruk jaate hain.
+
+00:00:31.960 --> 00:00:36.000
+Chaubees button, aur jo humein mila woh phir bhi click nahi hota tha.
+
+00:00:36.000 --> 00:00:39.170
+Credits ko bhi screen chhodne mein isse kam mushkil hui.
+
+00:00:39.710 --> 00:00:43.420
+Us kambakht OSHA data migration script mein kiye gaye har edit ke liye
+
+00:00:43.420 --> 00:00:46.290
+maine battees prototype banaye.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching ke liye isi tarah ka parallel validation zaroori hai.
+
+00:00:50.210 --> 00:00:52.380
+Maine toh comments ke bhi prototype banaye.
+
+00:00:52.380 --> 00:00:57.290
+Shandaar. Tumne migration ke har sambhav raaste ka review kar liya.
+
+00:00:57.670 --> 00:01:00.620
+Will ne Import click kiya aur lunch par chala gaya.
+
+00:01:00.620 --> 00:01:03.040
+Waise tumhari scripts ka bhi apna migration hua,
+
+00:01:03.040 --> 00:01:07.620
+drafts folder se us attachment tak jise kisi ne khola hi nahi.
+
+00:01:08.210 --> 00:01:11.880
+Maine kai din AI se behas ki ki pachaas se zyaada
+
+00:01:11.880 --> 00:01:14.750
+column wali koi bhi table full-stack kaam maani jaayegi.
+
+00:01:14.750 --> 00:01:17.620
+Jaise hi schema screen ke kinaare se aage scroll hota hai,
+
+00:01:17.620 --> 00:01:19.830
+aap front-end engineering mein daakhil ho jaate hain.
+
+00:01:20.170 --> 00:01:24.830
+Shandaar. Tumne full-stack expertise ki ek naapne laayak seema tay kar di.
+
+00:01:25.210 --> 00:01:27.500
+Column ikyaavan front end hai,
+
+00:01:27.500 --> 00:01:33.670
+shaayad. Is raftaar se Friday tak Excel sheet khud ko deploy karne lagegi.
+
+00:01:34.210 --> 00:01:38.120
+Phir maine hafton AI se behas ki ki versioning tables ko testing se pehle
+
+00:01:38.120 --> 00:01:41.710
+mita diya jaaye aur kisi ko bilkul na bataya jaaye.
+
+00:01:41.710 --> 00:01:47.000
+Ye top-quality pre-QA hai. Isse ek saaf baseline banti hai aur
+
+00:01:47.000 --> 00:01:49.420
+pehle wahan kya tha, is baare mein tester ka bias khatam ho jaata hai.
+
+00:01:49.750 --> 00:01:54.750
+Shandaar, Brain. QA ekdam khule dimaag se shuruaat kar paayega.
+
+00:01:55.120 --> 00:01:59.960
+Aur ekdam khaali history se. Ruchie regression tabhi file kar paayegi jab
+
+00:01:59.960 --> 00:02:03.080
+use koi aisa mil jaaye jise yaad ho ki ye kisse regress hua hai.
+
+00:02:03.620 --> 00:02:07.670
+Aur top-level security ke liye maine ek login flow design kiya jismein
+
+00:02:07.670 --> 00:02:12.420
+2ndSeed mein log in karne se pehle aapko 2ndSeed se patent seed data download karna hota hai.
+
+00:02:12.420 --> 00:02:15.920
+"Reset Password" ek single point of clicking hai.
+
+00:02:15.920 --> 00:02:18.460
+Use mazboot karne ke liye maine ek data dependency jod di.
+
+00:02:18.790 --> 00:02:22.460
+Shandaar. Tumne login mein ek doosri parat jod di.
+
+00:02:22.830 --> 00:02:26.330
+Building ke andar jaane ki chaabi lene ke liye aapko pehle
+
+00:02:26.330 --> 00:02:32.170
+building ke andar hona padta hai. Yahan sirf "Reset Password" button hi asal mein darwaaza kholta hai.
+
+00:02:32.710 --> 00:02:37.330
+Harry, please minutes mein likho ki humne har free credit ki poori value vasooli.
+
+00:02:37.880 --> 00:02:41.420
+Likh chuka hoon. Das hazaar credits,
+
+00:02:41.420 --> 00:02:45.380
+paanch breakthrough, aur Brain se jo iklauta button kabhi chala, woh tha invoice par
+
+00:02:45.380 --> 00:02:46.920
+"Select All".

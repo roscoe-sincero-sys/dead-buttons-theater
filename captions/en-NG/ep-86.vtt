@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Welcome to the TWS postmortem. We started with ten thousand free credits.
+
+00:00:09.040 --> 00:00:13.620
+The balance is zero. I will walk you through where I added value.
+
+00:00:14.120 --> 00:00:18.080
+I generated twenty-four prototypes of the approval button.
+
+00:00:18.080 --> 00:00:22.000
+That gave me enough interaction telemetry to finalize Pre-Draft Final
+
+00:00:22.000 --> 00:00:27.040
+Version Three C. It's the final version of the draft before the draft.
+
+00:00:27.380 --> 00:00:31.580
+Brilliant, Brain. Most people settle for one final version.
+
+00:00:31.960 --> 00:00:36.000
+Twenty-four buttons and the one we got still wouldn't click.
+
+00:00:36.000 --> 00:00:39.170
+Even the credits had an easier time leaving the screen.
+
+00:00:39.710 --> 00:00:43.420
+For every edit I made to that darn OSHA data migration script,
+
+00:00:43.420 --> 00:00:46.290
+I generated thirty-two prototypes.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching demands that kind of parallel validation.
+
+00:00:50.210 --> 00:00:52.380
+I even prototyped the comments.
+
+00:00:52.380 --> 00:00:57.290
+That's brilliant. You reviewed every possible way the migration could go.
+
+00:00:57.670 --> 00:01:00.620
+Will clicked Import and went to lunch.
+
+00:01:00.620 --> 00:01:03.040
+Your scripts did get a migration of their own,
+
+00:01:03.040 --> 00:01:07.620
+though. From the drafts folder to the attachment nobody opened.
+
+00:01:08.210 --> 00:01:11.880
+I spent days arguing with the AI that any table with more than fifty
+
+00:01:11.880 --> 00:01:14.750
+columns counts as full-stack work.
+
+00:01:14.750 --> 00:01:17.620
+Once the schema scrolls past the edge of the screen,
+
+00:01:17.620 --> 00:01:19.830
+you've crossed into front-end engineering.
+
+00:01:20.170 --> 00:01:24.830
+Brilliant. You've put a measurable threshold on full-stack expertise.
+
+00:01:25.210 --> 00:01:27.500
+Column fifty-one is the front end,
+
+00:01:27.500 --> 00:01:33.670
+apparently. At this rate, an Excel sheet will be able to deploy itself by Friday.
+
+00:01:34.210 --> 00:01:38.120
+Then I spent weeks arguing with the AI about wiping the versioning tables
+
+00:01:38.120 --> 00:01:41.710
+before testing and telling absolutely nobody.
+
+00:01:41.710 --> 00:01:47.000
+That's top-quality pre-QA. It establishes a clean baseline and eliminates
+
+00:01:47.000 --> 00:01:49.420
+tester bias about what used to be there.
+
+00:01:49.750 --> 00:01:54.750
+Brilliant, Brain. QA gets to start with a completely open mind.
+
+00:01:55.120 --> 00:01:59.960
+And a completely empty history. Ruchie can file the regression as soon as
+
+00:01:59.960 --> 00:02:03.080
+she finds anyone who remembers what it's regressed from.
+
+00:02:03.620 --> 00:02:07.670
+And for top-notch security, I designed a login flow where you download the
+
+00:02:07.670 --> 00:02:12.420
+patent seed data from 2ndSeed before you can log in to 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Reset Password is a single point of clicking.
+
+00:02:15.920 --> 00:02:18.460
+I added a data dependency to harden it.
+
+00:02:18.790 --> 00:02:22.460
+Brilliant. You've added a second layer to the login.
+
+00:02:22.830 --> 00:02:26.330
+You have to be inside the building to pick up the key to get inside the
+
+00:02:26.330 --> 00:02:32.170
+building. The Reset Password button is the one thing here that actually opens the door.
+
+00:02:32.710 --> 00:02:37.330
+Harry, please put in the minutes that we got full value out of every free credit.
+
+00:02:37.880 --> 00:02:41.420
+I have done it already. Ten thousand credits,
+
+00:02:41.420 --> 00:02:45.380
+five breakthroughs, and the only button Brain ever got to work was Select
+
+00:02:45.380 --> 00:02:46.920
+All on the invoice.

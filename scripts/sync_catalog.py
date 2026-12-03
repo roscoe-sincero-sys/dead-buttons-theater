@@ -541,6 +541,12 @@ CURATED = {
         "tagline": "Will's one-rule fix passes the good file twice, blocks the bad one, and goes live without Brain's branch.",
         "status": "No rollback plan",
     },
+    "86": {
+        "category": "meetings",
+        "room": "Credit usage postmortem",
+        "tagline": "Brain walks through ten thousand spent credits: twenty-four approval buttons, a fifty-column full-stack rule, and a login that needs itself to log in.",
+        "status": "Balance: zero",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",

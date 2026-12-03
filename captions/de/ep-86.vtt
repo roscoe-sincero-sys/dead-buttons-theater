@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Willkommen zum TWS-Postmortem. Wir haben mit zehntausend Gratis-Credits angefangen.
+
+00:00:09.040 --> 00:00:13.620
+Der Kontostand ist null. Ich zeige euch, wo ich Mehrwert geschaffen habe.
+
+00:00:14.120 --> 00:00:18.080
+Ich habe vierundzwanzig Prototypen des Freigabe-Buttons generiert.
+
+00:00:18.080 --> 00:00:22.000
+Das gab mir genug Interaktions-Telemetrie, um Vorentwurf Final
+
+00:00:22.000 --> 00:00:27.040
+Version Drei C fertigzustellen. Das ist die finale Version des Entwurfs vor dem Entwurf.
+
+00:00:27.380 --> 00:00:31.580
+Brillant, Brain. Die meisten begnügen sich mit einer einzigen finalen Version.
+
+00:00:31.960 --> 00:00:36.000
+Vierundzwanzig Buttons, und der, den wir bekommen haben, ließ sich trotzdem nicht klicken.
+
+00:00:36.000 --> 00:00:39.170
+Sogar die Credits sind leichter vom Bildschirm verschwunden.
+
+00:00:39.710 --> 00:00:43.420
+Für jede Änderung, die ich an diesem verflixten OSHA-Migrationsskript gemacht habe,
+
+00:00:43.420 --> 00:00:46.290
+habe ich zweiunddreißig Prototypen generiert.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy Matching verlangt genau diese Art paralleler Validierung.
+
+00:00:50.210 --> 00:00:52.380
+Ich habe sogar die Kommentare prototypisiert.
+
+00:00:52.380 --> 00:00:57.290
+Das ist brillant. Du hast jeden möglichen Verlauf der Migration geprüft.
+
+00:00:57.670 --> 00:01:00.620
+Will hat auf Importieren geklickt und ist zum Mittagessen gegangen.
+
+00:01:00.620 --> 00:01:03.040
+Deine Skripte haben aber durchaus eine eigene Migration bekommen,
+
+00:01:03.040 --> 00:01:07.620
+immerhin. Vom Entwürfe-Ordner in den Anhang, den niemand geöffnet hat.
+
+00:01:08.210 --> 00:01:11.880
+Ich habe tagelang mit der KI darüber gestritten, dass jede Tabelle mit mehr als fünfzig
+
+00:01:11.880 --> 00:01:14.750
+Spalten als Full-Stack-Arbeit zählt.
+
+00:01:14.750 --> 00:01:17.620
+Sobald das Schema über den Bildschirmrand hinausscrollt,
+
+00:01:17.620 --> 00:01:19.830
+bist du in der Frontend-Entwicklung angekommen.
+
+00:01:20.170 --> 00:01:24.830
+Brillant. Du hast eine messbare Schwelle für Full-Stack-Kompetenz festgelegt.
+
+00:01:25.210 --> 00:01:27.500
+Spalte einundfünfzig ist das Frontend,
+
+00:01:27.500 --> 00:01:33.670
+offenbar. In dem Tempo kann sich bis Freitag eine Excel-Tabelle selbst deployen.
+
+00:01:34.210 --> 00:01:38.120
+Dann habe ich wochenlang mit der KI darüber gestritten, die Versionierungstabellen
+
+00:01:38.120 --> 00:01:41.710
+vor dem Testen zu leeren und es absolut niemandem zu sagen.
+
+00:01:41.710 --> 00:01:47.000
+Das ist erstklassiges Pre-QA. Es schafft eine saubere Baseline und beseitigt
+
+00:01:47.000 --> 00:01:49.420
+die Voreingenommenheit der Tester darüber, was vorher da war.
+
+00:01:49.750 --> 00:01:54.750
+Brillant, Brain. QA kann völlig unvoreingenommen starten.
+
+00:01:55.120 --> 00:01:59.960
+Und mit einer völlig leeren Historie. Ruchie kann die Regression melden, sobald
+
+00:01:59.960 --> 00:02:03.080
+sie jemanden findet, der sich erinnert, wovon es zurückgefallen ist.
+
+00:02:03.620 --> 00:02:07.670
+Und für erstklassige Sicherheit habe ich einen Login-Ablauf entworfen, bei dem man die
+
+00:02:07.670 --> 00:02:12.420
+Patent-Seed-Daten von 2ndSeed herunterlädt, bevor man sich bei 2ndSeed anmelden kann.
+
+00:02:12.420 --> 00:02:15.920
+„Passwort zurücksetzen“ ist ein Single Point of Clicking.
+
+00:02:15.920 --> 00:02:18.460
+Ich habe eine Datenabhängigkeit hinzugefügt, um es abzusichern.
+
+00:02:18.790 --> 00:02:22.460
+Brillant. Du hast dem Login eine zweite Ebene hinzugefügt.
+
+00:02:22.830 --> 00:02:26.330
+Man muss im Gebäude sein, um den Schlüssel abzuholen, mit dem man ins
+
+00:02:26.330 --> 00:02:32.170
+Gebäude kommt. Der Button „Passwort zurücksetzen“ ist das Einzige hier, das wirklich die Tür öffnet.
+
+00:02:32.710 --> 00:02:37.330
+Harry, nimm bitte ins Protokoll auf, dass wir aus jedem Gratis-Credit den vollen Wert geholt haben.
+
+00:02:37.880 --> 00:02:41.420
+Schon erledigt. Zehntausend Credits,
+
+00:02:41.420 --> 00:02:45.380
+fünf Durchbrüche, und der einzige Button, den Brain je zum Laufen gebracht hat, war „Alles
+
+00:02:45.380 --> 00:02:46.920
+auswählen“ auf der Rechnung.

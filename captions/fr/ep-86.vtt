@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Bienvenue au postmortem de TWS. Nous avons commencé avec dix mille crédits gratuits.
+
+00:00:09.040 --> 00:00:13.620
+Le solde est à zéro. Je vais vous montrer où j'ai apporté de la valeur.
+
+00:00:14.120 --> 00:00:18.080
+J'ai généré vingt-quatre prototypes du bouton d'approbation.
+
+00:00:18.080 --> 00:00:22.000
+Ça m'a donné assez de télémétrie d'interaction pour finaliser Pré-Brouillon Final
+
+00:00:22.000 --> 00:00:27.040
+Version Trois C. C'est la version finale du brouillon d'avant le brouillon.
+
+00:00:27.380 --> 00:00:31.580
+Brillant, Brain. La plupart des gens se contentent d'une seule version finale.
+
+00:00:31.960 --> 00:00:36.000
+Vingt-quatre boutons, et celui qu'on a eu ne cliquait toujours pas.
+
+00:00:36.000 --> 00:00:39.170
+Même les crédits ont eu moins de mal à quitter l'écran.
+
+00:00:39.710 --> 00:00:43.420
+Pour chaque modification que j'ai faite à ce fichu script de migration de données OSHA,
+
+00:00:43.420 --> 00:00:46.290
+j'ai généré trente-deux prototypes.
+
+00:00:46.290 --> 00:00:50.210
+Le fuzzy matching exige ce genre de validation en parallèle.
+
+00:00:50.210 --> 00:00:52.380
+J'ai même prototypé les commentaires.
+
+00:00:52.380 --> 00:00:57.290
+C'est brillant. Tu as examiné toutes les façons possibles dont la migration pouvait tourner.
+
+00:00:57.670 --> 00:01:00.620
+Will a cliqué sur Importer et il est parti déjeuner.
+
+00:01:00.620 --> 00:01:03.040
+Tes scripts ont quand même eu leur propre migration,
+
+00:01:03.040 --> 00:01:07.620
+remarque. Du dossier Brouillons à la pièce jointe que personne n'a ouverte.
+
+00:01:08.210 --> 00:01:11.880
+J'ai passé des jours à argumenter avec l'IA que toute table de plus de cinquante
+
+00:01:11.880 --> 00:01:14.750
+colonnes compte comme du travail full-stack.
+
+00:01:14.750 --> 00:01:17.620
+Dès que le schéma défile au-delà du bord de l'écran,
+
+00:01:17.620 --> 00:01:19.830
+on est passé dans l'ingénierie front-end.
+
+00:01:20.170 --> 00:01:24.830
+Brillant. Tu as fixé un seuil mesurable pour l'expertise full-stack.
+
+00:01:25.210 --> 00:01:27.500
+La colonne cinquante et un, c'est le front-end,
+
+00:01:27.500 --> 00:01:33.670
+apparemment. À ce rythme, une feuille Excel pourra se déployer toute seule d'ici vendredi.
+
+00:01:34.210 --> 00:01:38.120
+Puis j'ai passé des semaines à argumenter avec l'IA pour effacer les tables de versionnage
+
+00:01:38.120 --> 00:01:41.710
+avant les tests sans le dire absolument à personne.
+
+00:01:41.710 --> 00:01:47.000
+C'est de la pré-QA de premier ordre. Ça établit une base de référence propre et élimine
+
+00:01:47.000 --> 00:01:49.420
+le biais des testeurs sur ce qu'il y avait avant.
+
+00:01:49.750 --> 00:01:54.750
+Brillant, Brain. La QA peut démarrer l'esprit complètement ouvert.
+
+00:01:55.120 --> 00:01:59.960
+Et un historique complètement vide. Ruchie pourra signaler la régression dès
+
+00:01:59.960 --> 00:02:03.080
+qu'elle trouvera quelqu'un qui se souvient d'où ça a régressé.
+
+00:02:03.620 --> 00:02:07.670
+Et pour une sécurité au top, j'ai conçu un parcours de connexion où il faut télécharger les
+
+00:02:07.670 --> 00:02:12.420
+données seed de brevet de 2ndSeed avant de pouvoir se connecter à 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+« Réinitialiser le mot de passe » est un point unique de clic.
+
+00:02:15.920 --> 00:02:18.460
+J'ai ajouté une dépendance de données pour le renforcer.
+
+00:02:18.790 --> 00:02:22.460
+Brillant. Tu as ajouté une deuxième couche à la connexion.
+
+00:02:22.830 --> 00:02:26.330
+Il faut être dans le bâtiment pour récupérer la clé pour entrer dans le
+
+00:02:26.330 --> 00:02:32.170
+bâtiment. Le bouton « Réinitialiser le mot de passe » est la seule chose ici qui ouvre vraiment la porte.
+
+00:02:32.710 --> 00:02:37.330
+Harry, mets s'il te plaît au procès-verbal qu'on a tiré la pleine valeur de chaque crédit gratuit.
+
+00:02:37.880 --> 00:02:41.420
+C'est déjà fait. Dix mille crédits,
+
+00:02:41.420 --> 00:02:45.380
+cinq percées, et le seul bouton que Brain ait jamais fait marcher, c'était « Tout
+
+00:02:45.380 --> 00:02:46.920
+sélectionner » sur la facture.

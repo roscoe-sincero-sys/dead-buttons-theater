@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Benvenuti al postmortem di TWS. Siamo partiti con diecimila crediti gratuiti.
+
+00:00:09.040 --> 00:00:13.620
+Il saldo è zero. Vi mostro dove ho aggiunto valore.
+
+00:00:14.120 --> 00:00:18.080
+Ho generato ventiquattro prototipi del pulsante di approvazione.
+
+00:00:18.080 --> 00:00:22.000
+Questo mi ha dato abbastanza telemetria di interazione per finalizzare Pre-Bozza Finale
+
+00:00:22.000 --> 00:00:27.040
+Versione Tre C. È la versione finale della bozza prima della bozza.
+
+00:00:27.380 --> 00:00:31.580
+Brillante, Brain. Quasi tutti si accontentano di una sola versione finale.
+
+00:00:31.960 --> 00:00:36.000
+Ventiquattro pulsanti, e quello che abbiamo avuto ancora non si cliccava.
+
+00:00:36.000 --> 00:00:39.170
+Persino i crediti hanno lasciato lo schermo più facilmente.
+
+00:00:39.710 --> 00:00:43.420
+Per ogni modifica che ho fatto a quel maledetto script di migrazione dati OSHA,
+
+00:00:43.420 --> 00:00:46.290
+ho generato trentadue prototipi.
+
+00:00:46.290 --> 00:00:50.210
+Il fuzzy matching richiede proprio quel tipo di validazione parallela.
+
+00:00:50.210 --> 00:00:52.380
+Ho persino prototipato i commenti.
+
+00:00:52.380 --> 00:00:57.290
+È brillante. Hai esaminato ogni possibile esito della migrazione.
+
+00:00:57.670 --> 00:01:00.620
+Will ha cliccato Importa ed è andato a pranzo.
+
+00:01:00.620 --> 00:01:03.040
+I tuoi script però hanno avuto una migrazione tutta loro,
+
+00:01:03.040 --> 00:01:07.620
+eh. Dalla cartella Bozze all'allegato che nessuno ha aperto.
+
+00:01:08.210 --> 00:01:11.880
+Ho passato giorni a discutere con l'IA che qualsiasi tabella con più di cinquanta
+
+00:01:11.880 --> 00:01:14.750
+colonne conta come lavoro full-stack.
+
+00:01:14.750 --> 00:01:17.620
+Appena lo schema scorre oltre il bordo dello schermo,
+
+00:01:17.620 --> 00:01:19.830
+sei già nell'ingegneria front-end.
+
+00:01:20.170 --> 00:01:24.830
+Brillante. Hai fissato una soglia misurabile per la competenza full-stack.
+
+00:01:25.210 --> 00:01:27.500
+La colonna cinquantuno è il front end,
+
+00:01:27.500 --> 00:01:33.670
+a quanto pare. Di questo passo, entro venerdì un foglio Excel si farà il deploy da solo.
+
+00:01:34.210 --> 00:01:38.120
+Poi ho passato settimane a discutere con l'IA sul cancellare le tabelle di versioning
+
+00:01:38.120 --> 00:01:41.710
+prima dei test senza dirlo assolutamente a nessuno.
+
+00:01:41.710 --> 00:01:47.000
+Questa è pre-QA di prima qualità. Stabilisce una baseline pulita ed elimina
+
+00:01:47.000 --> 00:01:49.420
+il pregiudizio dei tester su cosa c'era prima.
+
+00:01:49.750 --> 00:01:54.750
+Brillante, Brain. La QA può partire con una mente completamente aperta.
+
+00:01:55.120 --> 00:01:59.960
+E una cronologia completamente vuota. Ruchie potrà segnalare la regressione appena
+
+00:01:59.960 --> 00:02:03.080
+troverà qualcuno che si ricordi com'era prima della regressione.
+
+00:02:03.620 --> 00:02:07.670
+E per una sicurezza al top, ho progettato un flusso di login in cui scarichi i
+
+00:02:07.670 --> 00:02:12.420
+dati seed del brevetto da 2ndSeed prima di poter accedere a 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+«Reimposta password» è un single point of clicking.
+
+00:02:15.920 --> 00:02:18.460
+Ho aggiunto una dipendenza dai dati per rafforzarlo.
+
+00:02:18.790 --> 00:02:22.460
+Brillante. Hai aggiunto un secondo livello al login.
+
+00:02:22.830 --> 00:02:26.330
+Devi essere dentro l'edificio per ritirare la chiave per entrare
+
+00:02:26.330 --> 00:02:32.170
+nell'edificio. Il pulsante «Reimposta password» è l'unica cosa qui che apre davvero la porta.
+
+00:02:32.710 --> 00:02:37.330
+Harry, per favore metti a verbale che abbiamo sfruttato al massimo ogni credito gratuito.
+
+00:02:37.880 --> 00:02:41.420
+Già fatto. Diecimila crediti,
+
+00:02:41.420 --> 00:02:45.380
+cinque svolte, e l'unico pulsante che Brain sia mai riuscita a far funzionare è stato «Seleziona
+
+00:02:45.380 --> 00:02:46.920
+tutto» sulla fattura.

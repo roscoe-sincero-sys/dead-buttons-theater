@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (all) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">All Incidents</h2>
-  <span class="shelf-count">85 widescreen sketches</span>
+  <span class="shelf-count">86 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="all">
+  <article
+    class="episode-card"
+    data-ep-id="ep-86"
+    data-ep-num="86"
+    data-title="the free credit postmortem"
+    data-room="credit usage postmortem"
+    data-tagline="brain walks through ten thousand spent credits: twenty-four approval buttons, a fifty-column full-stack rule, and a login that needs itself to log in."
+    :class="{
+      'is-current': currentId === 'ep-86',
+      'is-watched': isWatched('ep-86')
+    }"
+    x-show="matchesFilters('ep-86', `the free credit postmortem`, `credit usage postmortem`, `brain walks through ten thousand spent credits: twenty-four approval buttons, a fifty-column full-stack rule, and a login that needs itself to log in.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-86.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-86', true)"
+        aria-label="Play EP. 86: The Free Credit Postmortem (2:51)"
+      >
+        <img
+          src="posters/ep-86.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 86</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(86)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:51</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-86'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Credit usage postmortem</span>
+        <span class="card-cat">Meetings &amp; Politics</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-86.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-86', true)"
+        >The Free Credit Postmortem</button>
+      </h3>
+      <p class="card-tagline">Brain walks through ten thousand spent credits: twenty-four approval buttons, a fifty-column full-stack rule, and a login that needs itself to log in.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-86')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-86')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-86') }"
+          :aria-pressed="isSaved('ep-86') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-86')"
+          :title="isSaved('ep-86') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-86') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-86') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-85"
@@ -6552,7 +6629,7 @@
   <article class="episode-card coming-soon-card" x-show="!searchQuery && !unwatchedOnly">
     <div class="coming-soon-inner">
       <div class="coming-soon-top">
-        <span class="card-ep-chip">EP. 86</span>
+        <span class="card-ep-chip">EP. 87</span>
         <span class="pending-pill">PENDING APPROVAL</span>
       </div>
       <div class="coming-soon-icon" aria-hidden="true">
@@ -6562,7 +6639,7 @@
       </div>
       <h3 class="coming-soon-title">Next Incident in Production</h3>
       <p class="coming-soon-copy">
-        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode 86.
+        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode 87.
       </p>
       <button
         type="button"

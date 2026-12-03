@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Witamy na postmortemie TWS. Zaczęliśmy od dziesięciu tysięcy darmowych kredytów.
+
+00:00:09.040 --> 00:00:13.620
+Saldo wynosi zero. Pokażę wam, gdzie dodałam wartość.
+
+00:00:14.120 --> 00:00:18.080
+Wygenerowałam dwadzieścia cztery prototypy przycisku zatwierdzania.
+
+00:00:18.080 --> 00:00:22.000
+To dało mi dość telemetrii interakcji, by sfinalizować Przedwstępną Ostateczną
+
+00:00:22.000 --> 00:00:27.040
+Wersję Trzy C. To ostateczna wersja szkicu sprzed szkicu.
+
+00:00:27.380 --> 00:00:31.580
+Genialne, Brain. Większość ludzi zadowala się jedną ostateczną wersją.
+
+00:00:31.960 --> 00:00:36.000
+Dwadzieścia cztery przyciski, a ten, który dostaliśmy, i tak nie dawał się kliknąć.
+
+00:00:36.000 --> 00:00:39.170
+Nawet kredyty łatwiej zeszły z ekranu.
+
+00:00:39.710 --> 00:00:43.420
+Za każdą zmianę, którą wprowadziłam w tym przeklętym skrypcie migracji danych OSHA,
+
+00:00:43.420 --> 00:00:46.290
+wygenerowałam trzydzieści dwa prototypy.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching wymaga właśnie takiej równoległej walidacji.
+
+00:00:50.210 --> 00:00:52.380
+Zrobiłam nawet prototypy komentarzy.
+
+00:00:52.380 --> 00:00:57.290
+To genialne. Przejrzałaś każdy możliwy przebieg migracji.
+
+00:00:57.670 --> 00:01:00.620
+Will kliknął Importuj i poszedł na lunch.
+
+00:01:00.620 --> 00:01:03.040
+Twoje skrypty też doczekały się własnej migracji,
+
+00:01:03.040 --> 00:01:07.620
+co prawda. Z folderu wersji roboczych do załącznika, którego nikt nie otworzył.
+
+00:01:08.210 --> 00:01:11.880
+Całymi dniami kłóciłam się z AI, że każda tabela z ponad pięćdziesięcioma
+
+00:01:11.880 --> 00:01:14.750
+kolumnami to praca full-stack.
+
+00:01:14.750 --> 00:01:17.620
+Gdy tylko schemat przewinie się poza krawędź ekranu,
+
+00:01:17.620 --> 00:01:19.830
+wkraczasz w inżynierię front-endu.
+
+00:01:20.170 --> 00:01:24.830
+Genialne. Wyznaczyłaś mierzalny próg kompetencji full-stack.
+
+00:01:25.210 --> 00:01:27.500
+Kolumna pięćdziesiąta pierwsza to front end,
+
+00:01:27.500 --> 00:01:33.670
+najwyraźniej. W tym tempie arkusz Excela do piątku sam się wdroży.
+
+00:01:34.210 --> 00:01:38.120
+Potem tygodniami kłóciłam się z AI o wyczyszczenie tabel wersjonowania
+
+00:01:38.120 --> 00:01:41.710
+przed testami bez mówienia absolutnie nikomu.
+
+00:01:41.710 --> 00:01:47.000
+To pre-QA najwyższej jakości. Tworzy czystą bazę odniesienia i eliminuje
+
+00:01:47.000 --> 00:01:49.420
+uprzedzenia testerów co do tego, co tam wcześniej było.
+
+00:01:49.750 --> 00:01:54.750
+Genialne, Brain. QA może zacząć z całkowicie otwartym umysłem.
+
+00:01:55.120 --> 00:01:59.960
+I z całkowicie pustą historią. Ruchie może zgłosić regresję, jak tylko
+
+00:01:59.960 --> 00:02:03.080
+znajdzie kogoś, kto pamięta, od czego to się cofnęło.
+
+00:02:03.620 --> 00:02:07.670
+A dla najwyższego bezpieczeństwa zaprojektowałam proces logowania, w którym pobierasz
+
+00:02:07.670 --> 00:02:12.420
+patentowe dane seed z 2ndSeed, zanim zalogujesz się do 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+„Zresetuj hasło” to pojedynczy punkt klikania.
+
+00:02:15.920 --> 00:02:18.460
+Dodałam zależność od danych, żeby go wzmocnić.
+
+00:02:18.790 --> 00:02:22.460
+Genialne. Dodałaś drugą warstwę do logowania.
+
+00:02:22.830 --> 00:02:26.330
+Trzeba być w budynku, żeby odebrać klucz, którym wchodzi się do
+
+00:02:26.330 --> 00:02:32.170
+budynku. Przycisk „Zresetuj hasło” to jedyna rzecz tutaj, która naprawdę otwiera drzwi.
+
+00:02:32.710 --> 00:02:37.330
+Harry, wpisz proszę do protokołu, że z każdego darmowego kredytu wycisnęliśmy pełną wartość.
+
+00:02:37.880 --> 00:02:41.420
+Już wpisałem. Dziesięć tysięcy kredytów,
+
+00:02:41.420 --> 00:02:45.380
+pięć przełomów, a jedyny przycisk, który Brain kiedykolwiek uruchomiła, to „Zaznacz
+
+00:02:45.380 --> 00:02:46.920
+wszystko” na fakturze.
