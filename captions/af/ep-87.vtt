@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Goeiemôre. Ons lei die HenNovice-moderniserings-
+
+00:00:06.290 --> 00:00:09.880
+projek, 'n wolk-inheemse transformasie aangedryf deur Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Ons skakel die ou HenNovice om na Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+'n KI-versnelde webplatform met 'n voordeur
+
+00:00:18.000 --> 00:00:18.620
+van ondernemingsgehalte.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, ek het die omskakeling aan jou gegee sodat ons iets
+
+00:00:21.750 --> 00:00:24.960
+gereed het om vir die gebruikers te wys. Waar staan ons?
+
+00:00:24.960 --> 00:00:28.710
+Ek het LandMimesDemo gebou met die Little Stevie-model in TWS. Ek
+
+00:00:28.710 --> 00:00:32.420
+het nogal baie werk daarin gesit. Ek kan die gebruikers vanmiddag deur
+
+00:00:32.420 --> 00:00:33.750
+die hele werkvloei neem.
+
+00:00:33.750 --> 00:00:38.500
+Dis 'n goeie demo, Stevie. Maar vir die gebruikersvertoning
+
+00:00:38.500 --> 00:00:42.420
+het ons promptbestuur van ondernemingsgehalte nodig. Ek het die
+
+00:00:42.420 --> 00:00:46.540
+KI se selfvertroue teen my eie gekalibreer. Dit stem met my saam voordat ek
+
+00:00:46.540 --> 00:00:51.460
+klaar getik het. Dis voorspellende belyning. Jy het iemand nodig
+
+00:00:51.460 --> 00:00:54.420
+met daardie vlak van KI-kundigheid om die bou te bestuur.
+
+00:00:54.420 --> 00:00:57.170
+Reg so. So wat wil jy hê moet ek verander?
+
+00:00:57.170 --> 00:01:01.290
+Ek het die bou reeds oorgeneem. Ek het Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 gebruik en vier-en-sewentig prototipes laat loop. Ons het weer al
+
+00:01:05.670 --> 00:01:09.540
+tienduisend gratis maandelikse krediete opgebruik. Ons is nou gereed om
+
+00:01:09.540 --> 00:01:12.830
+Voorkonsep Finaal Na-Hersiening Konsep Finaal ten toon te stel.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, jy het al daardie tyd gebruik om 'n werkende demo te maak. Jy
+
+00:01:17.420 --> 00:01:20.000
+kon jouself die moeite gespaar het en ons net gesê het jy is
+
+00:01:20.000 --> 00:01:22.040
+uniek gekwalifiseer om een te bou.
+
+00:01:22.040 --> 00:01:27.580
+Ek sien Log In en Sign In. Dan Register en Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Watter knoppie moet ons nou klik?
+
+00:01:29.710 --> 00:01:35.120
+Dis vier toegangspunte. Dit word oortolligheid genoem. As 'n gebruiker
+
+00:01:35.120 --> 00:01:38.080
+by een knoppie huiwer, het ons 'n tweede knoppie net daar om
+
+00:01:38.080 --> 00:01:39.040
+hulle te vang.
+
+00:01:39.040 --> 00:01:44.170
+Ek het die gebruikersvertoning vir twee-uur bespreek. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, julle is almal op die uitnodiging. Almal, toets asseblief
+
+00:01:48.920 --> 00:01:51.420
+hierdie skakel vooraf en bring julle kommentaar saam.
+
+00:01:57.750 --> 00:02:02.920
+Hallo. Ons het die skakel voor die oproep probeer. Dit sê die hele middag diens
+
+00:02:02.920 --> 00:02:06.670
+onbeskikbaar. Sluit Brain aan?
+
+00:02:06.670 --> 00:02:10.880
+Ek kry steeds 'n 503. Ek het nooit eers uitgevind
+
+00:02:10.880 --> 00:02:12.960
+watter Log In-knoppie die regte een was nie.
+
+00:02:12.960 --> 00:02:18.790
+Dieselfde hier. Die blaaier gee 'n fout voor die aanmeldbladsy. Het
+
+00:02:18.790 --> 00:02:20.460
+iemand van Brain gehoor?
+
+00:02:20.460 --> 00:02:26.620
+Ek het IIS nagegaan. Die app pool is gestop. Die veranderingslog sê
+
+00:02:26.620 --> 00:02:31.540
+Brain het dit gestop nadat sy die uitnodiging gestuur het. Ek sien nêrens
+
+00:02:31.540 --> 00:02:32.960
+'n kennisgewing nie.
+
+00:02:32.960 --> 00:02:36.380
+My demo loop nog plaaslik, maar die skakel in die uitnodiging wys
+
+00:02:36.380 --> 00:02:38.710
+na Brain se bou. Daardie een kan ons nie vandag hersien nie.
+
+00:02:38.710 --> 00:02:43.580
+Goed. Stuur vir ons 'n werkende skakel wanneer jy een het. Ek
+
+00:02:43.580 --> 00:02:45.290
+gee almal hul tyd terug.
+
+00:02:45.960 --> 00:02:49.920
+Vier-en-sewentig prototipes, tienduisend krediete, vier maniere om in
+
+00:02:49.920 --> 00:02:54.380
+die app te kom. Toe skakel Brain dit af, slaan haar eie demo oor, en
+
+00:02:54.380 --> 00:02:58.580
+laat ons met die gebakte pere sit. Ten minste was die pere beskikbaar.

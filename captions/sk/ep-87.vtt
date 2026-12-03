@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Dobré ráno. Vedieme Projekt modernizácie
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, cloud-native transformáciu poháňanú Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Konvertujeme starý HenNovice na Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+webovú platformu zrýchlenú AI so vstupnými dverami
+
+00:00:18.000 --> 00:00:18.620
+na podnikovej úrovni.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, priradila som ti konverziu, aby sme mali niečo
+
+00:00:21.750 --> 00:00:24.960
+pripravené na ukážku používateľom. Kde sme?
+
+00:00:24.960 --> 00:00:28.710
+Postavil som LandMimesDemo s modelom Little Stevie v TWS.
+
+00:00:28.710 --> 00:00:32.420
+Dal som do toho dosť práce. Dnes poobede môžem používateľov previesť
+
+00:00:32.420 --> 00:00:33.750
+celým pracovným postupom.
+
+00:00:33.750 --> 00:00:38.500
+To je dobré demo, Stevie. Na prezentáciu pre používateľov však
+
+00:00:38.500 --> 00:00:42.420
+potrebujeme správu promptov na podnikovej úrovni. Skalibrovala som
+
+00:00:42.420 --> 00:00:46.540
+sebavedomie AI podľa môjho vlastného. Súhlasí so mnou skôr, než
+
+00:00:46.540 --> 00:00:51.460
+dopíšem. To je prediktívne zosúladenie. Potrebuješ niekoho
+
+00:00:51.460 --> 00:00:54.420
+s takou úrovňou AI expertízy, kto bude riadiť build.
+
+00:00:54.420 --> 00:00:57.170
+Dobre. Tak čo chceš, aby som zmenil?
+
+00:00:57.170 --> 00:01:01.290
+Build som už prevzala. Použila som Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 a spustila sedemdesiatštyri prototypov. Znova sme minuli všetkých
+
+00:01:05.670 --> 00:01:09.540
+desaťtisíc bezplatných mesačných kreditov. Teraz sme pripravení
+
+00:01:09.540 --> 00:01:12.830
+predviesť Predkoncept Finál Porevízny Koncept Finál.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, strávil si všetok ten čas tvorbou funkčného dema. Mohol si
+
+00:01:17.420 --> 00:01:20.000
+si ušetriť námahu a jednoducho nám povedať, že si
+
+00:01:20.000 --> 00:01:22.040
+jedinečne kvalifikovaný ho postaviť.
+
+00:01:22.040 --> 00:01:27.580
+Vidím Log In a Sign In. Potom Register a Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Ktoré tlačidlo máme kliknúť?
+
+00:01:29.710 --> 00:01:35.120
+To sú štyri vstupné body. Volá sa to redundancia. Ak používateľ
+
+00:01:35.120 --> 00:01:38.080
+zaváha pri jednom tlačidle, hneď vedľa máme druhé tlačidlo, ktoré
+
+00:01:38.080 --> 00:01:39.040
+ho zachytí.
+
+00:01:39.040 --> 00:01:44.170
+Prezentáciu pre používateľov som zarezervovala na druhú. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, všetci ste v pozvánke. Všetci, prosím, otestujte
+
+00:01:48.920 --> 00:01:51.420
+tento odkaz vopred a prineste svoje pripomienky.
+
+00:01:57.750 --> 00:02:02.920
+Dobrý deň. Skúšali sme odkaz pred hovorom. Celé popoludnie hlási služba
+
+00:02:02.920 --> 00:02:06.670
+nedostupná. Pripojí sa Brain?
+
+00:02:06.670 --> 00:02:10.880
+Stále mi hádže 503. Ani som sa nedozvedel,
+
+00:02:10.880 --> 00:02:12.960
+ktoré tlačidlo Log In bolo to skutočné.
+
+00:02:12.960 --> 00:02:18.790
+Aj u mňa. Prehliadač hlási chybu ešte pred prihlasovacou stránkou. Ozvala sa
+
+00:02:18.790 --> 00:02:20.460
+niekomu Brain?
+
+00:02:20.460 --> 00:02:26.620
+Skontroloval som IIS. Fond aplikácií je zastavený. Podľa denníka zmien
+
+00:02:26.620 --> 00:02:31.540
+ho Brain zastavila po tom, čo poslala pozvánku. Nikde nevidím
+
+00:02:31.540 --> 00:02:32.960
+žiadne oznámenie.
+
+00:02:32.960 --> 00:02:36.380
+Moje demo stále beží lokálne, ale odkaz v pozvánke smeruje
+
+00:02:36.380 --> 00:02:38.710
+na build od Brain. Ten dnes nemôžeme posúdiť.
+
+00:02:38.710 --> 00:02:43.580
+Dobre. Pošlite nám funkčný odkaz, keď ho budete mať. Vrátim
+
+00:02:43.580 --> 00:02:45.290
+všetkým ich čas.
+
+00:02:45.960 --> 00:02:49.920
+Sedemdesiatštyri prototypov, desaťtisíc kreditov, štyri cesty do
+
+00:02:49.920 --> 00:02:54.380
+aplikácie. Potom ju Brain vypla, vynechala vlastné demo a
+
+00:02:54.380 --> 00:02:58.580
+nechala nás v štichu. Aspoň ten štich bol dostupný.

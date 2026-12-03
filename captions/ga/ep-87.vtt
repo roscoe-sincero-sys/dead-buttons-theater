@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Maidin mhaith. Táimid i gceannas ar Thionscadal Nuachóirithe
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, claochlú cloud-native faoi thiomáint Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Táimid ag tiontú an tseanchórais HenNovice go Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+ardán gréasáin luathaithe ag AI le doras tosaigh
+
+00:00:18.000 --> 00:00:18.620
+ar chaighdeán fiontair.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, thug mé an tiontú duit ionas go mbeadh rud éigin againn
+
+00:00:21.750 --> 00:00:24.960
+réidh le taispeáint do na húsáideoirí. Cá bhfuilimid?
+
+00:00:24.960 --> 00:00:28.710
+Thóg mé LandMimesDemo leis an tsamhail Little Stevie in TWS.
+
+00:00:28.710 --> 00:00:32.420
+Chuir mé go leor oibre ann. Is féidir liom na húsáideoirí a thabhairt tríd
+
+00:00:32.420 --> 00:00:33.750
+an sreabhadh oibre ar fad tráthnóna inniu.
+
+00:00:33.750 --> 00:00:38.500
+Is maith an taispeántas é, Stevie. Don seó úsáideoirí, áfach,
+
+00:00:38.500 --> 00:00:42.420
+teastaíonn rialachas leideanna ar chaighdeán fiontair uainn. Rinne mé calabrú ar
+
+00:00:42.420 --> 00:00:46.540
+mhuinín an AI i gcomparáid le mo mhuinín féin. Aontaíonn sé liom sula mbím
+
+00:00:46.540 --> 00:00:51.460
+críochnaithe ag clóscríobh. Sin ailíniú tuarthach. Teastaíonn duine uait
+
+00:00:51.460 --> 00:00:54.420
+a bhfuil an leibhéal sin saineolais AI aige chun an tógáil a stiúradh.
+
+00:00:54.420 --> 00:00:57.170
+Ceart go leor. Mar sin, cad ba mhaith leat go n-athróinn?
+
+00:00:57.170 --> 00:01:01.290
+Ghlac mé seilbh ar an tógáil cheana féin. D'úsáid mé Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 agus rith mé seachtó a ceathair fréamhshamhail. D'úsáideamar na
+
+00:01:05.670 --> 00:01:09.540
+deich míle creidmheas míosúil saor in aisce go léir arís. Táimid réidh anois chun
+
+00:01:09.540 --> 00:01:12.830
+Réamhdhréacht Deiridh Iar-Athbhreithnithe Dréacht Deiridh a thaispeáint.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, chaith tú an t-am sin ar fad ag déanamh taispeántais a oibríonn. D'fhéadfá
+
+00:01:17.420 --> 00:01:20.000
+an trioblóid a sheachaint agus a rá linn go raibh tú
+
+00:01:20.000 --> 00:01:22.040
+cáilithe go huathúil le ceann a thógáil.
+
+00:01:22.040 --> 00:01:27.580
+Feicim Log In agus Sign In. Ansin Register agus Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Cén cnaipe atá muid le cliceáil?
+
+00:01:29.710 --> 00:01:35.120
+Sin ceithre phointe iontrála. Iomarcaíocht a thugtar air. Má bhíonn úsáideoir
+
+00:01:35.120 --> 00:01:38.080
+idir dhá chomhairle ag cnaipe amháin, tá an dara cnaipe againn ansin díreach chun
+
+00:01:38.080 --> 00:01:39.040
+breith orthu.
+
+00:01:39.040 --> 00:01:44.170
+Chuir mé an seó úsáideoirí in áirithe don dó a chlog. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, tá sibh go léir ar an gcuireadh. Gach duine, déanaigí tástáil
+
+00:01:48.920 --> 00:01:51.420
+ar an nasc seo roimh ré agus tugaigí bhur dtuairimí libh.
+
+00:01:57.750 --> 00:02:02.920
+Haigh. Thriail muid an nasc roimh an nglao. Tá sé ag rá nach bhfuil an tseirbhís
+
+00:02:02.920 --> 00:02:06.670
+ar fáil an tráthnóna ar fad. An bhfuil Brain ag teacht isteach?
+
+00:02:06.670 --> 00:02:10.880
+Tá 503 á fháil agam fós. Níor éirigh liom fiú a fháil amach
+
+00:02:10.880 --> 00:02:12.960
+cén cnaipe Log In a bhí fíor.
+
+00:02:12.960 --> 00:02:18.790
+Mise freisin. Faigheann an brabhsálaí earráid roimh an leathanach logála isteach. Ar
+
+00:02:18.790 --> 00:02:20.460
+chuala aon duine ó Brain?
+
+00:02:20.460 --> 00:02:26.620
+Sheiceáil mé IIS. Tá an app pool stoptha. Deir an logchomhad athruithe
+
+00:02:26.620 --> 00:02:31.540
+gur stop Brain é tar éis di an cuireadh a sheoladh. Ní fheicim
+
+00:02:31.540 --> 00:02:32.960
+fógra in áit ar bith.
+
+00:02:32.960 --> 00:02:36.380
+Ritheann mo thaispeántas go háitiúil fós, ach díríonn an nasc sa chuireadh
+
+00:02:36.380 --> 00:02:38.710
+ar thógáil Brain. Ní féidir linn é sin a athbhreithniú inniu.
+
+00:02:38.710 --> 00:02:43.580
+Ceart go leor. Seol nasc a oibríonn chugainn nuair a bheidh ceann agat. Tabharfaidh
+
+00:02:43.580 --> 00:02:45.290
+mé a gcuid ama ar ais do chách.
+
+00:02:45.960 --> 00:02:49.920
+Seachtó a ceathair fréamhshamhail, deich míle creidmheas, ceithre bhealach isteach
+
+00:02:49.920 --> 00:02:54.380
+san aip. Ansin mhúch Brain í, scipeáil sí a taispeántas féin, agus
+
+00:02:54.380 --> 00:02:58.580
+d'fhág sí an t-ualach orainne. Ar a laghad bhí an t-ualach ar fáil.

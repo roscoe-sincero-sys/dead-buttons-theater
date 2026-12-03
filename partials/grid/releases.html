@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (releases) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Releases &amp; QA</h2>
-  <span class="shelf-count">28 widescreen sketches</span>
+  <span class="shelf-count">29 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="releases">
+  <article
+    class="episode-card"
+    data-ep-id="ep-87"
+    data-ep-num="87"
+    data-title="holding the bag revised"
+    data-room="land mimes user showcase"
+    data-tagline="brain takes over stevie&#x27;s working demo, spends ten thousand credits on four login buttons, then stops the app pool before her own showcase."
+    :class="{
+      'is-current': currentId === 'ep-87',
+      'is-watched': isWatched('ep-87')
+    }"
+    x-show="matchesFilters('ep-87', `holding the bag revised`, `land mimes user showcase`, `brain takes over stevie&#x27;s working demo, spends ten thousand credits on four login buttons, then stops the app pool before her own showcase.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-87.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-87', true)"
+        aria-label="Play EP. 87: Holding the Bag Revised (3:00)"
+      >
+        <img
+          src="posters/ep-87.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 87</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(87)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">3:00</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-87'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Land Mimes user showcase</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-87.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-87', true)"
+        >Holding the Bag Revised</button>
+      </h3>
+      <p class="card-tagline">Brain takes over Stevie&#x27;s working demo, spends ten thousand credits on four login buttons, then stops the app pool before her own showcase.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-87')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-87')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-87') }"
+          :aria-pressed="isSaved('ep-87') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-87')"
+          :title="isSaved('ep-87') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-87') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-87') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-85"

@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Buenos días. Estamos liderando el Proyecto de Modernización
+
+00:00:06.290 --> 00:00:09.880
+de HenNovice, una transformación cloud-native impulsada por Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Estamos convirtiendo el HenNovice heredado en Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+una plataforma web acelerada por IA con una puerta de entrada
+
+00:00:18.000 --> 00:00:18.620
+de nivel empresarial.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, te asigné la conversión para tener algo
+
+00:00:21.750 --> 00:00:24.960
+listo que enseñar a los usuarios. ¿Cómo vamos?
+
+00:00:24.960 --> 00:00:28.710
+Construí LandMimesDemo con el modelo Little Stevie en TWS.
+
+00:00:28.710 --> 00:00:32.420
+Le metí bastante trabajo. Puedo guiar a los usuarios por
+
+00:00:32.420 --> 00:00:33.750
+todo el flujo de trabajo esta tarde.
+
+00:00:33.750 --> 00:00:38.500
+Es una buena demo, Stevie. Pero para la presentación a usuarios
+
+00:00:38.500 --> 00:00:42.420
+necesitamos gobernanza de prompts de nivel empresarial. Calibré la
+
+00:00:42.420 --> 00:00:46.540
+confianza de la IA con la mía. Me da la razón antes de que
+
+00:00:46.540 --> 00:00:51.460
+termine de escribir. Eso es alineación predictiva. Necesitas a alguien
+
+00:00:51.460 --> 00:00:54.420
+con ese nivel de experiencia en IA al mando del build.
+
+00:00:54.420 --> 00:00:57.170
+Vale. ¿Y qué quieres que cambie?
+
+00:00:57.170 --> 00:01:01.290
+Ya me hice cargo del build. Usé Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 y ejecuté setenta y cuatro prototipos. Volvimos a gastar los
+
+00:01:05.670 --> 00:01:09.540
+diez mil créditos mensuales gratis. Ya estamos listos para
+
+00:01:09.540 --> 00:01:12.830
+presentar Pre-Borrador Final Post-Revisión Borrador Final.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, pasaste todo ese tiempo haciendo una demo que funciona.
+
+00:01:17.420 --> 00:01:20.000
+Te podrías haber ahorrado la molestia y decirnos sin más que estabas
+
+00:01:20.000 --> 00:01:22.040
+especialmente cualificado para hacer una.
+
+00:01:22.040 --> 00:01:27.580
+Veo Log In y Sign In. Luego Register y Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+¿Qué botón se supone que tenemos que pulsar?
+
+00:01:29.710 --> 00:01:35.120
+Son cuatro puntos de entrada. Se llama redundancia. Si un usuario
+
+00:01:35.120 --> 00:01:38.080
+duda ante un botón, tenemos un segundo botón justo ahí para
+
+00:01:38.080 --> 00:01:39.040
+atraparlo.
+
+00:01:39.040 --> 00:01:44.170
+Reservé la presentación a usuarios para las dos. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, todos estáis en la invitación. Por favor, probad
+
+00:01:48.920 --> 00:01:51.420
+este enlace antes y traed vuestros comentarios.
+
+00:01:57.750 --> 00:02:02.920
+Hola. Probamos el enlace antes de la llamada. Lleva toda la tarde diciendo
+
+00:02:02.920 --> 00:02:06.670
+servicio no disponible. ¿Brain se va a conectar?
+
+00:02:06.670 --> 00:02:10.880
+Sigo recibiendo un 503. Ni siquiera llegué a saber
+
+00:02:10.880 --> 00:02:12.960
+cuál de los botones Log In era el de verdad.
+
+00:02:12.960 --> 00:02:18.790
+Igual aquí. El navegador da un error antes de la página de inicio de sesión. ¿Alguien
+
+00:02:18.790 --> 00:02:20.460
+sabe algo de Brain?
+
+00:02:20.460 --> 00:02:26.620
+Revisé IIS. El grupo de aplicaciones está detenido. El registro de cambios dice que
+
+00:02:26.620 --> 00:02:31.540
+Brain lo detuvo después de enviar la invitación. No veo ningún
+
+00:02:31.540 --> 00:02:32.960
+aviso por ningún lado.
+
+00:02:32.960 --> 00:02:36.380
+Mi demo sigue funcionando en local, pero el enlace de la invitación apunta
+
+00:02:36.380 --> 00:02:38.710
+al build de Brain. Ese no lo podemos revisar hoy.
+
+00:02:38.710 --> 00:02:43.580
+De acuerdo. Mándanos un enlace que funcione cuando lo tengas.
+
+00:02:43.580 --> 00:02:45.290
+Les devuelvo a todos su tiempo.
+
+00:02:45.960 --> 00:02:49.920
+Setenta y cuatro prototipos, diez mil créditos, cuatro formas de entrar en
+
+00:02:49.920 --> 00:02:54.380
+la app. Luego Brain la apagó, se saltó su propia demo y
+
+00:02:54.380 --> 00:02:58.580
+nos dejó con el muerto. Al menos el muerto estaba disponible.

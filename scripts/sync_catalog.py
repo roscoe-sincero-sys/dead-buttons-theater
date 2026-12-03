@@ -547,6 +547,12 @@ CURATED = {
         "tagline": "Brain walks through ten thousand spent credits: twenty-four approval buttons, a fifty-column full-stack rule, and a login that needs itself to log in.",
         "status": "Balance: zero",
     },
+    "87": {
+        "category": "releases",
+        "room": "Land Mimes user showcase",
+        "tagline": "Brain takes over Stevie's working demo, spends ten thousand credits on four login buttons, then stops the app pool before her own showcase.",
+        "status": "503 Service Unavailable",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",

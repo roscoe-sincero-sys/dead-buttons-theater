@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+God morgon. Vi leder HenNovice-moderniserings-
+
+00:00:06.290 --> 00:00:09.880
+projektet, en molnbaserad omvandling som drivs av Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Vi konverterar gamla HenNovice till Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+en AI-accelererad webbplattform med en entrédörr
+
+00:00:18.000 --> 00:00:18.620
+i företagsklass.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, jag gav dig konverteringen så att vi skulle ha något
+
+00:00:21.750 --> 00:00:24.960
+färdigt att visa användarna. Hur långt har vi kommit?
+
+00:00:24.960 --> 00:00:28.710
+Jag byggde LandMimesDemo med Little Stevie-modellen i TWS. Jag
+
+00:00:28.710 --> 00:00:32.420
+har lagt ner en hel del arbete på den. Jag kan ta användarna genom
+
+00:00:32.420 --> 00:00:33.750
+hela arbetsflödet i eftermiddag.
+
+00:00:33.750 --> 00:00:38.500
+Det är en bra demo, Stevie. Men till användarvisningen
+
+00:00:38.500 --> 00:00:42.420
+behöver vi promptstyrning i företagsklass. Jag har kalibrerat
+
+00:00:42.420 --> 00:00:46.540
+AI:ns självförtroende mot mitt eget. Den håller med mig innan jag har
+
+00:00:46.540 --> 00:00:51.460
+skrivit klart. Det är prediktiv samordning. Du behöver någon
+
+00:00:51.460 --> 00:00:54.420
+med den nivån av AI-expertis som styr bygget.
+
+00:00:54.420 --> 00:00:57.170
+Okej. Så vad vill du att jag ska ändra?
+
+00:00:57.170 --> 00:01:01.290
+Jag har redan tagit över bygget. Jag använde Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 och körde sjuttiofyra prototyper. Vi gjorde av med alla
+
+00:01:05.670 --> 00:01:09.540
+tiotusen gratis månadskrediter igen. Nu är vi redo att
+
+00:01:09.540 --> 00:01:12.830
+visa upp Förutkast Slutlig Efterrevision Utkast Slutlig.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, du lade all den tiden på att göra en demo som fungerar. Du
+
+00:01:17.420 --> 00:01:20.000
+kunde ha besparat dig besväret och bara sagt att du var
+
+00:01:20.000 --> 00:01:22.040
+unikt kvalificerad att bygga en.
+
+00:01:22.040 --> 00:01:27.580
+Jag ser Log In och Sign In. Sedan Register och Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Vilken knapp ska vi klicka på?
+
+00:01:29.710 --> 00:01:35.120
+Det är fyra ingångar. Det kallas redundans. Om en användare
+
+00:01:35.120 --> 00:01:38.080
+tvekar vid en knapp har vi en andra knapp precis där för att
+
+00:01:38.080 --> 00:01:39.040
+fånga upp dem.
+
+00:01:39.040 --> 00:01:44.170
+Jag har bokat användarvisningen till klockan två. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, ni står alla på inbjudan. Alla, testa
+
+00:01:48.920 --> 00:01:51.420
+den här länken i förväg och ta med era kommentarer.
+
+00:01:57.750 --> 00:02:02.920
+Hej. Vi testade länken före samtalet. Den har sagt att tjänsten är
+
+00:02:02.920 --> 00:02:06.670
+otillgänglig hela eftermiddagen. Ansluter Brain?
+
+00:02:06.670 --> 00:02:10.880
+Jag får fortfarande 503. Jag hann aldrig ens ta reda på
+
+00:02:10.880 --> 00:02:12.960
+vilken Log In-knapp som var den riktiga.
+
+00:02:12.960 --> 00:02:18.790
+Samma här. Webbläsaren ger ett fel redan före inloggningssidan. Har
+
+00:02:18.790 --> 00:02:20.460
+någon hört av Brain?
+
+00:02:20.460 --> 00:02:26.620
+Jag kollade IIS. Apppoolen är stoppad. Ändringsloggen säger
+
+00:02:26.620 --> 00:02:31.540
+att Brain stoppade den efter att hon skickat inbjudan. Jag ser inget
+
+00:02:31.540 --> 00:02:32.960
+meddelande någonstans.
+
+00:02:32.960 --> 00:02:36.380
+Min demo kör fortfarande lokalt, men länken i inbjudan pekar
+
+00:02:36.380 --> 00:02:38.710
+på Brains bygge. Det kan vi inte granska i dag.
+
+00:02:38.710 --> 00:02:43.580
+Okej. Skicka en länk som fungerar när du har en. Jag
+
+00:02:43.580 --> 00:02:45.290
+ger alla deras tid tillbaka.
+
+00:02:45.960 --> 00:02:49.920
+Sjuttiofyra prototyper, tiotusen krediter, fyra vägar in i
+
+00:02:49.920 --> 00:02:54.380
+appen. Sen stängde Brain av den, skippade sin egen demo och
+
+00:02:54.380 --> 00:02:58.580
+lämnade oss med svarte Petter. Svarte Petter var åtminstone tillgänglig.

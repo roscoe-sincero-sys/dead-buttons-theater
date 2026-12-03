@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+Subax wanaagsan. Waxaan hoggaaminaynaa Mashruuca Casriyeynta
+
+00:00:06.290 --> 00:00:09.880
+HenNovice, isbeddel cloud-native ah oo ay wado Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Waxaan HenNovice-kii hore u beddelaynaa Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+madal web ah oo AI ku dardargelisay, leh albaab hore
+
+00:00:18.000 --> 00:00:18.620
+oo heer shirkadeed ah.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, beddelaadda waxaan kuu dhiibay si aan u helno wax
+
+00:00:21.750 --> 00:00:24.960
+diyaar ah oo aan isticmaaleyaasha tusno. Halkee marayna?
+
+00:00:24.960 --> 00:00:28.710
+Waxaan LandMimesDemo ku dhisay model-ka Little Stevie ee TWS.
+
+00:00:28.710 --> 00:00:32.420
+Shaqo badan ayaan geliyay. Galabta waxaan isticmaaleyaasha
+
+00:00:32.420 --> 00:00:33.750
+marin karaa dhammaan socodka shaqada.
+
+00:00:33.750 --> 00:00:38.500
+Waa demo fiican, Stevie. Laakiin bandhigga isticmaaleyaasha,
+
+00:00:38.500 --> 00:00:42.420
+waxaan u baahanahay maamul prompt oo heer shirkadeed ah. Waxaan isku
+
+00:00:42.420 --> 00:00:46.540
+hagaajiyay kalsoonida AI-ga iyo tayda. Way igu raacdaa ka hor inta aanan
+
+00:00:46.540 --> 00:00:51.460
+dhammeyn qoraalka. Taasi waa iswaafajin saadaalineed. Waxaad u baahan tahay qof
+
+00:00:51.460 --> 00:00:54.420
+leh heerkaas khibradda AI si uu u hoggaamiyo dhismaha.
+
+00:00:54.420 --> 00:00:57.170
+Hagaag. Haddaba maxaad rabtaa inaan beddelo?
+
+00:00:57.170 --> 00:01:01.290
+Horeba dhismaha ayaan la wareegay. Waxaan isticmaalay Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 oo waxaan socodsiiyay toddobaatan iyo afar nooc tijaabo ah. Mar kale waxaan isticmaalnay dhammaan
+
+00:01:05.670 --> 00:01:09.540
+tobanka kun ee credit bilaha ah ee bilaashka ah. Hadda waxaan diyaar u nahay inaan
+
+00:01:09.540 --> 00:01:12.830
+soo bandhigno Pre-Draft Final Post-Revision Draft Final.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, waqtigaas oo dhan waxaad ku bixisay samaynta demo shaqeeya. Waad
+
+00:01:17.420 --> 00:01:20.000
+iska dhaafi kartay dhibaatada oo kaliya noo sheegi lahayd inaad
+
+00:01:20.000 --> 00:01:22.040
+si gaar ah ugu qalantay inaad mid dhisto.
+
+00:01:22.040 --> 00:01:27.580
+Waxaan arkaa Log In iyo Sign In. Kadib Register iyo Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Badhankee ayaa la rabaa inaan gujinno?
+
+00:01:29.710 --> 00:01:35.120
+Kuwaasi waa afar meelood oo laga galo. Waxaa la yiraahdaa redundancy. Haddii isticmaale
+
+00:01:35.120 --> 00:01:38.080
+uu ka shakiyo hal badhan, badhan labaad ayaa halkaas taal si uu
+
+00:01:38.080 --> 00:01:39.040
+u qabto.
+
+00:01:39.040 --> 00:01:44.170
+Bandhigga isticmaaleyaasha waxaan u qabsaday saacadda labada. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, dhammaantiin waxaad ku jirtaan casuumaadda. Qof walba, fadlan tijaabiya
+
+00:01:48.920 --> 00:01:51.420
+xiriirkan hore oo keena faallooyinkiinna.
+
+00:01:57.750 --> 00:02:02.920
+Haye. Xiriirka waan tijaabinay ka hor wicitaanka. Galabta oo dhan wuxuu leeyahay adeegga
+
+00:02:02.920 --> 00:02:06.670
+lama heli karo. Brain ma soo biiraysaa?
+
+00:02:06.670 --> 00:02:10.880
+Weli waxaan helayaa 503. Xitaa ma ogaan karin
+
+00:02:10.880 --> 00:02:12.960
+badhanka Log In ee runta ahaa.
+
+00:02:12.960 --> 00:02:18.790
+Aniguna sidaas oo kale. Browser-ku wuxuu bixiyaa qalad ka hor bogga galitaanka. Qof
+
+00:02:18.790 --> 00:02:20.460
+ma ka maqlay Brain?
+
+00:02:20.460 --> 00:02:26.620
+Waxaan hubiyay IIS. App pool-ka waa la joojiyay. Diiwaanka isbeddelka wuxuu leeyahay
+
+00:02:26.620 --> 00:02:31.540
+Brain ayaa joojisay ka dib markay dirtay casuumaadda. Ma arko
+
+00:02:31.540 --> 00:02:32.960
+ogeysiis meelna.
+
+00:02:32.960 --> 00:02:36.380
+Demo-gaygu weli wuxuu ka shaqeeyaa si maxalli ah, laakiin xiriirka casuumaadda wuxuu tilmaamayaa
+
+00:02:36.380 --> 00:02:38.710
+dhismaha Brain. Kaas maanta dib uma eegi karno.
+
+00:02:38.710 --> 00:02:43.580
+Hagaag. Noo soo dir xiriir shaqeeya markaad mid hesho.
+
+00:02:43.580 --> 00:02:45.290
+Qof walba waqtigiisa ayaan u celinayaa.
+
+00:02:45.960 --> 00:02:49.920
+Toddobaatan iyo afar nooc tijaabo ah, toban kun oo credit, afar waddo oo lagu galo
+
+00:02:49.920 --> 00:02:54.380
+app-ka. Kadib Brain way damisay, demo-geedii ayay ka maqnaatay, oo
+
+00:02:54.380 --> 00:02:58.580
+culayskii ayay nagu reebtay. Ugu yaraan culayskii waa la heli karay.

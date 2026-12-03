@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.290
+God morgon. Vi leiar HenNovice-moderniserings-
+
+00:00:06.290 --> 00:00:09.880
+prosjektet, ei skybasert omforming driven av Themyscira
+
+00:00:09.880 --> 00:00:14.620
+Web Service. Vi konverterer gamle HenNovice til Land Mimes,
+
+00:00:14.620 --> 00:00:18.000
+ei KI-akselerert nettplattform med ei inngangsdør i
+
+00:00:18.000 --> 00:00:18.620
+bedriftsklasse.
+
+00:00:18.620 --> 00:00:21.750
+Stevie, eg gav deg konverteringa så vi skulle ha noko
+
+00:00:21.750 --> 00:00:24.960
+klart å vise brukarane. Kvar står vi?
+
+00:00:24.960 --> 00:00:28.710
+Eg bygde LandMimesDemo med Little Stevie-modellen i TWS. Eg
+
+00:00:28.710 --> 00:00:32.420
+har lagt ganske mykje arbeid i han. Eg kan ta brukarane gjennom
+
+00:00:32.420 --> 00:00:33.750
+heile arbeidsflyten i ettermiddag.
+
+00:00:33.750 --> 00:00:38.500
+Det er ein god demo, Stevie. Men til brukarvisinga
+
+00:00:38.500 --> 00:00:42.420
+treng vi promptstyring i bedriftsklasse. Eg har kalibrert
+
+00:00:42.420 --> 00:00:46.540
+sjølvtilliten til KI-en mot min eigen. Han er einig med meg før eg er
+
+00:00:46.540 --> 00:00:51.460
+ferdig med å skrive. Det er prediktiv samkøyring. Du treng nokon
+
+00:00:51.460 --> 00:00:54.420
+med det nivået av KI-ekspertise til å styre bygginga.
+
+00:00:54.420 --> 00:00:57.170
+Greitt. Så kva vil du at eg skal endre?
+
+00:00:57.170 --> 00:01:01.290
+Eg har alt teke over bygginga. Eg brukte Dunning-Kruger Engine
+
+00:01:01.290 --> 00:01:05.670
+4.5 og køyrde syttifire prototypar. Vi brukte opp alle
+
+00:01:05.670 --> 00:01:09.540
+ti tusen gratis månadlege kredittar igjen. No er vi klare til å
+
+00:01:09.540 --> 00:01:12.830
+vise fram Førutkast Endeleg Etterrevisjon Utkast Endeleg.
+
+00:01:12.830 --> 00:01:17.420
+Stevie, du brukte all den tida på å lage ein demo som verkar. Du
+
+00:01:17.420 --> 00:01:20.000
+kunne ha spart deg bryet og berre sagt at du var
+
+00:01:20.000 --> 00:01:22.040
+unikt kvalifisert til å byggje ein.
+
+00:01:22.040 --> 00:01:27.580
+Eg ser Log In og Sign In. Så Register og Create an Account.
+
+00:01:27.580 --> 00:01:29.710
+Kva knapp skal vi klikke på?
+
+00:01:29.710 --> 00:01:35.120
+Det er fire inngangspunkt. Det heiter redundans. Viss ein brukar
+
+00:01:35.120 --> 00:01:38.080
+nølar ved éin knapp, har vi ein knapp nummer to rett der for å
+
+00:01:38.080 --> 00:01:39.040
+ta imot dei.
+
+00:01:39.040 --> 00:01:44.170
+Eg har booka brukarvisinga til klokka to. Stevie, Pinky, Kumar,
+
+00:01:44.170 --> 00:01:48.920
+Ruchie, Harry, de står alle på invitasjonen. Alle saman, test
+
+00:01:48.920 --> 00:01:51.420
+denne lenkja på førehand og ta med kommentarane dykkar.
+
+00:01:57.750 --> 00:02:02.920
+Hei. Vi prøvde lenkja før møtet. Ho har sagt at tenesta er
+
+00:02:02.920 --> 00:02:06.670
+utilgjengeleg heile ettermiddagen. Blir Brain med?
+
+00:02:06.670 --> 00:02:10.880
+Eg får framleis 503. Eg fekk aldri ein gong vite
+
+00:02:10.880 --> 00:02:12.960
+kva Log In-knapp som var den ekte.
+
+00:02:12.960 --> 00:02:18.790
+Same her. Nettlesaren gir ein feil før innloggingssida. Har
+
+00:02:18.790 --> 00:02:20.460
+nokon høyrt frå Brain?
+
+00:02:20.460 --> 00:02:26.620
+Eg sjekka IIS. Apppoolen er stoppa. Endringsloggen seier
+
+00:02:26.620 --> 00:02:31.540
+at Brain stoppa han etter at ho sende invitasjonen. Eg ser ikkje noko
+
+00:02:31.540 --> 00:02:32.960
+varsel nokon stad.
+
+00:02:32.960 --> 00:02:36.380
+Demoen min køyrer framleis lokalt, men lenkja i invitasjonen peikar
+
+00:02:36.380 --> 00:02:38.710
+til bygget til Brain. Det kan vi ikkje gå gjennom i dag.
+
+00:02:38.710 --> 00:02:43.580
+Greitt. Send oss ei lenkje som verkar når du har ei. Eg
+
+00:02:43.580 --> 00:02:45.290
+gir alle tida si tilbake.
+
+00:02:45.960 --> 00:02:49.920
+Syttifire prototypar, ti tusen kredittar, fire vegar inn i
+
+00:02:49.920 --> 00:02:54.380
+appen. Så skrudde Brain han av, droppa sin eigen demo og
+
+00:02:54.380 --> 00:02:58.580
+let oss sitje att med svarteper. Svarteper var i det minste tilgjengeleg.

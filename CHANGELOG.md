@@ -33,6 +33,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **New Widescreen Episode (EP. 86 *The Free Credit Postmortem*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Meetings & Politics* (bringing the archive to 86 sketches, 99:38 total runtime).
 - **52-Language Closed Captions for EP. 86**: English WebVTT track checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
 - **Cast & Characters** in `README.md` updated for EP. 86.
+- **New Widescreen Episode (EP. 87 *Holding the Bag Revised*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Releases & QA* (bringing the archive to 87 sketches, 102:38 total runtime).
+- **52-Language Closed Captions for EP. 87**: English WebVTT track checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
+- **Cast & Characters** in `README.md` updated for EP. 87, with Jordan (End User) added to the minor characters.
+
+### Changed
+- **GitHub Pages Workflow on Node.js 24**: Bumped `actions/checkout` to v7, `actions/configure-pages` to v6, `actions/upload-pages-artifact` to v5, and `actions/deploy-pages` to v5 in `.github/workflows/deploy-pages.yml`, replacing the deprecated Node.js 20 action versions.
 
 ### Fixed
 - **Blink Animation in EP. 77 – EP. 80**: Replaced the four videos with re-rendered versions whose closed-eye frames use skin-toned eyelids. This removes the dark eye sockets on Will, the striped patches on Daisy, the grey lids on Ruchie and Pinky, and the streaks behind Harry's glasses. Posters were regenerated; captions and timings are unchanged.
