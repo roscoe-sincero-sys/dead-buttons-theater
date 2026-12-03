@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+Pyysin mukaan Willin ja Valerien.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzlekin on täällä. Little Stevie löysi ongelman,
+
+00:00:09.170 --> 00:00:13.210
+mutta pelkään, ettei se pysty ottamaan käyttöön sovellusta, joka on jo valmis.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie löysi hyväksyntäsäännön.
+
+00:00:15.710 --> 00:00:17.540
+Aioin muuttaa sen ja testata sen.
+
+00:00:18.040 --> 00:00:21.540
+Autan mielelläni. Ruchie, mitä pitää korjata?
+
+00:00:22.040 --> 00:00:27.380
+Ajatelkaa kahta rastia. Toinen tarkoittaa, että uusi lista on oikein.
+
+00:00:27.380 --> 00:00:30.170
+Toinen tarkoittaa, että ajoimme saman tiedoston uudelleen
+
+00:00:30.170 --> 00:00:31.960
+ja lista pysyi oikeana.
+
+00:00:32.460 --> 00:00:36.830
+Kun molemmat tarkistukset menevät läpi, vastuuhenkilö voi painaa painiketta ja sanoa
+
+00:00:36.830 --> 00:00:43.170
+kyllä. Painike tallentaa sen kyllän. Käyttöönotto tapahtuu erikseen.
+
+00:00:43.710 --> 00:00:47.580
+Selvä. Mikä osa sitten pitää painikkeen harmaana?
+
+00:00:48.120 --> 00:00:52.920
+Painike katsoo, montako riviä viimeisessä ajossa muuttui.
+
+00:00:52.920 --> 00:00:56.420
+Toisen ajon pitäisi jättää data rauhaan.
+
+00:00:56.420 --> 00:01:01.290
+Odotamme nollaa muutosta. Siitä tiedämme, että se toimi.
+
+00:01:01.880 --> 00:01:06.830
+Luetaan molempien testien tulokset. Jos kumpi tahansa epäonnistuu,
+
+00:01:06.830 --> 00:01:10.750
+painike pidetään harmaana ja tarkastajalle kerrotaan, mikä testi epäonnistui.
+
+00:01:11.290 --> 00:01:14.120
+Entä mitä teemme Brainin haaralle?
+
+00:01:14.120 --> 00:01:18.000
+Siinä, joka on merkitty valmiiksi käyttöönottoon, on huomautus: viimeistele ja testaa.
+
+00:01:18.580 --> 00:01:22.670
+Kyllä, haara on käyttöönottovalmis suunnittelutasolla.
+
+00:01:22.670 --> 00:01:26.540
+Jätin loppuosan toteutuksesta joustavaksi teidän mukavuudeksenne.
+
+00:01:27.080 --> 00:01:30.420
+Voisimmeko käyttää painiketta, joka on jo olemassa, ja muuttaa vain sen yhden säännön?
+
+00:01:30.420 --> 00:01:33.500
+OSHA-siirrossa käytin tuontipainiketta.
+
+00:01:33.500 --> 00:01:36.000
+En koskaan tarvinnut kirjoittamiasi siirtoskriptejä.
+
+00:01:36.620 --> 00:01:42.080
+Aivan. Siirto oli jo tehty, kun saimme viimeisen sähköpostin skripteistä.
+
+00:01:42.620 --> 00:01:45.670
+Jätetään se haara sitten paikalleen.
+
+00:01:45.670 --> 00:01:48.420
+Will voi muuttaa nykyisen säännön.
+
+00:01:48.420 --> 00:01:50.330
+Ajan molemmat testit hänen kanssaan.
+
+00:01:50.830 --> 00:01:55.710
+Lähettäkää minulle molemmat tulokset. Käyn ne läpi ennen kuin mitään menee tuotantoon.
+
+00:01:56.210 --> 00:02:01.540
+Hienoa. Harry, kirjaa, että apuni oli saatavilla koko ajan.
+
+00:02:02.250 --> 00:02:09.250
+Totta kai. Hän klikkasi kerran. Sinä muokkasit yhä skriptiä, jota hän ei koskaan ajanut.
+
+00:02:09.250 --> 00:02:11.710
+Kirjaan hänen klikkauksensa pöytäkirjaan.
+
+00:02:11.710 --> 00:02:13.960
+Avullesi voi tehdä oman liitteen.

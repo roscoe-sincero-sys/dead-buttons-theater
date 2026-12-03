@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+Jag accepterade inbjudan. För protokollets skull:
+
+00:00:05.710 --> 00:00:06.880
+jag var här före tre.
+
+00:00:07.330 --> 00:00:09.120
+Jag skriver in det i stycke tre,
+
+00:00:09.120 --> 00:00:10.540
+där vi för närvaron.
+
+00:00:11.290 --> 00:00:14.710
+Här är första körningen. En ny plats tillagd,
+
+00:00:14.710 --> 00:00:18.460
+en adress uppdaterad och en plats lämnad orörd.
+
+00:00:18.460 --> 00:00:22.250
+Historiktabellen behöll den gamla adressen. Jag kollade.
+
+00:00:22.750 --> 00:00:26.170
+Sedan körde vi exakt samma fil igen.
+
+00:00:26.170 --> 00:00:31.210
+Noll infogningar, noll uppdateringar och noll nya historikrader.
+
+00:00:31.210 --> 00:00:32.710
+Det var det vi ville.
+
+00:00:33.250 --> 00:00:36.460
+Noll rader påverkade. Så andra körningen misslyckades?
+
+00:00:36.880 --> 00:00:42.330
+Båda adresserna stämde redan. Tänk på att hänga en rock på en krok.
+
+00:00:42.330 --> 00:00:44.920
+När ni kommer tillbaka och ser rocken på kroken,
+
+00:00:44.920 --> 00:00:46.210
+kan ni låta den hänga kvar.
+
+00:00:46.710 --> 00:00:48.380
+Och det blir ingen andra rock.
+
+00:00:48.790 --> 00:00:50.830
+Det blev det senast vi joinade på län.
+
+00:00:51.710 --> 00:00:55.170
+Jag bifogade båda resultaten till produktionsbegäran.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, kan du dela godkännandesidan?
+
+00:00:57.880 --> 00:01:01.120
+Den är uppe. Godkänn för produktion är nedtonad.
+
+00:01:01.670 --> 00:01:03.920
+Försök klicka mitt på knappen.
+
+00:01:03.920 --> 00:01:05.670
+Ibland är kanterna bara dekoration.
+
+00:01:06.290 --> 00:01:09.750
+Jag är i mitten. Det kommer ett meddelande.
+
+00:01:09.750 --> 00:01:13.170
+För att godkänna måste den senaste testkörningen ändra minst en post.
+
+00:01:13.750 --> 00:01:18.790
+Då är det enda testet som bevisar att det är säkert att köra om just det som blockerar godkännandet.
+
+00:01:19.290 --> 00:01:21.960
+Kunde vi ändra adressen i andra körningen?
+
+00:01:21.960 --> 00:01:23.710
+Bara tillräckligt länge för att få tillbaka knappen?
+
+00:01:24.380 --> 00:01:28.620
+Då är det en annan fil. Den skulle vi också behöva köra två gånger.
+
+00:01:29.210 --> 00:01:34.790
+Behåll båda resultaten. Låt produktionen vänta medan vi fixar godkännanderegeln.
+
+00:01:35.330 --> 00:01:39.040
+Harry, anteckna att migreringen uppfyllde sina testkriterier och väntar på
+
+00:01:39.040 --> 00:01:40.120
+bevis på aktivitet.
+
+00:01:40.620 --> 00:01:45.040
+Jag har skrivit: ”Inget gick sönder.” Vill du att jag öppnar ett ärende om det?

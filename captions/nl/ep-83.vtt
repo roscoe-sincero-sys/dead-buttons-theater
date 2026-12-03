@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:04.750
+Hallo allemaal. Ik zag de uitnodiging.
+
+00:00:04.750 --> 00:00:05.920
+Wat gaan we repareren?
+
+00:00:06.500 --> 00:00:10.000
+Stevie Wonder, ik wijs je toe om te helpen de knop ‘Goedkeuren voor productie’
+
+00:00:10.000 --> 00:00:13.170
+te repareren. Ik heb er al aan gewerkt.
+
+00:00:13.170 --> 00:00:14.750
+Hij is klaar om uitgerold te worden.
+
+00:00:15.290 --> 00:00:17.580
+Als hij klaar is, wat wil je dan dat ik afmaak?
+
+00:00:18.210 --> 00:00:22.790
+De knop voert een voorwaartse autorisatie van achterwaarts compatibele gereedheid uit.
+
+00:00:22.790 --> 00:00:24.880
+Hij neemt de afwezigheid van gewijzigde rijen,
+
+00:00:24.880 --> 00:00:26.670
+draait dat om tot negatief bewijs
+
+00:00:26.670 --> 00:00:29.330
+en stuurt het door het serverless quorum.
+
+00:00:29.330 --> 00:00:32.790
+Het quorum vraagt de huidige omgeving dan om zichzelf goed te keuren namens
+
+00:00:32.790 --> 00:00:34.170
+de volgende omgeving.
+
+00:00:34.670 --> 00:00:36.710
+Is mijn knop daarom nog steeds grijs?
+
+00:00:37.250 --> 00:00:40.540
+Grijs is hoe de knop laat zien dat hij klaar is om gereedheid te ontvangen.
+
+00:00:41.120 --> 00:00:44.290
+Ik heb de AI van Themyscira Web Service gebruikt.
+
+00:00:44.290 --> 00:00:48.830
+TWS zegt dat ik alle 10.000 gratis credits voor deze maand heb opgebruikt.
+
+00:00:48.830 --> 00:00:53.420
+Stevie, ik wil dat je de code afmaakt en test, zodat we kunnen uitrollen wat al klaar is.
+
+00:00:54.040 --> 00:00:57.330
+10.000 credits en we hebben een knop die klaar is om uit te rollen zodra
+
+00:00:57.330 --> 00:00:59.710
+iemand de rest ervan schrijft.
+
+00:00:59.710 --> 00:01:01.790
+De factuurteller werkt tenminste.
+
+00:01:02.620 --> 00:01:06.790
+Ik vraag mijn AI, Little Stevie, om uit te zoeken wat de knop grijs houdt.
+
+00:01:07.790 --> 00:01:11.580
+Little Stevie heeft het gevonden. De code controleert of de laatste test een rij heeft gewijzigd.
+
+00:01:11.580 --> 00:01:14.540
+Hij vraagt wat er veranderd is en nooit of de test geslaagd is.
+
+00:01:15.040 --> 00:01:20.330
+Denk aan twee gouden sterren. De ene zegt dat de nieuwe lijst klopt.
+
+00:01:20.330 --> 00:01:24.500
+De andere zegt dat we het opnieuw hebben geprobeerd en dat de lijst bleef kloppen.
+
+00:01:24.500 --> 00:01:28.420
+Als beide sterren er zijn, kan de verantwoordelijke op de knop drukken om
+
+00:01:28.420 --> 00:01:31.460
+te zeggen: ‘Ja, we kunnen de nieuwe lijst gebruiken.’
+
+00:01:31.920 --> 00:01:37.710
+De knop slaat dat ja op. Iemand zet de nieuwe lijst er later in.
+
+00:01:37.710 --> 00:01:42.830
+Als er een ster ontbreekt, blijft de knop grijs en zegt hij welke we missen.
+
+00:01:43.380 --> 00:01:46.380
+Goed. Ik laat Little Stevie helpen die controles te schrijven.
+
+00:01:46.380 --> 00:01:49.080
+Daarna test ik dat de knop werkt met nul gewijzigde rijen.
+
+00:01:49.580 --> 00:01:53.540
+Uitstekend. Harry, werk de notulen bij.
+
+00:01:53.540 --> 00:01:55.580
+De feature is klaar om afgemaakt te worden.
+
+00:01:56.250 --> 00:02:00.960
+Ik zet het direct onder ‘klaar om uit te rollen’. Ik gebruik potlood.
+
+00:02:00.960 --> 00:02:03.830
+Op het gratis abonnement mogen we nog onbeperkt gummen.

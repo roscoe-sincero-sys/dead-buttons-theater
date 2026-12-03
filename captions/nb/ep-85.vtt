@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+Appen er klar. Jeg holder Will,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzle og Valerie i samtalen fordi jeg fortsatt ikke er sikker på at Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+klarer å rulle den ut.
+
+00:00:11.290 --> 00:00:15.000
+Jeg kan rulle den ut. Jeg stoppet fordi den ga oss en grønn hake for feil ting.
+
+00:00:15.380 --> 00:00:20.920
+La oss se på testen. Ruchie, hva må knappen se før den lar oss godkjenne?
+
+00:00:20.920 --> 00:00:26.620
+Legg inn de nye lokasjonene. Kjør så samme fil igjen.
+
+00:00:26.620 --> 00:00:28.750
+Hvis lista er riktig begge gangene,
+
+00:00:28.750 --> 00:00:30.380
+er du klar til å godkjenne.
+
+00:00:30.380 --> 00:00:34.750
+Jeg har kjørt den to ganger. Lista er riktig.
+
+00:00:34.750 --> 00:00:37.880
+Null rader endret andre gang.
+
+00:00:37.880 --> 00:00:39.620
+Knappen er fortsatt grå.
+
+00:00:39.620 --> 00:00:44.170
+Den gamle regelen vil at en rad skal endres hver gang.
+
+00:00:44.170 --> 00:00:47.620
+Null er riktig svar ved en gjentakelse.
+
+00:00:47.620 --> 00:00:51.580
+La knappen lese begge testresultatene for denne fila.
+
+00:00:51.580 --> 00:00:56.120
+Det er nettopp derfor jeg leverte min utrullingsklare gren.
+
+00:00:56.120 --> 00:00:59.210
+Det gjenstående arbeidet står under Gjør ferdig og test.
+
+00:00:59.670 --> 00:01:02.210
+Kan vi hoppe over den grenen? På OSHA
+
+00:01:02.210 --> 00:01:05.960
+brukte jeg importknappen. Jeg kjørte aldri migreringsskriptene dine.
+
+00:01:05.960 --> 00:01:09.120
+Her kan vi beholde knappen og rette den ene regelen bak den.
+
+00:01:09.500 --> 00:01:14.210
+Wills endring er i test. Første kjøring besto.
+
+00:01:14.210 --> 00:01:19.420
+Samme fil, andre kjøring besto. Nå gir jeg den en dårlig fil.
+
+00:01:19.790 --> 00:01:23.620
+Den dårlige fila feilet, og knappen forble grå.
+
+00:01:23.620 --> 00:01:29.790
+Tilbake til den gode fila. Begge sjekkene består. Nå kan jeg godkjenne.
+
+00:01:30.120 --> 00:01:33.210
+Jeg har gått gjennom begge resultatene og lagret godkjenningen.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, sett i gang produksjonsutrullingen.
+
+00:01:36.170 --> 00:01:39.500
+Utrulling fullført. Jeg sjekket versjonen i produksjon.
+
+00:01:39.500 --> 00:01:40.790
+Wills endring er live.
+
+00:01:41.210 --> 00:01:46.330
+Harry, sørg for at referatet gjenspeiler min praktiske assistanse i begge migreringene.
+
+00:01:46.880 --> 00:01:51.710
+Absolutt. Over førtifem endringer i et skript Will aldri kjørte,
+
+00:01:51.710 --> 00:01:55.420
+og én utrullingsklar gren ingen rullet ut.
+
+00:01:55.420 --> 00:01:59.790
+Hjelpen din er det eneste vi kan sette i produksjon uten en tilbakerullingsplan.

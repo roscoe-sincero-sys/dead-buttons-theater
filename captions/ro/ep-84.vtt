@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+I-am adus pe Will și pe Valerie.
+
+00:00:05.380 --> 00:00:09.170
+E aici și P-Sizzle. Little Stevie a găsit problema,
+
+00:00:09.170 --> 00:00:13.210
+dar mă tem că nu e în stare să implementeze o aplicație care e deja gata.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie a găsit regula de aprobare.
+
+00:00:15.710 --> 00:00:17.540
+Urma s-o schimb și s-o testez.
+
+00:00:18.040 --> 00:00:21.540
+Cu plăcere ajut. Ruchie, ce trebuie reparat?
+
+00:00:22.040 --> 00:00:27.380
+Gândiți-vă la două bife. Una înseamnă că lista nouă e corectă.
+
+00:00:27.380 --> 00:00:30.170
+Cealaltă înseamnă că am rulat din nou același fișier
+
+00:00:30.170 --> 00:00:31.960
+și lista a rămas corectă.
+
+00:00:32.460 --> 00:00:36.830
+Când trec ambele verificări, persoana responsabilă poate apăsa butonul ca să spună
+
+00:00:36.830 --> 00:00:43.170
+da. Butonul salvează acel da. Implementarea se face separat.
+
+00:00:43.710 --> 00:00:47.580
+Bine. Deci ce parte ține butonul gri?
+
+00:00:48.120 --> 00:00:52.920
+Butonul se uită câte rânduri s-au schimbat la ultima rulare.
+
+00:00:52.920 --> 00:00:56.420
+A doua rulare ar trebui să lase datele în pace.
+
+00:00:56.420 --> 00:01:01.290
+Ne așteptăm la zero modificări. Așa știm că a mers.
+
+00:01:01.880 --> 00:01:06.830
+Citirea rezultatelor ambelor teste. Dacă oricare dintre ele pică,
+
+00:01:06.830 --> 00:01:10.750
+butonul rămâne gri și i se spune recenzentului ce test a picat.
+
+00:01:11.290 --> 00:01:14.120
+Și ce facem cu ramura lui Brain?
+
+00:01:14.120 --> 00:01:18.000
+Cea marcată gata de implementare are o notă care spune termină și testează.
+
+00:01:18.580 --> 00:01:22.670
+Da, ramura e gata de implementare la nivel de planificare.
+
+00:01:22.670 --> 00:01:26.540
+Am lăsat restul implementării flexibil, pentru comoditatea voastră.
+
+00:01:27.080 --> 00:01:30.420
+Am putea folosi butonul care există deja și să schimbăm doar regula aceea?
+
+00:01:30.420 --> 00:01:33.500
+La migrarea OSHA am folosit butonul de import.
+
+00:01:33.500 --> 00:01:36.000
+N-am avut niciodată nevoie de scripturile de migrare pe care le-ai scris.
+
+00:01:36.620 --> 00:01:42.080
+Exact. Migrarea era deja făcută când am primit ultimul e-mail despre scripturi.
+
+00:01:42.620 --> 00:01:45.670
+Atunci să lăsăm ramura aceea unde e.
+
+00:01:45.670 --> 00:01:48.420
+Will poate schimba regula existentă.
+
+00:01:48.420 --> 00:01:50.330
+Rulez eu ambele teste cu el.
+
+00:01:50.830 --> 00:01:55.710
+Trimiteți-mi ambele rezultate. Le revizuiesc înainte să ajungă ceva în producție.
+
+00:01:56.210 --> 00:02:01.540
+Grozav. Harry, te rog să consemnezi că ajutorul meu a fost disponibil tot timpul.
+
+00:02:02.250 --> 00:02:09.250
+Desigur. El a dat clic o dată. Tu ai tot editat un script pe care el nu l-a rulat niciodată.
+
+00:02:09.250 --> 00:02:11.710
+Îi trec clicul în procesul-verbal.
+
+00:02:11.710 --> 00:02:13.960
+Ajutorul tău poate avea propria anexă.

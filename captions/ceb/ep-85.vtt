@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+Andam na ang app. Gipabilin nako si Will,
+
+00:00:05.830 --> 00:00:09.460
+si P-Sizzle, ug si Valerie sa tawag kay dili pa gihapon ko sigurado kung si Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+makahimo sa pag-deploy niini.
+
+00:00:11.290 --> 00:00:15.000
+Kaya nako kining i-deploy. Mihunong ko kay gihatagan kita niini og green check sa sayop nga butang.
+
+00:00:15.380 --> 00:00:20.920
+Tan-awon nato ang test. Ruchie, unsay kinahanglang makita sa button una kita tugotan nga mo-approve?
+
+00:00:20.920 --> 00:00:26.620
+Isulod ang mga bag-ong location. Unya dagana pag-usab ang parehas nga file.
+
+00:00:26.620 --> 00:00:28.750
+Kung sakto ang lista sa duha ka higayon,
+
+00:00:28.750 --> 00:00:30.380
+andam ka na mo-approve.
+
+00:00:30.380 --> 00:00:34.750
+Kaduha na nako kini gidagan. Sakto ang lista.
+
+00:00:34.750 --> 00:00:37.880
+Sero ka row ang nausab sa ikaduhang higayon.
+
+00:00:37.880 --> 00:00:39.620
+Grey gihapon ang button.
+
+00:00:39.620 --> 00:00:44.170
+Ang daan nga rule gusto nga naay row nga mausab matag higayon.
+
+00:00:44.170 --> 00:00:47.620
+Sero ang sakto nga tubag sa usa ka pagbalik.
+
+00:00:47.620 --> 00:00:51.580
+Pabasaha sa button ang duha ka resulta sa test alang niini nga file.
+
+00:00:51.580 --> 00:00:56.120
+Mao gyud kana ang hinungdan nga gihatag nako ang akong branch nga andam na i-deploy.
+
+00:00:56.120 --> 00:00:59.210
+Ang nahibilin nga trabaho nakalista ubos sa Finish and Test.
+
+00:00:59.670 --> 00:01:02.210
+Pwede ba natong lakdawan kanang branch? Sa OSHA,
+
+00:01:02.210 --> 00:01:05.960
+gigamit nako ang import button. Wala gyud nako gidagan ang imong migration scripts.
+
+00:01:05.960 --> 00:01:09.120
+Diri mahimo natong tipigan ang button ug ayohon ang usa ka rule sa luyo niini.
+
+00:01:09.500 --> 00:01:14.210
+Naa na sa test ang kausaban ni Will. Ni-pass ang unang dagan.
+
+00:01:14.210 --> 00:01:19.420
+Parehas nga file, ni-pass ang ikaduhang dagan. Karon hatagan nako kini og daotang file.
+
+00:01:19.790 --> 00:01:23.620
+Napakyas ang daotang file, ug nagpabilin nga grey ang button.
+
+00:01:23.620 --> 00:01:29.790
+Balik sa maayong file. Pasado ang duha ka check. Pwede na ko mo-approve karon.
+
+00:01:30.120 --> 00:01:33.210
+Na-review na nako ang duha ka resulta ug gi-save ang approval.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, padayon sa production deployment.
+
+00:01:36.170 --> 00:01:39.500
+Kompleto na ang deployment. Gi-check nako ang bersyon sa production.
+
+00:01:39.500 --> 00:01:40.790
+Live na ang kausaban ni Will.
+
+00:01:41.210 --> 00:01:46.330
+Harry, siguroha nga makita sa minutes ang akong direktang tabang sa duha ka migration.
+
+00:01:46.880 --> 00:01:51.710
+Siyempre. Kapin sa kwarentay singko ka edit sa script nga wala gyud gidagan ni Will,
+
+00:01:51.710 --> 00:01:55.420
+ug usa ka branch nga andam na i-deploy nga walay nag-deploy.
+
+00:01:55.420 --> 00:01:59.790
+Ang imong tabang ra ang butang nga mabalhin nato sa production nga walay rollback plan.

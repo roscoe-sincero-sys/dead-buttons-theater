@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+Ich habe die Einladung angenommen. Fürs Protokoll:
+
+00:00:05.710 --> 00:00:06.880
+Ich war schon vor drei Uhr hier.
+
+00:00:07.330 --> 00:00:09.120
+Ich trage das in Absatz drei ein,
+
+00:00:09.120 --> 00:00:10.540
+wo wir die Anwesenheit führen.
+
+00:00:11.290 --> 00:00:14.710
+Hier ist der erste Lauf. Ein neuer Standort hinzugefügt,
+
+00:00:14.710 --> 00:00:18.460
+eine Adresse aktualisiert und ein Standort unverändert gelassen.
+
+00:00:18.460 --> 00:00:22.250
+Die Verlaufstabelle hat die alte Adresse behalten. Ich hab's geprüft.
+
+00:00:22.750 --> 00:00:26.170
+Dann haben wir genau dieselbe Datei noch mal laufen lassen.
+
+00:00:26.170 --> 00:00:31.210
+Null Inserts, null Updates und null neue Verlaufszeilen.
+
+00:00:31.210 --> 00:00:32.710
+Genau das wollten wir.
+
+00:00:33.250 --> 00:00:36.460
+Null Zeilen betroffen. Dann ist der zweite Lauf also fehlgeschlagen?
+
+00:00:36.880 --> 00:00:42.330
+Beide Adressen haben schon gestimmt. Stellt euch vor, ihr hängt einen Mantel an einen Haken.
+
+00:00:42.330 --> 00:00:44.920
+Wenn ihr zurückkommt und der Mantel hängt am Haken,
+
+00:00:44.920 --> 00:00:46.210
+könnt ihr ihn hängen lassen.
+
+00:00:46.710 --> 00:00:48.380
+Und es entsteht kein zweiter Mantel.
+
+00:00:48.790 --> 00:00:50.830
+Beim letzten Mal, als wir über den Landkreis gejoint haben, schon.
+
+00:00:51.710 --> 00:00:55.170
+Ich habe beide Ergebnisse an den Produktionsantrag angehängt.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, kannst du die Freigabeseite teilen?
+
+00:00:57.880 --> 00:01:01.120
+Ist offen. „Für Produktion freigeben“ ist ausgegraut.
+
+00:01:01.670 --> 00:01:03.920
+Versuch mal, in die Mitte des Buttons zu klicken.
+
+00:01:03.920 --> 00:01:05.670
+Manchmal sind die Ränder nur Dekoration.
+
+00:01:06.290 --> 00:01:09.750
+Ich bin in der Mitte. Da kommt eine Meldung.
+
+00:01:09.750 --> 00:01:13.170
+Zur Freigabe muss der letzte Testlauf mindestens einen Datensatz ändern.
+
+00:01:13.750 --> 00:01:18.790
+Dann blockiert ausgerechnet der Test, der beweist, dass ein erneuter Lauf sicher ist, die Freigabe.
+
+00:01:19.290 --> 00:01:21.960
+Könnten wir beim zweiten Lauf die Adresse ändern?
+
+00:01:21.960 --> 00:01:23.710
+Nur so lange, bis der Button wieder da ist?
+
+00:01:24.380 --> 00:01:28.620
+Dann ist es eine andere Datei. Die müssten wir auch zweimal laufen lassen.
+
+00:01:29.210 --> 00:01:34.790
+Behaltet beide Ergebnisse. Lasst die Produktion angehalten, während wir die Freigaberegel reparieren.
+
+00:01:35.330 --> 00:01:39.040
+Harry, halte fest, dass die Migration ihre Testkriterien erfüllt hat und auf
+
+00:01:39.040 --> 00:01:40.120
+einen Aktivitätsnachweis wartet.
+
+00:01:40.620 --> 00:01:45.040
+Ich habe geschrieben: „Nichts ist kaputtgegangen.“ Soll ich dafür ein Ticket aufmachen?

@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:04.750
+Bonjour à tous. J'ai vu l'invitation.
+
+00:00:04.750 --> 00:00:05.920
+Qu'est-ce qu'on répare ?
+
+00:00:06.500 --> 00:00:10.000
+Stevie Wonder, je t'assigne pour aider à réparer le bouton « Approuver pour la production ».
+
+00:00:10.000 --> 00:00:13.170
+J'ai déjà travaillé dessus.
+
+00:00:13.170 --> 00:00:14.750
+Il est prêt à être déployé.
+
+00:00:15.290 --> 00:00:17.580
+S'il est prêt, qu'est-ce que tu veux que je termine ?
+
+00:00:18.210 --> 00:00:22.790
+Le bouton effectue une autorisation prospective d'une disponibilité rétrocompatible.
+
+00:00:22.790 --> 00:00:24.880
+Il prend l'absence de lignes modifiées,
+
+00:00:24.880 --> 00:00:26.670
+la retourne en preuve négative
+
+00:00:26.670 --> 00:00:29.330
+et la fait passer par le quorum serverless.
+
+00:00:29.330 --> 00:00:32.790
+Le quorum demande ensuite à l'environnement actuel de s'approuver lui-même au nom
+
+00:00:32.790 --> 00:00:34.170
+de l'environnement suivant.
+
+00:00:34.670 --> 00:00:36.710
+C'est pour ça que le mien est encore grisé ?
+
+00:00:37.250 --> 00:00:40.540
+Le gris, c'est la façon dont le bouton montre qu'il est prêt à recevoir la disponibilité.
+
+00:00:41.120 --> 00:00:44.290
+J'ai utilisé l'IA de Themyscira Web Service.
+
+00:00:44.290 --> 00:00:48.830
+TWS dit que j'ai utilisé les 10 000 crédits gratuits du mois.
+
+00:00:48.830 --> 00:00:53.420
+Stevie, j'ai besoin que tu termines le code et que tu le testes pour qu'on puisse déployer ce qui est déjà prêt.
+
+00:00:54.040 --> 00:00:57.330
+10 000 crédits, et on a un bouton prêt à être déployé dès que
+
+00:00:57.330 --> 00:00:59.710
+quelqu'un en écrit le reste.
+
+00:00:59.710 --> 00:01:01.790
+Au moins, le compteur de facturation marche.
+
+00:01:02.620 --> 00:01:06.790
+Je vais demander à mon IA, Little Stevie, de trouver ce qui garde le bouton grisé.
+
+00:01:07.790 --> 00:01:11.580
+Little Stevie l'a trouvé. Le code vérifie si le dernier test a modifié une ligne.
+
+00:01:11.580 --> 00:01:14.540
+Il demande ce qui a changé, et ne demande jamais si le test a réussi.
+
+00:01:15.040 --> 00:01:20.330
+Pensez à deux étoiles dorées. L'une dit que la nouvelle liste est correcte.
+
+00:01:20.330 --> 00:01:24.500
+L'autre dit qu'on a réessayé et que la liste est restée correcte.
+
+00:01:24.500 --> 00:01:28.420
+Quand les deux étoiles sont là, la personne responsable peut appuyer sur le bouton pour
+
+00:01:28.420 --> 00:01:31.460
+dire : « Oui, on peut utiliser la nouvelle liste. »
+
+00:01:31.920 --> 00:01:37.710
+Le bouton enregistre ce oui. Quelqu'un met la nouvelle liste en place plus tard.
+
+00:01:37.710 --> 00:01:42.830
+S'il manque une étoile, le bouton reste grisé et nous dit laquelle il nous manque.
+
+00:01:43.380 --> 00:01:46.380
+Bien. Je vais demander à Little Stevie de m'aider à écrire ces vérifications.
+
+00:01:46.380 --> 00:01:49.080
+Ensuite, je testerai que le bouton marche avec zéro ligne modifiée.
+
+00:01:49.580 --> 00:01:53.540
+Excellent. Harry, mets à jour le compte rendu.
+
+00:01:53.540 --> 00:01:55.580
+La fonctionnalité est prête à être terminée.
+
+00:01:56.250 --> 00:02:00.960
+Je mets ça juste sous « prêt à déployer ». J'écris au crayon.
+
+00:02:00.960 --> 00:02:03.830
+Sur l'offre gratuite, on a toujours des gommages illimités.

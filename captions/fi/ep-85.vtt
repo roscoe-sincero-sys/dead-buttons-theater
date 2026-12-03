@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+Sovellus on valmis. Pidän Willin,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzlen ja Valerien puhelussa, koska en ole vieläkään varma, pystyykö Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+ottamaan sen käyttöön.
+
+00:00:11.290 --> 00:00:15.000
+Pystyn ottamaan sen käyttöön. Pysähdyin, koska se antoi meille vihreän merkin väärästä asiasta.
+
+00:00:15.380 --> 00:00:20.920
+Katsotaan testiä. Ruchie, mitä painikkeen pitää nähdä, ennen kuin se antaa meidän hyväksyä?
+
+00:00:20.920 --> 00:00:26.620
+Vie uudet sijainnit sisään. Aja sitten sama tiedosto uudelleen.
+
+00:00:26.620 --> 00:00:28.750
+Jos lista on oikein molemmilla kerroilla,
+
+00:00:28.750 --> 00:00:30.380
+olet valmis hyväksymään.
+
+00:00:30.380 --> 00:00:34.750
+Ajoin sen kahdesti. Lista on oikein.
+
+00:00:34.750 --> 00:00:37.880
+Toisella kerralla muuttui nolla riviä.
+
+00:00:37.880 --> 00:00:39.620
+Painike on yhä harmaa.
+
+00:00:39.620 --> 00:00:44.170
+Vanha sääntö haluaa rivin muuttuvan joka kerta.
+
+00:00:44.170 --> 00:00:47.620
+Toistossa nolla on oikea vastaus.
+
+00:00:47.620 --> 00:00:51.580
+Antakaa painikkeen lukea tämän tiedoston molemmat testitulokset.
+
+00:00:51.580 --> 00:00:56.120
+Juuri siksi toimitin käyttöönottovalmiin haarani.
+
+00:00:56.120 --> 00:00:59.210
+Jäljellä oleva työ on listattu kohtaan Viimeistele ja testaa.
+
+00:00:59.670 --> 00:01:02.210
+Voisimmeko ohittaa sen haaran? OSHA:ssa
+
+00:01:02.210 --> 00:01:05.960
+käytin tuontipainiketta. En koskaan ajanut siirtoskriptejäsi.
+
+00:01:05.960 --> 00:01:09.120
+Tässä voimme pitää painikkeen ja korjata sen takana olevan yhden säännön.
+
+00:01:09.500 --> 00:01:14.210
+Willin muutos on testissä. Ensimmäinen ajo meni läpi.
+
+00:01:14.210 --> 00:01:19.420
+Sama tiedosto, toinen ajo meni läpi. Nyt annan sille huonon tiedoston.
+
+00:01:19.790 --> 00:01:23.620
+Huono tiedosto epäonnistui, ja painike pysyi harmaana.
+
+00:01:23.620 --> 00:01:29.790
+Takaisin hyvään tiedostoon. Molemmat tarkistukset menevät läpi. Nyt voin hyväksyä.
+
+00:01:30.120 --> 00:01:33.210
+Kävin molemmat tulokset läpi ja tallensin hyväksynnän.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, jatka tuotantoon viemistä.
+
+00:01:36.170 --> 00:01:39.500
+Käyttöönotto valmis. Tarkistin version tuotannossa.
+
+00:01:39.500 --> 00:01:40.790
+Willin muutos on tuotannossa.
+
+00:01:41.210 --> 00:01:46.330
+Harry, varmista, että pöytäkirja kuvastaa käytännön apuani molemmissa siirroissa.
+
+00:01:46.880 --> 00:01:51.710
+Ehdottomasti. Yli neljäkymmentäviisi muokkausta skriptiin, jota Will ei koskaan ajanut,
+
+00:01:51.710 --> 00:01:55.420
+ja yksi käyttöönottovalmis haara, jota kukaan ei ottanut käyttöön.
+
+00:01:55.420 --> 00:01:59.790
+Apusi on ainoa asia, jonka voimme viedä tuotantoon ilman palautussuunnitelmaa.

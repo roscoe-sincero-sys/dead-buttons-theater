@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+Przyjęłam zaproszenie. Dla porządku:
+
+00:00:05.710 --> 00:00:06.880
+byłam tu przed trzecią.
+
+00:00:07.330 --> 00:00:09.120
+Wpiszę to do akapitu trzeciego,
+
+00:00:09.120 --> 00:00:10.540
+gdzie prowadzimy listę obecności.
+
+00:00:11.290 --> 00:00:14.710
+Oto pierwsze uruchomienie. Jedna nowa lokalizacja dodana,
+
+00:00:14.710 --> 00:00:18.460
+jeden adres zaktualizowany i jedna lokalizacja nietknięta.
+
+00:00:18.460 --> 00:00:22.250
+Tabela historii zachowała stary adres. Sprawdziłam.
+
+00:00:22.750 --> 00:00:26.170
+Potem uruchomiliśmy dokładnie ten sam plik jeszcze raz.
+
+00:00:26.170 --> 00:00:31.210
+Zero wstawień, zero aktualizacji i zero nowych wierszy historii.
+
+00:00:31.210 --> 00:00:32.710
+O to nam chodziło.
+
+00:00:33.250 --> 00:00:36.460
+Zero zmienionych wierszy. Czyli drugie uruchomienie się nie powiodło?
+
+00:00:36.880 --> 00:00:42.330
+Oba adresy już się zgadzały. Pomyśl o wieszaniu płaszcza na haczyku.
+
+00:00:42.330 --> 00:00:44.920
+Kiedy wracasz i widzisz płaszcz na haczyku,
+
+00:00:44.920 --> 00:00:46.210
+możesz go tam zostawić.
+
+00:00:46.710 --> 00:00:48.380
+I nie robi się z tego drugi płaszcz.
+
+00:00:48.790 --> 00:00:50.830
+Ostatnim razem, gdy łączyliśmy po powiecie, robił się.
+
+00:00:51.710 --> 00:00:55.170
+Dołączyłam oba wyniki do wniosku o wdrożenie na produkcję.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, możesz udostępnić stronę zatwierdzania?
+
+00:00:57.880 --> 00:01:01.120
+Już jest. „Zatwierdź na produkcję” jest wyszarzone.
+
+00:01:01.670 --> 00:01:03.920
+Spróbuj kliknąć w środek przycisku.
+
+00:01:03.920 --> 00:01:05.670
+Czasem krawędzie są tylko ozdobne.
+
+00:01:06.290 --> 00:01:09.750
+Jestem w środku. Pojawił się komunikat.
+
+00:01:09.750 --> 00:01:13.170
+Aby zatwierdzić, ostatni przebieg testu musi zmienić co najmniej jeden rekord.
+
+00:01:13.750 --> 00:01:18.790
+Czyli jedyny test, który dowodzi, że ponowne uruchomienie jest bezpieczne, blokuje zatwierdzenie.
+
+00:01:19.290 --> 00:01:21.960
+Czy moglibyśmy zmienić adres przy drugim uruchomieniu?
+
+00:01:21.960 --> 00:01:23.710
+Tylko na tyle, żeby odzyskać przycisk?
+
+00:01:24.380 --> 00:01:28.620
+Wtedy to inny plik. Jego też trzeba by uruchomić dwa razy.
+
+00:01:29.210 --> 00:01:34.790
+Zachowajcie oba wyniki. Wstrzymajcie produkcję, dopóki nie poprawimy reguły zatwierdzania.
+
+00:01:35.330 --> 00:01:39.040
+Harry, zapisz, że migracja spełniła kryteria testowe i czeka na
+
+00:01:39.040 --> 00:01:40.120
+dowód aktywności.
+
+00:01:40.620 --> 00:01:45.040
+Napisałem: „Nic się nie zepsuło”. Chcesz, żebym otworzył na to zgłoszenie?

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+I don bring Will and Valerie come.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle dey here too. Little Stevie don find the problem,
+
+00:00:09.170 --> 00:00:13.210
+but I dey worry say e no fit deploy application wey don ready already.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie don find the approval rule.
+
+00:00:15.710 --> 00:00:17.540
+I been wan change am and test am.
+
+00:00:18.040 --> 00:00:21.540
+I happy to help. Ruchie, wetin need fixing?
+
+00:00:22.040 --> 00:00:27.380
+Think of two check mark. One mean say the new list correct.
+
+00:00:27.380 --> 00:00:30.170
+The other one mean say we run the same file again,
+
+00:00:30.170 --> 00:00:31.960
+and the list still correct.
+
+00:00:32.460 --> 00:00:36.830
+When the two check pass, the person wey dey in charge fit press the button to talk
+
+00:00:36.830 --> 00:00:43.170
+yes. The button go save that yes. Deployment na separate thing.
+
+00:00:43.710 --> 00:00:47.580
+Okay. So which part dey keep the button grey?
+
+00:00:48.120 --> 00:00:52.920
+The button dey look how many row change for the last run.
+
+00:00:52.920 --> 00:00:56.420
+The second run suppose leave the data alone.
+
+00:00:56.420 --> 00:01:01.290
+We dey expect zero change. Na so we go know say e work.
+
+00:01:01.880 --> 00:01:06.830
+Read the result of the two test. If any one fail,
+
+00:01:06.830 --> 00:01:10.750
+keep the button grey and tell the reviewer which test fail.
+
+00:01:11.290 --> 00:01:14.120
+And wetin we go do with Brain branch?
+
+00:01:14.120 --> 00:01:18.000
+The one wey dem mark ready to deploy get note wey talk say finish and test.
+
+00:01:18.580 --> 00:01:22.670
+Yes, the branch don ready for deployment for planning level.
+
+00:01:22.670 --> 00:01:26.540
+I leave the remaining implementation flexible make e easy for una.
+
+00:01:27.080 --> 00:01:30.420
+We fit use the button wey dey there already and change only that one rule?
+
+00:01:30.420 --> 00:01:33.500
+For the OSHA migration, I use the import button.
+
+00:01:33.500 --> 00:01:36.000
+I no ever need the migration script wey you write.
+
+00:01:36.620 --> 00:01:42.080
+Na so. The migration don finish before we get the last email about the script.
+
+00:01:42.620 --> 00:01:45.670
+Then make we leave that branch where e dey.
+
+00:01:45.670 --> 00:01:48.420
+Will fit change the rule wey dey already.
+
+00:01:48.420 --> 00:01:50.330
+I go run the two test with am.
+
+00:01:50.830 --> 00:01:55.710
+Send me the two result. I go review dem before anything go production.
+
+00:01:56.210 --> 00:02:01.540
+Great. Harry, abeg record say my assistance dey available throughout.
+
+00:02:02.250 --> 00:02:09.250
+Of course. Him click once. You con dey edit script wey him never run.
+
+00:02:09.250 --> 00:02:11.710
+I go put him click for the minutes.
+
+00:02:11.710 --> 00:02:13.960
+Your help fit get im own appendix.

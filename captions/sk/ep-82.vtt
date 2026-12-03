@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+Prijala som pozvánku. Pre poriadok,
+
+00:00:05.710 --> 00:00:06.880
+bola som tu pred treťou.
+
+00:00:07.330 --> 00:00:09.120
+Zapíšem to do tretieho odseku,
+
+00:00:09.120 --> 00:00:10.540
+kde vedieme dochádzku.
+
+00:00:11.290 --> 00:00:14.710
+Tu je prvý beh. Jedna nová lokalita pridaná,
+
+00:00:14.710 --> 00:00:18.460
+jedna adresa aktualizovaná a jedna lokalita nechaná tak.
+
+00:00:18.460 --> 00:00:22.250
+Tabuľka histórie si nechala starú adresu. Overila som to.
+
+00:00:22.750 --> 00:00:26.170
+Potom sme spustili presne ten istý súbor znova.
+
+00:00:26.170 --> 00:00:31.210
+Nula vložení, nula aktualizácií a nula nových riadkov histórie.
+
+00:00:31.210 --> 00:00:32.710
+Presne to sme chceli.
+
+00:00:33.250 --> 00:00:36.460
+Ovplyvnených nula riadkov. Takže druhý beh zlyhal?
+
+00:00:36.880 --> 00:00:42.330
+Obe adresy sa už zhodovali. Predstavte si, že vešiate kabát na háčik.
+
+00:00:42.330 --> 00:00:44.920
+Keď sa vrátite a vidíte kabát na háčiku,
+
+00:00:44.920 --> 00:00:46.210
+môžete ho tam nechať.
+
+00:00:46.710 --> 00:00:48.380
+A nevznikne druhý kabát.
+
+00:00:48.790 --> 00:00:50.830
+Minule, keď sme spájali podľa okresu, vznikol.
+
+00:00:51.710 --> 00:00:55.170
+Obe výsledky som priložila k žiadosti o nasadenie.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, môžeš zdieľať stránku schválenia?
+
+00:00:57.880 --> 00:01:01.120
+Je hore. „Schváliť do produkcie“ je sivé.
+
+00:01:01.670 --> 00:01:03.920
+Skús kliknúť do stredu tlačidla.
+
+00:01:03.920 --> 00:01:05.670
+Niekedy sú okraje len dekoratívne.
+
+00:01:06.290 --> 00:01:09.750
+Som v strede. Je tam správa.
+
+00:01:09.750 --> 00:01:13.170
+Na schválenie musí posledný testovací beh zmeniť aspoň jeden záznam.
+
+00:01:13.750 --> 00:01:18.790
+Takže jediný test, ktorý dokazuje, že opätovné spustenie je bezpečné, blokuje schválenie.
+
+00:01:19.290 --> 00:01:21.960
+Mohli by sme v druhom behu zmeniť adresu?
+
+00:01:21.960 --> 00:01:23.710
+Len na tak dlho, aby sme dostali tlačidlo späť?
+
+00:01:24.380 --> 00:01:28.620
+Potom je to iný súbor. Aj ten by sme museli spustiť dvakrát.
+
+00:01:29.210 --> 00:01:34.790
+Nechajte si oba výsledky. Produkciu podržte, kým opravíme pravidlo schvaľovania.
+
+00:01:35.330 --> 00:01:39.040
+Harry, zaznamenaj, že migrácia splnila testovacie kritériá a čaká na
+
+00:01:39.040 --> 00:01:40.120
+dôkaz aktivity.
+
+00:01:40.620 --> 00:01:45.040
+Napísal som: „Nič sa nepokazilo.“ Mám na to otvoriť tiket?

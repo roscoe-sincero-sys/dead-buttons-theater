@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:04.750
+Cześć wszystkim. Widziałem zaproszenie.
+
+00:00:04.750 --> 00:00:05.920
+Co naprawiamy?
+
+00:00:06.500 --> 00:00:10.000
+Stevie Wonder, przydzielam cię do pomocy przy naprawie przycisku „Zatwierdź na produkcję”.
+
+00:00:10.000 --> 00:00:13.170
+Już nad nim pracowałam.
+
+00:00:13.170 --> 00:00:14.750
+Jest gotowy do wdrożenia.
+
+00:00:15.290 --> 00:00:17.580
+Skoro jest gotowy, co mam dokończyć?
+
+00:00:18.210 --> 00:00:22.790
+Przycisk wykonuje autoryzację naprzód gotowości wstecznie zgodnej.
+
+00:00:22.790 --> 00:00:24.880
+Bierze brak zmienionych wierszy,
+
+00:00:24.880 --> 00:00:26.670
+odwraca go w dowód negatywny
+
+00:00:26.670 --> 00:00:29.330
+i przepuszcza przez bezserwerowe kworum.
+
+00:00:29.330 --> 00:00:32.790
+Kworum prosi wtedy bieżące środowisko, by zatwierdziło się w imieniu
+
+00:00:32.790 --> 00:00:34.170
+następnego środowiska.
+
+00:00:34.670 --> 00:00:36.710
+Czy dlatego mój wciąż jest szary?
+
+00:00:37.250 --> 00:00:40.540
+Szarość to sposób, w jaki przycisk pokazuje, że jest gotów przyjąć gotowość.
+
+00:00:41.120 --> 00:00:44.290
+Użyłam AI z Themyscira Web Service.
+
+00:00:44.290 --> 00:00:48.830
+TWS mówi, że wykorzystałam wszystkie 10 000 darmowych kredytów na ten miesiąc.
+
+00:00:48.830 --> 00:00:53.420
+Stevie, musisz dokończyć kod i go przetestować, żebyśmy mogli wdrożyć to, co już jest gotowe.
+
+00:00:54.040 --> 00:00:57.330
+10 000 kredytów i mamy przycisk gotowy do wdrożenia, jak tylko
+
+00:00:57.330 --> 00:00:59.710
+ktoś dopisze resztę.
+
+00:00:59.710 --> 00:01:01.790
+Przynajmniej licznik rozliczeń działa.
+
+00:01:02.620 --> 00:01:06.790
+Poproszę moje AI, Little Stevie, żeby znalazło, co trzyma przycisk na szaro.
+
+00:01:07.790 --> 00:01:11.580
+Little Stevie znalazło. Kod sprawdza, czy ostatni test zmienił jakiś wiersz.
+
+00:01:11.580 --> 00:01:14.540
+Pyta, co się zmieniło, i nigdy nie pyta, czy test przeszedł.
+
+00:01:15.040 --> 00:01:20.330
+Pomyślcie o dwóch złotych gwiazdkach. Jedna mówi, że nowa lista jest dobra.
+
+00:01:20.330 --> 00:01:24.500
+Druga mówi, że spróbowaliśmy jeszcze raz i lista nadal była dobra.
+
+00:01:24.500 --> 00:01:28.420
+Gdy obie gwiazdki są na miejscu, osoba odpowiedzialna może nacisnąć przycisk, żeby
+
+00:01:28.420 --> 00:01:31.460
+powiedzieć: „Tak, możemy użyć nowej listy”.
+
+00:01:31.920 --> 00:01:37.710
+Przycisk zapisuje to „tak”. Ktoś wgrywa nową listę później.
+
+00:01:37.710 --> 00:01:42.830
+Jeśli brakuje gwiazdki, przycisk zostaje szary i mówi nam, której brakuje.
+
+00:01:43.380 --> 00:01:46.380
+Dobrze. Little Stevie pomoże mi napisać te sprawdzenia.
+
+00:01:46.380 --> 00:01:49.080
+Potem przetestuję, że przycisk działa przy zerze zmienionych wierszy.
+
+00:01:49.580 --> 00:01:53.540
+Doskonale. Harry, zaktualizuj protokół.
+
+00:01:53.540 --> 00:01:55.580
+Funkcja jest gotowa do dokończenia.
+
+00:01:56.250 --> 00:02:00.960
+Wpiszę to zaraz pod „gotowe do wdrożenia”. Piszę ołówkiem.
+
+00:02:00.960 --> 00:02:03.830
+Na darmowym planie wciąż mamy nielimitowane gumowanie.

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+Jeg har hentet inn Will og Valerie.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle er her også. Little Stevie fant problemet,
+
+00:00:09.170 --> 00:00:13.210
+men jeg er bekymret for at den ikke er i stand til å rulle ut en applikasjon som allerede er klar.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie fant godkjenningsregelen.
+
+00:00:15.710 --> 00:00:17.540
+Jeg skulle endre den og teste den.
+
+00:00:18.040 --> 00:00:21.540
+Hjelper gjerne. Ruchie, hva må fikses?
+
+00:00:22.040 --> 00:00:27.380
+Tenk på to haker. Den ene betyr at den nye lista er riktig.
+
+00:00:27.380 --> 00:00:30.170
+Den andre betyr at vi kjørte samme fil igjen,
+
+00:00:30.170 --> 00:00:31.960
+og at lista fortsatt var riktig.
+
+00:00:32.460 --> 00:00:36.830
+Når begge sjekkene består, kan den ansvarlige trykke på knappen for å si
+
+00:00:36.830 --> 00:00:43.170
+ja. Knappen lagrer det jaet. Utrullingen skjer separat.
+
+00:00:43.710 --> 00:00:47.580
+Ok. Så hvilken del er det som holder knappen grå?
+
+00:00:48.120 --> 00:00:52.920
+Knappen ser på hvor mange rader som ble endret i siste kjøring.
+
+00:00:52.920 --> 00:00:56.420
+Andre kjøring skal la dataene være.
+
+00:00:56.420 --> 00:01:01.290
+Vi forventer null endringer. Det er slik vi vet at det virket.
+
+00:01:01.880 --> 00:01:06.830
+Les resultatene av begge testene. Hvis én av dem feiler,
+
+00:01:06.830 --> 00:01:10.750
+hold knappen grå og si til den som godkjenner hvilken test som feilet.
+
+00:01:11.290 --> 00:01:14.120
+Og hva gjør vi med Brains gren?
+
+00:01:14.120 --> 00:01:18.000
+Den som er merket klar til utrulling, har en merknad der det står gjør ferdig og test.
+
+00:01:18.580 --> 00:01:22.670
+Ja, grenen er utrullingsklar på planleggingsnivå.
+
+00:01:22.670 --> 00:01:26.540
+Jeg har latt den gjenstående implementeringen være fleksibel for deres skyld.
+
+00:01:27.080 --> 00:01:30.420
+Kan vi bruke knappen som allerede finnes, og bare endre den ene regelen?
+
+00:01:30.420 --> 00:01:33.500
+På OSHA-migreringen brukte jeg importknappen.
+
+00:01:33.500 --> 00:01:36.000
+Jeg trengte aldri migreringsskriptene du skrev.
+
+00:01:36.620 --> 00:01:42.080
+Det stemmer. Migreringen var allerede ferdig da vi fikk den siste e-posten om skriptene.
+
+00:01:42.620 --> 00:01:45.670
+Da lar vi den grenen ligge der den er.
+
+00:01:45.670 --> 00:01:48.420
+Will kan endre den eksisterende regelen.
+
+00:01:48.420 --> 00:01:50.330
+Jeg kjører begge testene sammen med ham.
+
+00:01:50.830 --> 00:01:55.710
+Send meg begge resultatene. Jeg går gjennom dem før noe går til produksjon.
+
+00:01:56.210 --> 00:02:01.540
+Flott. Harry, noter at min assistanse var tilgjengelig hele veien.
+
+00:02:02.250 --> 00:02:09.250
+Selvsagt. Han klikket én gang. Du fortsatte å redigere et skript han aldri kjørte.
+
+00:02:09.250 --> 00:02:11.710
+Jeg fører klikket hans inn i referatet.
+
+00:02:11.710 --> 00:02:13.960
+Hjelpen din kan få sitt eget vedlegg.

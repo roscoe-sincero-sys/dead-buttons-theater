@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+L'app è pronta. Tengo Will,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzle e Valerie in chiamata perché non sono ancora sicura che Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+sia all'altezza di farne il deploy.
+
+00:00:11.290 --> 00:00:15.000
+Posso farne il deploy. Mi sono fermato perché ci ha dato una spunta verde per la cosa sbagliata.
+
+00:00:15.380 --> 00:00:20.920
+Guardiamo il test. Ruchie, cosa deve vedere il pulsante prima di farci approvare?
+
+00:00:20.920 --> 00:00:26.620
+Inserisci le nuove sedi. Poi riesegui lo stesso file.
+
+00:00:26.620 --> 00:00:28.750
+Se l'elenco è giusto entrambe le volte,
+
+00:00:28.750 --> 00:00:30.380
+puoi approvare.
+
+00:00:30.380 --> 00:00:34.750
+L'ho eseguito due volte. L'elenco è giusto.
+
+00:00:34.750 --> 00:00:37.880
+Zero righe modificate la seconda volta.
+
+00:00:37.880 --> 00:00:39.620
+Il pulsante è ancora grigio.
+
+00:00:39.620 --> 00:00:44.170
+La vecchia regola vuole che cambi una riga ogni volta.
+
+00:00:44.170 --> 00:00:47.620
+Zero è la risposta giusta in una ripetizione.
+
+00:00:47.620 --> 00:00:51.580
+Fate leggere al pulsante entrambi i risultati dei test per questo file.
+
+00:00:51.580 --> 00:00:56.120
+È proprio per questo che ho fornito il mio branch pronto per il deploy.
+
+00:00:56.120 --> 00:00:59.210
+Il lavoro rimanente è elencato sotto Finire e testare.
+
+00:00:59.670 --> 00:01:02.210
+Potremmo saltare quel branch? Per OSHA
+
+00:01:02.210 --> 00:01:05.960
+ho usato il pulsante di importazione. Non ho mai eseguito i tuoi script di migrazione.
+
+00:01:05.960 --> 00:01:09.120
+Qui possiamo tenere il pulsante e sistemare l'unica regola che c'è dietro.
+
+00:01:09.500 --> 00:01:14.210
+La modifica di Will è in test. Prima esecuzione superata.
+
+00:01:14.210 --> 00:01:19.420
+Stesso file, seconda esecuzione superata. Ora gli do un file sbagliato.
+
+00:01:19.790 --> 00:01:23.620
+Il file sbagliato è fallito e il pulsante è rimasto grigio.
+
+00:01:23.620 --> 00:01:29.790
+Torniamo al file buono. Entrambi i controlli passano. Ora posso approvare.
+
+00:01:30.120 --> 00:01:33.210
+Ho esaminato entrambi i risultati e salvato l'approvazione.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, vai pure con il deploy in produzione.
+
+00:01:36.170 --> 00:01:39.500
+Deploy completato. Ho controllato la versione in produzione.
+
+00:01:39.500 --> 00:01:40.790
+La modifica di Will è online.
+
+00:01:41.210 --> 00:01:46.330
+Harry, assicurati che il verbale rifletta il mio aiuto concreto in entrambe le migrazioni.
+
+00:01:46.880 --> 00:01:51.710
+Assolutamente. Più di quarantacinque modifiche a uno script che Will non ha mai eseguito,
+
+00:01:51.710 --> 00:01:55.420
+e un branch pronto per il deploy che nessuno ha mai rilasciato.
+
+00:01:55.420 --> 00:01:59.790
+Il tuo aiuto è l'unica cosa che possiamo portare in produzione senza un piano di rollback.

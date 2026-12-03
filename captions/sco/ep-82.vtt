@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+A acceptit the invitation. For the record,
+
+00:00:05.710 --> 00:00:06.880
+A wis here afore three.
+
+00:00:07.330 --> 00:00:09.120
+A'll pit that in paragraph three,
+
+00:00:09.120 --> 00:00:10.540
+whaur we keep the attendance.
+
+00:00:11.290 --> 00:00:14.710
+Here's the first rin. Ae new location addit,
+
+00:00:14.710 --> 00:00:18.460
+ae address updatit, an ae location left alane.
+
+00:00:18.460 --> 00:00:22.250
+The history table kept the auld address. A checkit it.
+
+00:00:22.750 --> 00:00:26.170
+Then we ran the exact same file again.
+
+00:00:26.170 --> 00:00:31.210
+Zero inserts, zero updates, an zero new history rows.
+
+00:00:31.210 --> 00:00:32.710
+That's whit we wantit.
+
+00:00:33.250 --> 00:00:36.460
+Zero rows affectit. Sae the second rin failed?
+
+00:00:36.880 --> 00:00:42.330
+Baith addresses awready matched. Think o hingin a coat on a heuk.
+
+00:00:42.330 --> 00:00:44.920
+When ye come back an see the coat on the heuk,
+
+00:00:44.920 --> 00:00:46.210
+ye can lea it there.
+
+00:00:46.710 --> 00:00:48.380
+An it disnae mak a second coat.
+
+00:00:48.790 --> 00:00:50.830
+It did the last time we joined on coonty.
+
+00:00:51.710 --> 00:00:55.170
+A attached baith results tae the production request.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, can ye share the approval page?
+
+00:00:57.880 --> 00:01:01.120
+It's up. Approve for Production is greyed oot.
+
+00:01:01.670 --> 00:01:03.920
+Try clickin the middle o the button.
+
+00:01:03.920 --> 00:01:05.670
+Whiles the edges are jist for show.
+
+00:01:06.290 --> 00:01:09.750
+A'm in the middle. There's a message.
+
+00:01:09.750 --> 00:01:13.170
+Tae approve, the latest test rin maun chynge at least ae record.
+
+00:01:13.750 --> 00:01:18.790
+Then the ae test that proves it's safe tae rerin is the ane that blocks approval.
+
+00:01:19.290 --> 00:01:21.960
+Could we chynge the address on the second rin?
+
+00:01:21.960 --> 00:01:23.710
+Jist lang eneuch tae get the button back?
+
+00:01:24.380 --> 00:01:28.620
+Then it's a different file. We'd hae tae rin that ane twice an aw.
+
+00:01:29.210 --> 00:01:34.790
+Keep baith results. Lea production on haud while we sort the approval rule.
+
+00:01:35.330 --> 00:01:39.040
+Harry, record that the migration met its test criteria an is waitin on
+
+00:01:39.040 --> 00:01:40.120
+evidence o activity.
+
+00:01:40.620 --> 00:01:45.040
+A've written, "Naethin broke." Dae ye want me tae open a ticket for that?

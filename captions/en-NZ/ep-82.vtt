@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+I accepted the invitation. For the record,
+
+00:00:05.710 --> 00:00:06.880
+I was here before three.
+
+00:00:07.330 --> 00:00:09.120
+I'll put that in paragraph three,
+
+00:00:09.120 --> 00:00:10.540
+where we keep the attendance.
+
+00:00:11.290 --> 00:00:14.710
+Here's the first run. One new location added,
+
+00:00:14.710 --> 00:00:18.460
+one address updated, and one location left alone.
+
+00:00:18.460 --> 00:00:22.250
+The history table kept the old address. I checked it.
+
+00:00:22.750 --> 00:00:26.170
+Then we ran the exact same file again.
+
+00:00:26.170 --> 00:00:31.210
+Zero inserts, zero updates, and zero new history rows.
+
+00:00:31.210 --> 00:00:32.710
+That's what we wanted. Sweet as.
+
+00:00:33.250 --> 00:00:36.460
+Zero rows affected. So the second run failed?
+
+00:00:36.880 --> 00:00:42.330
+Both addresses already matched. Think of putting a coat on a hook.
+
+00:00:42.330 --> 00:00:44.920
+When you come back and see the coat on the hook,
+
+00:00:44.920 --> 00:00:46.210
+you can leave it there.
+
+00:00:46.710 --> 00:00:48.380
+And it doesn't make a second coat.
+
+00:00:48.790 --> 00:00:50.830
+It did the last time we joined on county.
+
+00:00:51.710 --> 00:00:55.170
+I attached both results to the production request.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, can you share the approval page?
+
+00:00:57.880 --> 00:01:01.120
+It's up. Approve for Production is greyed out.
+
+00:01:01.670 --> 00:01:03.920
+Try clicking the middle of the button.
+
+00:01:03.920 --> 00:01:05.670
+Sometimes the edges are decorative.
+
+00:01:06.290 --> 00:01:09.750
+I'm in the middle. There's a message.
+
+00:01:09.750 --> 00:01:13.170
+To approve, the latest test run must change at least one record.
+
+00:01:13.750 --> 00:01:18.790
+Then the one test that proves it's safe to rerun is the one that blocks approval.
+
+00:01:19.290 --> 00:01:21.960
+Could we change the address on the second run?
+
+00:01:21.960 --> 00:01:23.710
+Just long enough to get the button back?
+
+00:01:24.380 --> 00:01:28.620
+Then it's a different file. We'd have to run that one twice, too.
+
+00:01:29.210 --> 00:01:34.790
+Keep both results. Leave production on hold while we fix the approval rule.
+
+00:01:35.330 --> 00:01:39.040
+Harry, record that the migration met its test criteria and is awaiting
+
+00:01:39.040 --> 00:01:40.120
+evidence of activity.
+
+00:01:40.620 --> 00:01:45.040
+I've written, "Nothing broke." Do you want me to open a ticket for that?

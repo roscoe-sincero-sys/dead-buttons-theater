@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+Jag har tagit in Will och Valerie.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle är också här. Little Stevie hittade problemet,
+
+00:00:09.170 --> 00:00:13.210
+men jag är orolig att den inte klarar av att driftsätta en applikation som redan är klar.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie hittade godkännanderegeln.
+
+00:00:15.710 --> 00:00:17.540
+Jag tänkte ändra den och testa den.
+
+00:00:18.040 --> 00:00:21.540
+Hjälper gärna till. Ruchie, vad behöver fixas?
+
+00:00:22.040 --> 00:00:27.380
+Tänk på två bockar. Den ena betyder att den nya listan är rätt.
+
+00:00:27.380 --> 00:00:30.170
+Den andra betyder att vi körde samma fil igen
+
+00:00:30.170 --> 00:00:31.960
+och att listan förblev rätt.
+
+00:00:32.460 --> 00:00:36.830
+När båda kontrollerna går igenom kan den ansvariga trycka på knappen för att säga
+
+00:00:36.830 --> 00:00:43.170
+ja. Knappen sparar det jaet. Driftsättningen sker separat.
+
+00:00:43.710 --> 00:00:47.580
+Okej. Vilken del håller då knappen grå?
+
+00:00:48.120 --> 00:00:52.920
+Knappen tittar på hur många rader som ändrades i senaste körningen.
+
+00:00:52.920 --> 00:00:56.420
+Andra körningen ska låta data vara.
+
+00:00:56.420 --> 00:01:01.290
+Vi förväntar oss noll ändringar. Det är så vi vet att det fungerade.
+
+00:01:01.880 --> 00:01:06.830
+Läs resultaten av båda testerna. Om något av dem misslyckas,
+
+00:01:06.830 --> 00:01:10.750
+håll knappen grå och berätta för granskaren vilket test som misslyckades.
+
+00:01:11.290 --> 00:01:14.120
+Och vad gör vi med Brains gren?
+
+00:01:14.120 --> 00:01:18.000
+Den som är märkt redo att driftsättas har en anteckning: gör klart och testa.
+
+00:01:18.580 --> 00:01:22.670
+Ja, grenen är driftsättningsklar på planeringsnivå.
+
+00:01:22.670 --> 00:01:26.540
+Jag har lämnat den återstående implementeringen flexibel för er bekvämlighet.
+
+00:01:27.080 --> 00:01:30.420
+Kunde vi använda knappen som redan finns och bara ändra den enda regeln?
+
+00:01:30.420 --> 00:01:33.500
+I OSHA-migreringen använde jag importknappen.
+
+00:01:33.500 --> 00:01:36.000
+Jag behövde aldrig migreringsskripten du skrev.
+
+00:01:36.620 --> 00:01:42.080
+Det stämmer. Migreringen var redan klar när vi fick det sista e-postmeddelandet om skripten.
+
+00:01:42.620 --> 00:01:45.670
+Då låter vi den grenen vara där den är.
+
+00:01:45.670 --> 00:01:48.420
+Will kan ändra den befintliga regeln.
+
+00:01:48.420 --> 00:01:50.330
+Jag kör båda testerna tillsammans med honom.
+
+00:01:50.830 --> 00:01:55.710
+Skicka båda resultaten till mig. Jag granskar dem innan något går till produktion.
+
+00:01:56.210 --> 00:02:01.540
+Utmärkt. Harry, anteckna att min assistans fanns tillgänglig hela tiden.
+
+00:02:02.250 --> 00:02:09.250
+Självklart. Han klickade en gång. Du fortsatte redigera ett skript han aldrig körde.
+
+00:02:09.250 --> 00:02:11.710
+Jag för in hans klick i protokollet.
+
+00:02:11.710 --> 00:02:13.960
+Din hjälp kan få en egen bilaga.

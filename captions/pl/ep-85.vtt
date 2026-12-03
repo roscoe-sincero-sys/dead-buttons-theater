@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+Aplikacja jest gotowa. Zatrzymuję Willa,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzle'a i Valerie na rozmowie, bo wciąż nie jestem pewna, czy Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+podoła jej wdrożeniu.
+
+00:00:11.290 --> 00:00:15.000
+Mogę ją wdrożyć. Przerwałem, bo dało nam zielony ptaszek za niewłaściwą rzecz.
+
+00:00:15.380 --> 00:00:20.920
+Popatrzmy na test. Ruchie, co przycisk musi zobaczyć, zanim pozwoli nam zatwierdzić?
+
+00:00:20.920 --> 00:00:26.620
+Wgraj nowe lokalizacje. Potem uruchom ten sam plik jeszcze raz.
+
+00:00:26.620 --> 00:00:28.750
+Jeśli za oba razy lista jest dobra,
+
+00:00:28.750 --> 00:00:30.380
+możesz zatwierdzać.
+
+00:00:30.380 --> 00:00:34.750
+Uruchomiłem to dwa razy. Lista jest dobra.
+
+00:00:34.750 --> 00:00:37.880
+Za drugim razem zmieniło się zero wierszy.
+
+00:00:37.880 --> 00:00:39.620
+Przycisk wciąż jest szary.
+
+00:00:39.620 --> 00:00:44.170
+Stara reguła chce, żeby za każdym razem zmienił się jakiś wiersz.
+
+00:00:44.170 --> 00:00:47.620
+Przy powtórce zero to prawidłowa odpowiedź.
+
+00:00:47.620 --> 00:00:51.580
+Niech przycisk odczyta oba wyniki testów dla tego pliku.
+
+00:00:51.580 --> 00:00:56.120
+Właśnie dlatego dostarczyłam swoją gałąź gotową do wdrożenia.
+
+00:00:56.120 --> 00:00:59.210
+Pozostała praca jest wypisana w sekcji Dokończyć i przetestować.
+
+00:00:59.670 --> 00:01:02.210
+Czy moglibyśmy pominąć tę gałąź? Przy OSHA
+
+00:01:02.210 --> 00:01:05.960
+użyłem przycisku importu. Nigdy nie uruchomiłem twoich skryptów migracyjnych.
+
+00:01:05.960 --> 00:01:09.120
+Tutaj możemy zostawić przycisk i poprawić tę jedną regułę za nim.
+
+00:01:09.500 --> 00:01:14.210
+Zmiana Willa jest na teście. Pierwsze uruchomienie przeszło.
+
+00:01:14.210 --> 00:01:19.420
+Ten sam plik, drugie uruchomienie przeszło. Teraz dam mu zły plik.
+
+00:01:19.790 --> 00:01:23.620
+Zły plik nie przeszedł, a przycisk został szary.
+
+00:01:23.620 --> 00:01:29.790
+Wracamy do dobrego pliku. Oba sprawdzenia przechodzą. Teraz mogę zatwierdzić.
+
+00:01:30.120 --> 00:01:33.210
+Oba wyniki przejrzane, zatwierdzenie zapisane.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, możesz wdrażać na produkcję.
+
+00:01:36.170 --> 00:01:39.500
+Wdrożenie zakończone. Sprawdziłem wersję na produkcji.
+
+00:01:39.500 --> 00:01:40.790
+Zmiana Willa działa na produkcji.
+
+00:01:41.210 --> 00:01:46.330
+Harry, dopilnuj, żeby protokół odzwierciedlał moją bezpośrednią pomoc przy obu migracjach.
+
+00:01:46.880 --> 00:01:51.710
+Oczywiście. Ponad czterdzieści pięć poprawek w skrypcie, którego Will nigdy nie uruchomił,
+
+00:01:51.710 --> 00:01:55.420
+i jedna gałąź gotowa do wdrożenia, której nikt nie wdrożył.
+
+00:01:55.420 --> 00:01:59.790
+Twoja pomoc to jedyna rzecz, którą możemy wypuścić na produkcję bez planu wycofania.

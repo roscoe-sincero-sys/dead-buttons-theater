@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+Ho coinvolto Will e Valerie.
+
+00:00:05.380 --> 00:00:09.170
+C'è anche P-Sizzle. Little Stevie ha trovato il problema,
+
+00:00:09.170 --> 00:00:13.210
+ma temo che non sia all'altezza di fare il deploy di un'applicazione già pronta.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie ha trovato la regola di approvazione.
+
+00:00:15.710 --> 00:00:17.540
+Stavo per modificarla e testarla.
+
+00:00:18.040 --> 00:00:21.540
+Felice di aiutare. Ruchie, cosa va sistemato?
+
+00:00:22.040 --> 00:00:27.380
+Pensate a due segni di spunta. Uno significa che il nuovo elenco è giusto.
+
+00:00:27.380 --> 00:00:30.170
+L'altro significa che abbiamo rieseguito lo stesso file
+
+00:00:30.170 --> 00:00:31.960
+e l'elenco è rimasto giusto.
+
+00:00:32.460 --> 00:00:36.830
+Quando passano entrambi i controlli, la persona responsabile può premere il pulsante per dire
+
+00:00:36.830 --> 00:00:43.170
+sì. Il pulsante salva quel sì. Il deploy avviene a parte.
+
+00:00:43.710 --> 00:00:47.580
+Ok. Allora quale parte tiene il pulsante grigio?
+
+00:00:48.120 --> 00:00:52.920
+Il pulsante guarda quante righe sono cambiate nell'ultima esecuzione.
+
+00:00:52.920 --> 00:00:56.420
+La seconda esecuzione dovrebbe lasciare stare i dati.
+
+00:00:56.420 --> 00:01:01.290
+Ci aspettiamo zero modifiche. È così che sappiamo che ha funzionato.
+
+00:01:01.880 --> 00:01:06.830
+Leggere i risultati di entrambi i test. Se uno dei due fallisce,
+
+00:01:06.830 --> 00:01:10.750
+tenere il pulsante grigio e dire a chi revisiona quale test è fallito.
+
+00:01:11.290 --> 00:01:14.120
+E cosa facciamo con il branch di Brain?
+
+00:01:14.120 --> 00:01:18.000
+Quello segnato come pronto per il deploy ha una nota che dice finire e testare.
+
+00:01:18.580 --> 00:01:22.670
+Sì, il branch è pronto per il deploy a livello di pianificazione.
+
+00:01:22.670 --> 00:01:26.540
+Ho lasciato flessibile il resto dell'implementazione per vostra comodità.
+
+00:01:27.080 --> 00:01:30.420
+Potremmo usare il pulsante che c'è già e cambiare solo quella regola?
+
+00:01:30.420 --> 00:01:33.500
+Nella migrazione OSHA ho usato il pulsante di importazione.
+
+00:01:33.500 --> 00:01:36.000
+Non mi sono mai serviti gli script di migrazione che hai scritto.
+
+00:01:36.620 --> 00:01:42.080
+Esatto. La migrazione era già fatta quando è arrivata l'ultima email sugli script.
+
+00:01:42.620 --> 00:01:45.670
+Allora lasciamo quel branch dov'è.
+
+00:01:45.670 --> 00:01:48.420
+Will può modificare la regola esistente.
+
+00:01:48.420 --> 00:01:50.330
+Eseguirò entrambi i test con lui.
+
+00:01:50.830 --> 00:01:55.710
+Mandatemi entrambi i risultati. Li esaminerò prima che qualsiasi cosa vada in produzione.
+
+00:01:56.210 --> 00:02:01.540
+Ottimo. Harry, per favore metti a verbale che il mio aiuto è stato disponibile per tutto il tempo.
+
+00:02:02.250 --> 00:02:09.250
+Certo. Lui ha cliccato una volta. Tu hai continuato a modificare uno script che lui non ha mai eseguito.
+
+00:02:09.250 --> 00:02:11.710
+Metterò il suo clic nel verbale.
+
+00:02:11.710 --> 00:02:13.960
+Il tuo aiuto può avere un'appendice tutta sua.

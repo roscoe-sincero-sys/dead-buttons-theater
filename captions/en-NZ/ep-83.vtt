@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:04.750
+Hello, everyone. I saw the invite.
+
+00:00:04.750 --> 00:00:05.920
+What are we fixing?
+
+00:00:06.500 --> 00:00:10.000
+Stevie Wonder, I'm assigning you to help fix the Approve for Production
+
+00:00:10.000 --> 00:00:13.170
+button. I've already worked on it.
+
+00:00:13.170 --> 00:00:14.750
+It's ready to be deployed.
+
+00:00:15.290 --> 00:00:17.580
+If it is ready, what would you like me to finish?
+
+00:00:18.210 --> 00:00:22.790
+The button performs a forward authorisation of backward-compatible readiness.
+
+00:00:22.790 --> 00:00:24.880
+It takes the absence of changed rows,
+
+00:00:24.880 --> 00:00:26.670
+flips that into negative evidence,
+
+00:00:26.670 --> 00:00:29.330
+and passes it through the serverless quorum.
+
+00:00:29.330 --> 00:00:32.790
+The quorum then asks the current environment to approve itself on behalf of
+
+00:00:32.790 --> 00:00:34.170
+the next environment.
+
+00:00:34.670 --> 00:00:36.710
+Is that why mine is still grey?
+
+00:00:37.250 --> 00:00:40.540
+Grey is how the button shows that it's ready to receive readiness.
+
+00:00:41.120 --> 00:00:44.290
+I used the AI from Themyscira Web Service.
+
+00:00:44.290 --> 00:00:48.830
+TWS says I've used all 10,000 free credits for the month.
+
+00:00:48.830 --> 00:00:53.420
+Stevie, I need you to finish the code and test it so we can deploy what's already ready.
+
+00:00:54.040 --> 00:00:57.330
+10,000 credits and we've got a button that's ready to deploy as soon
+
+00:00:57.330 --> 00:00:59.710
+as somebody writes the rest of it.
+
+00:00:59.710 --> 00:01:01.790
+At least the billing counter works, eh.
+
+00:01:02.620 --> 00:01:06.790
+I'll ask my AI, Little Stevie, to find what keeps the button grey.
+
+00:01:07.790 --> 00:01:11.580
+Little Stevie found it. The code checks whether the last test changed a row.
+
+00:01:11.580 --> 00:01:14.540
+It asks what changed, and never asks whether the test passed.
+
+00:01:15.040 --> 00:01:20.330
+Think of two gold stars. One says the new list is right.
+
+00:01:20.330 --> 00:01:24.500
+The other says we tried it again and the list stayed right.
+
+00:01:24.500 --> 00:01:28.420
+When both stars are there, the person in charge can press the button to
+
+00:01:28.420 --> 00:01:31.460
+say, "Yes, we can use the new list."
+
+00:01:31.920 --> 00:01:37.710
+The button saves that yes. Somebody puts the new list in later.
+
+00:01:37.710 --> 00:01:42.830
+If a star is missing, the button stays grey and tells us which one we're missing.
+
+00:01:43.380 --> 00:01:46.380
+Good. I'll have Little Stevie help write those checks.
+
+00:01:46.380 --> 00:01:49.080
+Then I'll test that the button works with zero rows changed.
+
+00:01:49.580 --> 00:01:53.540
+Excellent. Harry, update the minutes.
+
+00:01:53.540 --> 00:01:55.580
+The feature is ready to be finished.
+
+00:01:56.250 --> 00:02:00.960
+I'll put that right under "ready to deploy." I'm using pencil.
+
+00:02:00.960 --> 00:02:03.830
+We still get unlimited erases on the free plan.
