@@ -26,6 +26,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - EP. 77 *Rain Down Your Access Remastered*, EP. 78 *Two Hundred Gigabytes*, EP. 79 *Passed With Flying Colors*, and EP. 80 *The Missing Player*.
 - **52-Language Closed Captions for EP. 77 – EP. 80**: English WebVTT tracks checked against the on-screen dialogue, with cue timings from the dialogue bar's on-screen changes, plus 51 localized tracks per episode.
 - **Cast & Characters** in `README.md` updated for EP. 77 – EP. 80, with Daisy moved to the supporting cast.
+- **5 New Widescreen Episodes (EP. 81 – EP. 85)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 85 sketches, 96:47 total runtime):
+  - EP. 81 *The Required Attendee*, EP. 82 *Zero Rows Affected*, EP. 83 *Ready to Finish*, EP. 84 *The Help Has an Appendix*, and EP. 85 *Ready After Testing*.
+- **52-Language Closed Captions for EP. 81 – EP. 85**: English WebVTT tracks checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks per episode.
+- **Cast & Characters** in `README.md` updated for EP. 81 – EP. 85, with Stevie Wonder moved to the supporting cast.
 
 ### Fixed
 - **Blink Animation in EP. 77 – EP. 80**: Replaced the four videos with re-rendered versions whose closed-eye frames use skin-toned eyelids. This removes the dark eye sockets on Will, the striped patches on Daisy, the grey lids on Ruchie and Pinky, and the streaks behind Harry's glasses. Posters were regenerated; captions and timings are unchanged.

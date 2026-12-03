@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+He traído a Will y a Valerie.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle también está aquí. Little Stevie encontró el problema,
+
+00:00:09.170 --> 00:00:13.210
+pero me preocupa que no esté a la altura de desplegar una aplicación que ya está lista.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie encontró la regla de aprobación.
+
+00:00:15.710 --> 00:00:17.540
+Iba a cambiarla y probarla.
+
+00:00:18.040 --> 00:00:21.540
+Con gusto ayudo. Ruchie, ¿qué hay que arreglar?
+
+00:00:22.040 --> 00:00:27.380
+Piensa en dos marcas de verificación. Una significa que la lista nueva es correcta.
+
+00:00:27.380 --> 00:00:30.170
+La otra significa que volvimos a ejecutar el mismo archivo
+
+00:00:30.170 --> 00:00:31.960
+y la lista siguió correcta.
+
+00:00:32.460 --> 00:00:36.830
+Cuando pasan las dos comprobaciones, la persona responsable puede pulsar el botón para decir
+
+00:00:36.830 --> 00:00:43.170
+sí. El botón guarda ese sí. El despliegue ocurre por separado.
+
+00:00:43.710 --> 00:00:47.580
+Vale. Entonces, ¿qué parte mantiene el botón en gris?
+
+00:00:48.120 --> 00:00:52.920
+El botón mira cuántas filas cambiaron en la última ejecución.
+
+00:00:52.920 --> 00:00:56.420
+La segunda ejecución no debería tocar los datos.
+
+00:00:56.420 --> 00:01:01.290
+Esperamos cero cambios. Así sabemos que funcionó.
+
+00:01:01.880 --> 00:01:06.830
+Leer los resultados de ambas pruebas. Si cualquiera de las dos falla,
+
+00:01:06.830 --> 00:01:10.750
+mantener el botón en gris y decirle a quien revisa qué prueba falló.
+
+00:01:11.290 --> 00:01:14.120
+¿Y qué hacemos con la rama de Brain?
+
+00:01:14.120 --> 00:01:18.000
+La que está marcada como lista para desplegar tiene una nota que dice terminar y probar.
+
+00:01:18.580 --> 00:01:22.670
+Sí, la rama está lista para desplegarse a nivel de planificación.
+
+00:01:22.670 --> 00:01:26.540
+He dejado el resto de la implementación flexible para vuestra comodidad.
+
+00:01:27.080 --> 00:01:30.420
+¿Podríamos usar el botón que ya existe y cambiar solo esa regla?
+
+00:01:30.420 --> 00:01:33.500
+En la migración de OSHA, usé el botón de importación.
+
+00:01:33.500 --> 00:01:36.000
+Nunca necesité los scripts de migración que escribiste.
+
+00:01:36.620 --> 00:01:42.080
+Así es. La migración ya estaba hecha cuando nos llegó el último correo sobre los scripts.
+
+00:01:42.620 --> 00:01:45.670
+Entonces dejemos esa rama donde está.
+
+00:01:45.670 --> 00:01:48.420
+Will puede cambiar la regla existente.
+
+00:01:48.420 --> 00:01:50.330
+Yo ejecutaré las dos pruebas con él.
+
+00:01:50.830 --> 00:01:55.710
+Enviadme ambos resultados. Los revisaré antes de que nada pase a producción.
+
+00:01:56.210 --> 00:02:01.540
+Genial. Harry, por favor, deja constancia de que mi ayuda estuvo disponible en todo momento.
+
+00:02:02.250 --> 00:02:09.250
+Claro. Él hizo clic una vez. Tú seguiste editando un script que él nunca ejecutó.
+
+00:02:09.250 --> 00:02:11.710
+Pondré su clic en el acta.
+
+00:02:11.710 --> 00:02:13.960
+Tu ayuda puede tener su propio apéndice.

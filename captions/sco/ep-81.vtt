@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:06.920
+Afore we stert, yesterday's decision meetin shawed a gap in wha owns whit.
+
+00:00:06.920 --> 00:00:09.380
+Daisy, can ye walk us through how ye didnae come?
+
+00:00:09.880 --> 00:00:10.580
+Whit meetin?
+
+00:00:11.250 --> 00:00:14.750
+The location migration meetin. Ye're named in the email.
+
+00:00:15.120 --> 00:00:19.210
+A seen the email. It said you wad invite me.
+
+00:00:19.210 --> 00:00:21.580
+A thocht the invite wad be the next email.
+
+00:00:22.080 --> 00:00:25.580
+A've got the organiser view noo. Harry,
+
+00:00:25.580 --> 00:00:28.670
+Ruchie, Kumar, an me. Fower invites.
+
+00:00:29.250 --> 00:00:32.040
+Daisy wis there in paragraph three.
+
+00:00:32.040 --> 00:00:34.330
+A should hae taen the register by paragraph.
+
+00:00:35.170 --> 00:00:39.080
+Richt. Did we decide whit tae dae wi the duplicate location?
+
+00:00:39.540 --> 00:00:42.420
+We agreed tae pit aff the decision till the owner taen pairt.
+
+00:00:42.880 --> 00:00:46.500
+A can confirm we pit it aff. By minute fifty-five,
+
+00:00:46.500 --> 00:00:48.380
+we'd pit aff awthing but oor denner.
+
+00:00:49.120 --> 00:00:51.790
+Here's the row that stoppit the import.
+
+00:00:51.790 --> 00:00:55.330
+Same location ID, different postal address.
+
+00:00:55.330 --> 00:00:58.080
+A checkit wi the data owner this mornin.
+
+00:00:58.080 --> 00:01:00.880
+It's the same office. They flittit.
+
+00:01:01.330 --> 00:01:05.380
+Then chynge the address on the caird we awready hae.
+
+00:01:05.380 --> 00:01:09.170
+The history table keeps the auld address for us.
+
+00:01:09.170 --> 00:01:11.170
+If the address is awready richt,
+
+00:01:11.170 --> 00:01:12.710
+lea the caird alane.
+
+00:01:13.170 --> 00:01:16.420
+Let's pit three sample rows in test.
+
+00:01:16.420 --> 00:01:19.170
+Ae new location, ane that flittit,
+
+00:01:19.170 --> 00:01:21.830
+an ane that's awready up tae date.
+
+00:01:21.830 --> 00:01:26.960
+Rin the import twice. The second rin should lea aw three alane.
+
+00:01:27.500 --> 00:01:30.250
+A can hae thae results this efternuin.
+
+00:01:30.250 --> 00:01:32.880
+Please lea production alane till we've gane ower them.
+
+00:01:33.420 --> 00:01:38.500
+Guid. Pinky, cairy yesterday's green tick forrit an pit an asterisk on it.
+
+00:01:38.920 --> 00:01:40.420
+Whit should the asterisk say?
+
+00:01:40.880 --> 00:01:42.120
+Actual test pendin.
+
+00:01:42.960 --> 00:01:46.750
+A've jist sent the review invite. Ye should aw hae it noo.
+
+00:01:47.290 --> 00:01:50.380
+A see it. Ye've made me a required attendee.
+
+00:01:50.830 --> 00:01:55.500
+Gaun yersel, click Accept. That's the test whaur we find oot if ye're comin.

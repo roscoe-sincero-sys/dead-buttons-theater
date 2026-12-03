@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:06.920
+Before we begin, yesterday's decision meeting showed a gap in ownership.
+
+00:00:06.920 --> 00:00:09.380
+Daisy, can you walk us through why you didn't attend?
+
+00:00:09.880 --> 00:00:10.580
+Which meeting?
+
+00:00:11.250 --> 00:00:14.750
+The location migration meeting. You're named in the email.
+
+00:00:15.120 --> 00:00:19.210
+I saw the email. It said you would invite me.
+
+00:00:19.210 --> 00:00:21.580
+I figured the invite would be the next email.
+
+00:00:22.080 --> 00:00:25.580
+I have the organiser view now. Harry,
+
+00:00:25.580 --> 00:00:28.670
+Ruchie, Kumar, and me. Four invitations.
+
+00:00:29.250 --> 00:00:32.040
+Daisy was there in paragraph three.
+
+00:00:32.040 --> 00:00:34.330
+I should've taken attendance by paragraph.
+
+00:00:35.170 --> 00:00:39.080
+Okay. Did we decide what to do with the duplicate location?
+
+00:00:39.540 --> 00:00:42.420
+We agreed to defer the decision pending owner participation.
+
+00:00:42.880 --> 00:00:46.500
+I can confirm we deferred it. By minute fifty-five,
+
+00:00:46.500 --> 00:00:48.380
+we'd deferred everything except lunch, eh.
+
+00:00:49.120 --> 00:00:51.790
+Here's the row that stopped the import.
+
+00:00:51.790 --> 00:00:55.330
+Same location ID, different mailing address.
+
+00:00:55.330 --> 00:00:58.080
+I checked with the data owner this morning.
+
+00:00:58.080 --> 00:01:00.880
+It's the same office. They moved.
+
+00:01:01.330 --> 00:01:05.380
+Then change the address on the card we already have.
+
+00:01:05.380 --> 00:01:09.170
+The history table keeps the old address for us.
+
+00:01:09.170 --> 00:01:11.170
+If the address is already right,
+
+00:01:11.170 --> 00:01:12.710
+leave the card alone.
+
+00:01:13.170 --> 00:01:16.420
+Let's put three sample rows in test.
+
+00:01:16.420 --> 00:01:19.170
+One new location, one that moved,
+
+00:01:19.170 --> 00:01:21.830
+and one that's already current.
+
+00:01:21.830 --> 00:01:26.960
+Run the import twice. The second run should leave all three alone.
+
+00:01:27.500 --> 00:01:30.250
+I can have those results this afternoon.
+
+00:01:30.250 --> 00:01:32.880
+Please leave production alone until we've reviewed them.
+
+00:01:33.420 --> 00:01:38.500
+Good. Pinky, carry yesterday's green check forward and put an asterisk on it.
+
+00:01:38.920 --> 00:01:40.420
+What should the asterisk say?
+
+00:01:40.880 --> 00:01:42.120
+Actual test pending.
+
+00:01:42.960 --> 00:01:46.750
+I just sent the review invite. You should all have it now.
+
+00:01:47.290 --> 00:01:50.380
+I see it. You've made me a required attendee.
+
+00:01:50.830 --> 00:01:55.500
+Go on, click Accept. That's the test where we find out if you're coming.

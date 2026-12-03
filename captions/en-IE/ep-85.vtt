@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+The app is ready. I'm keeping Will,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzle, and Valerie on the call because I'm still not sure Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+is up to deploying it.
+
+00:00:11.290 --> 00:00:15.000
+I can deploy it. I stopped because it gave us a green check for the wrong thing.
+
+00:00:15.380 --> 00:00:20.920
+Let's watch the test. Ruchie, what does the button need to see before it lets us approve?
+
+00:00:20.920 --> 00:00:26.620
+Put the new locations in. Then run the same file again.
+
+00:00:26.620 --> 00:00:28.750
+If the list is right both times,
+
+00:00:28.750 --> 00:00:30.380
+you're ready to approve.
+
+00:00:30.380 --> 00:00:34.750
+I've run it twice. The list is right.
+
+00:00:34.750 --> 00:00:37.880
+Zero rows changed the second time.
+
+00:00:37.880 --> 00:00:39.620
+The button is still grey.
+
+00:00:39.620 --> 00:00:44.170
+The old rule wants a row to change every time.
+
+00:00:44.170 --> 00:00:47.620
+Zero is the right answer on a repeat.
+
+00:00:47.620 --> 00:00:51.580
+Have the button read both test results for this file.
+
+00:00:51.580 --> 00:00:56.120
+That is precisely why I provided my deployment-ready branch.
+
+00:00:56.120 --> 00:00:59.210
+The remaining work is listed under Finish and Test.
+
+00:00:59.670 --> 00:01:02.210
+Could we skip that branch? For OSHA,
+
+00:01:02.210 --> 00:01:05.960
+I used the import button. I never ran your migration scripts.
+
+00:01:05.960 --> 00:01:09.120
+Here we can keep the button and fix the one rule behind it.
+
+00:01:09.500 --> 00:01:14.210
+Will's change is in test. First run passed.
+
+00:01:14.210 --> 00:01:19.420
+Same file, second run passed. Now I'll give it a bad file.
+
+00:01:19.790 --> 00:01:23.620
+Bad file failed, and the button stayed grey.
+
+00:01:23.620 --> 00:01:29.790
+Back to the good file. Both checks pass. Now I can approve.
+
+00:01:30.120 --> 00:01:33.210
+I've reviewed both results and saved the approval.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, go ahead with the production deployment.
+
+00:01:36.170 --> 00:01:39.500
+Deployment complete. I checked the version in production.
+
+00:01:39.500 --> 00:01:40.790
+Will's change is live.
+
+00:01:41.210 --> 00:01:46.330
+Harry, make sure the minutes reflect my hands-on assistance across both migrations.
+
+00:01:46.880 --> 00:01:51.710
+Absolutely. Sure over forty-five edits to a script Will never ran,
+
+00:01:51.710 --> 00:01:55.420
+and one deployment-ready branch nobody deployed.
+
+00:01:55.420 --> 00:01:59.790
+Your help is the only thing we can move to production without a rollback plan.

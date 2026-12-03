@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:06.920
+Avant de commencer : la réunion de décision d'hier a révélé un trou dans la responsabilité.
+
+00:00:06.920 --> 00:00:09.380
+Daisy, tu peux nous expliquer pourquoi tu n'y étais pas ?
+
+00:00:09.880 --> 00:00:10.580
+Quelle réunion ?
+
+00:00:11.250 --> 00:00:14.750
+La réunion sur la migration des emplacements. Tu es nommée dans l'e-mail.
+
+00:00:15.120 --> 00:00:19.210
+J'ai vu l'e-mail. Il disait que tu m'inviterais.
+
+00:00:19.210 --> 00:00:21.580
+J'ai cru que l'invitation serait le prochain e-mail.
+
+00:00:22.080 --> 00:00:25.580
+J'ai la vue organisateur maintenant. Harry,
+
+00:00:25.580 --> 00:00:28.670
+Ruchie, Kumar et moi. Quatre invitations.
+
+00:00:29.250 --> 00:00:32.040
+Daisy était présente au paragraphe trois.
+
+00:00:32.040 --> 00:00:34.330
+J'aurais dû faire l'appel par paragraphe.
+
+00:00:35.170 --> 00:00:39.080
+D'accord. On a décidé quoi faire de l'emplacement en double ?
+
+00:00:39.540 --> 00:00:42.420
+Nous avons convenu de reporter la décision en attendant la participation de la responsable.
+
+00:00:42.880 --> 00:00:46.500
+Je confirme qu'on l'a reportée. À la cinquante-cinquième minute,
+
+00:00:46.500 --> 00:00:48.380
+on avait tout reporté sauf le déjeuner.
+
+00:00:49.120 --> 00:00:51.790
+Voici la ligne qui a arrêté l'import.
+
+00:00:51.790 --> 00:00:55.330
+Même ID d'emplacement, adresse postale différente.
+
+00:00:55.330 --> 00:00:58.080
+J'ai vérifié auprès des responsables des données ce matin.
+
+00:00:58.080 --> 00:01:00.880
+C'est le même bureau. Il a déménagé.
+
+00:01:01.330 --> 00:01:05.380
+Alors change l'adresse sur la fiche qu'on a déjà.
+
+00:01:05.380 --> 00:01:09.170
+La table d'historique garde l'ancienne adresse pour nous.
+
+00:01:09.170 --> 00:01:11.170
+Si l'adresse est déjà bonne,
+
+00:01:11.170 --> 00:01:12.710
+laisse la fiche tranquille.
+
+00:01:13.170 --> 00:01:16.420
+Mettons trois lignes d'exemple en test.
+
+00:01:16.420 --> 00:01:19.170
+Un nouvel emplacement, un qui a déménagé,
+
+00:01:19.170 --> 00:01:21.830
+et un qui est déjà à jour.
+
+00:01:21.830 --> 00:01:26.960
+Lancez l'import deux fois. Le second passage ne devrait toucher à aucun des trois.
+
+00:01:27.500 --> 00:01:30.250
+Je peux avoir ces résultats cet après-midi.
+
+00:01:30.250 --> 00:01:32.880
+Merci de ne pas toucher à la production tant qu'on ne les a pas revus.
+
+00:01:33.420 --> 00:01:38.500
+Bien. Pinky, reporte la coche verte d'hier et ajoute-lui un astérisque.
+
+00:01:38.920 --> 00:01:40.420
+Qu'est-ce que l'astérisque doit dire ?
+
+00:01:40.880 --> 00:01:42.120
+Vrai test en attente.
+
+00:01:42.960 --> 00:01:46.750
+Je viens d'envoyer l'invitation à la revue. Vous devriez tous l'avoir maintenant.
+
+00:01:47.290 --> 00:01:50.380
+Je la vois. Tu as fait de moi une participante obligatoire.
+
+00:01:50.830 --> 00:01:55.500
+Vas-y, clique sur Accepter. C'est le test qui nous dira si tu viens.

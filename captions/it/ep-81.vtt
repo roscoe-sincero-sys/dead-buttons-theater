@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:06.920
+Prima di iniziare: la riunione decisionale di ieri ha mostrato un vuoto di responsabilità.
+
+00:00:06.920 --> 00:00:09.380
+Daisy, puoi spiegarci perché non hai partecipato?
+
+00:00:09.880 --> 00:00:10.580
+Quale riunione?
+
+00:00:11.250 --> 00:00:14.750
+La riunione sulla migrazione delle sedi. Sei nominata nell'email.
+
+00:00:15.120 --> 00:00:19.210
+Ho visto l'email. Diceva che mi avresti invitata tu.
+
+00:00:19.210 --> 00:00:21.580
+Pensavo che l'invito sarebbe stato la prossima email.
+
+00:00:22.080 --> 00:00:25.580
+Adesso ho la vista organizzatore. Harry,
+
+00:00:25.580 --> 00:00:28.670
+Ruchie, Kumar e io. Quattro inviti.
+
+00:00:29.250 --> 00:00:32.040
+Daisy era presente al paragrafo tre.
+
+00:00:32.040 --> 00:00:34.330
+Avrei dovuto fare l'appello per paragrafo.
+
+00:00:35.170 --> 00:00:39.080
+Va bene. Abbiamo deciso cosa fare con la sede duplicata?
+
+00:00:39.540 --> 00:00:42.420
+Abbiamo concordato di rinviare la decisione in attesa della partecipazione della responsabile.
+
+00:00:42.880 --> 00:00:46.500
+Confermo che l'abbiamo rinviata. Al minuto cinquantacinque
+
+00:00:46.500 --> 00:00:48.380
+avevamo rinviato tutto tranne il pranzo.
+
+00:00:49.120 --> 00:00:51.790
+Ecco la riga che ha bloccato l'importazione.
+
+00:00:51.790 --> 00:00:55.330
+Stesso ID sede, indirizzo postale diverso.
+
+00:00:55.330 --> 00:00:58.080
+Stamattina ho verificato con chi è responsabile dei dati.
+
+00:00:58.080 --> 00:01:00.880
+È lo stesso ufficio. Si sono trasferiti.
+
+00:01:01.330 --> 00:01:05.380
+Allora cambia l'indirizzo sulla scheda che abbiamo già.
+
+00:01:05.380 --> 00:01:09.170
+La tabella dello storico conserva il vecchio indirizzo per noi.
+
+00:01:09.170 --> 00:01:11.170
+Se l'indirizzo è già giusto,
+
+00:01:11.170 --> 00:01:12.710
+lascia stare la scheda.
+
+00:01:13.170 --> 00:01:16.420
+Mettiamo tre righe di esempio in test.
+
+00:01:16.420 --> 00:01:19.170
+Una sede nuova, una che si è trasferita
+
+00:01:19.170 --> 00:01:21.830
+e una già aggiornata.
+
+00:01:21.830 --> 00:01:26.960
+Eseguite l'importazione due volte. La seconda esecuzione non dovrebbe toccare nessuna delle tre.
+
+00:01:27.500 --> 00:01:30.250
+Posso avere quei risultati oggi pomeriggio.
+
+00:01:30.250 --> 00:01:32.880
+Per favore, non toccate la produzione finché non li abbiamo esaminati.
+
+00:01:33.420 --> 00:01:38.500
+Bene. Pinky, riporta il segno di spunta verde di ieri e aggiungici un asterisco.
+
+00:01:38.920 --> 00:01:40.420
+Cosa deve dire l'asterisco?
+
+00:01:40.880 --> 00:01:42.120
+Test effettivo in sospeso.
+
+00:01:42.960 --> 00:01:46.750
+Ho appena mandato l'invito alla revisione. Dovreste averlo tutti adesso.
+
+00:01:47.290 --> 00:01:50.380
+Lo vedo. Mi hai resa una partecipante obbligatoria.
+
+00:01:50.830 --> 00:01:55.500
+Dai, clicca su Accetta. È il test che ci dice se vieni.

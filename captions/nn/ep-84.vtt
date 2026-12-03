@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+Eg har henta inn Will og Valerie.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle er her òg. Little Stevie fann problemet,
+
+00:00:09.170 --> 00:00:13.210
+men eg er uroa for at han ikkje er i stand til å rulle ut ein applikasjon som alt er klar.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie fann godkjenningsregelen.
+
+00:00:15.710 --> 00:00:17.540
+Eg skulle endre han og teste han.
+
+00:00:18.040 --> 00:00:21.540
+Hjelper gjerne. Ruchie, kva må fiksast?
+
+00:00:22.040 --> 00:00:27.380
+Tenk på to hakar. Den eine tyder at den nye lista er rett.
+
+00:00:27.380 --> 00:00:30.170
+Den andre tyder at vi køyrde same fila igjen,
+
+00:00:30.170 --> 00:00:31.960
+og at lista framleis var rett.
+
+00:00:32.460 --> 00:00:36.830
+Når begge sjekkane står, kan den ansvarlege trykkje på knappen for å seie
+
+00:00:36.830 --> 00:00:43.170
+ja. Knappen lagrar det jaet. Utrullinga skjer separat.
+
+00:00:43.710 --> 00:00:47.580
+Ok. Så kva del er det som held knappen grå?
+
+00:00:48.120 --> 00:00:52.920
+Knappen ser på kor mange rader som vart endra i siste køyring.
+
+00:00:52.920 --> 00:00:56.420
+Andre køyring skal la dataa vere.
+
+00:00:56.420 --> 00:01:01.290
+Vi ventar null endringar. Det er slik vi veit at det verka.
+
+00:01:01.880 --> 00:01:06.830
+Les resultata av begge testane. Viss ein av dei feilar,
+
+00:01:06.830 --> 00:01:10.750
+hald knappen grå og sei til den som godkjenner kva for ein test som feila.
+
+00:01:11.290 --> 00:01:14.120
+Og kva gjer vi med greina til Brain?
+
+00:01:14.120 --> 00:01:18.000
+Den som er merkt klar til utrulling, har ein merknad der det står gjer ferdig og test.
+
+00:01:18.580 --> 00:01:22.670
+Ja, greina er utrullingsklar på planleggingsnivå.
+
+00:01:22.670 --> 00:01:26.540
+Eg har late den attverande implementeringa vere fleksibel for dykkar skuld.
+
+00:01:27.080 --> 00:01:30.420
+Kan vi bruke knappen som alt finst, og berre endre den eine regelen?
+
+00:01:30.420 --> 00:01:33.500
+På OSHA-migreringa brukte eg importknappen.
+
+00:01:33.500 --> 00:01:36.000
+Eg trong aldri migreringsskripta du skreiv.
+
+00:01:36.620 --> 00:01:42.080
+Det stemmer. Migreringa var alt ferdig då vi fekk den siste e-posten om skripta.
+
+00:01:42.620 --> 00:01:45.670
+Då lèt vi den greina liggje der ho er.
+
+00:01:45.670 --> 00:01:48.420
+Will kan endre den eksisterande regelen.
+
+00:01:48.420 --> 00:01:50.330
+Eg køyrer begge testane saman med han.
+
+00:01:50.830 --> 00:01:55.710
+Send meg begge resultata. Eg går gjennom dei før noko går til produksjon.
+
+00:01:56.210 --> 00:02:01.540
+Flott. Harry, noter at hjelpa mi var tilgjengeleg heile vegen.
+
+00:02:02.250 --> 00:02:09.250
+Sjølvsagt. Han klikka éin gong. Du heldt fram med å redigere eit skript han aldri køyrde.
+
+00:02:09.250 --> 00:02:11.710
+Eg fører klikket hans inn i referatet.
+
+00:02:11.710 --> 00:02:13.960
+Hjelpa di kan få sitt eige vedlegg.

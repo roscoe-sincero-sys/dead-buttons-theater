@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:04.750
+Hallo zusammen. Ich hab die Einladung gesehen.
+
+00:00:04.750 --> 00:00:05.920
+Was reparieren wir?
+
+00:00:06.500 --> 00:00:10.000
+Stevie Wonder, ich teile dich ein, beim Reparieren des „Für Produktion freigeben“-
+
+00:00:10.000 --> 00:00:13.170
+Buttons zu helfen. Ich habe schon daran gearbeitet.
+
+00:00:13.170 --> 00:00:14.750
+Er ist bereit für das Deployment.
+
+00:00:15.290 --> 00:00:17.580
+Wenn er bereit ist, was soll ich dann fertigmachen?
+
+00:00:18.210 --> 00:00:22.790
+Der Button führt eine vorwärtsgerichtete Autorisierung abwärtskompatibler Bereitschaft durch.
+
+00:00:22.790 --> 00:00:24.880
+Er nimmt das Fehlen geänderter Zeilen,
+
+00:00:24.880 --> 00:00:26.670
+dreht das in einen Negativnachweis um
+
+00:00:26.670 --> 00:00:29.330
+und schickt es durch das serverlose Quorum.
+
+00:00:29.330 --> 00:00:32.790
+Das Quorum bittet dann die aktuelle Umgebung, sich selbst im Namen
+
+00:00:32.790 --> 00:00:34.170
+der nächsten Umgebung freizugeben.
+
+00:00:34.670 --> 00:00:36.710
+Ist meiner deshalb immer noch grau?
+
+00:00:37.250 --> 00:00:40.540
+Grau ist die Art des Buttons zu zeigen, dass er bereit ist, Bereitschaft zu empfangen.
+
+00:00:41.120 --> 00:00:44.290
+Ich habe die KI von Themyscira Web Service benutzt.
+
+00:00:44.290 --> 00:00:48.830
+TWS sagt, ich habe alle 10.000 Gratis-Credits für den Monat verbraucht.
+
+00:00:48.830 --> 00:00:53.420
+Stevie, du musst den Code fertig schreiben und testen, damit wir deployen können, was schon bereit ist.
+
+00:00:54.040 --> 00:00:57.330
+10.000 Credits, und wir haben einen Button, der deploybereit ist, sobald
+
+00:00:57.330 --> 00:00:59.710
+jemand den Rest davon schreibt.
+
+00:00:59.710 --> 00:01:01.790
+Wenigstens der Abrechnungszähler funktioniert.
+
+00:01:02.620 --> 00:01:06.790
+Ich frage meine KI, Little Stevie, was den Button grau hält.
+
+00:01:07.790 --> 00:01:11.580
+Little Stevie hat's gefunden. Der Code prüft, ob der letzte Test eine Zeile geändert hat.
+
+00:01:11.580 --> 00:01:14.540
+Er fragt, was sich geändert hat, und nie, ob der Test bestanden wurde.
+
+00:01:15.040 --> 00:01:20.330
+Denkt an zwei Goldsterne. Einer sagt, die neue Liste ist richtig.
+
+00:01:20.330 --> 00:01:24.500
+Der andere sagt, wir haben es noch mal versucht und die Liste blieb richtig.
+
+00:01:24.500 --> 00:01:28.420
+Wenn beide Sterne da sind, kann die verantwortliche Person den Button drücken, um
+
+00:01:28.420 --> 00:01:31.460
+zu sagen: „Ja, wir können die neue Liste verwenden.“
+
+00:01:31.920 --> 00:01:37.710
+Der Button speichert dieses Ja. Jemand spielt die neue Liste später ein.
+
+00:01:37.710 --> 00:01:42.830
+Fehlt ein Stern, bleibt der Button grau und sagt uns, welcher fehlt.
+
+00:01:43.380 --> 00:01:46.380
+Gut. Ich lasse Little Stevie beim Schreiben dieser Prüfungen helfen.
+
+00:01:46.380 --> 00:01:49.080
+Dann teste ich, dass der Button mit null geänderten Zeilen funktioniert.
+
+00:01:49.580 --> 00:01:53.540
+Ausgezeichnet. Harry, aktualisier das Protokoll.
+
+00:01:53.540 --> 00:01:55.580
+Das Feature ist bereit, fertiggestellt zu werden.
+
+00:01:56.250 --> 00:02:00.960
+Ich schreib das direkt unter „bereit für das Deployment“. Ich nehm Bleistift.
+
+00:02:00.960 --> 00:02:03.830
+Radieren ist im kostenlosen Tarif immer noch unbegrenzt.

@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+Ho accettato l'invito. Per la cronaca,
+
+00:00:05.710 --> 00:00:06.880
+ero qui prima delle tre.
+
+00:00:07.330 --> 00:00:09.120
+Lo metterò al paragrafo tre,
+
+00:00:09.120 --> 00:00:10.540
+dove teniamo le presenze.
+
+00:00:11.290 --> 00:00:14.710
+Ecco la prima esecuzione. Una nuova sede aggiunta,
+
+00:00:14.710 --> 00:00:18.460
+un indirizzo aggiornato e una sede lasciata stare.
+
+00:00:18.460 --> 00:00:22.250
+La tabella dello storico ha conservato il vecchio indirizzo. L'ho controllato.
+
+00:00:22.750 --> 00:00:26.170
+Poi abbiamo rieseguito esattamente lo stesso file.
+
+00:00:26.170 --> 00:00:31.210
+Zero inserimenti, zero aggiornamenti e zero nuove righe di storico.
+
+00:00:31.210 --> 00:00:32.710
+È quello che volevamo.
+
+00:00:33.250 --> 00:00:36.460
+Zero righe interessate. Quindi la seconda esecuzione è fallita?
+
+00:00:36.880 --> 00:00:42.330
+Entrambi gli indirizzi corrispondevano già. Pensate ad appendere un cappotto a un gancio.
+
+00:00:42.330 --> 00:00:44.920
+Quando tornate e vedete il cappotto sul gancio,
+
+00:00:44.920 --> 00:00:46.210
+potete lasciarlo lì.
+
+00:00:46.710 --> 00:00:48.380
+E non si crea un secondo cappotto.
+
+00:00:48.790 --> 00:00:50.830
+L'ultima volta che abbiamo fatto la join per contea, sì.
+
+00:00:51.710 --> 00:00:55.170
+Ho allegato entrambi i risultati alla richiesta di produzione.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, puoi condividere la pagina di approvazione?
+
+00:00:57.880 --> 00:01:01.120
+È su. «Approva per la produzione» è disattivato.
+
+00:01:01.670 --> 00:01:03.920
+Prova a cliccare al centro del pulsante.
+
+00:01:03.920 --> 00:01:05.670
+A volte i bordi sono decorativi.
+
+00:01:06.290 --> 00:01:09.750
+Sono al centro. C'è un messaggio.
+
+00:01:09.750 --> 00:01:13.170
+Per approvare, l'ultima esecuzione di test deve modificare almeno un record.
+
+00:01:13.750 --> 00:01:18.790
+Quindi l'unico test che dimostra che rieseguire è sicuro è proprio quello che blocca l'approvazione.
+
+00:01:19.290 --> 00:01:21.960
+Potremmo cambiare l'indirizzo nella seconda esecuzione?
+
+00:01:21.960 --> 00:01:23.710
+Solo il tempo di riavere il pulsante?
+
+00:01:24.380 --> 00:01:28.620
+Allora sarebbe un file diverso. Dovremmo eseguire anche quello due volte.
+
+00:01:29.210 --> 00:01:34.790
+Tenete entrambi i risultati. Lasciate la produzione in sospeso mentre sistemiamo la regola di approvazione.
+
+00:01:35.330 --> 00:01:39.040
+Harry, metti a verbale che la migrazione ha soddisfatto i criteri di test ed è in attesa
+
+00:01:39.040 --> 00:01:40.120
+di prove di attività.
+
+00:01:40.620 --> 00:01:45.040
+Ho scritto: «Non si è rotto niente». Vuoi che apra un ticket per questo?

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+A've brocht in Will an Valerie.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle's here an aw. Little Stevie fun the problem,
+
+00:00:09.170 --> 00:00:13.210
+but A'm feart it's no up tae deployin an application that's awready ready.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie fun the approval rule.
+
+00:00:15.710 --> 00:00:17.540
+A wis gaun tae chynge it an test it.
+
+00:00:18.040 --> 00:00:21.540
+Happy tae help. Ruchie, whit needs fixin?
+
+00:00:22.040 --> 00:00:27.380
+Think o twa ticks. Ane means the new list is richt.
+
+00:00:27.380 --> 00:00:30.170
+The ither means we tried the same file again,
+
+00:00:30.170 --> 00:00:31.960
+an the list bade richt.
+
+00:00:32.460 --> 00:00:36.830
+When baith checks pass, the body in chairge can press the button tae say
+
+00:00:36.830 --> 00:00:43.170
+aye. The button saves that aye. Deployment happens on its ain.
+
+00:00:43.710 --> 00:00:47.580
+Richt. Sae whit pairt's keepin the button grey?
+
+00:00:48.120 --> 00:00:52.920
+The button looks at hou mony rows chynged in the last rin.
+
+00:00:52.920 --> 00:00:56.420
+The second rin should lea the data alane.
+
+00:00:56.420 --> 00:01:01.290
+We expect zero chynges. That's hou we ken it wrocht.
+
+00:01:01.880 --> 00:01:06.830
+Read the results o baith tests. If either ane fails,
+
+00:01:06.830 --> 00:01:10.750
+keep the button grey an tell the reviewer which test failed.
+
+00:01:11.290 --> 00:01:14.120
+An whit dae we dae wi Brain's branch?
+
+00:01:14.120 --> 00:01:18.000
+The ane merked ready tae deploy has a note that says feenish an test.
+
+00:01:18.580 --> 00:01:22.670
+Aye, the branch is deployment-ready at the plannin level.
+
+00:01:22.670 --> 00:01:26.540
+A've left the rest o the implementation flexible for yer convenience.
+
+00:01:27.080 --> 00:01:30.420
+Could we uise the button that's awready there an chynge that ae rule?
+
+00:01:30.420 --> 00:01:33.500
+On the OSHA migration, A uised the import button.
+
+00:01:33.500 --> 00:01:36.000
+A never needit the migration scripts ye wrote.
+
+00:01:36.620 --> 00:01:42.080
+That's richt. The migration wis awready duin when we got the last email aboot the scripts.
+
+00:01:42.620 --> 00:01:45.670
+Then let's lea that branch whaur it is.
+
+00:01:45.670 --> 00:01:48.420
+Will can chynge the existin rule.
+
+00:01:48.420 --> 00:01:50.330
+A'll rin baith tests wi him.
+
+00:01:50.830 --> 00:01:55.710
+Send me baith results. A'll review them afore onythin gangs tae production.
+
+00:01:56.210 --> 00:02:01.540
+Braw. Harry, please record that ma assistance wis available throughoot.
+
+00:02:02.250 --> 00:02:09.250
+Of coorse. He clicked the ance. Ye kept editin a script he never ran.
+
+00:02:09.250 --> 00:02:11.710
+A'll pit his click in the minutes.
+
+00:02:11.710 --> 00:02:13.960
+Yer help can hae its ain appendix.

@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:04.750
+Ahojte všetci. Videl som pozvánku.
+
+00:00:04.750 --> 00:00:05.920
+Čo opravujeme?
+
+00:00:06.500 --> 00:00:10.000
+Stevie Wonder, prideľujem ťa na pomoc s opravou tlačidla „Schváliť do produkcie“.
+
+00:00:10.000 --> 00:00:13.170
+Už som na ňom pracovala.
+
+00:00:13.170 --> 00:00:14.750
+Je pripravené na nasadenie.
+
+00:00:15.290 --> 00:00:17.580
+Ak je pripravené, čo chceš, aby som dokončil?
+
+00:00:18.210 --> 00:00:22.790
+Tlačidlo vykonáva doprednú autorizáciu spätne kompatibilnej pripravenosti.
+
+00:00:22.790 --> 00:00:24.880
+Vezme absenciu zmenených riadkov,
+
+00:00:24.880 --> 00:00:26.670
+prevráti ju na negatívny dôkaz
+
+00:00:26.670 --> 00:00:29.330
+a pošle ju cez bezserverové kvórum.
+
+00:00:29.330 --> 00:00:32.790
+Kvórum potom požiada aktuálne prostredie, aby schválilo samo seba v mene
+
+00:00:32.790 --> 00:00:34.170
+nasledujúceho prostredia.
+
+00:00:34.670 --> 00:00:36.710
+Preto je to moje stále sivé?
+
+00:00:37.250 --> 00:00:40.540
+Sivá je spôsob, akým tlačidlo ukazuje, že je pripravené prijať pripravenosť.
+
+00:00:41.120 --> 00:00:44.290
+Použila som AI od Themyscira Web Service.
+
+00:00:44.290 --> 00:00:48.830
+TWS hovorí, že som minula všetkých 10 000 bezplatných kreditov na tento mesiac.
+
+00:00:48.830 --> 00:00:53.420
+Stevie, potrebujem, aby si dokončil kód a otestoval ho, aby sme mohli nasadiť, čo už je pripravené.
+
+00:00:54.040 --> 00:00:57.330
+10 000 kreditov a máme tlačidlo pripravené na nasadenie, hneď ako
+
+00:00:57.330 --> 00:00:59.710
+niekto napíše zvyšok.
+
+00:00:59.710 --> 00:01:01.790
+Aspoň počítadlo fakturácie funguje.
+
+00:01:02.620 --> 00:01:06.790
+Poprosím svoju AI, Little Stevie, aby našla, čo drží tlačidlo sivé.
+
+00:01:07.790 --> 00:01:11.580
+Little Stevie to našla. Kód kontroluje, či posledný test zmenil riadok.
+
+00:01:11.580 --> 00:01:14.540
+Pýta sa, čo sa zmenilo, a nikdy sa nepýta, či test prešiel.
+
+00:01:15.040 --> 00:01:20.330
+Predstavte si dve zlaté hviezdičky. Jedna hovorí, že nový zoznam je správny.
+
+00:01:20.330 --> 00:01:24.500
+Druhá hovorí, že sme to skúsili znova a zoznam zostal správny.
+
+00:01:24.500 --> 00:01:28.420
+Keď sú tam obe hviezdičky, zodpovedná osoba môže stlačiť tlačidlo a
+
+00:01:28.420 --> 00:01:31.460
+povedať: „Áno, môžeme použiť nový zoznam.“
+
+00:01:31.920 --> 00:01:37.710
+Tlačidlo to áno uloží. Nový zoznam niekto nahrá neskôr.
+
+00:01:37.710 --> 00:01:42.830
+Ak hviezdička chýba, tlačidlo zostane sivé a povie nám, ktorá chýba.
+
+00:01:43.380 --> 00:01:46.380
+Dobre. Nechám Little Stevie pomôcť napísať tie kontroly.
+
+00:01:46.380 --> 00:01:49.080
+Potom otestujem, že tlačidlo funguje s nulou zmenených riadkov.
+
+00:01:49.580 --> 00:01:53.540
+Výborne. Harry, aktualizuj zápisnicu.
+
+00:01:53.540 --> 00:01:55.580
+Funkcia je pripravená na dokončenie.
+
+00:01:56.250 --> 00:02:00.960
+Napíšem to hneď pod „pripravené na nasadenie“. Píšem ceruzkou.
+
+00:02:00.960 --> 00:02:03.830
+Na bezplatnom pláne máme stále neobmedzené gumovanie.

@@ -511,6 +511,36 @@ CURATED = {
         "tagline": "Four people read Brain's meeting invite for fifty-five minutes while waiting for its author to join.",
         "status": "Firm deadline",
     },
+    "81": {
+        "category": "meetings",
+        "room": "Location migration review",
+        "tagline": "Daisy was named in paragraph three of the meeting email, so the decision on the duplicate location was deferred along with everything except lunch.",
+        "status": "Actual test pending",
+    },
+    "82": {
+        "category": "releases",
+        "room": "Production approval",
+        "tagline": "The rerun changes zero rows, which proves it is safe, and Approve for Production stays grey for exactly that reason.",
+        "status": "Nothing broke",
+    },
+    "83": {
+        "category": "releases",
+        "room": "Approval hotfix",
+        "tagline": "Brain spends 10,000 AI credits on a button that is ready to deploy, and Stevie Wonder is asked to write the rest of it.",
+        "status": "Ready to be finished",
+    },
+    "84": {
+        "category": "meetings",
+        "room": "Change review",
+        "tagline": "Valerie and Will join, Ruchie explains the two checks, and Brain's deployment-ready branch stays where it is.",
+        "status": "Help in the appendix",
+    },
+    "85": {
+        "category": "releases",
+        "room": "Release handoff",
+        "tagline": "Will's one-rule fix passes the good file twice, blocks the bad one, and goes live without Brain's branch.",
+        "status": "No rollback plan",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",

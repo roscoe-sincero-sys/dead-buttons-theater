@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:06.920
+Innan vi börjar: gårdagens beslutsmöte visade en lucka i ägarskapet.
+
+00:00:06.920 --> 00:00:09.380
+Daisy, kan du förklara för oss varför du inte deltog?
+
+00:00:09.880 --> 00:00:10.580
+Vilket möte?
+
+00:00:11.250 --> 00:00:14.750
+Mötet om platsmigreringen. Du nämns i e-posten.
+
+00:00:15.120 --> 00:00:19.210
+Jag såg e-posten. Där stod det att du skulle bjuda in mig.
+
+00:00:19.210 --> 00:00:21.580
+Jag trodde att inbjudan skulle komma i nästa e-post.
+
+00:00:22.080 --> 00:00:25.580
+Jag har arrangörsvyn uppe nu. Harry,
+
+00:00:25.580 --> 00:00:28.670
+Ruchie, Kumar och jag. Fyra inbjudningar.
+
+00:00:29.250 --> 00:00:32.040
+Daisy var närvarande i stycke tre.
+
+00:00:32.040 --> 00:00:34.330
+Jag borde ha tagit närvaro per stycke.
+
+00:00:35.170 --> 00:00:39.080
+Okej. Bestämde vi vad vi gör med den dubblerade platsen?
+
+00:00:39.540 --> 00:00:42.420
+Vi kom överens om att skjuta upp beslutet tills ägaren deltar.
+
+00:00:42.880 --> 00:00:46.500
+Jag kan bekräfta att vi sköt upp det. Vid minut femtiofem
+
+00:00:46.500 --> 00:00:48.380
+hade vi skjutit upp allt utom lunchen.
+
+00:00:49.120 --> 00:00:51.790
+Här är raden som stoppade importen.
+
+00:00:51.790 --> 00:00:55.330
+Samma plats-ID, olika postadress.
+
+00:00:55.330 --> 00:00:58.080
+Jag kollade med dataägaren i morse.
+
+00:00:58.080 --> 00:01:00.880
+Det är samma kontor. De har flyttat.
+
+00:01:01.330 --> 00:01:05.380
+Ändra då adressen på kortet vi redan har.
+
+00:01:05.380 --> 00:01:09.170
+Historiktabellen sparar den gamla adressen åt oss.
+
+00:01:09.170 --> 00:01:11.170
+Om adressen redan stämmer,
+
+00:01:11.170 --> 00:01:12.710
+låt kortet vara.
+
+00:01:13.170 --> 00:01:16.420
+Vi lägger in tre exempelrader i test.
+
+00:01:16.420 --> 00:01:19.170
+En ny plats, en som har flyttat
+
+00:01:19.170 --> 00:01:21.830
+och en som redan är aktuell.
+
+00:01:21.830 --> 00:01:26.960
+Kör importen två gånger. Andra körningen ska låta alla tre vara.
+
+00:01:27.500 --> 00:01:30.250
+Jag kan ha resultaten i eftermiddag.
+
+00:01:30.250 --> 00:01:32.880
+Låt bli produktionen tills vi har granskat dem, tack.
+
+00:01:33.420 --> 00:01:38.500
+Bra. Pinky, för över gårdagens gröna bock och sätt en asterisk på den.
+
+00:01:38.920 --> 00:01:40.420
+Vad ska det stå vid asterisken?
+
+00:01:40.880 --> 00:01:42.120
+Faktiskt test väntar.
+
+00:01:42.960 --> 00:01:46.750
+Jag skickade just granskningsinbjudan. Ni borde alla ha den nu.
+
+00:01:47.290 --> 00:01:50.380
+Jag ser den. Du har gjort mig till obligatorisk deltagare.
+
+00:01:50.830 --> 00:01:55.500
+Kom igen, klicka på Acceptera. Det är testet där vi får veta om du kommer.

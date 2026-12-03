@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+The app's ready. A'm keepin Will,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzle, an Valerie on the call acause A'm still no shair Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+is up tae deployin it.
+
+00:00:11.290 --> 00:00:15.000
+A can deploy it. A stoppit acause it gied us a green tick for the wrang thing.
+
+00:00:15.380 --> 00:00:20.920
+Let's watch the test. Ruchie, whit does the button need tae see afore it lets us approve?
+
+00:00:20.920 --> 00:00:26.620
+Pit the new locations in. Then rin the same file again.
+
+00:00:26.620 --> 00:00:28.750
+If the list is richt baith times,
+
+00:00:28.750 --> 00:00:30.380
+ye're ready tae approve.
+
+00:00:30.380 --> 00:00:34.750
+A've ran it twice. The list is richt.
+
+00:00:34.750 --> 00:00:37.880
+Zero rows chynged the second time.
+
+00:00:37.880 --> 00:00:39.620
+The button's still grey.
+
+00:00:39.620 --> 00:00:44.170
+The auld rule wants a row tae chynge ilka time.
+
+00:00:44.170 --> 00:00:47.620
+Zero's the richt answer on a repeat.
+
+00:00:47.620 --> 00:00:51.580
+Hae the button read baith test results for this file.
+
+00:00:51.580 --> 00:00:56.120
+That is precisely how A providit ma deployment-ready branch.
+
+00:00:56.120 --> 00:00:59.210
+The remainin wark is listit unner Feenish an Test.
+
+00:00:59.670 --> 00:01:02.210
+Could we skip that branch? For OSHA,
+
+00:01:02.210 --> 00:01:05.960
+A uised the import button. A never ran yer migration scripts.
+
+00:01:05.960 --> 00:01:09.120
+Here we can keep the button an fix the ae rule ahint it.
+
+00:01:09.500 --> 00:01:14.210
+Will's chynge is in test. First rin passed.
+
+00:01:14.210 --> 00:01:19.420
+Same file, second rin passed. Noo A'll gie it a bad file.
+
+00:01:19.790 --> 00:01:23.620
+Bad file failed, an the button bade grey.
+
+00:01:23.620 --> 00:01:29.790
+Back tae the guid file. Baith checks pass. Noo A can approve.
+
+00:01:30.120 --> 00:01:33.210
+A've reviewed baith results an saved the approval.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, gang aheid wi the production deployment.
+
+00:01:36.170 --> 00:01:39.500
+Deployment complete. A checkit the version in production.
+
+00:01:39.500 --> 00:01:40.790
+Will's chynge is live.
+
+00:01:41.210 --> 00:01:46.330
+Harry, mak shair the minutes shaw ma hands-on assistance across baith migrations.
+
+00:01:46.880 --> 00:01:51.710
+Absolutely. Ower forty-five edits tae a script Will never ran,
+
+00:01:51.710 --> 00:01:55.420
+an ae deployment-ready branch naebody deployed.
+
+00:01:55.420 --> 00:01:59.790
+Yer help is the only thing we can shift tae production wioot a rollback plan.

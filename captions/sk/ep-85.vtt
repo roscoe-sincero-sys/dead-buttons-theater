@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.830
+Aplikácia je pripravená. Nechávam Willa,
+
+00:00:05.830 --> 00:00:09.460
+P-Sizzla a Valerie na hovore, pretože si stále nie som istá, či Little Stevie
+
+00:00:09.460 --> 00:00:10.920
+zvládne jej nasadenie.
+
+00:00:11.290 --> 00:00:15.000
+Môžem ju nasadiť. Zastavil som sa, lebo nám dala zelenú fajku za nesprávnu vec.
+
+00:00:15.380 --> 00:00:20.920
+Pozrime sa na test. Ruchie, čo musí tlačidlo vidieť, kým nás nechá schváliť?
+
+00:00:20.920 --> 00:00:26.620
+Nahrajte nové lokality. Potom spustite ten istý súbor znova.
+
+00:00:26.620 --> 00:00:28.750
+Ak je zoznam správny oba razy,
+
+00:00:28.750 --> 00:00:30.380
+môžete schvaľovať.
+
+00:00:30.380 --> 00:00:34.750
+Spustil som to dvakrát. Zoznam je správny.
+
+00:00:34.750 --> 00:00:37.880
+Druhýkrát sa zmenilo nula riadkov.
+
+00:00:37.880 --> 00:00:39.620
+Tlačidlo je stále sivé.
+
+00:00:39.620 --> 00:00:44.170
+Staré pravidlo chce, aby sa zakaždým zmenil riadok.
+
+00:00:44.170 --> 00:00:47.620
+Pri opakovaní je nula správna odpoveď.
+
+00:00:47.620 --> 00:00:51.580
+Nech tlačidlo načíta oba výsledky testov pre tento súbor.
+
+00:00:51.580 --> 00:00:56.120
+Presne preto som poskytla svoju vetvu pripravenú na nasadenie.
+
+00:00:56.120 --> 00:00:59.210
+Zvyšná práca je uvedená pod Dokončiť a otestovať.
+
+00:00:59.670 --> 00:01:02.210
+Mohli by sme tú vetvu preskočiť? Pri OSHA
+
+00:01:02.210 --> 00:01:05.960
+som použil tlačidlo importu. Tvoje migračné skripty som nikdy nespustil.
+
+00:01:05.960 --> 00:01:09.120
+Tu môžeme tlačidlo nechať a opraviť len to jedno pravidlo za ním.
+
+00:01:09.500 --> 00:01:14.210
+Willova zmena je v teste. Prvý beh prešiel.
+
+00:01:14.210 --> 00:01:19.420
+Ten istý súbor, druhý beh prešiel. Teraz mu dám zlý súbor.
+
+00:01:19.790 --> 00:01:23.620
+Zlý súbor zlyhal a tlačidlo zostalo sivé.
+
+00:01:23.620 --> 00:01:29.790
+Späť k dobrému súboru. Obe kontroly prešli. Teraz môžem schváliť.
+
+00:01:30.120 --> 00:01:33.210
+Oba výsledky sú skontrolované a schválenie je uložené.
+
+00:01:33.210 --> 00:01:36.170
+Stevie, pokračuj s nasadením do produkcie.
+
+00:01:36.170 --> 00:01:39.500
+Nasadenie dokončené. Skontroloval som verziu v produkcii.
+
+00:01:39.500 --> 00:01:40.790
+Willova zmena je naživo.
+
+00:01:41.210 --> 00:01:46.330
+Harry, postaraj sa, aby zápisnica odrážala moju praktickú pomoc pri oboch migráciách.
+
+00:01:46.880 --> 00:01:51.710
+Rozhodne. Vyše štyridsaťpäť úprav skriptu, ktorý Will nikdy nespustil,
+
+00:01:51.710 --> 00:01:55.420
+a jedna vetva pripravená na nasadenie, ktorú nikto nenasadil.
+
+00:01:55.420 --> 00:01:59.790
+Tvoja pomoc je jediná vec, ktorú môžeme presunúť do produkcie bez plánu návratu.

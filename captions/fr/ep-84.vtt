@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.380
+J'ai fait venir Will et Valerie.
+
+00:00:05.380 --> 00:00:09.170
+P-Sizzle est là aussi. Little Stevie a trouvé le problème,
+
+00:00:09.170 --> 00:00:13.210
+mais je crains qu'il ne soit pas à la hauteur pour déployer une application déjà prête.
+
+00:00:13.790 --> 00:00:15.710
+Little Stevie a trouvé la règle d'approbation.
+
+00:00:15.710 --> 00:00:17.540
+J'allais la modifier et la tester.
+
+00:00:18.040 --> 00:00:21.540
+Avec plaisir. Ruchie, qu'est-ce qu'il faut réparer ?
+
+00:00:22.040 --> 00:00:27.380
+Pensez à deux coches. L'une signifie que la nouvelle liste est correcte.
+
+00:00:27.380 --> 00:00:30.170
+L'autre signifie qu'on a relancé le même fichier
+
+00:00:30.170 --> 00:00:31.960
+et que la liste est restée correcte.
+
+00:00:32.460 --> 00:00:36.830
+Quand les deux vérifications passent, la personne responsable peut appuyer sur le bouton pour dire
+
+00:00:36.830 --> 00:00:43.170
+oui. Le bouton enregistre ce oui. Le déploiement se fait à part.
+
+00:00:43.710 --> 00:00:47.580
+D'accord. Alors quelle partie garde le bouton grisé ?
+
+00:00:48.120 --> 00:00:52.920
+Le bouton regarde combien de lignes ont changé lors du dernier passage.
+
+00:00:52.920 --> 00:00:56.420
+Le second passage devrait laisser les données tranquilles.
+
+00:00:56.420 --> 00:01:01.290
+On s'attend à zéro modification. C'est comme ça qu'on sait que ça a marché.
+
+00:01:01.880 --> 00:01:06.830
+Lire les résultats des deux tests. Si l'un des deux échoue,
+
+00:01:06.830 --> 00:01:10.750
+garder le bouton grisé et dire à la personne qui relit quel test a échoué.
+
+00:01:11.290 --> 00:01:14.120
+Et qu'est-ce qu'on fait de la branche de Brain ?
+
+00:01:14.120 --> 00:01:18.000
+Celle marquée prête à déployer a une note qui dit terminer et tester.
+
+00:01:18.580 --> 00:01:22.670
+Oui, la branche est prête à déployer au niveau de la planification.
+
+00:01:22.670 --> 00:01:26.540
+J'ai laissé le reste de l'implémentation flexible pour votre confort.
+
+00:01:27.080 --> 00:01:30.420
+On pourrait utiliser le bouton qui existe déjà et changer juste cette règle ?
+
+00:01:30.420 --> 00:01:33.500
+Pour la migration OSHA, j'ai utilisé le bouton d'import.
+
+00:01:33.500 --> 00:01:36.000
+Je n'ai jamais eu besoin des scripts de migration que tu as écrits.
+
+00:01:36.620 --> 00:01:42.080
+C'est exact. La migration était déjà faite quand on a reçu le dernier e-mail sur les scripts.
+
+00:01:42.620 --> 00:01:45.670
+Alors laissons cette branche là où elle est.
+
+00:01:45.670 --> 00:01:48.420
+Will peut modifier la règle existante.
+
+00:01:48.420 --> 00:01:50.330
+Je lancerai les deux tests avec lui.
+
+00:01:50.830 --> 00:01:55.710
+Envoyez-moi les deux résultats. Je les relirai avant que quoi que ce soit parte en production.
+
+00:01:56.210 --> 00:02:01.540
+Parfait. Harry, note s'il te plaît que mon aide a été disponible du début à la fin.
+
+00:02:02.250 --> 00:02:09.250
+Bien sûr. Il a cliqué une fois. Toi, tu as continué à modifier un script qu'il n'a jamais lancé.
+
+00:02:09.250 --> 00:02:11.710
+Je mettrai son clic au compte rendu.
+
+00:02:11.710 --> 00:02:13.960
+Ton aide peut avoir sa propre annexe.

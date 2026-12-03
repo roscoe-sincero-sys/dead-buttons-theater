@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+J'ai accepté l'invitation. Pour que ce soit noté,
+
+00:00:05.710 --> 00:00:06.880
+j'étais là avant quinze heures.
+
+00:00:07.330 --> 00:00:09.120
+Je mettrai ça au paragraphe trois,
+
+00:00:09.120 --> 00:00:10.540
+là où on tient les présences.
+
+00:00:11.290 --> 00:00:14.710
+Voici le premier passage. Un nouvel emplacement ajouté,
+
+00:00:14.710 --> 00:00:18.460
+une adresse mise à jour et un emplacement laissé tel quel.
+
+00:00:18.460 --> 00:00:22.250
+La table d'historique a gardé l'ancienne adresse. J'ai vérifié.
+
+00:00:22.750 --> 00:00:26.170
+Ensuite, on a relancé exactement le même fichier.
+
+00:00:26.170 --> 00:00:31.210
+Zéro insertion, zéro mise à jour et zéro nouvelle ligne d'historique.
+
+00:00:31.210 --> 00:00:32.710
+C'est ce qu'on voulait.
+
+00:00:33.250 --> 00:00:36.460
+Zéro ligne affectée. Donc le second passage a échoué ?
+
+00:00:36.880 --> 00:00:42.330
+Les deux adresses correspondaient déjà. Pensez à un manteau accroché à une patère.
+
+00:00:42.330 --> 00:00:44.920
+Quand on revient et qu'on voit le manteau sur la patère,
+
+00:00:44.920 --> 00:00:46.210
+on peut le laisser là.
+
+00:00:46.710 --> 00:00:48.380
+Et ça ne crée pas un deuxième manteau.
+
+00:00:48.790 --> 00:00:50.830
+Ça l'a fait la dernière fois qu'on a joint sur le comté.
+
+00:00:51.710 --> 00:00:55.170
+J'ai joint les deux résultats à la demande de mise en production.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, tu peux partager la page d'approbation ?
+
+00:00:57.880 --> 00:01:01.120
+C'est affiché. « Approuver pour la production » est grisé.
+
+00:01:01.670 --> 00:01:03.920
+Essaie de cliquer au milieu du bouton.
+
+00:01:03.920 --> 00:01:05.670
+Parfois, les bords sont décoratifs.
+
+00:01:06.290 --> 00:01:09.750
+Je suis au milieu. Il y a un message.
+
+00:01:09.750 --> 00:01:13.170
+Pour approuver, la dernière exécution de test doit modifier au moins un enregistrement.
+
+00:01:13.750 --> 00:01:18.790
+Alors le seul test qui prouve qu'on peut relancer sans risque est justement celui qui bloque l'approbation.
+
+00:01:19.290 --> 00:01:21.960
+On pourrait changer l'adresse au second passage ?
+
+00:01:21.960 --> 00:01:23.710
+Juste le temps de récupérer le bouton ?
+
+00:01:24.380 --> 00:01:28.620
+Alors ce serait un autre fichier. Il faudrait le lancer deux fois, lui aussi.
+
+00:01:29.210 --> 00:01:34.790
+Gardez les deux résultats. Laissez la production en attente pendant qu'on corrige la règle d'approbation.
+
+00:01:35.330 --> 00:01:39.040
+Harry, note que la migration a rempli ses critères de test et attend
+
+00:01:39.040 --> 00:01:40.120
+une preuve d'activité.
+
+00:01:40.620 --> 00:01:45.040
+J'ai écrit : « Rien n'a cassé. » Tu veux que j'ouvre un ticket pour ça ?

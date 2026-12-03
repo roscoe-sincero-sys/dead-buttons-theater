@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+Am acceptat invitația. Ca să fie consemnat,
+
+00:00:05.710 --> 00:00:06.880
+eram aici înainte de trei.
+
+00:00:07.330 --> 00:00:09.120
+O să trec asta în paragraful trei,
+
+00:00:09.120 --> 00:00:10.540
+unde ținem prezența.
+
+00:00:11.290 --> 00:00:14.710
+Iată prima rulare. O locație nouă adăugată,
+
+00:00:14.710 --> 00:00:18.460
+o adresă actualizată și o locație lăsată neatinsă.
+
+00:00:18.460 --> 00:00:22.250
+Tabelul de istoric a păstrat vechea adresă. Am verificat.
+
+00:00:22.750 --> 00:00:26.170
+Apoi am rulat exact același fișier din nou.
+
+00:00:26.170 --> 00:00:31.210
+Zero inserări, zero actualizări și zero rânduri noi de istoric.
+
+00:00:31.210 --> 00:00:32.710
+Asta voiam.
+
+00:00:33.250 --> 00:00:36.460
+Zero rânduri afectate. Deci a doua rulare a eșuat?
+
+00:00:36.880 --> 00:00:42.330
+Ambele adrese se potriveau deja. Gândiți-vă la o haină agățată în cuier.
+
+00:00:42.330 --> 00:00:44.920
+Când vă întoarceți și vedeți haina în cuier,
+
+00:00:44.920 --> 00:00:46.210
+o puteți lăsa acolo.
+
+00:00:46.710 --> 00:00:48.380
+Și nu apare o a doua haină.
+
+00:00:48.790 --> 00:00:50.830
+Ultima dată când am făcut join pe județ, a apărut.
+
+00:00:51.710 --> 00:00:55.170
+Am atașat ambele rezultate la cererea de producție.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, poți partaja pagina de aprobare?
+
+00:00:57.880 --> 00:01:01.120
+E deschisă. „Aprobă pentru producție” e gri.
+
+00:01:01.670 --> 00:01:03.920
+Încearcă să dai clic în mijlocul butonului.
+
+00:01:03.920 --> 00:01:05.670
+Uneori marginile sunt decorative.
+
+00:01:06.290 --> 00:01:09.750
+Sunt în mijloc. Apare un mesaj.
+
+00:01:09.750 --> 00:01:13.170
+Pentru aprobare, ultima rulare de test trebuie să modifice cel puțin o înregistrare.
+
+00:01:13.750 --> 00:01:18.790
+Deci singurul test care dovedește că rerularea e sigură e chiar cel care blochează aprobarea.
+
+00:01:19.290 --> 00:01:21.960
+Am putea schimba adresa la a doua rulare?
+
+00:01:21.960 --> 00:01:23.710
+Doar cât să recuperăm butonul?
+
+00:01:24.380 --> 00:01:28.620
+Atunci e alt fișier. Și pe ăla ar trebui să-l rulăm de două ori.
+
+00:01:29.210 --> 00:01:34.790
+Păstrați ambele rezultate. Lăsați producția în așteptare cât reparăm regula de aprobare.
+
+00:01:35.330 --> 00:01:39.040
+Harry, notează că migrarea și-a îndeplinit criteriile de test și așteaptă
+
+00:01:39.040 --> 00:01:40.120
+dovezi de activitate.
+
+00:01:40.620 --> 00:01:45.040
+Am scris: „Nu s-a stricat nimic.” Vrei să deschid un tichet pentru asta?

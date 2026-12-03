@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:05.710
+I don accept the invitation. Make e dey for record,
+
+00:00:05.710 --> 00:00:06.880
+I dey here before three o'clock.
+
+00:00:07.330 --> 00:00:09.120
+I go put am for paragraph three,
+
+00:00:09.120 --> 00:00:10.540
+where we dey keep attendance.
+
+00:00:11.290 --> 00:00:14.710
+See the first run. One new location enter,
+
+00:00:14.710 --> 00:00:18.460
+one address update, and one location dey as e dey.
+
+00:00:18.460 --> 00:00:22.250
+The history table keep the old address. I check am.
+
+00:00:22.750 --> 00:00:26.170
+Then we run the exact same file again.
+
+00:00:26.170 --> 00:00:31.210
+Zero insert, zero update, and zero new history row.
+
+00:00:31.210 --> 00:00:32.710
+Na wetin we want be that.
+
+00:00:33.250 --> 00:00:36.460
+Zero row affect. So the second run fail?
+
+00:00:36.880 --> 00:00:42.330
+The two address don match before. Think am like say you hang coat for hook.
+
+00:00:42.330 --> 00:00:44.920
+When you come back and see the coat for the hook,
+
+00:00:44.920 --> 00:00:46.210
+you fit leave am there.
+
+00:00:46.710 --> 00:00:48.380
+And e no go make second coat.
+
+00:00:48.790 --> 00:00:50.830
+E make am the last time we join on county.
+
+00:00:51.710 --> 00:00:55.170
+I don attach the two result to the production request.
+
+00:00:55.170 --> 00:00:57.380
+Pinky, you fit share the approval page?
+
+00:00:57.880 --> 00:01:01.120
+E don show. Approve for Production don grey.
+
+00:01:01.670 --> 00:01:03.920
+Try click the middle of the button.
+
+00:01:03.920 --> 00:01:05.670
+Sometimes the edge na just decoration.
+
+00:01:06.290 --> 00:01:09.750
+I dey the middle. One message show.
+
+00:01:09.750 --> 00:01:13.170
+To approve, the latest test run must change at least one record.
+
+00:01:13.750 --> 00:01:18.790
+So the one test wey prove say e safe to run again na the one wey dey block approval.
+
+00:01:19.290 --> 00:01:21.960
+We fit change the address for the second run?
+
+00:01:21.960 --> 00:01:23.710
+Just long reach to get the button back?
+
+00:01:24.380 --> 00:01:28.620
+Then na different file be that. We go still need run that one two times.
+
+00:01:29.210 --> 00:01:34.790
+Keep the two result. Hold production while we fix the approval rule.
+
+00:01:35.330 --> 00:01:39.040
+Harry, record say the migration don meet the test criteria and e dey wait for
+
+00:01:39.040 --> 00:01:40.120
+evidence of activity.
+
+00:01:40.620 --> 00:01:45.040
+I don write, "Nothing break." You want make I open ticket for that one?
