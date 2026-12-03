@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Karibuni kwenye postmortem ya TWS. Tulianza na krediti elfu kumi za bure.
+
+00:00:09.040 --> 00:00:13.620
+Salio ni sifuri. Nitawaonyesha mahali nilipoongeza thamani.
+
+00:00:14.120 --> 00:00:18.080
+Nilitengeneza mifano ishirini na minne ya kitufe cha idhini.
+
+00:00:18.080 --> 00:00:22.000
+Hilo lilinipa telemetri ya mwingiliano ya kutosha kukamilisha Rasimu-Kabla Mwisho
+
+00:00:22.000 --> 00:00:27.040
+Toleo la Tatu C. Ni toleo la mwisho la rasimu kabla ya rasimu.
+
+00:00:27.380 --> 00:00:31.580
+Ni bora sana, Brain. Watu wengi huridhika na toleo moja la mwisho.
+
+00:00:31.960 --> 00:00:36.000
+Vitufe ishirini na vinne, na kile tulichopata bado hakibofyeki.
+
+00:00:36.000 --> 00:00:39.170
+Hata krediti zilipata urahisi zaidi kuondoka kwenye skrini.
+
+00:00:39.710 --> 00:00:43.420
+Kwa kila badiliko nililofanya kwenye ile skripti ya uhamishaji data ya OSHA iliyolaaniwa,
+
+00:00:43.420 --> 00:00:46.290
+nilitengeneza mifano thelathini na miwili.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching inahitaji uthibitishaji sambamba wa aina hiyo.
+
+00:00:50.210 --> 00:00:52.380
+Hata maoni nilitengenezea mifano.
+
+00:00:52.380 --> 00:00:57.290
+Hilo ni bora sana. Ulikagua kila njia inayowezekana ambayo uhamishaji ungeweza kwenda.
+
+00:00:57.670 --> 00:01:00.620
+Will alibofya Import akaenda kula chakula cha mchana.
+
+00:01:00.620 --> 00:01:03.040
+Skripti zako zilipata uhamishaji wao wenyewe,
+
+00:01:03.040 --> 00:01:07.620
+hata hivyo. Kutoka folda ya rasimu hadi kiambatisho ambacho hakuna aliyekifungua.
+
+00:01:08.210 --> 00:01:11.880
+Nilitumia siku nyingi nikibishana na AI kwamba jedwali lolote lenye safu zaidi ya hamsini
+
+00:01:11.880 --> 00:01:14.750
+linahesabiwa kama kazi ya full-stack.
+
+00:01:14.750 --> 00:01:17.620
+Mara skima inaposogezwa kupita ukingo wa skrini,
+
+00:01:17.620 --> 00:01:19.830
+umevuka kuingia kwenye uhandisi wa front-end.
+
+00:01:20.170 --> 00:01:24.830
+Ni bora sana. Umeweka kizingiti kinachopimika kwa utaalamu wa full-stack.
+
+00:01:25.210 --> 00:01:27.500
+Safu ya hamsini na moja ndiyo front end,
+
+00:01:27.500 --> 00:01:33.670
+inaonekana. Kwa kasi hii, karatasi ya Excel itaweza kujisambaza yenyewe kufikia Ijumaa.
+
+00:01:34.210 --> 00:01:38.120
+Kisha nilitumia wiki nyingi nikibishana na AI kuhusu kufuta majedwali ya matoleo
+
+00:01:38.120 --> 00:01:41.710
+kabla ya majaribio na kutomwambia mtu yeyote kabisa.
+
+00:01:41.710 --> 00:01:47.000
+Hiyo ni pre-QA ya hali ya juu. Inaweka msingi safi na kuondoa
+
+00:01:47.000 --> 00:01:49.420
+upendeleo wa wajaribu kuhusu kilichokuwepo hapo awali.
+
+00:01:49.750 --> 00:01:54.750
+Ni bora sana, Brain. QA inaweza kuanza na akili iliyo wazi kabisa.
+
+00:01:55.120 --> 00:01:59.960
+Na historia tupu kabisa. Ruchie anaweza kuwasilisha regression mara tu
+
+00:01:59.960 --> 00:02:03.080
+atakapompata mtu yeyote anayekumbuka ilirudi nyuma kutoka wapi.
+
+00:02:03.620 --> 00:02:07.670
+Na kwa usalama wa hali ya juu, nilibuni mtiririko wa kuingia ambapo unapakua
+
+00:02:07.670 --> 00:02:12.420
+data ya mbegu ya hataza kutoka 2ndSeed kabla hujaweza kuingia kwenye 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Reset Password ni single point of clicking.
+
+00:02:15.920 --> 00:02:18.460
+Niliongeza utegemezi wa data ili kuiimarisha.
+
+00:02:18.790 --> 00:02:22.460
+Ni bora sana. Umeongeza tabaka la pili kwenye kuingia.
+
+00:02:22.830 --> 00:02:26.330
+Lazima uwe ndani ya jengo ili uchukue ufunguo wa kuingia ndani ya
+
+00:02:26.330 --> 00:02:32.170
+jengo. Kitufe cha Reset Password ndicho kitu pekee hapa kinachofungua mlango kweli.
+
+00:02:32.710 --> 00:02:37.330
+Harry, tafadhali andika kwenye kumbukumbu kwamba tulipata thamani kamili kutoka kwa kila krediti ya bure.
+
+00:02:37.880 --> 00:02:41.420
+Nimeshafanya. Krediti elfu kumi,
+
+00:02:41.420 --> 00:02:45.380
+mafanikio makubwa matano, na kitufe pekee ambacho Brain aliwahi kufanikisha kifanye kazi ni Select
+
+00:02:45.380 --> 00:02:46.920
+All kwenye ankara.

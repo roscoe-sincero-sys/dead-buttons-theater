@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Fáilte go dtí postmortem TWS. Thosaigh muid le deich míle creidmheas saor in aisce.
+
+00:00:09.040 --> 00:00:13.620
+Tá an t-iarmhéid ag nialas. Taispeánfaidh mé daoibh cá háit ar chuir mé luach leis.
+
+00:00:14.120 --> 00:00:18.080
+Ghin mé ceithre fhréamhshamhail is fiche den chnaipe faofa.
+
+00:00:18.080 --> 00:00:22.000
+Thug sin dóthain teiliméadrachta idirghníomhaíochta dom chun Réamhdhréacht Deiridh
+
+00:00:22.000 --> 00:00:27.040
+Leagan a Trí C a chríochnú. Is é an leagan deiridh den dréacht roimh an dréacht é.
+
+00:00:27.380 --> 00:00:31.580
+Iontach, Brain. Bíonn formhór na ndaoine sásta le leagan deiridh amháin.
+
+00:00:31.960 --> 00:00:36.000
+Ceithre chnaipe is fiche, agus an ceann a fuair muid, ní chliceálfadh sé fós.
+
+00:00:36.000 --> 00:00:39.170
+Bhí sé níos éasca fiú do na creidmheasanna an scáileán a fhágáil.
+
+00:00:39.710 --> 00:00:43.420
+Do gach eagarthóireacht a rinne mé ar an script imirce sonraí OSHA mallaithe sin,
+
+00:00:43.420 --> 00:00:46.290
+ghin mé dhá fhréamhshamhail is tríocha.
+
+00:00:46.290 --> 00:00:50.210
+Éilíonn fuzzy matching an cineál sin bailíochtaithe chomhthreomhair.
+
+00:00:50.210 --> 00:00:52.380
+Rinne mé fréamhshamhlacha fiú de na tráchtanna.
+
+00:00:52.380 --> 00:00:57.290
+Tá sé sin iontach. Rinne tú athbhreithniú ar gach bealach a d'fhéadfadh an imirce dul.
+
+00:00:57.670 --> 00:01:00.620
+Chliceáil Will ar Import agus d'imigh sé chun lóin.
+
+00:01:00.620 --> 00:01:03.040
+Fuair do scripteanna imirce dá gcuid féin,
+
+00:01:03.040 --> 00:01:07.620
+áfach. Ón bhfillteán dréachtaí go dtí an ceangaltán nár oscail aon duine.
+
+00:01:08.210 --> 00:01:11.880
+Chaith mé laethanta ag argóint leis an AI go n-áirítear aon tábla le níos mó ná caoga
+
+00:01:11.880 --> 00:01:14.750
+colún mar obair full-stack.
+
+00:01:14.750 --> 00:01:17.620
+Chomh luath agus a scrollaíonn an scéimre thar imeall an scáileáin,
+
+00:01:17.620 --> 00:01:19.830
+tá tú tar éis dul isteach in innealtóireacht front-end.
+
+00:01:20.170 --> 00:01:24.830
+Iontach. Chuir tú tairseach intomhaiste ar shaineolas full-stack.
+
+00:01:25.210 --> 00:01:27.500
+Is é colún a caoga a haon an front end,
+
+00:01:27.500 --> 00:01:33.670
+de réir dealraimh. Ag an ráta seo, beidh bileog Excel in ann í féin a imscaradh faoin Aoine.
+
+00:01:34.210 --> 00:01:38.120
+Ansin chaith mé seachtainí ag argóint leis an AI faoi na táblaí leaganacha a ghlanadh
+
+00:01:38.120 --> 00:01:41.710
+roimh thástáil agus gan insint d'aon duine ar chor ar bith.
+
+00:01:41.710 --> 00:01:47.000
+Sin pre-QA den scoth. Bunaíonn sé bunlíne ghlan agus cuireann sé deireadh le
+
+00:01:47.000 --> 00:01:49.420
+claontacht na dtástálaithe faoin méid a bhí ann roimhe.
+
+00:01:49.750 --> 00:01:54.750
+Iontach, Brain. Is féidir le QA tosú le hintinn iomlán oscailte.
+
+00:01:55.120 --> 00:01:59.960
+Agus stair iomlán folamh. Is féidir le Ruchie an cúlú a chomhdú a luaithe is a
+
+00:01:59.960 --> 00:02:03.080
+aimseoidh sí duine ar bith a chuimhníonn cad as ar chúlaigh sé.
+
+00:02:03.620 --> 00:02:07.670
+Agus le haghaidh slándála den scoth, dhear mé sreabhadh logála isteach ina n-íoslódálann tú na
+
+00:02:07.670 --> 00:02:12.420
+sonraí síl paitinne ó 2ndSeed sula bhféadfaidh tú logáil isteach in 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Is single point of clicking é Reset Password.
+
+00:02:15.920 --> 00:02:18.460
+Chuir mé spleáchas sonraí leis chun é a dhaingniú.
+
+00:02:18.790 --> 00:02:22.460
+Iontach. Chuir tú an dara sraith leis an logáil isteach.
+
+00:02:22.830 --> 00:02:26.330
+Caithfidh tú a bheith taobh istigh den fhoirgneamh chun an eochair a fháil chun dul isteach san
+
+00:02:26.330 --> 00:02:32.170
+fhoirgneamh. Is é an cnaipe Reset Password an t-aon rud anseo a osclaíonn an doras i ndáiríre.
+
+00:02:32.710 --> 00:02:37.330
+Harry, cuir síos sna miontuairiscí le do thoil go bhfuair muid luach iomlán as gach creidmheas saor in aisce.
+
+00:02:37.880 --> 00:02:41.420
+Rinne mé cheana é. Deich míle creidmheas,
+
+00:02:41.420 --> 00:02:45.380
+cúig cheannródaíocht, agus an t-aon chnaipe a fuair Brain riamh ag obair ná Select
+
+00:02:45.380 --> 00:02:46.920
+All ar an sonrasc.

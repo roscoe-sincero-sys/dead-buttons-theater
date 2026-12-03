@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Fàilte gu postmortem TWS. Thòisich sinn le deich mìle creideas an-asgaidh.
+
+00:00:09.040 --> 00:00:13.620
+Tha an cothromachadh aig neoni. Seallaidh mi dhuibh far an do chuir mi luach ris.
+
+00:00:14.120 --> 00:00:18.080
+Chruthaich mi ceithir prototaipean air fhichead den phutan aontachaidh.
+
+00:00:18.080 --> 00:00:22.000
+Thug sin dhomh telemetry eadar-obrachaidh gu leòr airson Ro-Dhreachd Deireannach
+
+00:00:22.000 --> 00:00:27.040
+Tionndadh a Trì C a chrìochnachadh. 'S e an tionndadh deireannach den dreachd ron dreachd.
+
+00:00:27.380 --> 00:00:31.580
+Sgoinneil, Brain. Bidh a' mhòr-chuid riaraichte le aon tionndadh deireannach.
+
+00:00:31.960 --> 00:00:36.000
+Ceithir putanan air fhichead, agus cha ghabhadh am fear a fhuair sinn briogadh fhathast.
+
+00:00:36.000 --> 00:00:39.170
+Bha e na b' fhasa eadhon dha na creideasan an sgrìn fhàgail.
+
+00:00:39.710 --> 00:00:43.420
+Airson gach deasachadh a rinn mi air an sgriobt imrich dàta OSHA mallaichte sin,
+
+00:00:43.420 --> 00:00:46.290
+chruthaich mi trithead 's a dhà prototaip.
+
+00:00:46.290 --> 00:00:50.210
+Feumaidh fuzzy matching an seòrsa dearbhaidh co-shìnte sin.
+
+00:00:50.210 --> 00:00:52.380
+Rinn mi prototaipean de na beachdan fhèin.
+
+00:00:52.380 --> 00:00:57.290
+Tha sin sgoinneil. Rinn thu lèirmheas air gach dòigh a dh'fhaodadh an imrich a dhol.
+
+00:00:57.670 --> 00:01:00.620
+Bhriog Will air Import agus chaidh e gu lòn.
+
+00:01:00.620 --> 00:01:03.040
+Fhuair na sgriobtaichean agad imrich dhaibh fhèin,
+
+00:01:03.040 --> 00:01:07.620
+ge-tà. Bho phasgan nan dreachdan chun a' cheangail nach do dh'fhosgail duine.
+
+00:01:08.210 --> 00:01:11.880
+Chuir mi seachad làithean ag argamaid ris an AI gu bheil clàr sam bith le còrr is leth-cheud
+
+00:01:11.880 --> 00:01:14.750
+colbh a' cunntadh mar obair full-stack.
+
+00:01:14.750 --> 00:01:17.620
+Cho luath 's a ghluaiseas an sgeama seachad air oir na sgrìn,
+
+00:01:17.620 --> 00:01:19.830
+tha thu air a dhol a-steach do innleadaireachd front-end.
+
+00:01:20.170 --> 00:01:24.830
+Sgoinneil. Chuir thu stairsneach a ghabhas tomhas air eòlas full-stack.
+
+00:01:25.210 --> 00:01:27.500
+'S e colbh leth-cheud 's a h-aon am front end,
+
+00:01:27.500 --> 00:01:33.670
+a rèir coltais. Aig an ìre seo, bidh duilleag Excel comasach air i fhèin a chur an sàs ro Dhihaoine.
+
+00:01:34.210 --> 00:01:38.120
+An uair sin chuir mi seachad seachdainean ag argamaid ris an AI mu bhith a' sguabadh às clàran nan tionndadh
+
+00:01:38.120 --> 00:01:41.710
+ro dheuchainn agus gun innse do dhuine sam bith idir.
+
+00:01:41.710 --> 00:01:47.000
+'S e pre-QA den chiad ìre a th' ann. Stèidhichidh e bun-loidhne glan agus cuiridh e às do
+
+00:01:47.000 --> 00:01:49.420
+chlaon-bhreith luchd-deuchainn mu na bha ann roimhe.
+
+00:01:49.750 --> 00:01:54.750
+Sgoinneil, Brain. Gheibh QA tòiseachadh le inntinn gu tur fosgailte.
+
+00:01:55.120 --> 00:01:59.960
+Agus eachdraidh gu tur falamh. Faodaidh Ruchie an ais-cheum a chlàradh cho luath 's a
+
+00:01:59.960 --> 00:02:03.080
+lorgas i cuideigin a chuimhnicheas cò às a chaidh e air ais.
+
+00:02:03.620 --> 00:02:07.670
+Agus airson tèarainteachd den chiad ìre, dhealbhaich mi sruth logaidh far an luchdaich thu a-nuas an
+
+00:02:07.670 --> 00:02:12.420
+dàta sìl patent bho 2ndSeed mus urrainn dhut logadh a-steach do 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+'S e single point of clicking a th' ann an Reset Password.
+
+00:02:15.920 --> 00:02:18.460
+Chuir mi eisimeileachd dàta ris airson a neartachadh.
+
+00:02:18.790 --> 00:02:22.460
+Sgoinneil. Chuir thu dàrna sreath ris an logadh a-steach.
+
+00:02:22.830 --> 00:02:26.330
+Feumaidh tu a bhith am broinn an togalaich airson an iuchair fhaighinn airson faighinn a-steach don
+
+00:02:26.330 --> 00:02:32.170
+togalach. 'S e am putan Reset Password an aon rud an seo a dh'fhosglas an doras dha-rìribh.
+
+00:02:32.710 --> 00:02:37.330
+Harry, cuir sìos sa gheàrr-chunntas gun d' fhuair sinn làn luach à gach creideas an-asgaidh.
+
+00:02:37.880 --> 00:02:41.420
+Rinn mi e mu thràth. Deich mìle creideas,
+
+00:02:41.420 --> 00:02:45.380
+còig adhartasan mòra, agus 's e an aon phutan a fhuair Brain a-riamh ag obair Select
+
+00:02:45.380 --> 00:02:46.920
+All air a' chunntas.

@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Welkom bij de TWS-postmortem. We begonnen met tienduizend gratis credits.
+
+00:00:09.040 --> 00:00:13.620
+Het saldo is nul. Ik loop met jullie door waar ik waarde heb toegevoegd.
+
+00:00:14.120 --> 00:00:18.080
+Ik heb vierentwintig prototypes van de goedkeuringsknop gegenereerd.
+
+00:00:18.080 --> 00:00:22.000
+Dat gaf me genoeg interactietelemetrie om Pre-Concept Definitief
+
+00:00:22.000 --> 00:00:27.040
+Versie Drie C af te ronden. Het is de definitieve versie van het concept vóór het concept.
+
+00:00:27.380 --> 00:00:31.580
+Briljant, Brain. De meeste mensen nemen genoegen met één definitieve versie.
+
+00:00:31.960 --> 00:00:36.000
+Vierentwintig knoppen, en de knop die we kregen, liet zich nog steeds niet aanklikken.
+
+00:00:36.000 --> 00:00:39.170
+Zelfs de credits verdwenen makkelijker van het scherm.
+
+00:00:39.710 --> 00:00:43.420
+Voor elke wijziging die ik maakte in dat vervloekte OSHA-datamigratiescript,
+
+00:00:43.420 --> 00:00:46.290
+genereerde ik tweeëndertig prototypes.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching vraagt om dat soort parallelle validatie.
+
+00:00:50.210 --> 00:00:52.380
+Ik heb zelfs de opmerkingen geprototypet.
+
+00:00:52.380 --> 00:00:57.290
+Dat is briljant. Je hebt elke mogelijke afloop van de migratie bekeken.
+
+00:00:57.670 --> 00:01:00.620
+Will klikte op Importeren en ging lunchen.
+
+00:01:00.620 --> 00:01:03.040
+Je scripts kregen wel een eigen migratie,
+
+00:01:03.040 --> 00:01:07.620
+hoor. Van de map Concepten naar de bijlage die niemand opende.
+
+00:01:08.210 --> 00:01:11.880
+Ik heb dagenlang met de AI gediscussieerd dat elke tabel met meer dan vijftig
+
+00:01:11.880 --> 00:01:14.750
+kolommen als full-stackwerk telt.
+
+00:01:14.750 --> 00:01:17.620
+Zodra het schema voorbij de rand van het scherm scrolt,
+
+00:01:17.620 --> 00:01:19.830
+ben je overgestoken naar front-end engineering.
+
+00:01:20.170 --> 00:01:24.830
+Briljant. Je hebt een meetbare drempel gezet voor full-stackexpertise.
+
+00:01:25.210 --> 00:01:27.500
+Kolom eenenvijftig is de front-end,
+
+00:01:27.500 --> 00:01:33.670
+blijkbaar. In dit tempo kan een Excel-sheet zichzelf vrijdag deployen.
+
+00:01:34.210 --> 00:01:38.120
+Daarna heb ik wekenlang met de AI gediscussieerd over het wissen van de versietabellen
+
+00:01:38.120 --> 00:01:41.710
+vóór het testen zonder het aan ook maar iemand te vertellen.
+
+00:01:41.710 --> 00:01:47.000
+Dat is eersteklas pre-QA. Het zorgt voor een schone baseline en neemt
+
+00:01:47.000 --> 00:01:49.420
+de vooringenomenheid van testers weg over wat er vroeger stond.
+
+00:01:49.750 --> 00:01:54.750
+Briljant, Brain. QA kan beginnen met een volledig open blik.
+
+00:01:55.120 --> 00:01:59.960
+En een volledig lege geschiedenis. Ruchie kan de regressie melden zodra
+
+00:01:59.960 --> 00:02:03.080
+ze iemand vindt die nog weet waarvan het is teruggevallen.
+
+00:02:03.620 --> 00:02:07.670
+En voor topbeveiliging ontwierp ik een inlogflow waarin je de
+
+00:02:07.670 --> 00:02:12.420
+patent-seeddata van 2ndSeed downloadt voordat je kunt inloggen bij 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Wachtwoord opnieuw instellen is een single point of clicking.
+
+00:02:15.920 --> 00:02:18.460
+Ik heb een data-afhankelijkheid toegevoegd om het te verstevigen.
+
+00:02:18.790 --> 00:02:22.460
+Briljant. Je hebt een tweede laag aan de login toegevoegd.
+
+00:02:22.830 --> 00:02:26.330
+Je moet in het gebouw zijn om de sleutel op te halen om in het
+
+00:02:26.330 --> 00:02:32.170
+gebouw te komen. De knop Wachtwoord opnieuw instellen is het enige hier dat echt de deur opent.
+
+00:02:32.710 --> 00:02:37.330
+Harry, zet alsjeblieft in de notulen dat we de volle waarde uit elke gratis credit hebben gehaald.
+
+00:02:37.880 --> 00:02:41.420
+Al gedaan. Tienduizend credits,
+
+00:02:41.420 --> 00:02:45.380
+vijf doorbraken, en de enige knop die Brain ooit aan de praat kreeg, was Alles
+
+00:02:45.380 --> 00:02:46.920
+selecteren op de factuur.

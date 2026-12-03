@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Tervetuloa TWS:n postmortemiin. Aloitimme kymmenellätuhannella ilmaisella krediitillä.
+
+00:00:09.040 --> 00:00:13.620
+Saldo on nolla. Käyn kanssanne läpi, missä tuotin lisäarvoa.
+
+00:00:14.120 --> 00:00:18.080
+Generoin kaksikymmentäneljä prototyyppiä hyväksymispainikkeesta.
+
+00:00:18.080 --> 00:00:22.000
+Se antoi minulle tarpeeksi vuorovaikutustelemetriaa viimeistelläkseni Esiluonnos Lopullinen
+
+00:00:22.000 --> 00:00:27.040
+Versio Kolme C:n. Se on luonnosta edeltävän luonnoksen lopullinen versio.
+
+00:00:27.380 --> 00:00:31.580
+Loistavaa, Brain. Useimmat tyytyvät yhteen lopulliseen versioon.
+
+00:00:31.960 --> 00:00:36.000
+Kaksikymmentäneljä painiketta, eikä se, jonka saimme, vieläkään klikkautunut.
+
+00:00:36.000 --> 00:00:39.170
+Jopa krediitit poistuivat ruudulta helpommin.
+
+00:00:39.710 --> 00:00:43.420
+Jokaista muutosta kohden, jonka tein siihen pahuksen OSHA-tietojen siirtoskriptiin,
+
+00:00:43.420 --> 00:00:46.290
+generoin kolmekymmentäkaksi prototyyppiä.
+
+00:00:46.290 --> 00:00:50.210
+Sumea täsmäytys vaatii juuri tuollaista rinnakkaista validointia.
+
+00:00:50.210 --> 00:00:52.380
+Tein prototyypit jopa kommenteista.
+
+00:00:52.380 --> 00:00:57.290
+Se on loistavaa. Kävit läpi jokaisen mahdollisen tavan, jolla siirto olisi voinut mennä.
+
+00:00:57.670 --> 00:01:00.620
+Will klikkasi Tuo ja lähti lounaalle.
+
+00:01:00.620 --> 00:01:03.040
+Sinun skriptisi saivat kyllä oman siirtonsa,
+
+00:01:03.040 --> 00:01:07.620
+tosin. Luonnoskansiosta liitteeseen, jota kukaan ei avannut.
+
+00:01:08.210 --> 00:01:11.880
+Väittelin päiväkausia tekoälyn kanssa siitä, että jokainen yli viidenkymmenen
+
+00:01:11.880 --> 00:01:14.750
+sarakkeen taulu lasketaan full stack -työksi.
+
+00:01:14.750 --> 00:01:17.620
+Heti kun skeema vierii ruudun reunan yli,
+
+00:01:17.620 --> 00:01:19.830
+olet siirtynyt front end -kehitykseen.
+
+00:01:20.170 --> 00:01:24.830
+Loistavaa. Asetit mitattavan kynnyksen full stack -osaamiselle.
+
+00:01:25.210 --> 00:01:27.500
+Sarake viisikymmentäyksi on front end,
+
+00:01:27.500 --> 00:01:33.670
+ilmeisesti. Tällä tahdilla Excel-taulukko osaa deployata itsensä perjantaihin mennessä.
+
+00:01:34.210 --> 00:01:38.120
+Sitten väittelin viikkokausia tekoälyn kanssa versiotaulujen tyhjentämisestä
+
+00:01:38.120 --> 00:01:41.710
+ennen testausta kertomatta siitä yhdellekään ihmiselle.
+
+00:01:41.710 --> 00:01:47.000
+Se on huippulaatuista pre-QA:ta. Se luo puhtaan lähtötason ja poistaa
+
+00:01:47.000 --> 00:01:49.420
+testaajien ennakkoasenteet siitä, mitä siellä ennen oli.
+
+00:01:49.750 --> 00:01:54.750
+Loistavaa, Brain. QA pääsee aloittamaan täysin avoimin mielin.
+
+00:01:55.120 --> 00:01:59.960
+Ja täysin tyhjällä historialla. Ruchie voi kirjata regression heti, kun
+
+00:01:59.960 --> 00:02:03.080
+hän löytää jonkun, joka muistaa, mistä se on taantunut.
+
+00:02:03.620 --> 00:02:07.670
+Ja huipputietoturvaa varten suunnittelin kirjautumisen, jossa ladataan
+
+00:02:07.670 --> 00:02:12.420
+patentin siemendata 2ndSeedistä ennen kuin 2ndSeediin voi kirjautua.
+
+00:02:12.420 --> 00:02:15.920
+Nollaa salasana on yksittäinen klikkauspiste.
+
+00:02:15.920 --> 00:02:18.460
+Lisäsin datariippuvuuden koventaakseni sitä.
+
+00:02:18.790 --> 00:02:22.460
+Loistavaa. Lisäsit kirjautumiseen toisen kerroksen.
+
+00:02:22.830 --> 00:02:26.330
+Sinun pitää olla rakennuksen sisällä hakeaksesi avaimen, jolla pääsee
+
+00:02:26.330 --> 00:02:32.170
+rakennukseen. Nollaa salasana -painike on ainoa asia täällä, joka oikeasti avaa oven.
+
+00:02:32.710 --> 00:02:37.330
+Harry, kirjaa pöytäkirjaan, että saimme jokaisesta ilmaisesta krediitistä täyden hyödyn.
+
+00:02:37.880 --> 00:02:41.420
+Tein jo. Kymmenentuhatta krediittiä,
+
+00:02:41.420 --> 00:02:45.380
+viisi läpimurtoa, ja ainoa painike, jonka Brain koskaan sai toimimaan, oli laskun Valitse
+
+00:02:45.380 --> 00:02:46.920
+kaikki.

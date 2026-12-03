@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Vitajte na postmorteme TWS. Začínali sme s desiatimi tisícami bezplatných kreditov.
+
+00:00:09.040 --> 00:00:13.620
+Zostatok je nula. Prevediem vás tým, kde som pridala hodnotu.
+
+00:00:14.120 --> 00:00:18.080
+Vygenerovala som dvadsaťštyri prototypov schvaľovacieho tlačidla.
+
+00:00:18.080 --> 00:00:22.000
+To mi dalo dosť interakčnej telemetrie na dokončenie Predkoncept Finál
+
+00:00:22.000 --> 00:00:27.040
+Verzia Tri C. Je to finálna verzia konceptu pred konceptom.
+
+00:00:27.380 --> 00:00:31.580
+Skvelé, Brain. Väčšina ľudí sa uspokojí s jednou finálnou verziou.
+
+00:00:31.960 --> 00:00:36.000
+Dvadsaťštyri tlačidiel a to, ktoré sme dostali, sa aj tak nedalo kliknúť.
+
+00:00:36.000 --> 00:00:39.170
+Aj kredity mali ľahšie opustiť obrazovku.
+
+00:00:39.710 --> 00:00:43.420
+Za každú úpravu, ktorú som urobila v tom prekliatom skripte na migráciu dát OSHA,
+
+00:00:43.420 --> 00:00:46.290
+som vygenerovala tridsaťdva prototypov.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching si vyžaduje presne takú paralelnú validáciu.
+
+00:00:50.210 --> 00:00:52.380
+Dokonca som prototypovala aj komentáre.
+
+00:00:52.380 --> 00:00:57.290
+To je skvelé. Prešla si každý možný priebeh migrácie.
+
+00:00:57.670 --> 00:01:00.620
+Will klikol na Importovať a išiel na obed.
+
+00:01:00.620 --> 00:01:03.040
+Tvoje skripty však dostali vlastnú migráciu,
+
+00:01:03.040 --> 00:01:07.620
+to áno. Z priečinka konceptov do prílohy, ktorú nikto neotvoril.
+
+00:01:08.210 --> 00:01:11.880
+Celé dni som sa hádala s AI, že každá tabuľka s viac ako päťdesiatimi
+
+00:01:11.880 --> 00:01:14.750
+stĺpcami sa počíta ako full-stack práca.
+
+00:01:14.750 --> 00:01:17.620
+Len čo sa schéma posunie za okraj obrazovky,
+
+00:01:17.620 --> 00:01:19.830
+ste už vo front-endovom inžinierstve.
+
+00:01:20.170 --> 00:01:24.830
+Skvelé. Stanovila si merateľný prah pre full-stack odbornosť.
+
+00:01:25.210 --> 00:01:27.500
+Stĺpec päťdesiatjeden je front end,
+
+00:01:27.500 --> 00:01:33.670
+zrejme. Takýmto tempom sa excelový hárok do piatku nasadí sám.
+
+00:01:34.210 --> 00:01:38.120
+Potom som sa týždne hádala s AI o vymazaní tabuliek verzií
+
+00:01:38.120 --> 00:01:41.710
+pred testovaním bez toho, aby som to povedala čo i len jednému človeku.
+
+00:01:41.710 --> 00:01:47.000
+To je prvotriedne pre-QA. Vytvára čistú základňu a odstraňuje
+
+00:01:47.000 --> 00:01:49.420
+zaujatosť testerov voči tomu, čo tam bývalo.
+
+00:01:49.750 --> 00:01:54.750
+Skvelé, Brain. QA môže začať s úplne otvorenou mysľou.
+
+00:01:55.120 --> 00:01:59.960
+A s úplne prázdnou históriou. Ruchie môže nahlásiť regresiu hneď, ako
+
+00:01:59.960 --> 00:02:03.080
+nájde niekoho, kto si pamätá, odkiaľ to regredovalo.
+
+00:02:03.620 --> 00:02:07.670
+A pre špičkovú bezpečnosť som navrhla prihlasovací proces, v ktorom si stiahnete
+
+00:02:07.670 --> 00:02:12.420
+patentové seed dáta z 2ndSeed skôr, než sa môžete prihlásiť do 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+„Obnoviť heslo“ je jediný bod klikania.
+
+00:02:15.920 --> 00:02:18.460
+Pridala som dátovú závislosť, aby som ho spevnila.
+
+00:02:18.790 --> 00:02:22.460
+Skvelé. Pridala si k prihláseniu druhú vrstvu.
+
+00:02:22.830 --> 00:02:26.330
+Musíte byť v budove, aby ste si vyzdvihli kľúč, ktorým sa dostanete do
+
+00:02:26.330 --> 00:02:32.170
+budovy. Tlačidlo „Obnoviť heslo“ je jediná vec tu, ktorá naozaj otvára dvere.
+
+00:02:32.710 --> 00:02:37.330
+Harry, prosím, zapíš do zápisnice, že sme z každého bezplatného kreditu vyťažili plnú hodnotu.
+
+00:02:37.880 --> 00:02:41.420
+Už som to urobil. Desaťtisíc kreditov,
+
+00:02:41.420 --> 00:02:45.380
+päť prielomov a jediné tlačidlo, ktoré Brain kedy rozbehala, bolo „Vybrať
+
+00:02:45.380 --> 00:02:46.920
+všetko“ na faktúre.

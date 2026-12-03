@@ -30,6 +30,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - EP. 81 *The Required Attendee*, EP. 82 *Zero Rows Affected*, EP. 83 *Ready to Finish*, EP. 84 *The Help Has an Appendix*, and EP. 85 *Ready After Testing*.
 - **52-Language Closed Captions for EP. 81 – EP. 85**: English WebVTT tracks checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks per episode.
 - **Cast & Characters** in `README.md` updated for EP. 81 – EP. 85, with Stevie Wonder moved to the supporting cast.
+- **New Widescreen Episode (EP. 86 *The Free Credit Postmortem*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Meetings & Politics* (bringing the archive to 86 sketches, 99:38 total runtime).
+- **52-Language Closed Captions for EP. 86**: English WebVTT track checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
+- **Cast & Characters** in `README.md` updated for EP. 86.
 
 ### Fixed
 - **Blink Animation in EP. 77 – EP. 80**: Replaced the four videos with re-rendered versions whose closed-eye frames use skin-toned eyelids. This removes the dark eye sockets on Will, the striped patches on Daisy, the grey lids on Ruchie and Pinky, and the streaks behind Harry's glasses. Posters were regenerated; captions and timings are unchanged.

@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:02.620 --> 00:00:09.040
+Velkommen til TWS-postmortemet. Vi startet med ti tusen gratis kreditter.
+
+00:00:09.040 --> 00:00:13.620
+Saldoen er null. Jeg skal vise dere hvor jeg tilførte verdi.
+
+00:00:14.120 --> 00:00:18.080
+Jeg genererte tjuefire prototyper av godkjenningsknappen.
+
+00:00:18.080 --> 00:00:22.000
+Det ga meg nok interaksjonstelemetri til å ferdigstille Forutkast Endelig
+
+00:00:22.000 --> 00:00:27.040
+Versjon Tre C. Det er den endelige versjonen av utkastet før utkastet.
+
+00:00:27.380 --> 00:00:31.580
+Strålende, Brain. De fleste nøyer seg med én endelig versjon.
+
+00:00:31.960 --> 00:00:36.000
+Tjuefire knapper, og den vi fikk, lot seg fortsatt ikke klikke.
+
+00:00:36.000 --> 00:00:39.170
+Selv kredittene hadde lettere for å forlate skjermen.
+
+00:00:39.710 --> 00:00:43.420
+For hver endring jeg gjorde i det forbaskede OSHA-migreringsskriptet,
+
+00:00:43.420 --> 00:00:46.290
+genererte jeg trettito prototyper.
+
+00:00:46.290 --> 00:00:50.210
+Fuzzy matching krever den typen parallell validering.
+
+00:00:50.210 --> 00:00:52.380
+Jeg prototypet til og med kommentarene.
+
+00:00:52.380 --> 00:00:57.290
+Det er strålende. Du gikk gjennom alle mulige måter migreringen kunne gå på.
+
+00:00:57.670 --> 00:01:00.620
+Will klikket Importer og gikk til lunsj.
+
+00:01:00.620 --> 00:01:03.040
+Skriptene dine fikk riktignok en egen migrering,
+
+00:01:03.040 --> 00:01:07.620
+da. Fra utkastmappen til vedlegget ingen åpnet.
+
+00:01:08.210 --> 00:01:11.880
+Jeg brukte dager på å krangle med AI-en om at enhver tabell med mer enn femti
+
+00:01:11.880 --> 00:01:14.750
+kolonner teller som fullstack-arbeid.
+
+00:01:14.750 --> 00:01:17.620
+Når skjemaet ruller forbi kanten av skjermen,
+
+00:01:17.620 --> 00:01:19.830
+har du krysset over i frontend-utvikling.
+
+00:01:20.170 --> 00:01:24.830
+Strålende. Du har satt en målbar terskel for fullstack-kompetanse.
+
+00:01:25.210 --> 00:01:27.500
+Kolonne femtien er frontend,
+
+00:01:27.500 --> 00:01:33.670
+visstnok. I dette tempoet kan et Excel-ark deploye seg selv innen fredag.
+
+00:01:34.210 --> 00:01:38.120
+Så brukte jeg uker på å krangle med AI-en om å tømme versjonstabellene
+
+00:01:38.120 --> 00:01:41.710
+før testing og ikke si det til noen.
+
+00:01:41.710 --> 00:01:47.000
+Det er førsteklasses pre-QA. Det gir en ren baseline og fjerner
+
+00:01:47.000 --> 00:01:49.420
+testerens skjevhet om hva som pleide å være der.
+
+00:01:49.750 --> 00:01:54.750
+Strålende, Brain. QA får starte med helt åpent sinn.
+
+00:01:55.120 --> 00:01:59.960
+Og en helt tom historikk. Ruchie kan melde regresjonen så snart
+
+00:01:59.960 --> 00:02:03.080
+hun finner noen som husker hva det har gått tilbake fra.
+
+00:02:03.620 --> 00:02:07.670
+Og for førsteklasses sikkerhet designet jeg en innloggingsflyt der du laster ned
+
+00:02:07.670 --> 00:02:12.420
+patent-seed-data fra 2ndSeed før du kan logge inn på 2ndSeed.
+
+00:02:12.420 --> 00:02:15.920
+Tilbakestill passord er et single point of clicking.
+
+00:02:15.920 --> 00:02:18.460
+Jeg la til en dataavhengighet for å herde den.
+
+00:02:18.790 --> 00:02:22.460
+Strålende. Du har lagt til et ekstra lag i innloggingen.
+
+00:02:22.830 --> 00:02:26.330
+Du må være inne i bygget for å hente nøkkelen for å komme inn i
+
+00:02:26.330 --> 00:02:32.170
+bygget. Tilbakestill passord-knappen er det eneste her som faktisk åpner døren.
+
+00:02:32.710 --> 00:02:37.330
+Harry, før inn i referatet at vi fikk full verdi ut av hver gratis kreditt.
+
+00:02:37.880 --> 00:02:41.420
+Allerede gjort. Ti tusen kreditter,
+
+00:02:41.420 --> 00:02:45.380
+fem gjennombrudd, og den eneste knappen Brain noen gang fikk til å virke, var Merk
+
+00:02:45.380 --> 00:02:46.920
+alt på fakturaen.
