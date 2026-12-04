@@ -25,9 +25,43 @@ ASSETS_DIR = ROOT / "Assets"
 POSTERS_DIR = ROOT / "posters"
 CAPTIONS_DIR = ROOT / "captions"
 DATA_DIR = ROOT / "data"
+CAST_FILE = DATA_DIR / "cast.json"
 PARTIALS_DIR = ROOT / "partials"
 PLAYER_PARTIALS_DIR = PARTIALS_DIR / "player"
 GRID_PARTIALS_DIR = PARTIALS_DIR / "grid"
+
+CORE_CAST_IDS = ["pinky", "harry", "kumar", "brain"]
+
+# Curated supporting & minor cast appearances by episode code
+EPISODE_EXTRA_CAST: dict[str, list[str]] = {
+    "05": ["support"],
+    "12": ["phone-menu"],
+    "13": ["phone-menu"],
+    "74": ["will", "valerie", "p-sizzle"],
+    "75": ["will", "valerie", "p-sizzle"],
+    "76": ["daisy", "stevie-wonder", "chevron"],
+    "77": ["will"],
+    "78": ["daisy"],
+    "79": ["daisy"],
+    "80": ["daisy"],
+    "81": ["daisy"],
+    "82": ["daisy"],
+    "83": ["stevie-wonder"],
+    "84": ["will", "valerie", "p-sizzle", "stevie-wonder"],
+    "85": ["will", "valerie", "p-sizzle", "stevie-wonder"],
+    "86": ["will", "valerie"],
+    "87": ["stevie-wonder", "jordan"],
+}
+
+AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
+    ("ruchie", re.compile(r"\bruchie\b", re.IGNORECASE)),
+    ("daisy", re.compile(r"\bdaisy\b", re.IGNORECASE)),
+    ("valerie", re.compile(r"\bvalerie\b", re.IGNORECASE)),
+    ("p-sizzle", re.compile(r"\bp[- ]?sizzle\b", re.IGNORECASE)),
+    ("stevie-wonder", re.compile(r"\bstevie\b", re.IGNORECASE)),
+    ("jordan", re.compile(r"\bjordan\b", re.IGNORECASE)),
+    ("chevron", re.compile(r"\bchevron\b", re.IGNORECASE)),
+]
 
 # Curated editorial metadata for known episodes (new videos get automatic defaults)
 CURATED = {
@@ -770,7 +804,44 @@ def collect_caption_tracks(slug: str) -> list[dict[str, str]]:
     return tracks
 
 
-def parse_episode(path: Path) -> dict:
+def load_cast_roster() -> tuple[list[str], dict[str, dict]]:
+    if not CAST_FILE.exists():
+        return [], {}
+    data = json.loads(CAST_FILE.read_text(encoding="utf-8"))
+    cast_list = data.get("cast", [])
+    order = [person["id"] for person in cast_list if "id" in person]
+    by_id = {person["id"]: person for person in cast_list if "id" in person}
+    return order, by_id
+
+
+def resolve_episode_cast(
+    code: str,
+    num: int,
+    slug: str,
+    tagline: str,
+    cast_order: list[str],
+    cast_by_id: dict[str, dict],
+) -> list[str]:
+    present: set[str] = set(CORE_CAST_IDS)
+    if num >= 68:
+        present.add("ruchie")
+    present.update(EPISODE_EXTRA_CAST.get(code, []))
+
+    # Auto-detect named characters in tagline and English captions for future episodes
+    searchable = tagline
+    vtt_path = CAPTIONS_DIR / f"{slug}.vtt"
+    if vtt_path.exists():
+        searchable += "\n" + vtt_path.read_text(encoding="utf-8", errors="ignore")
+    for cast_id, pattern in AUTO_CAST_PATTERNS:
+        if pattern.search(searchable):
+            present.add(cast_id)
+
+    if cast_order:
+        return [cid for cid in cast_order if cid in present and cid in cast_by_id]
+    return sorted(present)
+
+
+def parse_episode(path: Path, cast_order: list[str], cast_by_id: dict[str, dict]) -> dict:
     stem = path.stem
     m = re.match(r"^Dead_Buttons_(\d+)_(.+)$", stem, re.IGNORECASE)
     if m:
@@ -801,6 +872,7 @@ def parse_episode(path: Path) -> dict:
     captions_rel = f"captions/{slug}.vtt"
     caption_tracks = collect_caption_tracks(slug)
     video_rel = f"Assets/{path.name}"
+    cast_ids = resolve_episode_cast(code, num, slug, meta["tagline"], cast_order, cast_by_id)
 
     return {
         "id": slug,
@@ -814,6 +886,7 @@ def parse_episode(path: Path) -> dict:
         "status": meta["status"],
         "category": meta["category"],
         "categoryLabel": CATEGORY_LABELS.get(meta["category"], "Incident"),
+        "cast": cast_ids,
         "durationSeconds": round(duration, 2),
         "duration": format_duration(duration),
         "resolution": f"{width}×{height}",
@@ -825,7 +898,12 @@ def parse_episode(path: Path) -> dict:
     }
 
 
-def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) -> str:
+def render_player_partial(
+    ep: dict,
+    prev_ep: dict | None,
+    next_ep: dict | None,
+    cast_by_id: dict[str, dict],
+) -> str:
     e_id = html.escape(ep["id"])
     e_title = html.escape(ep["title"])
     e_badge = html.escape(ep["badge"])
@@ -843,6 +921,39 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         f'\n      <track kind="captions" src="{html.escape(t["src"])}" srclang="{html.escape(t["lang"])}" label="{html.escape(t["label"])}" />'
         for t in tracks
     )
+
+    cast_chips = []
+    for cast_id in ep.get("cast") or []:
+        person = cast_by_id.get(cast_id)
+        if not person:
+            continue
+        c_id = html.escape(person["id"])
+        c_name = html.escape(person["name"])
+        c_role = html.escape(person.get("roleGroup", "minor"))
+        c_role_label = html.escape(person.get("roleLabel", ""))
+        c_title = html.escape(person.get("title", ""))
+        tooltip = f"{c_name} — {c_role_label} · {c_title}" if c_title else f"{c_name} — {c_role_label}"
+        cast_chips.append(
+            f"""        <button
+          type="button"
+          class="stage-cast-chip"
+          data-role="{c_role}"
+          @click="focusCastMember('{c_id}')"
+          title="{tooltip}"
+        >
+          <span class="stage-cast-dot" aria-hidden="true"></span>
+          <span>{c_name}</span>
+        </button>"""
+        )
+
+    cast_row_html = ""
+    if cast_chips:
+        cast_row_html = (
+            '\n      <div class="stage-cast-row" aria-label="In this call">\n'
+            '        <span class="stage-cast-label">In this call</span>\n'
+            + "\n".join(cast_chips)
+            + "\n      </div>"
+        )
 
     prev_btn = ""
     if prev_ep:
@@ -952,7 +1063,7 @@ def render_player_partial(ep: dict, prev_ep: dict | None, next_ep: dict | None) 
         <span class="badge-watched" x-show="isWatched('{e_id}')" x-cloak>✓ Screened</span>
       </div>
       <h2 class="stage-title">{e_title}</h2>
-      <p class="stage-tagline">{e_tagline}</p>
+      <p class="stage-tagline">{e_tagline}</p>{cast_row_html}
     </div>
 
     <div class="stage-actions">
@@ -1170,9 +1281,11 @@ def main() -> int:
         print("No .mp4 files found in Assets/.", file=sys.stderr)
         return 1
 
+    cast_order, cast_by_id = load_cast_roster()
+
     episodes: list[dict] = []
     for mp4 in mp4_files:
-        ep = parse_episode(mp4)
+        ep = parse_episode(mp4, cast_order, cast_by_id)
         extract_poster(mp4, ROOT / ep["poster"], ep["durationSeconds"], args.force_posters)
         if args.whisper_model:
             vtt_rel = f"captions/{ep['id']}.vtt"
@@ -1215,7 +1328,7 @@ def main() -> int:
     for ep in episodes:
         prev_ep = by_id.get(ep["prevId"]) if ep["prevId"] else None
         next_ep = by_id.get(ep["nextId"]) if ep["nextId"] else None
-        partial_html = render_player_partial(ep, prev_ep, next_ep)
+        partial_html = render_player_partial(ep, prev_ep, next_ep, cast_by_id)
         (PLAYER_PARTIALS_DIR / f"{ep['id']}.html").write_text(partial_html, encoding="utf-8")
 
     # Write HTMX grid partials by category

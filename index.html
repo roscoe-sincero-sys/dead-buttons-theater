@@ -384,7 +384,12 @@
         </template>
 
         <template x-for="person in filteredCast" :key="person.id">
-          <article class="cast-card" :data-role="person.roleGroup">
+          <article
+            class="cast-card"
+            :id="`cast-card-${person.id}`"
+            :data-role="person.roleGroup"
+            :class="{ 'is-highlighted': highlightedCastId === person.id }"
+          >
             <div class="cast-card-head">
               <span
                 class="cast-avatar"

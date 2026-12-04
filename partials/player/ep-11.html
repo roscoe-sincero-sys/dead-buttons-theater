@@ -117,6 +117,49 @@
       </div>
       <h2 class="stage-title">Self Service</h2>
       <p class="stage-tagline">Empowering customers to reach the exact same dead end independently.</p>
+      <div class="stage-cast-row" aria-label="In this call">
+        <span class="stage-cast-label">In this call</span>
+        <button
+          type="button"
+          class="stage-cast-chip"
+          data-role="protagonist"
+          @click="focusCastMember('pinky')"
+          title="Pinky — Protagonist · Brain&#x27;s Wireless Mouse · Primary &amp; Backup Contact"
+        >
+          <span class="stage-cast-dot" aria-hidden="true"></span>
+          <span>Pinky</span>
+        </button>
+        <button
+          type="button"
+          class="stage-cast-chip"
+          data-role="protagonist"
+          @click="focusCastMember('harry')"
+          title="Harry — Protagonist · Meeting Scribe &amp; Resident Realist"
+        >
+          <span class="stage-cast-dot" aria-hidden="true"></span>
+          <span>Harry</span>
+        </button>
+        <button
+          type="button"
+          class="stage-cast-chip"
+          data-role="protagonist"
+          @click="focusCastMember('kumar')"
+          title="Kumar — Protagonist · Methodical Engineer &amp; Voice of Reason"
+        >
+          <span class="stage-cast-dot" aria-hidden="true"></span>
+          <span>Kumar</span>
+        </button>
+        <button
+          type="button"
+          class="stage-cast-chip"
+          data-role="antagonist"
+          @click="focusCastMember('brain')"
+          title="Brain — Antagonist · Self-Proclaimed Full-Stack Dev &amp; Sole Admin"
+        >
+          <span class="stage-cast-dot" aria-hidden="true"></span>
+          <span>Brain</span>
+        </button>
+      </div>
     </div>
 
     <div class="stage-actions">
