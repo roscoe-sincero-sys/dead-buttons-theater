@@ -1,0 +1,213 @@
+{
+  "groups": [
+    { "id": "all", "label": "All" },
+    { "id": "protagonist", "label": "Protagonists" },
+    { "id": "antagonist", "label": "Antagonist" },
+    { "id": "supporting", "label": "Supporting" },
+    { "id": "minor", "label": "Minor & Recurring" }
+  ],
+  "cast": [
+    {
+      "id": "pinky",
+      "name": "Pinky",
+      "initials": "P",
+      "roleGroup": "protagonist",
+      "roleLabel": "Protagonist",
+      "title": "Brain's Wireless Mouse · Primary & Backup Contact",
+      "blurb": "The long-suffering, perpetually screen-sharing operator tasked with clicking greyed-out buttons and absorbing every rerouted call. Promoted to recovery lead and backup contact, he is now the escalation path for himself.",
+      "featuredEpisodes": [
+        { "id": "ep-55", "badge": "EP. 55", "title": "Primary Contact" },
+        { "id": "ep-81", "badge": "EP. 81", "title": "The Required Attendee" },
+        { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" }
+      ]
+    },
+    {
+      "id": "harry",
+      "name": "Harry",
+      "initials": "H",
+      "roleGroup": "protagonist",
+      "roleLabel": "Protagonist",
+      "title": "Meeting Scribe & Resident Realist",
+      "blurb": "Dry, unflappable keeper of the minutes who logs every absurd proposed fix and parking-lot item in pencil while punctuating the chaos with understated one-liners.",
+      "featuredEpisodes": [
+        { "id": "ep-84", "badge": "EP. 84", "title": "The Help Has an Appendix" },
+        { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" },
+        { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" }
+      ]
+    },
+    {
+      "id": "kumar",
+      "name": "Kumar",
+      "initials": "K",
+      "roleGroup": "protagonist",
+      "roleLabel": "Protagonist",
+      "title": "Methodical Engineer & Voice of Reason",
+      "blurb": "Consistently raises the inconvenient production questions—SSL certs, scheduled jobs, IIS app pools, and rerun safety—and volunteers to test broken flows firsthand.",
+      "featuredEpisodes": [
+        { "id": "ep-82", "badge": "EP. 82", "title": "Zero Rows Affected" },
+        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
+        { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" }
+      ]
+    },
+    {
+      "id": "brain",
+      "name": "Brain",
+      "initials": "B",
+      "roleGroup": "antagonist",
+      "roleLabel": "Antagonist",
+      "title": "Self-Proclaimed Full-Stack Dev & Sole Admin",
+      "blurb": "Supremely confident account owner and one-person Governance team who blames broken apps on clicking technique, burns 10,000 AI credits on prototypes nobody runs, and ships four login buttons as 'redundancy.'",
+      "featuredEpisodes": [
+        { "id": "ep-77", "badge": "EP. 77", "title": "Rain Down Your Access Remastered" },
+        { "id": "ep-83", "badge": "EP. 83", "title": "Ready to Finish" },
+        { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" }
+      ]
+    },
+    {
+      "id": "ruchie",
+      "name": "Ruchie",
+      "initials": "R",
+      "roleGroup": "supporting",
+      "roleLabel": "Supporting",
+      "title": "Quality Assurance",
+      "blurb": "Clear-eyed QA tester who writes test cases a five-year-old could follow, translates database logic into classroom cubbies and gold stars, and quietly fixes buttons so they do what they say.",
+      "featuredEpisodes": [
+        { "id": "ep-68", "badge": "EP. 68", "title": "Two Buttons Two Jobs" },
+        { "id": "ep-70", "badge": "EP. 70", "title": "Simplest of Tasks" },
+        { "id": "ep-73", "badge": "EP. 73", "title": "Four to Zero" }
+      ]
+    },
+    {
+      "id": "will",
+      "name": "Will",
+      "initials": "W",
+      "roleGroup": "supporting",
+      "roleLabel": "Supporting",
+      "title": "New Developer",
+      "blurb": "Handed a legacy Access 1.0 migration and forty-five unnecessary script revisions, he skips the theater, finishes the job in one click, and quietly ships the real production fixes.",
+      "featuredEpisodes": [
+        { "id": "ep-74", "badge": "EP. 74", "title": "Fuzzy by Design" },
+        { "id": "ep-75", "badge": "EP. 75", "title": "Assigned Yesterday" },
+        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" }
+      ]
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "initials": "D",
+      "roleGroup": "supporting",
+      "roleLabel": "Supporting",
+      "title": "Reports Developer",
+      "blurb": "Drafted into the county-table 'modernization' and left off the invite to her own decision meeting—until she rehearses the import twice and makes Brain a required attendee.",
+      "featuredEpisodes": [
+        { "id": "ep-78", "badge": "EP. 78", "title": "Two Hundred Gigabytes" },
+        { "id": "ep-80", "badge": "EP. 80", "title": "The Missing Player" },
+        { "id": "ep-82", "badge": "EP. 82", "title": "Zero Rows Affected" }
+      ]
+    },
+    {
+      "id": "valerie",
+      "name": "Valerie",
+      "initials": "V",
+      "roleGroup": "supporting",
+      "roleLabel": "Supporting",
+      "title": "Will & P-Sizzle's Supervisor",
+      "blurb": "Unconditionally enthusiastic about whatever Brain is about to announce—calling every credit-burning breakthrough 'brilliant' while still stepping in to review tests and save approvals.",
+      "featuredEpisodes": [
+        { "id": "ep-75", "badge": "EP. 75", "title": "Assigned Yesterday" },
+        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
+        { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" }
+      ]
+    },
+    {
+      "id": "p-sizzle",
+      "name": "P-Sizzle",
+      "initials": "PS",
+      "roleGroup": "supporting",
+      "roleLabel": "Supporting",
+      "title": "Developer · Valerie's Team",
+      "blurb": "Out of the office the day a task was handed to Will, only to return and learn it was his all along—with a PEP impact. Pairs with Will to run both good and deliberately bad approval tests.",
+      "featuredEpisodes": [
+        { "id": "ep-75", "badge": "EP. 75", "title": "Assigned Yesterday" },
+        { "id": "ep-84", "badge": "EP. 84", "title": "The Help Has an Appendix" },
+        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" }
+      ]
+    },
+    {
+      "id": "stevie-wonder",
+      "name": "Stevie Wonder",
+      "initials": "SW",
+      "roleGroup": "supporting",
+      "roleLabel": "Supporting",
+      "title": "Developer (with Little Stevie)",
+      "blurb": "Teams up with his AI assistant Little Stevie to find the broken approval rule and build a working LandMimesDemo—only for Brain to hijack the showcase build.",
+      "featuredEpisodes": [
+        { "id": "ep-83", "badge": "EP. 83", "title": "Ready to Finish" },
+        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
+        { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" }
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Support",
+      "initials": "SR",
+      "roleGroup": "minor",
+      "roleLabel": "Minor & Recurring",
+      "title": "Vendor Support Rep",
+      "blurb": "The calm, receipt-keeping support agent who politely quotes Brain's own ignored renewal warnings right back on the call.",
+      "featuredEpisodes": [
+        { "id": "ep-05", "badge": "EP. 05", "title": "Friendly Reminder" }
+      ]
+    },
+    {
+      "id": "phone-menu",
+      "name": "The Phone Menu",
+      "initials": "IV",
+      "roleGroup": "minor",
+      "roleLabel": "Minor & Recurring",
+      "title": "Automated IVR System",
+      "blurb": "Relentlessly polite voice tree that routes every option straight to Pinky's desk, loops dissatisfied callers onto hold, and hangs up the instant it logs a 'yes.'",
+      "featuredEpisodes": [
+        { "id": "ep-12", "badge": "EP. 12", "title": "Press Three" },
+        { "id": "ep-13", "badge": "EP. 13", "title": "Your Feedback Matters" }
+      ]
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "initials": "J",
+      "roleGroup": "minor",
+      "roleLabel": "Minor & Recurring",
+      "title": "End User (Camera Off)",
+      "blurb": "Tested the Land Mimes showcase link beforehand as asked, got 'service unavailable' all afternoon, and politely gives everyone their time back until a real link exists.",
+      "featuredEpisodes": [
+        { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" }
+      ]
+    },
+    {
+      "id": "chevron",
+      "name": "Chevron",
+      "initials": "C",
+      "roleGroup": "minor",
+      "roleLabel": "Minor & Recurring",
+      "title": "County-Table Modernization Dev",
+      "blurb": "One of the three new developers drafted into rewriting every stored procedure and view for the county-table 'modernization.'",
+      "featuredEpisodes": [
+        { "id": "ep-76", "badge": "EP. 76", "title": "Two More Characters" }
+      ]
+    },
+    {
+      "id": "off-screen",
+      "name": "Off-Screen Stakeholders",
+      "initials": "OS",
+      "roleGroup": "minor",
+      "roleLabel": "Minor & Recurring",
+      "title": "Unseen Forces & Dead Buttons",
+      "blurb": "Lawyers waiting on expired licenses, Finance's read-only incident log, the unverified old-finance@example.test inbox, and the greyed-out buttons that refuse to collaborate.",
+      "featuredEpisodes": [
+        { "id": "ep-01", "badge": "EP. 01", "title": "Click Better Illustrated" },
+        { "id": "ep-05", "badge": "EP. 05", "title": "Friendly Reminder" }
+      ]
+    }
+  ]
+}
