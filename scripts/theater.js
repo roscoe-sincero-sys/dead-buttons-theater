@@ -55,6 +55,8 @@ function theaterApp() {
     currentTimeFormatted: "00:00",
     drawerOpen: false,
     castDrawerOpen: false,
+    highlightedCastId: "",
+    highlightCastTimer: null,
     copiedId: "",
     pendingAutoPlay: false,
 
@@ -255,6 +257,26 @@ function theaterApp() {
     openCastDrawer() {
       this.drawerOpen = false;
       this.castDrawerOpen = true;
+    },
+
+    focusCastMember(castId) {
+      this.activeCastGroup = "all";
+      this.highlightedCastId = castId;
+      this.openCastDrawer();
+
+      clearTimeout(this.highlightCastTimer);
+      this.highlightCastTimer = setTimeout(() => {
+        if (this.highlightedCastId === castId) {
+          this.highlightedCastId = "";
+        }
+      }, 2600);
+
+      this.$nextTick(() => {
+        const card = document.getElementById(`cast-card-${castId}`);
+        if (card) {
+          card.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
     },
 
     openParkingLot() {
