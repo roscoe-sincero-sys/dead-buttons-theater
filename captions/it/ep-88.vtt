@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.083
+Ho rivisto la presentazione agli utenti. Il verbale dice che non siamo riusciti
+
+00:00:06.083 --> 00:00:10.625
+ad aprire Land Mimes. Vorrei che diventasse: gli utenti hanno partecipato
+
+00:00:10.625 --> 00:00:12.667
+a un'esercitazione di disponibilità.
+
+00:00:12.958 --> 00:00:15.583
+Cambio anche assente in ha partecipato?
+
+00:00:15.875 --> 00:00:20.042
+Stavo facilitando in modo asincrono. Stevie, ti ho assegnato
+
+00:00:20.042 --> 00:00:23.750
+il ticket del disservizio. Agli utenti è stato detto che il responsabile sei tu
+
+00:00:23.750 --> 00:00:25.458
+e che lo risolverai entro mezzogiorno.
+
+00:00:25.750 --> 00:00:29.125
+Ho aperto il ticket. Vedo il nome del server, la scadenza
+
+00:00:29.125 --> 00:00:31.125
+e un bel disegno di un lucchetto.
+
+00:00:31.417 --> 00:00:35.917
+Stevie ha solo accesso in lettura. Vede che l'app pool è
+
+00:00:35.917 --> 00:00:38.708
+fermo. Non può avviarlo.
+
+00:00:39.000 --> 00:00:43.083
+Esatto. Abbiamo disaccoppiato la responsabilità della correzione dai privilegi
+
+00:00:43.083 --> 00:00:47.042
+di correzione. È così che si applica la separazione dei compiti a livello
+
+00:00:47.042 --> 00:00:48.458
+di responsabilità.
+
+00:00:48.750 --> 00:00:55.208
+Giusto. Stevie si prende la scadenza. Brain si tiene l'interruttore. E se
+
+00:00:55.208 --> 00:00:58.542
+lui manca il mezzogiorno, l'interruttore finisce nella sua valutazione delle prestazioni.
+
+00:00:59.125 --> 00:01:03.500
+La cronologia delle modifiche indica già il responsabile. All'una e diciassette
+
+00:01:03.500 --> 00:01:09.250
+di ieri. Brain ha fermato il pool. L'ho aggiunto al ticket
+
+00:01:09.250 --> 00:01:11.792
+e ho copiato il link nel verbale.
+
+00:01:12.083 --> 00:01:15.750
+Va bene. Teniamo la cronologia delle modifiche fuori dalla sintesi
+
+00:01:15.750 --> 00:01:19.292
+per i dirigenti. Ha un pubblico molto tecnico.
+
+00:01:19.833 --> 00:01:23.417
+Dobbiamo ancora una demo agli utenti. Ho messo LandMimesDemo sul nostro
+
+00:01:23.417 --> 00:01:26.208
+server di test con record di esempio. Ruchie, puoi provare il link
+
+00:01:26.208 --> 00:01:26.958
+dal tuo computer?
+
+00:01:27.250 --> 00:01:33.042
+Sono dentro. Un solo pulsante di accesso. Ho cercato il record 104,
+
+00:01:33.042 --> 00:01:37.875
+l'ho aperto e sono tornata ai risultati. Manda questo link.
+
+00:01:40.958 --> 00:01:44.708
+Ora vedo i dettagli del record. È quello che volevamo
+
+00:01:44.708 --> 00:01:48.708
+esaminare ieri. Possiamo usare questa versione per il pilota?
+
+00:01:49.000 --> 00:01:52.583
+Sì. È quella che ho fatto la settimana scorsa. Manderò l'invito al pilota
+
+00:01:52.583 --> 00:01:54.542
+dopo aver confermato chi ha bisogno di accesso.
+
+00:01:54.833 --> 00:01:58.958
+Fantastico. Per favore registratelo come recupero riuscito del mio
+
+00:01:58.958 --> 00:02:03.458
+prototipo selezionato. E mettete supervisione strategica accanto al mio nome
+
+00:02:03.458 --> 00:02:04.417
+nel verbale.
+
+00:02:04.708 --> 00:02:08.583
+Posso aggiungerlo. Al momento c'è scritto: «Brain si è unita alle undici
+
+00:02:08.583 --> 00:02:10.833
+e quarantotto e ha chiesto il suo nome nel verbale.»
+
+00:02:11.375 --> 00:02:15.333
+Dalle il merito, Pinky. È il primo credito che trova
+
+00:02:15.333 --> 00:02:17.542
+da quando ha speso gli altri diecimila.

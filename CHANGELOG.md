@@ -36,6 +36,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **New Widescreen Episode (EP. 87 *Holding the Bag Revised*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Releases & QA* (bringing the archive to 87 sketches, 102:38 total runtime).
 - **52-Language Closed Captions for EP. 87**: English WebVTT track checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
 - **Cast & Characters** in `README.md` updated for EP. 87, with Jordan (End User) added to the minor characters.
+- **Meeting Roster (Cast & Characters Drawer)**: Slide-over drawer opened from the header **Cast** pill or the `C` shortcut, with Protagonists / Antagonist / Supporting / Minor & Recurring filters and featured-episode shortcuts that play straight from the roster. Backed by the new `data/cast.json`.
+- **"In This Call" Cast Chips**: Each screening-stage partial lists the characters in that episode; clicking a chip opens the Meeting Roster and highlights that character. `scripts/sync_catalog.py` resolves each episode's cast from the core cast, curated per-episode extras, and names found in the English captions.
+- **5 New Widescreen Episodes (EP. 88 – EP. 92)** synced to `data/episodes.json`, `posters/`, and `partials/` (bringing the archive to 92 sketches, 112:59 total runtime):
+  - EP. 88 *The Access Request* (Ops & Outages), EP. 89 *Manual Self Service* (Releases & QA), EP. 90 *Clean Ticket* (Meetings & Politics), EP. 91 *One Link* (Releases & QA), and EP. 92 *Click Better* (Releases & QA).
+- **52-Language Closed Captions for EP. 88 – EP. 92**: English WebVTT tracks checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks per episode.
+- **Cast & Characters** in `README.md` and the Meeting Roster (`data/cast.json`) updated for EP. 88 – EP. 92, with Jordan now recurring as a pilot user.
 
 ### Changed
 - **GitHub Pages Workflow on Node.js 24**: Bumped `actions/checkout` to v7, `actions/configure-pages` to v6, `actions/upload-pages-artifact` to v5, and `actions/deploy-pages` to v5 in `.github/workflows/deploy-pages.yml`, replacing the deprecated Node.js 20 action versions.

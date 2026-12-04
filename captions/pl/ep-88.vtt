@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.083
+Przejrzałam prezentację dla użytkowników. W protokole jest, że nie dało się
+
+00:00:06.083 --> 00:00:10.625
+otworzyć Land Mimes. Chcę, żeby było: użytkownicy uczestniczyli
+
+00:00:10.625 --> 00:00:12.667
+w ćwiczeniu dostępności.
+
+00:00:12.958 --> 00:00:15.583
+Mam też zmienić nieobecni na uczestniczyli?
+
+00:00:15.875 --> 00:00:20.042
+Prowadziłam spotkanie asynchronicznie. Stevie, przypisałam ci
+
+00:00:20.042 --> 00:00:23.750
+zgłoszenie awarii. Użytkownikom powiedziano, że ty jesteś właścicielem
+
+00:00:23.750 --> 00:00:25.458
+i rozwiążesz to do południa.
+
+00:00:25.750 --> 00:00:29.125
+Otworzyłem zgłoszenie. Widzę nazwę serwera, termin
+
+00:00:29.125 --> 00:00:31.125
+i ładny obrazek kłódki.
+
+00:00:31.417 --> 00:00:35.917
+Stevie ma tylko dostęp do odczytu. Widzi, że app pool jest
+
+00:00:35.917 --> 00:00:38.708
+zatrzymany. Nie może go uruchomić.
+
+00:00:39.000 --> 00:00:43.083
+Zgadza się. Oddzieliliśmy odpowiedzialność za naprawę od uprawnień
+
+00:00:43.083 --> 00:00:47.042
+do naprawy. Tak się egzekwuje rozdział obowiązków na
+
+00:00:47.042 --> 00:00:48.458
+warstwie rozliczalności.
+
+00:00:48.750 --> 00:00:55.208
+Jasne. Stevie dostaje termin. Brain zatrzymuje przełącznik. A jeśli
+
+00:00:55.208 --> 00:00:58.542
+on nie zdąży do południa, przełącznik trafi do jego oceny okresowej.
+
+00:00:59.125 --> 00:01:03.500
+Historia zmian już wskazuje właściciela. Wczoraj o
+
+00:01:03.500 --> 00:01:09.250
+pierwszej siedemnaście. Brain zatrzymała pool. Dodałem to do zgłoszenia
+
+00:01:09.250 --> 00:01:11.792
+i skopiowałem link do protokołu.
+
+00:01:12.083 --> 00:01:15.750
+Dobrze. Zostawmy historię zmian poza podsumowaniem
+
+00:01:15.750 --> 00:01:19.292
+dla zarządu. Ma bardzo techniczną publiczność.
+
+00:01:19.833 --> 00:01:23.417
+Wciąż jesteśmy winni użytkownikom demo. Wrzuciłem LandMimesDemo na nasz
+
+00:01:23.417 --> 00:01:26.208
+serwer testowy z przykładowymi rekordami. Ruchie, możesz sprawdzić link
+
+00:01:26.208 --> 00:01:26.958
+ze swojego komputera?
+
+00:01:27.250 --> 00:01:33.042
+Jestem w środku. Jeden przycisk logowania. Wyszukałam rekord 104,
+
+00:01:33.042 --> 00:01:37.875
+otworzyłam go i wróciłam do wyników. Wyślij ten link.
+
+00:01:40.958 --> 00:01:44.708
+Teraz widać szczegóły rekordu. To właśnie chcieliśmy
+
+00:01:44.708 --> 00:01:48.708
+przejrzeć wczoraj. Możemy użyć tej wersji w pilotażu?
+
+00:01:49.000 --> 00:01:52.583
+No. To ta, którą zbudowałem w zeszłym tygodniu. Wyślę zaproszenie do pilotażu,
+
+00:01:52.583 --> 00:01:54.542
+gdy potwierdzimy, kto potrzebuje dostępu.
+
+00:01:54.833 --> 00:01:58.958
+Fantastycznie. Proszę zapisać to jako udane odzyskanie mojego
+
+00:01:58.958 --> 00:02:03.458
+wybranego prototypu. I wpiszcie nadzór strategiczny przy moim nazwisku
+
+00:02:03.458 --> 00:02:04.417
+w protokole.
+
+00:02:04.708 --> 00:02:08.583
+Mogę to dodać. Na razie jest tam: „Brain dołączyła o jedenastej
+
+00:02:08.583 --> 00:02:10.833
+czterdzieści osiem i poprosiła o swoje nazwisko w protokole”.
+
+00:02:11.375 --> 00:02:15.333
+Daj jej to uznanie, Pinky. To pierwszy kredyt, jaki znalazła,
+
+00:02:15.333 --> 00:02:17.542
+odkąd wydała pozostałe dziesięć tysięcy.

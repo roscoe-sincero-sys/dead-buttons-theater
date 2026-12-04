@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.958
+Point d'avancement Land Mimes. Trois utilisateurs pilotes sont dedans, la démo
+
+00:00:06.958 --> 00:00:11.292
+tourne, et la présentation pour la direction a dix-sept flèches vertes.
+
+00:00:11.292 --> 00:00:13.708
+Stevie, qu'est-ce qu'on a réellement livré ?
+
+00:00:14.000 --> 00:00:17.042
+Land Mimes Demo tourne sur le serveur de test avec des enregistrements
+
+00:00:17.042 --> 00:00:20.083
+d'exemple. Le groupe pilote peut se connecter, chercher et ouvrir un
+
+00:00:20.083 --> 00:00:22.583
+enregistrement. J'ai encore leurs retours à traiter.
+
+00:00:22.833 --> 00:00:28.333
+J'ai retesté la recherche et le détail des enregistrements. Les deux passent. Le
+
+00:00:28.333 --> 00:00:33.375
+bouton Request Access ne marche toujours qu'une fois qu'on a l'accès. Le test
+
+00:00:33.375 --> 00:00:35.625
+passe si on le fait à l'envers.
+
+00:00:35.917 --> 00:00:39.875
+On peut tous les trois l'utiliser maintenant. On pourrait avoir un seul lien pour la
+
+00:00:39.875 --> 00:00:44.000
+prochaine revue ? J'ai quatre favoris et l'un d'eux n'est qu'une
+
+00:00:44.000 --> 00:00:45.417
+image de cadenas.
+
+00:00:48.292 --> 00:00:52.083
+J'ai ressorti le ticket d'hier pour la chronologie. Il disait que
+
+00:00:52.083 --> 00:00:56.458
+Brain avait arrêté la démo après avoir envoyé l'invitation. J'ai actualisé,
+
+00:00:56.458 --> 00:00:58.125
+et maintenant toute cette ligne a disparu.
+
+00:00:58.417 --> 00:01:02.292
+Je l'ai supprimée. Un point d'avancement pour la direction exige un dossier
+
+00:01:02.292 --> 00:01:05.667
+propre. Le ticket dit maintenant que l'équipe a rencontré un
+
+00:01:05.667 --> 00:01:07.042
+problème de disponibilité.
+
+00:01:07.333 --> 00:01:11.333
+Quelle modification honnête. Tu as éteint la démo, puis tu as éteint
+
+00:01:11.333 --> 00:01:15.042
+la phrase qui disait que tu avais éteint la démo. Ça fait deux
+
+00:01:15.042 --> 00:01:17.333
+déploiements réussis en une semaine.
+
+00:01:17.917 --> 00:01:21.792
+Le journal du serveur dit toujours que tu as arrêté l'application pool à
+
+00:01:21.792 --> 00:01:26.333
+une heure dix-sept. Et l'historique du ticket dit que tu as supprimé cette
+
+00:01:26.333 --> 00:01:31.125
+ligne. On a maintenant deux horodatages pour le prix d'un.
+
+00:01:31.667 --> 00:01:36.125
+Je peux reproduire le problème. Actualise le ticket et l'incident
+
+00:01:36.125 --> 00:01:40.958
+perd sa cause. Actualise l'historique et elle repousse.
+
+00:01:41.250 --> 00:01:44.000
+Je mets la phrase disparue dans le compte rendu, ou il lui faut
+
+00:01:44.000 --> 00:01:45.708
+son propre avis de recherche ?
+
+00:01:46.000 --> 00:01:49.792
+On peut au moins remettre mon lien de démo en haut ? C'est celui
+
+00:01:49.792 --> 00:01:52.542
+qui marche. Je peux le renommer Avancement Direction si ça le fait
+
+00:01:52.542 --> 00:01:53.042
+rester là.
+
+00:01:53.333 --> 00:01:57.292
+Envoie-moi celui-là, s'il te plaît. Je le mettrai en favori sous Avant Que Quelqu'un
+
+00:01:57.292 --> 00:01:58.208
+L'Améliore.
+
+00:01:58.500 --> 00:02:01.667
+Pinky, note qu'on s'est mis d'accord sur un seul lien et qu'il n'y avait aucune
+
+00:02:01.667 --> 00:02:04.167
+preuve de sabotage dans le ticket actuel.
+
+00:02:04.750 --> 00:02:08.542
+Évidemment qu'il n'y a aucune preuve dans le ticket. Voir épisode
+
+00:02:08.542 --> 00:02:12.750
+quatre-vingt-sept, Holding the Bag. La première fois, tu as éteint
+
+00:02:12.750 --> 00:02:16.333
+la démo. Cette fois, tu as éteint le témoin.

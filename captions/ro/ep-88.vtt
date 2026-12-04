@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.083
+Am revizuit prezentarea pentru utilizatori. În minută scrie că n-am putut
+
+00:00:06.083 --> 00:00:10.625
+deschide Land Mimes. Aș vrea să fie schimbat în: utilizatorii au participat
+
+00:00:10.625 --> 00:00:12.667
+la un exercițiu de disponibilitate.
+
+00:00:12.958 --> 00:00:15.583
+Să schimb și absent în a participat?
+
+00:00:15.875 --> 00:00:20.042
+Am facilitat asincron. Stevie, ți-am atribuit
+
+00:00:20.042 --> 00:00:23.750
+tichetul de incident. Utilizatorilor li s-a spus că tu ești responsabilul
+
+00:00:23.750 --> 00:00:25.458
+și că îl rezolvi până la prânz.
+
+00:00:25.750 --> 00:00:29.125
+Am deschis tichetul. Văd numele serverului, termenul limită
+
+00:00:29.125 --> 00:00:31.125
+și o poză drăguță cu un lacăt.
+
+00:00:31.417 --> 00:00:35.917
+Stevie are doar acces de citire. Vede că app pool-ul este
+
+00:00:35.917 --> 00:00:38.708
+oprit. Nu-l poate porni.
+
+00:00:39.000 --> 00:00:43.083
+Corect. Am decuplat responsabilitatea remedierii de privilegiile
+
+00:00:43.083 --> 00:00:47.042
+de remediere. Așa se impune separarea atribuțiilor la
+
+00:00:47.042 --> 00:00:48.458
+nivelul de responsabilitate.
+
+00:00:48.750 --> 00:00:55.208
+Clar. Stevie primește termenul. Brain păstrează întrerupătorul. Iar dacă
+
+00:00:55.208 --> 00:00:58.542
+el ratează prânzul, întrerupătorul ajunge în evaluarea lui de performanță.
+
+00:00:59.125 --> 00:01:03.500
+Istoricul modificărilor arată deja responsabilul. Ieri la
+
+00:01:03.500 --> 00:01:09.250
+unu și șaptesprezece. Brain a oprit pool-ul. Am adăugat asta în tichet
+
+00:01:09.250 --> 00:01:11.792
+și am copiat linkul în minută.
+
+00:01:12.083 --> 00:01:15.750
+Bine. Să ținem istoricul modificărilor în afara rezumatului
+
+00:01:15.750 --> 00:01:19.292
+executiv. Are un public foarte tehnic.
+
+00:01:19.833 --> 00:01:23.417
+Încă le datorăm utilizatorilor un demo. Am pus LandMimesDemo pe serverul
+
+00:01:23.417 --> 00:01:26.208
+nostru de test cu înregistrări exemplu. Ruchie, poți încerca linkul
+
+00:01:26.208 --> 00:01:26.958
+de pe calculatorul tău?
+
+00:01:27.250 --> 00:01:33.042
+Am intrat. Un singur buton de autentificare. Am căutat înregistrarea 104,
+
+00:01:33.042 --> 00:01:37.875
+am deschis-o și m-am întors la rezultate. Trimite linkul ăsta.
+
+00:01:40.958 --> 00:01:44.708
+Acum văd detaliile înregistrării. Asta voiam să
+
+00:01:44.708 --> 00:01:48.708
+analizăm ieri. Putem folosi versiunea asta pentru pilot?
+
+00:01:49.000 --> 00:01:52.583
+Da. Asta e cea pe care am construit-o săptămâna trecută. Trimit invitația la pilot
+
+00:01:52.583 --> 00:01:54.542
+după ce confirmăm cine are nevoie de acces.
+
+00:01:54.833 --> 00:01:58.958
+Fantastic. Vă rog să consemnați asta ca o recuperare reușită a
+
+00:01:58.958 --> 00:02:03.458
+prototipului meu selectat. Și puneți supraveghere strategică lângă numele meu
+
+00:02:03.458 --> 00:02:04.417
+în minută.
+
+00:02:04.708 --> 00:02:08.583
+Pot adăuga. Acum scrie: „Brain s-a alăturat la unsprezece
+
+00:02:08.583 --> 00:02:10.833
+și patruzeci și opt și a cerut să-i apară numele în minută.”
+
+00:02:11.375 --> 00:02:15.333
+Dă-i meritul, Pinky. E primul credit pe care l-a găsit
+
+00:02:15.333 --> 00:02:17.542
+de când i-a cheltuit pe ceilalți zece mii.

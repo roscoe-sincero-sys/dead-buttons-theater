@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.958
+Analiza progresului Land Mimes. Trei utilizatori pilot sunt înăuntru, demo-ul
+
+00:00:06.958 --> 00:00:11.292
+merge, iar prezentarea executivă are șaptesprezece săgeți verzi.
+
+00:00:11.292 --> 00:00:13.708
+Stevie, ce am livrat de fapt?
+
+00:00:14.000 --> 00:00:17.042
+Land Mimes Demo rulează pe serverul de test cu înregistrări
+
+00:00:17.042 --> 00:00:20.083
+exemplu. Grupul pilot se poate autentifica, poate căuta și deschide o
+
+00:00:20.083 --> 00:00:22.583
+înregistrare. Mai am feedbackul lor de lucrat.
+
+00:00:22.833 --> 00:00:28.333
+Am retestat căutarea și detaliile înregistrării. Ambele trec.
+
+00:00:28.333 --> 00:00:33.375
+Butonul Request Access tot merge doar după ce ai acces. Testul
+
+00:00:33.375 --> 00:00:35.625
+trece dacă îl faci invers.
+
+00:00:35.917 --> 00:00:39.875
+Acum îl putem folosi toți trei. Putem avea un singur link pentru
+
+00:00:39.875 --> 00:00:44.000
+următoarea analiză? Am patru marcaje și unul dintre ele e doar o
+
+00:00:44.000 --> 00:00:45.417
+poză cu un lacăt.
+
+00:00:48.292 --> 00:00:52.083
+Am deschis tichetul de ieri pentru cronologie. Scria acolo că
+
+00:00:52.083 --> 00:00:56.458
+Brain a oprit demo-ul după ce a trimis invitația. Am dat refresh
+
+00:00:56.458 --> 00:00:58.125
+și acum tot rândul a dispărut.
+
+00:00:58.417 --> 00:01:02.292
+L-am scos eu. O analiză de progres pentru directori are nevoie de un istoric
+
+00:01:02.292 --> 00:01:05.667
+curat. Tichetul spune acum că echipa a întâmpinat o
+
+00:01:05.667 --> 00:01:07.042
+problemă de disponibilitate.
+
+00:01:07.333 --> 00:01:11.333
+Ce editare onestă. Ai oprit demo-ul, apoi ai oprit
+
+00:01:11.333 --> 00:01:15.042
+propoziția care spunea că ai oprit demo-ul. Asta înseamnă două
+
+00:01:15.042 --> 00:01:17.333
+implementări reușite într-o săptămână.
+
+00:01:17.917 --> 00:01:21.792
+Logul serverului încă spune că ai oprit application pool-ul la
+
+00:01:21.792 --> 00:01:26.333
+unu și șaptesprezece. Iar istoricul tichetului spune că ai scos rândul
+
+00:01:26.333 --> 00:01:31.125
+ăla. Acum avem două marcaje de timp la prețul unuia.
+
+00:01:31.667 --> 00:01:36.125
+Pot reproduce problema. Dai refresh la tichet și incidentul
+
+00:01:36.125 --> 00:01:40.958
+își pierde cauza. Dai refresh la istoric și cauza crește la loc.
+
+00:01:41.250 --> 00:01:44.000
+Pun propoziția dispărută în minută, sau are nevoie de
+
+00:01:44.000 --> 00:01:45.708
+propriul tichet de persoană dispărută?
+
+00:01:46.000 --> 00:01:49.792
+Putem măcar să punem linkul meu de demo înapoi sus? E cel
+
+00:01:49.792 --> 00:01:52.542
+care merge. Îl pot redenumi Progres Executiv dacă așa
+
+00:01:52.542 --> 00:01:53.042
+rămâne acolo.
+
+00:01:53.333 --> 00:01:57.292
+Trimite-mi-l pe ăla, te rog. Îl salvez la marcaje ca Înainte Să-l
+
+00:01:57.292 --> 00:01:58.208
+Îmbunătățească Cineva.
+
+00:01:58.500 --> 00:02:01.667
+Pinky, consemnează că am convenit asupra unui singur link și că nu au existat
+
+00:02:01.667 --> 00:02:04.167
+dovezi de sabotaj în tichetul actual.
+
+00:02:04.750 --> 00:02:08.542
+Sigur că nu sunt dovezi în tichet. Vezi episodul
+
+00:02:08.542 --> 00:02:12.750
+optzeci și șapte, Holding the Bag. Prima dată ai oprit
+
+00:02:12.750 --> 00:02:16.333
+demo-ul. De data asta ai oprit martorul.

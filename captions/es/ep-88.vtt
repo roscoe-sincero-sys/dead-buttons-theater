@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.083
+He revisado la presentación a usuarios. El acta dice que no pudimos
+
+00:00:06.083 --> 00:00:10.625
+abrir Land Mimes. Quiero que diga: los usuarios participaron
+
+00:00:10.625 --> 00:00:12.667
+en un ejercicio de disponibilidad.
+
+00:00:12.958 --> 00:00:15.583
+¿Cambio también ausente por participó?
+
+00:00:15.875 --> 00:00:20.042
+Yo estaba facilitando de forma asíncrona. Stevie, te he asignado
+
+00:00:20.042 --> 00:00:23.750
+el ticket de la caída. A los usuarios se les dijo que tú eres el responsable
+
+00:00:23.750 --> 00:00:25.458
+y que lo tendrás resuelto antes del mediodía.
+
+00:00:25.750 --> 00:00:29.125
+Abrí el ticket. Veo el nombre del servidor, la fecha límite
+
+00:00:29.125 --> 00:00:31.125
+y un bonito dibujo de un candado.
+
+00:00:31.417 --> 00:00:35.917
+Stevie solo tiene acceso de lectura. Puede ver que el app pool está
+
+00:00:35.917 --> 00:00:38.708
+detenido. No puede iniciarlo.
+
+00:00:39.000 --> 00:00:43.083
+Correcto. Desacoplamos la responsabilidad de la remediación de los privilegios
+
+00:00:43.083 --> 00:00:47.042
+de remediación. Así se aplica la separación de funciones en la
+
+00:00:47.042 --> 00:00:48.458
+capa de rendición de cuentas.
+
+00:00:48.750 --> 00:00:55.208
+Claro. Stevie se queda con la fecha límite. Brain se queda con el interruptor. Y si
+
+00:00:55.208 --> 00:00:58.542
+él no llega al mediodía, el interruptor va a su evaluación de desempeño.
+
+00:00:59.125 --> 00:01:03.500
+El historial de cambios ya tiene al responsable. A la una y diecisiete
+
+00:01:03.500 --> 00:01:09.250
+de ayer. Brain detuvo el pool. Lo añadí al ticket
+
+00:01:09.250 --> 00:01:11.792
+y copié el enlace en el acta.
+
+00:01:12.083 --> 00:01:15.750
+Vale. Dejemos el historial de cambios fuera del resumen
+
+00:01:15.750 --> 00:01:19.292
+ejecutivo. Tiene un público muy técnico.
+
+00:01:19.833 --> 00:01:23.417
+Todavía les debemos una demo a los usuarios. Puse LandMimesDemo en nuestro
+
+00:01:23.417 --> 00:01:26.208
+servidor de pruebas con registros de muestra. Ruchie, ¿puedes probar el enlace
+
+00:01:26.208 --> 00:01:26.958
+desde tu equipo?
+
+00:01:27.250 --> 00:01:33.042
+Estoy dentro. Un solo botón de inicio de sesión. Busqué el registro 104,
+
+00:01:33.042 --> 00:01:37.875
+lo abrí y volví a los resultados. Envía este enlace.
+
+00:01:40.958 --> 00:01:44.708
+Ahora veo los detalles del registro. Eso es lo que queríamos
+
+00:01:44.708 --> 00:01:48.708
+revisar ayer. ¿Podemos usar esta versión para el piloto?
+
+00:01:49.000 --> 00:01:52.583
+Sí. Es la que hice la semana pasada. Enviaré la invitación al piloto
+
+00:01:52.583 --> 00:01:54.542
+cuando confirmemos quién necesita acceso.
+
+00:01:54.833 --> 00:01:58.958
+Fantástico. Por favor, registrad eso como una recuperación exitosa de mi
+
+00:01:58.958 --> 00:02:03.458
+prototipo seleccionado. Y poned supervisión estratégica junto a mi nombre
+
+00:02:03.458 --> 00:02:04.417
+en el acta.
+
+00:02:04.708 --> 00:02:08.583
+Puedo añadirlo. Ahora mismo dice: «Brain se unió a las once
+
+00:02:08.583 --> 00:02:10.833
+cuarenta y ocho y pidió que su nombre apareciera en el acta».
+
+00:02:11.375 --> 00:02:15.333
+Dale el mérito, Pinky. Es el primero que encuentra
+
+00:02:15.333 --> 00:02:17.542
+desde que se gastó los otros diez mil.
