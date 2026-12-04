@@ -34,12 +34,15 @@ function theaterApp() {
   return {
     episodes: [],
     categories: [],
+    cast: [],
+    castGroups: [],
     totalRuntime: "0:00",
     latestEpisodeNumber: 0,
     previousVisitMaxEp: 999,
 
     currentId: "",
     activeCategory: "all",
+    activeCastGroup: "all",
     searchQuery: "",
     unwatchedOnly: false,
 
@@ -51,6 +54,7 @@ function theaterApp() {
     isPlaying: false,
     currentTimeFormatted: "00:00",
     drawerOpen: false,
+    castDrawerOpen: false,
     copiedId: "",
     pendingAutoPlay: false,
 
@@ -103,6 +107,16 @@ function theaterApp() {
         }
       } catch (err) {
         console.error("Failed to load Dead Buttons catalog:", err);
+      }
+
+      // Load cast roster metadata
+      try {
+        const castRes = await fetch("data/cast.json");
+        const castData = await castRes.json();
+        this.cast = castData.cast || [];
+        this.castGroups = castData.groups || [];
+      } catch (err) {
+        console.error("Failed to load cast roster:", err);
       }
 
       // Sync body class for Lights Out mode
@@ -228,6 +242,32 @@ function theaterApp() {
         .filter(Boolean);
     },
 
+    get filteredCast() {
+      if (this.activeCastGroup === "all") return this.cast;
+      return this.cast.filter((person) => person.roleGroup === this.activeCastGroup);
+    },
+
+    castGroupCount(groupId) {
+      if (groupId === "all") return this.cast.length;
+      return this.cast.filter((person) => person.roleGroup === groupId).length;
+    },
+
+    openCastDrawer() {
+      this.drawerOpen = false;
+      this.castDrawerOpen = true;
+    },
+
+    openParkingLot() {
+      this.castDrawerOpen = false;
+      this.drawerOpen = true;
+    },
+
+    playFromCast(epId) {
+      this.castDrawerOpen = false;
+      this.loadStageViaHtmx(epId, true);
+      document.getElementById("screening-stage")?.scrollIntoView({ behavior: "smooth" });
+    },
+
     get watchedCount() {
       return this.watched.filter((id) => this.episodes.some((e) => e.id === id)).length;
     },
@@ -333,7 +373,14 @@ function theaterApp() {
 
       if (e.key === "Escape") {
         this.drawerOpen = false;
+        this.castDrawerOpen = false;
         this.lightsOut = false;
+      } else if (e.key.toLowerCase() === "c") {
+        if (this.castDrawerOpen) {
+          this.castDrawerOpen = false;
+        } else {
+          this.openCastDrawer();
+        }
       } else if (e.key.toLowerCase() === "l") {
         this.lightsOut = !this.lightsOut;
       } else if (e.key.toLowerCase() === "r") {

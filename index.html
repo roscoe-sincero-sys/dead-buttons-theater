@@ -61,7 +61,20 @@
         <button
           type="button"
           class="header-pill"
-          @click="drawerOpen = true"
+          @click="openCastDrawer()"
+          :aria-expanded="castDrawerOpen ? 'true' : 'false'"
+          aria-controls="cast-drawer"
+          title="Meet the protagonists, antagonist, supporting, and recurring characters (Shortcut: C)"
+        >
+          <span aria-hidden="true">◎</span>
+          <span>Cast</span>
+          <span class="count-bubble" x-show="cast.length > 0" x-text="cast.length" x-cloak></span>
+        </button>
+
+        <button
+          type="button"
+          class="header-pill"
+          @click="openParkingLot()"
           :aria-expanded="drawerOpen ? 'true' : 'false'"
           aria-controls="parking-lot-drawer"
           title="Open your saved Parking Lot list"
@@ -321,6 +334,99 @@
     </div>
   </div>
 
+  <!-- Cast & Characters Slide-Over Drawer -->
+  <div
+    class="drawer-overlay"
+    x-show="castDrawerOpen"
+    x-transition.opacity
+    @click.self="castDrawerOpen = false"
+    x-cloak
+  >
+    <div
+      id="cast-drawer"
+      class="drawer-panel cast-drawer-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cast-drawer-title"
+    >
+      <div class="drawer-header">
+        <div>
+          <h2 id="cast-drawer-title" class="drawer-title">Meeting Roster</h2>
+          <p class="drawer-sub">Quick guide to the protagonists, antagonist, supporting, and recurring cast.</p>
+        </div>
+        <button type="button" class="drawer-close" @click="castDrawerOpen = false" aria-label="Close Meeting Roster">
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 3l10 10M13 3L3 13" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="cast-filter-bar" role="group" aria-label="Filter cast by role">
+        <template x-for="group in castGroups" :key="group.id">
+          <button
+            type="button"
+            class="cast-filter-pill"
+            :class="{ 'is-active': activeCastGroup === group.id }"
+            :aria-pressed="activeCastGroup === group.id ? 'true' : 'false'"
+            @click="activeCastGroup = group.id"
+          >
+            <span x-text="group.label"></span>
+            <span class="cast-filter-count" x-text="castGroupCount(group.id)"></span>
+          </button>
+        </template>
+      </div>
+
+      <div class="drawer-list cast-drawer-list">
+        <template x-if="filteredCast.length === 0">
+          <div class="drawer-empty">
+            Loading meeting roster…
+          </div>
+        </template>
+
+        <template x-for="person in filteredCast" :key="person.id">
+          <article class="cast-card" :data-role="person.roleGroup">
+            <div class="cast-card-head">
+              <span
+                class="cast-avatar"
+                :data-role="person.roleGroup"
+                aria-hidden="true"
+                x-text="person.initials"
+              ></span>
+              <div class="cast-identity">
+                <div class="cast-name-row">
+                  <h3 class="cast-name" x-text="person.name"></h3>
+                  <span
+                    class="cast-role-badge"
+                    :data-role="person.roleGroup"
+                    x-text="person.roleLabel"
+                  ></span>
+                </div>
+                <p class="cast-title" x-text="person.title"></p>
+              </div>
+            </div>
+
+            <p class="cast-blurb" x-text="person.blurb"></p>
+
+            <div class="cast-episodes" x-show="person.featuredEpisodes && person.featuredEpisodes.length > 0">
+              <span class="cast-ep-label">Notable:</span>
+              <template x-for="ep in person.featuredEpisodes" :key="ep.id">
+                <button
+                  type="button"
+                  class="cast-ep-pill"
+                  :title="`Play ${ep.badge}: ${ep.title}`"
+                  @click="playFromCast(ep.id)"
+                >
+                  <span aria-hidden="true">▶</span>
+                  <span x-text="ep.badge"></span>
+                </button>
+              </template>
+            </div>
+          </article>
+        </template>
+      </div>
+    </div>
+  </div>
+
   <!-- Satirical Toast Notification -->
   <div class="toast-stack" x-show="toast" x-transition x-cloak aria-live="polite">
     <div class="toast-card">
@@ -353,6 +459,7 @@
         <span><kbd>[</kbd> <kbd>]</kbd> Prev/Next</span>
         <span><kbd>L</kbd> Lights Out</span>
         <span><kbd>R</kbd> Random</span>
+        <span><kbd>C</kbd> Cast</span>
       </div>
     </div>
   </footer>
