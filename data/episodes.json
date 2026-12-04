@@ -1,29 +1,29 @@
 {
   "title": "Dead Buttons Theater",
   "subtitle": "Short widescreen workplace satire sketches",
-  "episodeCount": 87,
-  "latestEpisodeNumber": 87,
-  "totalRuntime": "102:38",
+  "episodeCount": 92,
+  "latestEpisodeNumber": 92,
+  "totalRuntime": "112:59",
   "categories": [
     {
       "id": "all",
       "label": "All Incidents",
-      "count": 87
+      "count": 92
     },
     {
       "id": "meetings",
       "label": "Meetings & Politics",
-      "count": 31
+      "count": 32
     },
     {
       "id": "releases",
       "label": "Releases & QA",
-      "count": 29
+      "count": 32
     },
     {
       "id": "ops",
       "label": "Ops & Outages",
-      "count": 26
+      "count": 27
     },
     {
       "id": "pilot",
@@ -32,6 +32,1472 @@
     }
   ],
   "episodes": [
+    {
+      "id": "ep-92",
+      "code": "92",
+      "number": 92,
+      "isPilot": false,
+      "badge": "EP. 92",
+      "title": "Click Better",
+      "room": "Pilot link review",
+      "tagline": "Brain takes over the hyperlink at midnight, Valerie verifies it without clicking, and Pinky is told to click better.",
+      "status": "Verified (0 clicks)",
+      "category": "releases",
+      "categoryLabel": "Releases & QA",
+      "cast": [
+        "pinky",
+        "harry",
+        "kumar",
+        "brain",
+        "ruchie",
+        "will",
+        "valerie",
+        "stevie-wonder"
+      ],
+      "durationSeconds": 95.58,
+      "duration": "1:36",
+      "resolution": "1280\u00d7720",
+      "video": "Assets/Dead_Buttons_92_Click_Better.mp4",
+      "poster": "posters/ep-92.jpg",
+      "captions": "captions/ep-92.vtt",
+      "captionTracks": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "captions/ep-92.vtt"
+        },
+        {
+          "lang": "hi",
+          "label": "Hindi (Devanagari)",
+          "src": "captions/hi/ep-92.vtt"
+        },
+        {
+          "lang": "hi-Latn",
+          "label": "Hindi (Roman)",
+          "src": "captions/hi-Latn/ep-92.vtt"
+        },
+        {
+          "lang": "ceb",
+          "label": "Cebuano (Binisaya)",
+          "src": "captions/ceb/ep-92.vtt"
+        },
+        {
+          "lang": "nb",
+          "label": "Norsk (bokm\u00e5l)",
+          "src": "captions/nb/ep-92.vtt"
+        },
+        {
+          "lang": "nn",
+          "label": "Norsk (nynorsk)",
+          "src": "captions/nn/ep-92.vtt"
+        },
+        {
+          "lang": "de",
+          "label": "Deutsch",
+          "src": "captions/de/ep-92.vtt"
+        },
+        {
+          "lang": "es",
+          "label": "Espa\u00f1ol",
+          "src": "captions/es/ep-92.vtt"
+        },
+        {
+          "lang": "pl",
+          "label": "Polski",
+          "src": "captions/pl/ep-92.vtt"
+        },
+        {
+          "lang": "nl",
+          "label": "Nederlands",
+          "src": "captions/nl/ep-92.vtt"
+        },
+        {
+          "lang": "ru",
+          "label": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+          "src": "captions/ru/ep-92.vtt"
+        },
+        {
+          "lang": "yue-Hant",
+          "label": "\u7cb5\u8a9e\uff08\u7e41\u9ad4\uff09",
+          "src": "captions/yue-Hant/ep-92.vtt"
+        },
+        {
+          "lang": "zh-Hans",
+          "label": "\u666e\u901a\u8bdd\uff08\u7b80\u4f53\uff09",
+          "src": "captions/zh-Hans/ep-92.vtt"
+        },
+        {
+          "lang": "te",
+          "label": "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+          "src": "captions/te/ep-92.vtt"
+        },
+        {
+          "lang": "ta",
+          "label": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
+          "src": "captions/ta/ep-92.vtt"
+        },
+        {
+          "lang": "ja",
+          "label": "\u65e5\u672c\u8a9e",
+          "src": "captions/ja/ep-92.vtt"
+        },
+        {
+          "lang": "ko",
+          "label": "\ud55c\uad6d\uc5b4",
+          "src": "captions/ko/ep-92.vtt"
+        },
+        {
+          "lang": "th",
+          "label": "\u0e44\u0e17\u0e22",
+          "src": "captions/th/ep-92.vtt"
+        },
+        {
+          "lang": "ms",
+          "label": "Bahasa Melayu",
+          "src": "captions/ms/ep-92.vtt"
+        },
+        {
+          "lang": "en-SG",
+          "label": "English (Singapore)",
+          "src": "captions/en-SG/ep-92.vtt"
+        },
+        {
+          "lang": "gd",
+          "label": "G\u00e0idhlig",
+          "src": "captions/gd/ep-92.vtt"
+        },
+        {
+          "lang": "fr",
+          "label": "Fran\u00e7ais",
+          "src": "captions/fr/ep-92.vtt"
+        },
+        {
+          "lang": "it",
+          "label": "Italiano",
+          "src": "captions/it/ep-92.vtt"
+        },
+        {
+          "lang": "en-GB-scotland",
+          "label": "English (Scotland)",
+          "src": "captions/en-GB-scotland/ep-92.vtt"
+        },
+        {
+          "lang": "en-IE",
+          "label": "English (Ireland)",
+          "src": "captions/en-IE/ep-92.vtt"
+        },
+        {
+          "lang": "ga",
+          "label": "Gaeilge",
+          "src": "captions/ga/ep-92.vtt"
+        },
+        {
+          "lang": "sco",
+          "label": "Scots",
+          "src": "captions/sco/ep-92.vtt"
+        },
+        {
+          "lang": "mi",
+          "label": "Te Reo M\u0101ori",
+          "src": "captions/mi/ep-92.vtt"
+        },
+        {
+          "lang": "en-NZ",
+          "label": "English (New Zealand)",
+          "src": "captions/en-NZ/ep-92.vtt"
+        },
+        {
+          "lang": "en-AU",
+          "label": "English (Australia)",
+          "src": "captions/en-AU/ep-92.vtt"
+        },
+        {
+          "lang": "bn",
+          "label": "\u09ac\u09be\u0982\u09b2\u09be",
+          "src": "captions/bn/ep-92.vtt"
+        },
+        {
+          "lang": "mr",
+          "label": "\u092e\u0930\u093e\u0920\u0940",
+          "src": "captions/mr/ep-92.vtt"
+        },
+        {
+          "lang": "gu",
+          "label": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0",
+          "src": "captions/gu/ep-92.vtt"
+        },
+        {
+          "lang": "sk",
+          "label": "Sloven\u010dina",
+          "src": "captions/sk/ep-92.vtt"
+        },
+        {
+          "lang": "ro",
+          "label": "Rom\u00e2n\u0103",
+          "src": "captions/ro/ep-92.vtt"
+        },
+        {
+          "lang": "el",
+          "label": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+          "src": "captions/el/ep-92.vtt"
+        },
+        {
+          "lang": "tr",
+          "label": "T\u00fcrk\u00e7e",
+          "src": "captions/tr/ep-92.vtt"
+        },
+        {
+          "lang": "ar",
+          "label": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+          "src": "captions/ar/ep-92.vtt"
+        },
+        {
+          "lang": "fa",
+          "label": "\u0641\u0627\u0631\u0633\u06cc",
+          "src": "captions/fa/ep-92.vtt"
+        },
+        {
+          "lang": "en-ZA",
+          "label": "English (South Africa)",
+          "src": "captions/en-ZA/ep-92.vtt"
+        },
+        {
+          "lang": "af",
+          "label": "Afrikaans",
+          "src": "captions/af/ep-92.vtt"
+        },
+        {
+          "lang": "arz",
+          "label": "\u0639\u0631\u0628\u064a \u0645\u0635\u0631\u064a",
+          "src": "captions/arz/ep-92.vtt"
+        },
+        {
+          "lang": "en-NG",
+          "label": "English (Nigeria)",
+          "src": "captions/en-NG/ep-92.vtt"
+        },
+        {
+          "lang": "pcm",
+          "label": "Nigerian Pidgin",
+          "src": "captions/pcm/ep-92.vtt"
+        },
+        {
+          "lang": "sw",
+          "label": "Kiswahili",
+          "src": "captions/sw/ep-92.vtt"
+        },
+        {
+          "lang": "en-KE",
+          "label": "English (Kenya)",
+          "src": "captions/en-KE/ep-92.vtt"
+        },
+        {
+          "lang": "am",
+          "label": "\u12a0\u121b\u122d\u129b",
+          "src": "captions/am/ep-92.vtt"
+        },
+        {
+          "lang": "so",
+          "label": "Soomaali",
+          "src": "captions/so/ep-92.vtt"
+        },
+        {
+          "lang": "he",
+          "label": "\u05e2\u05d1\u05e8\u05d9\u05ea",
+          "src": "captions/he/ep-92.vtt"
+        },
+        {
+          "lang": "fi",
+          "label": "Suomi",
+          "src": "captions/fi/ep-92.vtt"
+        },
+        {
+          "lang": "sv-FI",
+          "label": "Svenska (Finland)",
+          "src": "captions/sv-FI/ep-92.vtt"
+        },
+        {
+          "lang": "uk",
+          "label": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430",
+          "src": "captions/uk/ep-92.vtt"
+        }
+      ],
+      "sizeMB": 8.7,
+      "prevId": "ep-91",
+      "nextId": null
+    },
+    {
+      "id": "ep-91",
+      "code": "91",
+      "number": 91,
+      "isPilot": false,
+      "badge": "EP. 91",
+      "title": "One Link",
+      "room": "The official link",
+      "tagline": "Brain's one official link opens a presentation whose Launch Demo button opens the presentation again.",
+      "status": "Launch clicks: 6",
+      "category": "releases",
+      "categoryLabel": "Releases & QA",
+      "cast": [
+        "pinky",
+        "harry",
+        "kumar",
+        "brain",
+        "ruchie",
+        "stevie-wonder",
+        "jordan"
+      ],
+      "durationSeconds": 113.38,
+      "duration": "1:53",
+      "resolution": "1280\u00d7720",
+      "video": "Assets/Dead_Buttons_91_One_Link.mp4",
+      "poster": "posters/ep-91.jpg",
+      "captions": "captions/ep-91.vtt",
+      "captionTracks": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "captions/ep-91.vtt"
+        },
+        {
+          "lang": "hi",
+          "label": "Hindi (Devanagari)",
+          "src": "captions/hi/ep-91.vtt"
+        },
+        {
+          "lang": "hi-Latn",
+          "label": "Hindi (Roman)",
+          "src": "captions/hi-Latn/ep-91.vtt"
+        },
+        {
+          "lang": "ceb",
+          "label": "Cebuano (Binisaya)",
+          "src": "captions/ceb/ep-91.vtt"
+        },
+        {
+          "lang": "nb",
+          "label": "Norsk (bokm\u00e5l)",
+          "src": "captions/nb/ep-91.vtt"
+        },
+        {
+          "lang": "nn",
+          "label": "Norsk (nynorsk)",
+          "src": "captions/nn/ep-91.vtt"
+        },
+        {
+          "lang": "de",
+          "label": "Deutsch",
+          "src": "captions/de/ep-91.vtt"
+        },
+        {
+          "lang": "es",
+          "label": "Espa\u00f1ol",
+          "src": "captions/es/ep-91.vtt"
+        },
+        {
+          "lang": "pl",
+          "label": "Polski",
+          "src": "captions/pl/ep-91.vtt"
+        },
+        {
+          "lang": "nl",
+          "label": "Nederlands",
+          "src": "captions/nl/ep-91.vtt"
+        },
+        {
+          "lang": "ru",
+          "label": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+          "src": "captions/ru/ep-91.vtt"
+        },
+        {
+          "lang": "yue-Hant",
+          "label": "\u7cb5\u8a9e\uff08\u7e41\u9ad4\uff09",
+          "src": "captions/yue-Hant/ep-91.vtt"
+        },
+        {
+          "lang": "zh-Hans",
+          "label": "\u666e\u901a\u8bdd\uff08\u7b80\u4f53\uff09",
+          "src": "captions/zh-Hans/ep-91.vtt"
+        },
+        {
+          "lang": "te",
+          "label": "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+          "src": "captions/te/ep-91.vtt"
+        },
+        {
+          "lang": "ta",
+          "label": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
+          "src": "captions/ta/ep-91.vtt"
+        },
+        {
+          "lang": "ja",
+          "label": "\u65e5\u672c\u8a9e",
+          "src": "captions/ja/ep-91.vtt"
+        },
+        {
+          "lang": "ko",
+          "label": "\ud55c\uad6d\uc5b4",
+          "src": "captions/ko/ep-91.vtt"
+        },
+        {
+          "lang": "th",
+          "label": "\u0e44\u0e17\u0e22",
+          "src": "captions/th/ep-91.vtt"
+        },
+        {
+          "lang": "ms",
+          "label": "Bahasa Melayu",
+          "src": "captions/ms/ep-91.vtt"
+        },
+        {
+          "lang": "en-SG",
+          "label": "English (Singapore)",
+          "src": "captions/en-SG/ep-91.vtt"
+        },
+        {
+          "lang": "gd",
+          "label": "G\u00e0idhlig",
+          "src": "captions/gd/ep-91.vtt"
+        },
+        {
+          "lang": "fr",
+          "label": "Fran\u00e7ais",
+          "src": "captions/fr/ep-91.vtt"
+        },
+        {
+          "lang": "it",
+          "label": "Italiano",
+          "src": "captions/it/ep-91.vtt"
+        },
+        {
+          "lang": "en-GB-scotland",
+          "label": "English (Scotland)",
+          "src": "captions/en-GB-scotland/ep-91.vtt"
+        },
+        {
+          "lang": "en-IE",
+          "label": "English (Ireland)",
+          "src": "captions/en-IE/ep-91.vtt"
+        },
+        {
+          "lang": "ga",
+          "label": "Gaeilge",
+          "src": "captions/ga/ep-91.vtt"
+        },
+        {
+          "lang": "sco",
+          "label": "Scots",
+          "src": "captions/sco/ep-91.vtt"
+        },
+        {
+          "lang": "mi",
+          "label": "Te Reo M\u0101ori",
+          "src": "captions/mi/ep-91.vtt"
+        },
+        {
+          "lang": "en-NZ",
+          "label": "English (New Zealand)",
+          "src": "captions/en-NZ/ep-91.vtt"
+        },
+        {
+          "lang": "en-AU",
+          "label": "English (Australia)",
+          "src": "captions/en-AU/ep-91.vtt"
+        },
+        {
+          "lang": "bn",
+          "label": "\u09ac\u09be\u0982\u09b2\u09be",
+          "src": "captions/bn/ep-91.vtt"
+        },
+        {
+          "lang": "mr",
+          "label": "\u092e\u0930\u093e\u0920\u0940",
+          "src": "captions/mr/ep-91.vtt"
+        },
+        {
+          "lang": "gu",
+          "label": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0",
+          "src": "captions/gu/ep-91.vtt"
+        },
+        {
+          "lang": "sk",
+          "label": "Sloven\u010dina",
+          "src": "captions/sk/ep-91.vtt"
+        },
+        {
+          "lang": "ro",
+          "label": "Rom\u00e2n\u0103",
+          "src": "captions/ro/ep-91.vtt"
+        },
+        {
+          "lang": "el",
+          "label": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+          "src": "captions/el/ep-91.vtt"
+        },
+        {
+          "lang": "tr",
+          "label": "T\u00fcrk\u00e7e",
+          "src": "captions/tr/ep-91.vtt"
+        },
+        {
+          "lang": "ar",
+          "label": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+          "src": "captions/ar/ep-91.vtt"
+        },
+        {
+          "lang": "fa",
+          "label": "\u0641\u0627\u0631\u0633\u06cc",
+          "src": "captions/fa/ep-91.vtt"
+        },
+        {
+          "lang": "en-ZA",
+          "label": "English (South Africa)",
+          "src": "captions/en-ZA/ep-91.vtt"
+        },
+        {
+          "lang": "af",
+          "label": "Afrikaans",
+          "src": "captions/af/ep-91.vtt"
+        },
+        {
+          "lang": "arz",
+          "label": "\u0639\u0631\u0628\u064a \u0645\u0635\u0631\u064a",
+          "src": "captions/arz/ep-91.vtt"
+        },
+        {
+          "lang": "en-NG",
+          "label": "English (Nigeria)",
+          "src": "captions/en-NG/ep-91.vtt"
+        },
+        {
+          "lang": "pcm",
+          "label": "Nigerian Pidgin",
+          "src": "captions/pcm/ep-91.vtt"
+        },
+        {
+          "lang": "sw",
+          "label": "Kiswahili",
+          "src": "captions/sw/ep-91.vtt"
+        },
+        {
+          "lang": "en-KE",
+          "label": "English (Kenya)",
+          "src": "captions/en-KE/ep-91.vtt"
+        },
+        {
+          "lang": "am",
+          "label": "\u12a0\u121b\u122d\u129b",
+          "src": "captions/am/ep-91.vtt"
+        },
+        {
+          "lang": "so",
+          "label": "Soomaali",
+          "src": "captions/so/ep-91.vtt"
+        },
+        {
+          "lang": "he",
+          "label": "\u05e2\u05d1\u05e8\u05d9\u05ea",
+          "src": "captions/he/ep-91.vtt"
+        },
+        {
+          "lang": "fi",
+          "label": "Suomi",
+          "src": "captions/fi/ep-91.vtt"
+        },
+        {
+          "lang": "sv-FI",
+          "label": "Svenska (Finland)",
+          "src": "captions/sv-FI/ep-91.vtt"
+        },
+        {
+          "lang": "uk",
+          "label": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430",
+          "src": "captions/uk/ep-91.vtt"
+        }
+      ],
+      "sizeMB": 8.0,
+      "prevId": "ep-90",
+      "nextId": "ep-92"
+    },
+    {
+      "id": "ep-90",
+      "code": "90",
+      "number": 90,
+      "isPilot": false,
+      "badge": "EP. 90",
+      "title": "Clean Ticket",
+      "room": "Progress review",
+      "tagline": "Brain edits the app-pool stop out of the outage ticket, and the ticket history puts it right back.",
+      "status": "Cause: \u2014",
+      "category": "meetings",
+      "categoryLabel": "Meetings & Politics",
+      "cast": [
+        "pinky",
+        "harry",
+        "kumar",
+        "brain",
+        "ruchie",
+        "stevie-wonder",
+        "jordan"
+      ],
+      "durationSeconds": 140.83,
+      "duration": "2:21",
+      "resolution": "1280\u00d7720",
+      "video": "Assets/Dead_Buttons_90_Clean_Ticket.mp4",
+      "poster": "posters/ep-90.jpg",
+      "captions": "captions/ep-90.vtt",
+      "captionTracks": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "captions/ep-90.vtt"
+        },
+        {
+          "lang": "hi",
+          "label": "Hindi (Devanagari)",
+          "src": "captions/hi/ep-90.vtt"
+        },
+        {
+          "lang": "hi-Latn",
+          "label": "Hindi (Roman)",
+          "src": "captions/hi-Latn/ep-90.vtt"
+        },
+        {
+          "lang": "ceb",
+          "label": "Cebuano (Binisaya)",
+          "src": "captions/ceb/ep-90.vtt"
+        },
+        {
+          "lang": "nb",
+          "label": "Norsk (bokm\u00e5l)",
+          "src": "captions/nb/ep-90.vtt"
+        },
+        {
+          "lang": "nn",
+          "label": "Norsk (nynorsk)",
+          "src": "captions/nn/ep-90.vtt"
+        },
+        {
+          "lang": "de",
+          "label": "Deutsch",
+          "src": "captions/de/ep-90.vtt"
+        },
+        {
+          "lang": "es",
+          "label": "Espa\u00f1ol",
+          "src": "captions/es/ep-90.vtt"
+        },
+        {
+          "lang": "pl",
+          "label": "Polski",
+          "src": "captions/pl/ep-90.vtt"
+        },
+        {
+          "lang": "nl",
+          "label": "Nederlands",
+          "src": "captions/nl/ep-90.vtt"
+        },
+        {
+          "lang": "ru",
+          "label": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+          "src": "captions/ru/ep-90.vtt"
+        },
+        {
+          "lang": "yue-Hant",
+          "label": "\u7cb5\u8a9e\uff08\u7e41\u9ad4\uff09",
+          "src": "captions/yue-Hant/ep-90.vtt"
+        },
+        {
+          "lang": "zh-Hans",
+          "label": "\u666e\u901a\u8bdd\uff08\u7b80\u4f53\uff09",
+          "src": "captions/zh-Hans/ep-90.vtt"
+        },
+        {
+          "lang": "te",
+          "label": "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+          "src": "captions/te/ep-90.vtt"
+        },
+        {
+          "lang": "ta",
+          "label": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
+          "src": "captions/ta/ep-90.vtt"
+        },
+        {
+          "lang": "ja",
+          "label": "\u65e5\u672c\u8a9e",
+          "src": "captions/ja/ep-90.vtt"
+        },
+        {
+          "lang": "ko",
+          "label": "\ud55c\uad6d\uc5b4",
+          "src": "captions/ko/ep-90.vtt"
+        },
+        {
+          "lang": "th",
+          "label": "\u0e44\u0e17\u0e22",
+          "src": "captions/th/ep-90.vtt"
+        },
+        {
+          "lang": "ms",
+          "label": "Bahasa Melayu",
+          "src": "captions/ms/ep-90.vtt"
+        },
+        {
+          "lang": "en-SG",
+          "label": "English (Singapore)",
+          "src": "captions/en-SG/ep-90.vtt"
+        },
+        {
+          "lang": "gd",
+          "label": "G\u00e0idhlig",
+          "src": "captions/gd/ep-90.vtt"
+        },
+        {
+          "lang": "fr",
+          "label": "Fran\u00e7ais",
+          "src": "captions/fr/ep-90.vtt"
+        },
+        {
+          "lang": "it",
+          "label": "Italiano",
+          "src": "captions/it/ep-90.vtt"
+        },
+        {
+          "lang": "en-GB-scotland",
+          "label": "English (Scotland)",
+          "src": "captions/en-GB-scotland/ep-90.vtt"
+        },
+        {
+          "lang": "en-IE",
+          "label": "English (Ireland)",
+          "src": "captions/en-IE/ep-90.vtt"
+        },
+        {
+          "lang": "ga",
+          "label": "Gaeilge",
+          "src": "captions/ga/ep-90.vtt"
+        },
+        {
+          "lang": "sco",
+          "label": "Scots",
+          "src": "captions/sco/ep-90.vtt"
+        },
+        {
+          "lang": "mi",
+          "label": "Te Reo M\u0101ori",
+          "src": "captions/mi/ep-90.vtt"
+        },
+        {
+          "lang": "en-NZ",
+          "label": "English (New Zealand)",
+          "src": "captions/en-NZ/ep-90.vtt"
+        },
+        {
+          "lang": "en-AU",
+          "label": "English (Australia)",
+          "src": "captions/en-AU/ep-90.vtt"
+        },
+        {
+          "lang": "bn",
+          "label": "\u09ac\u09be\u0982\u09b2\u09be",
+          "src": "captions/bn/ep-90.vtt"
+        },
+        {
+          "lang": "mr",
+          "label": "\u092e\u0930\u093e\u0920\u0940",
+          "src": "captions/mr/ep-90.vtt"
+        },
+        {
+          "lang": "gu",
+          "label": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0",
+          "src": "captions/gu/ep-90.vtt"
+        },
+        {
+          "lang": "sk",
+          "label": "Sloven\u010dina",
+          "src": "captions/sk/ep-90.vtt"
+        },
+        {
+          "lang": "ro",
+          "label": "Rom\u00e2n\u0103",
+          "src": "captions/ro/ep-90.vtt"
+        },
+        {
+          "lang": "el",
+          "label": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+          "src": "captions/el/ep-90.vtt"
+        },
+        {
+          "lang": "tr",
+          "label": "T\u00fcrk\u00e7e",
+          "src": "captions/tr/ep-90.vtt"
+        },
+        {
+          "lang": "ar",
+          "label": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+          "src": "captions/ar/ep-90.vtt"
+        },
+        {
+          "lang": "fa",
+          "label": "\u0641\u0627\u0631\u0633\u06cc",
+          "src": "captions/fa/ep-90.vtt"
+        },
+        {
+          "lang": "en-ZA",
+          "label": "English (South Africa)",
+          "src": "captions/en-ZA/ep-90.vtt"
+        },
+        {
+          "lang": "af",
+          "label": "Afrikaans",
+          "src": "captions/af/ep-90.vtt"
+        },
+        {
+          "lang": "arz",
+          "label": "\u0639\u0631\u0628\u064a \u0645\u0635\u0631\u064a",
+          "src": "captions/arz/ep-90.vtt"
+        },
+        {
+          "lang": "en-NG",
+          "label": "English (Nigeria)",
+          "src": "captions/en-NG/ep-90.vtt"
+        },
+        {
+          "lang": "pcm",
+          "label": "Nigerian Pidgin",
+          "src": "captions/pcm/ep-90.vtt"
+        },
+        {
+          "lang": "sw",
+          "label": "Kiswahili",
+          "src": "captions/sw/ep-90.vtt"
+        },
+        {
+          "lang": "en-KE",
+          "label": "English (Kenya)",
+          "src": "captions/en-KE/ep-90.vtt"
+        },
+        {
+          "lang": "am",
+          "label": "\u12a0\u121b\u122d\u129b",
+          "src": "captions/am/ep-90.vtt"
+        },
+        {
+          "lang": "so",
+          "label": "Soomaali",
+          "src": "captions/so/ep-90.vtt"
+        },
+        {
+          "lang": "he",
+          "label": "\u05e2\u05d1\u05e8\u05d9\u05ea",
+          "src": "captions/he/ep-90.vtt"
+        },
+        {
+          "lang": "fi",
+          "label": "Suomi",
+          "src": "captions/fi/ep-90.vtt"
+        },
+        {
+          "lang": "sv-FI",
+          "label": "Svenska (Finland)",
+          "src": "captions/sv-FI/ep-90.vtt"
+        },
+        {
+          "lang": "uk",
+          "label": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430",
+          "src": "captions/uk/ep-90.vtt"
+        }
+      ],
+      "sizeMB": 11.0,
+      "prevId": "ep-89",
+      "nextId": "ep-91"
+    },
+    {
+      "id": "ep-89",
+      "code": "89",
+      "number": 89,
+      "isPilot": false,
+      "badge": "EP. 89",
+      "title": "Manual Self Service",
+      "room": "Pilot enrollment",
+      "tagline": "The self-service Request Access button only lights up for people already in the pilot, so Kumar adds the three users by hand.",
+      "status": "Request Access greyed out",
+      "category": "releases",
+      "categoryLabel": "Releases & QA",
+      "cast": [
+        "pinky",
+        "harry",
+        "kumar",
+        "brain",
+        "ruchie",
+        "stevie-wonder",
+        "jordan"
+      ],
+      "durationSeconds": 128.46,
+      "duration": "2:08",
+      "resolution": "1280\u00d7720",
+      "video": "Assets/Dead_Buttons_89_Manual_Self_Service.mp4",
+      "poster": "posters/ep-89.jpg",
+      "captions": "captions/ep-89.vtt",
+      "captionTracks": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "captions/ep-89.vtt"
+        },
+        {
+          "lang": "hi",
+          "label": "Hindi (Devanagari)",
+          "src": "captions/hi/ep-89.vtt"
+        },
+        {
+          "lang": "hi-Latn",
+          "label": "Hindi (Roman)",
+          "src": "captions/hi-Latn/ep-89.vtt"
+        },
+        {
+          "lang": "ceb",
+          "label": "Cebuano (Binisaya)",
+          "src": "captions/ceb/ep-89.vtt"
+        },
+        {
+          "lang": "nb",
+          "label": "Norsk (bokm\u00e5l)",
+          "src": "captions/nb/ep-89.vtt"
+        },
+        {
+          "lang": "nn",
+          "label": "Norsk (nynorsk)",
+          "src": "captions/nn/ep-89.vtt"
+        },
+        {
+          "lang": "de",
+          "label": "Deutsch",
+          "src": "captions/de/ep-89.vtt"
+        },
+        {
+          "lang": "es",
+          "label": "Espa\u00f1ol",
+          "src": "captions/es/ep-89.vtt"
+        },
+        {
+          "lang": "pl",
+          "label": "Polski",
+          "src": "captions/pl/ep-89.vtt"
+        },
+        {
+          "lang": "nl",
+          "label": "Nederlands",
+          "src": "captions/nl/ep-89.vtt"
+        },
+        {
+          "lang": "ru",
+          "label": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+          "src": "captions/ru/ep-89.vtt"
+        },
+        {
+          "lang": "yue-Hant",
+          "label": "\u7cb5\u8a9e\uff08\u7e41\u9ad4\uff09",
+          "src": "captions/yue-Hant/ep-89.vtt"
+        },
+        {
+          "lang": "zh-Hans",
+          "label": "\u666e\u901a\u8bdd\uff08\u7b80\u4f53\uff09",
+          "src": "captions/zh-Hans/ep-89.vtt"
+        },
+        {
+          "lang": "te",
+          "label": "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+          "src": "captions/te/ep-89.vtt"
+        },
+        {
+          "lang": "ta",
+          "label": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
+          "src": "captions/ta/ep-89.vtt"
+        },
+        {
+          "lang": "ja",
+          "label": "\u65e5\u672c\u8a9e",
+          "src": "captions/ja/ep-89.vtt"
+        },
+        {
+          "lang": "ko",
+          "label": "\ud55c\uad6d\uc5b4",
+          "src": "captions/ko/ep-89.vtt"
+        },
+        {
+          "lang": "th",
+          "label": "\u0e44\u0e17\u0e22",
+          "src": "captions/th/ep-89.vtt"
+        },
+        {
+          "lang": "ms",
+          "label": "Bahasa Melayu",
+          "src": "captions/ms/ep-89.vtt"
+        },
+        {
+          "lang": "en-SG",
+          "label": "English (Singapore)",
+          "src": "captions/en-SG/ep-89.vtt"
+        },
+        {
+          "lang": "gd",
+          "label": "G\u00e0idhlig",
+          "src": "captions/gd/ep-89.vtt"
+        },
+        {
+          "lang": "fr",
+          "label": "Fran\u00e7ais",
+          "src": "captions/fr/ep-89.vtt"
+        },
+        {
+          "lang": "it",
+          "label": "Italiano",
+          "src": "captions/it/ep-89.vtt"
+        },
+        {
+          "lang": "en-GB-scotland",
+          "label": "English (Scotland)",
+          "src": "captions/en-GB-scotland/ep-89.vtt"
+        },
+        {
+          "lang": "en-IE",
+          "label": "English (Ireland)",
+          "src": "captions/en-IE/ep-89.vtt"
+        },
+        {
+          "lang": "ga",
+          "label": "Gaeilge",
+          "src": "captions/ga/ep-89.vtt"
+        },
+        {
+          "lang": "sco",
+          "label": "Scots",
+          "src": "captions/sco/ep-89.vtt"
+        },
+        {
+          "lang": "mi",
+          "label": "Te Reo M\u0101ori",
+          "src": "captions/mi/ep-89.vtt"
+        },
+        {
+          "lang": "en-NZ",
+          "label": "English (New Zealand)",
+          "src": "captions/en-NZ/ep-89.vtt"
+        },
+        {
+          "lang": "en-AU",
+          "label": "English (Australia)",
+          "src": "captions/en-AU/ep-89.vtt"
+        },
+        {
+          "lang": "bn",
+          "label": "\u09ac\u09be\u0982\u09b2\u09be",
+          "src": "captions/bn/ep-89.vtt"
+        },
+        {
+          "lang": "mr",
+          "label": "\u092e\u0930\u093e\u0920\u0940",
+          "src": "captions/mr/ep-89.vtt"
+        },
+        {
+          "lang": "gu",
+          "label": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0",
+          "src": "captions/gu/ep-89.vtt"
+        },
+        {
+          "lang": "sk",
+          "label": "Sloven\u010dina",
+          "src": "captions/sk/ep-89.vtt"
+        },
+        {
+          "lang": "ro",
+          "label": "Rom\u00e2n\u0103",
+          "src": "captions/ro/ep-89.vtt"
+        },
+        {
+          "lang": "el",
+          "label": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+          "src": "captions/el/ep-89.vtt"
+        },
+        {
+          "lang": "tr",
+          "label": "T\u00fcrk\u00e7e",
+          "src": "captions/tr/ep-89.vtt"
+        },
+        {
+          "lang": "ar",
+          "label": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+          "src": "captions/ar/ep-89.vtt"
+        },
+        {
+          "lang": "fa",
+          "label": "\u0641\u0627\u0631\u0633\u06cc",
+          "src": "captions/fa/ep-89.vtt"
+        },
+        {
+          "lang": "en-ZA",
+          "label": "English (South Africa)",
+          "src": "captions/en-ZA/ep-89.vtt"
+        },
+        {
+          "lang": "af",
+          "label": "Afrikaans",
+          "src": "captions/af/ep-89.vtt"
+        },
+        {
+          "lang": "arz",
+          "label": "\u0639\u0631\u0628\u064a \u0645\u0635\u0631\u064a",
+          "src": "captions/arz/ep-89.vtt"
+        },
+        {
+          "lang": "en-NG",
+          "label": "English (Nigeria)",
+          "src": "captions/en-NG/ep-89.vtt"
+        },
+        {
+          "lang": "pcm",
+          "label": "Nigerian Pidgin",
+          "src": "captions/pcm/ep-89.vtt"
+        },
+        {
+          "lang": "sw",
+          "label": "Kiswahili",
+          "src": "captions/sw/ep-89.vtt"
+        },
+        {
+          "lang": "en-KE",
+          "label": "English (Kenya)",
+          "src": "captions/en-KE/ep-89.vtt"
+        },
+        {
+          "lang": "am",
+          "label": "\u12a0\u121b\u122d\u129b",
+          "src": "captions/am/ep-89.vtt"
+        },
+        {
+          "lang": "so",
+          "label": "Soomaali",
+          "src": "captions/so/ep-89.vtt"
+        },
+        {
+          "lang": "he",
+          "label": "\u05e2\u05d1\u05e8\u05d9\u05ea",
+          "src": "captions/he/ep-89.vtt"
+        },
+        {
+          "lang": "fi",
+          "label": "Suomi",
+          "src": "captions/fi/ep-89.vtt"
+        },
+        {
+          "lang": "sv-FI",
+          "label": "Svenska (Finland)",
+          "src": "captions/sv-FI/ep-89.vtt"
+        },
+        {
+          "lang": "uk",
+          "label": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430",
+          "src": "captions/uk/ep-89.vtt"
+        }
+      ],
+      "sizeMB": 10.4,
+      "prevId": "ep-88",
+      "nextId": "ep-90"
+    },
+    {
+      "id": "ep-88",
+      "code": "88",
+      "number": 88,
+      "isPilot": false,
+      "badge": "EP. 88",
+      "title": "The Access Request",
+      "room": "Showcase follow-up",
+      "tagline": "Brain renames the failed showcase an availability exercise and makes Stevie own an outage he only has read access to fix.",
+      "status": "Start app pool: locked",
+      "category": "ops",
+      "categoryLabel": "Ops & Outages",
+      "cast": [
+        "pinky",
+        "harry",
+        "kumar",
+        "brain",
+        "ruchie",
+        "stevie-wonder",
+        "jordan"
+      ],
+      "durationSeconds": 142.38,
+      "duration": "2:22",
+      "resolution": "1280\u00d7720",
+      "video": "Assets/Dead_Buttons_88_The_Access_Request.mp4",
+      "poster": "posters/ep-88.jpg",
+      "captions": "captions/ep-88.vtt",
+      "captionTracks": [
+        {
+          "lang": "en",
+          "label": "English",
+          "src": "captions/ep-88.vtt"
+        },
+        {
+          "lang": "hi",
+          "label": "Hindi (Devanagari)",
+          "src": "captions/hi/ep-88.vtt"
+        },
+        {
+          "lang": "hi-Latn",
+          "label": "Hindi (Roman)",
+          "src": "captions/hi-Latn/ep-88.vtt"
+        },
+        {
+          "lang": "ceb",
+          "label": "Cebuano (Binisaya)",
+          "src": "captions/ceb/ep-88.vtt"
+        },
+        {
+          "lang": "nb",
+          "label": "Norsk (bokm\u00e5l)",
+          "src": "captions/nb/ep-88.vtt"
+        },
+        {
+          "lang": "nn",
+          "label": "Norsk (nynorsk)",
+          "src": "captions/nn/ep-88.vtt"
+        },
+        {
+          "lang": "de",
+          "label": "Deutsch",
+          "src": "captions/de/ep-88.vtt"
+        },
+        {
+          "lang": "es",
+          "label": "Espa\u00f1ol",
+          "src": "captions/es/ep-88.vtt"
+        },
+        {
+          "lang": "pl",
+          "label": "Polski",
+          "src": "captions/pl/ep-88.vtt"
+        },
+        {
+          "lang": "nl",
+          "label": "Nederlands",
+          "src": "captions/nl/ep-88.vtt"
+        },
+        {
+          "lang": "ru",
+          "label": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+          "src": "captions/ru/ep-88.vtt"
+        },
+        {
+          "lang": "yue-Hant",
+          "label": "\u7cb5\u8a9e\uff08\u7e41\u9ad4\uff09",
+          "src": "captions/yue-Hant/ep-88.vtt"
+        },
+        {
+          "lang": "zh-Hans",
+          "label": "\u666e\u901a\u8bdd\uff08\u7b80\u4f53\uff09",
+          "src": "captions/zh-Hans/ep-88.vtt"
+        },
+        {
+          "lang": "te",
+          "label": "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+          "src": "captions/te/ep-88.vtt"
+        },
+        {
+          "lang": "ta",
+          "label": "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd",
+          "src": "captions/ta/ep-88.vtt"
+        },
+        {
+          "lang": "ja",
+          "label": "\u65e5\u672c\u8a9e",
+          "src": "captions/ja/ep-88.vtt"
+        },
+        {
+          "lang": "ko",
+          "label": "\ud55c\uad6d\uc5b4",
+          "src": "captions/ko/ep-88.vtt"
+        },
+        {
+          "lang": "th",
+          "label": "\u0e44\u0e17\u0e22",
+          "src": "captions/th/ep-88.vtt"
+        },
+        {
+          "lang": "ms",
+          "label": "Bahasa Melayu",
+          "src": "captions/ms/ep-88.vtt"
+        },
+        {
+          "lang": "en-SG",
+          "label": "English (Singapore)",
+          "src": "captions/en-SG/ep-88.vtt"
+        },
+        {
+          "lang": "gd",
+          "label": "G\u00e0idhlig",
+          "src": "captions/gd/ep-88.vtt"
+        },
+        {
+          "lang": "fr",
+          "label": "Fran\u00e7ais",
+          "src": "captions/fr/ep-88.vtt"
+        },
+        {
+          "lang": "it",
+          "label": "Italiano",
+          "src": "captions/it/ep-88.vtt"
+        },
+        {
+          "lang": "en-GB-scotland",
+          "label": "English (Scotland)",
+          "src": "captions/en-GB-scotland/ep-88.vtt"
+        },
+        {
+          "lang": "en-IE",
+          "label": "English (Ireland)",
+          "src": "captions/en-IE/ep-88.vtt"
+        },
+        {
+          "lang": "ga",
+          "label": "Gaeilge",
+          "src": "captions/ga/ep-88.vtt"
+        },
+        {
+          "lang": "sco",
+          "label": "Scots",
+          "src": "captions/sco/ep-88.vtt"
+        },
+        {
+          "lang": "mi",
+          "label": "Te Reo M\u0101ori",
+          "src": "captions/mi/ep-88.vtt"
+        },
+        {
+          "lang": "en-NZ",
+          "label": "English (New Zealand)",
+          "src": "captions/en-NZ/ep-88.vtt"
+        },
+        {
+          "lang": "en-AU",
+          "label": "English (Australia)",
+          "src": "captions/en-AU/ep-88.vtt"
+        },
+        {
+          "lang": "bn",
+          "label": "\u09ac\u09be\u0982\u09b2\u09be",
+          "src": "captions/bn/ep-88.vtt"
+        },
+        {
+          "lang": "mr",
+          "label": "\u092e\u0930\u093e\u0920\u0940",
+          "src": "captions/mr/ep-88.vtt"
+        },
+        {
+          "lang": "gu",
+          "label": "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0",
+          "src": "captions/gu/ep-88.vtt"
+        },
+        {
+          "lang": "sk",
+          "label": "Sloven\u010dina",
+          "src": "captions/sk/ep-88.vtt"
+        },
+        {
+          "lang": "ro",
+          "label": "Rom\u00e2n\u0103",
+          "src": "captions/ro/ep-88.vtt"
+        },
+        {
+          "lang": "el",
+          "label": "\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac",
+          "src": "captions/el/ep-88.vtt"
+        },
+        {
+          "lang": "tr",
+          "label": "T\u00fcrk\u00e7e",
+          "src": "captions/tr/ep-88.vtt"
+        },
+        {
+          "lang": "ar",
+          "label": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+          "src": "captions/ar/ep-88.vtt"
+        },
+        {
+          "lang": "fa",
+          "label": "\u0641\u0627\u0631\u0633\u06cc",
+          "src": "captions/fa/ep-88.vtt"
+        },
+        {
+          "lang": "en-ZA",
+          "label": "English (South Africa)",
+          "src": "captions/en-ZA/ep-88.vtt"
+        },
+        {
+          "lang": "af",
+          "label": "Afrikaans",
+          "src": "captions/af/ep-88.vtt"
+        },
+        {
+          "lang": "arz",
+          "label": "\u0639\u0631\u0628\u064a \u0645\u0635\u0631\u064a",
+          "src": "captions/arz/ep-88.vtt"
+        },
+        {
+          "lang": "en-NG",
+          "label": "English (Nigeria)",
+          "src": "captions/en-NG/ep-88.vtt"
+        },
+        {
+          "lang": "pcm",
+          "label": "Nigerian Pidgin",
+          "src": "captions/pcm/ep-88.vtt"
+        },
+        {
+          "lang": "sw",
+          "label": "Kiswahili",
+          "src": "captions/sw/ep-88.vtt"
+        },
+        {
+          "lang": "en-KE",
+          "label": "English (Kenya)",
+          "src": "captions/en-KE/ep-88.vtt"
+        },
+        {
+          "lang": "am",
+          "label": "\u12a0\u121b\u122d\u129b",
+          "src": "captions/am/ep-88.vtt"
+        },
+        {
+          "lang": "so",
+          "label": "Soomaali",
+          "src": "captions/so/ep-88.vtt"
+        },
+        {
+          "lang": "he",
+          "label": "\u05e2\u05d1\u05e8\u05d9\u05ea",
+          "src": "captions/he/ep-88.vtt"
+        },
+        {
+          "lang": "fi",
+          "label": "Suomi",
+          "src": "captions/fi/ep-88.vtt"
+        },
+        {
+          "lang": "sv-FI",
+          "label": "Svenska (Finland)",
+          "src": "captions/sv-FI/ep-88.vtt"
+        },
+        {
+          "lang": "uk",
+          "label": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430",
+          "src": "captions/uk/ep-88.vtt"
+        }
+      ],
+      "sizeMB": 13.1,
+      "prevId": "ep-87",
+      "nextId": "ep-89"
+    },
     {
       "id": "ep-87",
       "code": "87",
@@ -323,7 +1789,7 @@
       ],
       "sizeMB": 15.9,
       "prevId": "ep-86",
-      "nextId": null
+      "nextId": "ep-88"
     },
     {
       "id": "ep-86",

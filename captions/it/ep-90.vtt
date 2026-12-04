@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.958
+Revisione dei progressi di Land Mimes. Tre utenti pilota sono dentro, la demo
+
+00:00:06.958 --> 00:00:11.292
+è attiva e la presentazione per i dirigenti ha diciassette frecce verdi.
+
+00:00:11.292 --> 00:00:13.708
+Stevie, cosa abbiamo consegnato davvero?
+
+00:00:14.000 --> 00:00:17.042
+Land Mimes Demo gira sul server di test con record
+
+00:00:17.042 --> 00:00:20.083
+di esempio. Il gruppo pilota può accedere, cercare e aprire un
+
+00:00:20.083 --> 00:00:22.583
+record. Devo ancora lavorare sul loro feedback.
+
+00:00:22.833 --> 00:00:28.333
+Ho ritestato la ricerca e i dettagli del record. Passano entrambi. Il
+
+00:00:28.333 --> 00:00:33.375
+pulsante Request Access funziona ancora solo dopo che hai l'accesso.
+
+00:00:33.375 --> 00:00:35.625
+Passa se lo testi al contrario.
+
+00:00:35.917 --> 00:00:39.875
+Ora possiamo usarlo tutti e tre. Potremmo avere un solo link per la
+
+00:00:39.875 --> 00:00:44.000
+prossima revisione? Ho quattro segnalibri e uno di questi è solo un
+
+00:00:44.000 --> 00:00:45.417
+disegno di un lucchetto.
+
+00:00:48.292 --> 00:00:52.083
+Ho riaperto il ticket di ieri per la cronologia. Prima diceva che
+
+00:00:52.083 --> 00:00:56.458
+Brain aveva fermato la demo dopo aver mandato l'invito. Ho aggiornato
+
+00:00:56.458 --> 00:00:58.125
+e ora quella riga è sparita del tutto.
+
+00:00:58.417 --> 00:01:02.292
+L'ho tolta io. Una revisione dei progressi per i dirigenti richiede un fascicolo
+
+00:01:02.292 --> 00:01:05.667
+pulito. Ora il ticket dice che il team ha riscontrato un
+
+00:01:05.667 --> 00:01:07.042
+problema di disponibilità.
+
+00:01:07.333 --> 00:01:11.333
+Che modifica onesta. Hai spento la demo, poi hai spento
+
+00:01:11.333 --> 00:01:15.042
+la frase che diceva che avevi spento la demo. Sono due
+
+00:01:15.042 --> 00:01:17.333
+rilasci riusciti in una settimana.
+
+00:01:17.917 --> 00:01:21.792
+Il log del server dice ancora che hai fermato l'application pool
+
+00:01:21.792 --> 00:01:26.333
+all'una e diciassette. E la cronologia del ticket dice che hai tolto quella
+
+00:01:26.333 --> 00:01:31.125
+riga. Ora abbiamo due timestamp al prezzo di uno.
+
+00:01:31.667 --> 00:01:36.125
+Riesco a riprodurre il problema. Aggiorni il ticket e il disservizio
+
+00:01:36.125 --> 00:01:40.958
+perde la causa. Aggiorni la cronologia e gliela fa ricrescere.
+
+00:01:41.250 --> 00:01:44.000
+Metto la frase scomparsa nel verbale, o le serve
+
+00:01:44.000 --> 00:01:45.708
+un suo ticket per persona scomparsa?
+
+00:01:46.000 --> 00:01:49.792
+Possiamo almeno rimettere il mio link della demo in cima? È quello
+
+00:01:49.792 --> 00:01:52.542
+che funziona. Posso rinominarlo Progressi Direzione se così
+
+00:01:52.542 --> 00:01:53.042
+resta lì.
+
+00:01:53.333 --> 00:01:57.292
+Mandami quello, per favore. Lo salvo nei segnalibri come Prima Che Qualcuno
+
+00:01:57.292 --> 00:01:58.208
+Lo Migliori.
+
+00:01:58.500 --> 00:02:01.667
+Pinky, metti a verbale che abbiamo concordato un solo link e che non c'erano
+
+00:02:01.667 --> 00:02:04.167
+prove di sabotaggio nel ticket attuale.
+
+00:02:04.750 --> 00:02:08.542
+Certo che non ci sono prove nel ticket. Vedi episodio
+
+00:02:08.542 --> 00:02:12.750
+ottantasette, Holding the Bag. La prima volta hai spento
+
+00:02:12.750 --> 00:02:16.333
+la demo. Questa volta hai spento il testimone.

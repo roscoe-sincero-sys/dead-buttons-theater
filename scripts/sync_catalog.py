@@ -51,6 +51,11 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "85": ["will", "valerie", "p-sizzle", "stevie-wonder"],
     "86": ["will", "valerie"],
     "87": ["stevie-wonder", "jordan"],
+    "88": ["stevie-wonder", "jordan"],
+    "89": ["stevie-wonder", "jordan"],
+    "90": ["stevie-wonder", "jordan"],
+    "91": ["stevie-wonder", "jordan"],
+    "92": ["will", "valerie"],
 }
 
 AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -586,6 +591,36 @@ CURATED = {
         "room": "Land Mimes user showcase",
         "tagline": "Brain takes over Stevie's working demo, spends ten thousand credits on four login buttons, then stops the app pool before her own showcase.",
         "status": "503 Service Unavailable",
+    },
+    "88": {
+        "category": "ops",
+        "room": "Showcase follow-up",
+        "tagline": "Brain renames the failed showcase an availability exercise and makes Stevie own an outage he only has read access to fix.",
+        "status": "Start app pool: locked",
+    },
+    "89": {
+        "category": "releases",
+        "room": "Pilot enrollment",
+        "tagline": "The self-service Request Access button only lights up for people already in the pilot, so Kumar adds the three users by hand.",
+        "status": "Request Access greyed out",
+    },
+    "90": {
+        "category": "meetings",
+        "room": "Progress review",
+        "tagline": "Brain edits the app-pool stop out of the outage ticket, and the ticket history puts it right back.",
+        "status": "Cause: —",
+    },
+    "91": {
+        "category": "releases",
+        "room": "The official link",
+        "tagline": "Brain's one official link opens a presentation whose Launch Demo button opens the presentation again.",
+        "status": "Launch clicks: 6",
+    },
+    "92": {
+        "category": "releases",
+        "room": "Pilot link review",
+        "tagline": "Brain takes over the hyperlink at midnight, Valerie verifies it without clicking, and Pinky is told to click better.",
+        "status": "Verified (0 clicks)",
     },
     "pilot": {
         "category": "pilot",

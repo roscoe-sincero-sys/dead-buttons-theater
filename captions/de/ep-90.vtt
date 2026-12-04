@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.958
+Land-Mimes-Fortschrittsreview. Drei Pilot-User sind drin, die Demo
+
+00:00:06.958 --> 00:00:11.292
+läuft, und die Management-Präsentation hat siebzehn grüne Pfeile.
+
+00:00:11.292 --> 00:00:13.708
+Stevie, was haben wir tatsächlich geliefert?
+
+00:00:14.000 --> 00:00:17.042
+Land Mimes Demo läuft auf dem Testserver mit Beispiel-
+
+00:00:17.042 --> 00:00:20.083
+datensätzen. Die Pilotgruppe kann sich anmelden, suchen und einen
+
+00:00:20.083 --> 00:00:22.583
+Datensatz öffnen. Ich muss ihr Feedback noch durcharbeiten.
+
+00:00:22.833 --> 00:00:28.333
+Ich habe Suche und Datensatzdetails erneut getestet. Beides besteht. Der
+
+00:00:28.333 --> 00:00:33.375
+Request-Access-Button funktioniert immer noch erst, wenn man Zugriff hat. Er
+
+00:00:33.375 --> 00:00:35.625
+besteht, wenn man ihn rückwärts testet.
+
+00:00:35.917 --> 00:00:39.875
+Wir können es jetzt alle drei benutzen. Könnten wir einen Link für das
+
+00:00:39.875 --> 00:00:44.000
+nächste Review haben? Ich habe vier Lesezeichen, und eins davon ist nur ein
+
+00:00:44.000 --> 00:00:45.417
+Bild von einem Vorhängeschloss.
+
+00:00:48.292 --> 00:00:52.083
+Ich habe das Ticket von gestern für die Zeitleiste aufgerufen. Da stand,
+
+00:00:52.083 --> 00:00:56.458
+Brain hat die Demo nach dem Versand der Einladung gestoppt. Ich habe aktualisiert,
+
+00:00:56.458 --> 00:00:58.125
+und jetzt ist die ganze Zeile weg.
+
+00:00:58.417 --> 00:01:02.292
+Ich habe sie entfernt. Ein Fortschrittsreview fürs Management braucht eine saubere
+
+00:01:02.292 --> 00:01:05.667
+Akte. Im Ticket steht jetzt, das Team sei auf ein
+
+00:01:05.667 --> 00:01:07.042
+Verfügbarkeitsproblem gestoßen.
+
+00:01:07.333 --> 00:01:11.333
+Was für eine ehrliche Änderung. Du hast die Demo abgeschaltet und dann
+
+00:01:11.333 --> 00:01:15.042
+den Satz abgeschaltet, der sagte, dass du die Demo abgeschaltet hast. Das sind zwei
+
+00:01:15.042 --> 00:01:17.333
+erfolgreiche Deployments in einer Woche.
+
+00:01:17.917 --> 00:01:21.792
+Das Serverlog sagt immer noch, dass du den Application Pool um
+
+00:01:21.792 --> 00:01:26.333
+ein Uhr siebzehn gestoppt hast. Und der Ticketverlauf sagt, dass du diese Zeile
+
+00:01:26.333 --> 00:01:31.125
+entfernt hast. Jetzt haben wir zwei Zeitstempel zum Preis von einem.
+
+00:01:31.667 --> 00:01:36.125
+Ich kann das Problem reproduzieren. Ticket aktualisieren, und die Störung
+
+00:01:36.125 --> 00:01:40.958
+verliert ihre Ursache. Verlauf aktualisieren, und sie wächst wieder nach.
+
+00:01:41.250 --> 00:01:44.000
+Kommt der verschwundene Satz ins Protokoll, oder braucht er
+
+00:01:44.000 --> 00:01:45.708
+sein eigenes Vermisstenticket?
+
+00:01:46.000 --> 00:01:49.792
+Können wir wenigstens meinen Demo-Link wieder nach oben setzen? Das ist der,
+
+00:01:49.792 --> 00:01:52.542
+der funktioniert. Ich kann ihn in Management-Fortschritt umbenennen, wenn er
+
+00:01:52.542 --> 00:01:53.042
+dann dort bleibt.
+
+00:01:53.333 --> 00:01:57.292
+Schick mir bitte den. Ich speichere ihn als Lesezeichen unter Bevor Ihn Jemand
+
+00:01:57.292 --> 00:01:58.208
+Verbessert.
+
+00:01:58.500 --> 00:02:01.667
+Pinky, halte fest, dass wir uns auf einen Link geeinigt haben und dass es keine
+
+00:02:01.667 --> 00:02:04.167
+Hinweise auf Sabotage im aktuellen Ticket gab.
+
+00:02:04.750 --> 00:02:08.542
+Natürlich gibt es keine Hinweise im Ticket. Siehe Folge
+
+00:02:08.542 --> 00:02:12.750
+siebenundachtzig, Holding the Bag. Beim ersten Mal hast du
+
+00:02:12.750 --> 00:02:16.333
+die Demo abgeschaltet. Diesmal hast du den Zeugen abgeschaltet.

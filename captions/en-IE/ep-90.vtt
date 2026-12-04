@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:06.958
+Land Mimes progress review. Three pilot users are in, the demo
+
+00:00:06.958 --> 00:00:11.292
+is up, and the executive deck has seventeen green arrows.
+
+00:00:11.292 --> 00:00:13.708
+Stevie, what have we actually delivered?
+
+00:00:14.000 --> 00:00:17.042
+Land Mimes Demo is running on the test server with sample
+
+00:00:17.042 --> 00:00:20.083
+records. The pilot group can sign in, search, and open a
+
+00:00:20.083 --> 00:00:22.583
+record. I've still got their feedback to work through.
+
+00:00:22.833 --> 00:00:28.333
+I retested the search and record details. Both pass. The
+
+00:00:28.333 --> 00:00:33.375
+Request Access button still only works after you get access. It
+
+00:00:33.375 --> 00:00:35.625
+passes if you test it in reverse.
+
+00:00:35.917 --> 00:00:39.875
+All three of us can use it now. Could we have one link for the
+
+00:00:39.875 --> 00:00:44.000
+next review? I've got four bookmarks and one of them is just a
+
+00:00:44.000 --> 00:00:45.417
+picture of a padlock.
+
+00:00:48.292 --> 00:00:52.083
+I pulled up yesterday's ticket for the timeline. It used to say
+
+00:00:52.083 --> 00:00:56.458
+Brain stopped the demo after sending the invite. I refreshed,
+
+00:00:56.458 --> 00:00:58.125
+and now that whole line is gone.
+
+00:00:58.417 --> 00:01:02.292
+I removed it. An executive progress review needs a clean
+
+00:01:02.292 --> 00:01:05.667
+record. The ticket now says the team encountered an
+
+00:01:05.667 --> 00:01:07.042
+availability issue.
+
+00:01:07.333 --> 00:01:11.333
+What an honest edit. You turned off the demo, then turned off
+
+00:01:11.333 --> 00:01:15.042
+the sentence that said you turned off the demo. That's two
+
+00:01:15.042 --> 00:01:17.333
+successful deployments in one week.
+
+00:01:17.917 --> 00:01:21.792
+The server log still says you stopped the application pool at
+
+00:01:21.792 --> 00:01:26.333
+one seventeen. And the ticket history says you removed that
+
+00:01:26.333 --> 00:01:31.125
+line. We now have two timestamps for the price of one.
+
+00:01:31.667 --> 00:01:36.125
+Sure I can reproduce the issue. Refresh the ticket and the outage
+
+00:01:36.125 --> 00:01:40.958
+loses its cause. Refresh the history and it grows it back.
+
+00:01:41.250 --> 00:01:44.000
+Do I put the missing sentence in the minutes, or does it need
+
+00:01:44.000 --> 00:01:45.708
+its own missing-person ticket?
+
+00:01:46.000 --> 00:01:49.792
+Can we at least put my demo link back at the top? It's the one
+
+00:01:49.792 --> 00:01:52.542
+that works. I can rename it Executive Progress if that'll keep
+
+00:01:52.542 --> 00:01:53.042
+it there.
+
+00:01:53.333 --> 00:01:57.292
+Please send me that one. I'll bookmark it under Before Anyone
+
+00:01:57.292 --> 00:01:58.208
+Improves It.
+
+00:01:58.500 --> 00:02:01.667
+Pinky, record that we agreed on one link and that there was no
+
+00:02:01.667 --> 00:02:04.167
+evidence of sabotage in the current ticket.
+
+00:02:04.750 --> 00:02:08.542
+Of course there's no evidence in the ticket. See episode
+
+00:02:08.542 --> 00:02:12.750
+eighty-seven, Holding the Bag. The first time you switched off
+
+00:02:12.750 --> 00:02:16.333
+the demo. This time you switched off the witness.

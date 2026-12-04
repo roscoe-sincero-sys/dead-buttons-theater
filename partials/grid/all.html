@@ -1,9 +1,394 @@
 <!-- HTMX Partial: Episode Grid (all) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">All Incidents</h2>
-  <span class="shelf-count">87 widescreen sketches</span>
+  <span class="shelf-count">92 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="all">
+  <article
+    class="episode-card"
+    data-ep-id="ep-92"
+    data-ep-num="92"
+    data-title="click better"
+    data-room="pilot link review"
+    data-tagline="brain takes over the hyperlink at midnight, valerie verifies it without clicking, and pinky is told to click better."
+    :class="{
+      'is-current': currentId === 'ep-92',
+      'is-watched': isWatched('ep-92')
+    }"
+    x-show="matchesFilters('ep-92', `click better`, `pilot link review`, `brain takes over the hyperlink at midnight, valerie verifies it without clicking, and pinky is told to click better.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-92.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-92', true)"
+        aria-label="Play EP. 92: Click Better (1:36)"
+      >
+        <img
+          src="posters/ep-92.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 92</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(92)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:36</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-92'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Pilot link review</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-92.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-92', true)"
+        >Click Better</button>
+      </h3>
+      <p class="card-tagline">Brain takes over the hyperlink at midnight, Valerie verifies it without clicking, and Pinky is told to click better.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-92')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-92')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-92') }"
+          :aria-pressed="isSaved('ep-92') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-92')"
+          :title="isSaved('ep-92') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-92') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-92') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-91"
+    data-ep-num="91"
+    data-title="one link"
+    data-room="the official link"
+    data-tagline="brain&#x27;s one official link opens a presentation whose launch demo button opens the presentation again."
+    :class="{
+      'is-current': currentId === 'ep-91',
+      'is-watched': isWatched('ep-91')
+    }"
+    x-show="matchesFilters('ep-91', `one link`, `the official link`, `brain&#x27;s one official link opens a presentation whose launch demo button opens the presentation again.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-91.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-91', true)"
+        aria-label="Play EP. 91: One Link (1:53)"
+      >
+        <img
+          src="posters/ep-91.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 91</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(91)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:53</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-91'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">The official link</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-91.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-91', true)"
+        >One Link</button>
+      </h3>
+      <p class="card-tagline">Brain&#x27;s one official link opens a presentation whose Launch Demo button opens the presentation again.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-91')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-91')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-91') }"
+          :aria-pressed="isSaved('ep-91') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-91')"
+          :title="isSaved('ep-91') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-91') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-91') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-90"
+    data-ep-num="90"
+    data-title="clean ticket"
+    data-room="progress review"
+    data-tagline="brain edits the app-pool stop out of the outage ticket, and the ticket history puts it right back."
+    :class="{
+      'is-current': currentId === 'ep-90',
+      'is-watched': isWatched('ep-90')
+    }"
+    x-show="matchesFilters('ep-90', `clean ticket`, `progress review`, `brain edits the app-pool stop out of the outage ticket, and the ticket history puts it right back.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-90.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-90', true)"
+        aria-label="Play EP. 90: Clean Ticket (2:21)"
+      >
+        <img
+          src="posters/ep-90.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 90</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(90)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:21</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-90'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Progress review</span>
+        <span class="card-cat">Meetings &amp; Politics</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-90.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-90', true)"
+        >Clean Ticket</button>
+      </h3>
+      <p class="card-tagline">Brain edits the app-pool stop out of the outage ticket, and the ticket history puts it right back.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-90')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-90')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-90') }"
+          :aria-pressed="isSaved('ep-90') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-90')"
+          :title="isSaved('ep-90') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-90') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-90') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-89"
+    data-ep-num="89"
+    data-title="manual self service"
+    data-room="pilot enrollment"
+    data-tagline="the self-service request access button only lights up for people already in the pilot, so kumar adds the three users by hand."
+    :class="{
+      'is-current': currentId === 'ep-89',
+      'is-watched': isWatched('ep-89')
+    }"
+    x-show="matchesFilters('ep-89', `manual self service`, `pilot enrollment`, `the self-service request access button only lights up for people already in the pilot, so kumar adds the three users by hand.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-89.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-89', true)"
+        aria-label="Play EP. 89: Manual Self Service (2:08)"
+      >
+        <img
+          src="posters/ep-89.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 89</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(89)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:08</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-89'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Pilot enrollment</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-89.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-89', true)"
+        >Manual Self Service</button>
+      </h3>
+      <p class="card-tagline">The self-service Request Access button only lights up for people already in the pilot, so Kumar adds the three users by hand.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-89')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-89')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-89') }"
+          :aria-pressed="isSaved('ep-89') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-89')"
+          :title="isSaved('ep-89') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-89') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-89') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
+  <article
+    class="episode-card"
+    data-ep-id="ep-88"
+    data-ep-num="88"
+    data-title="the access request"
+    data-room="showcase follow-up"
+    data-tagline="brain renames the failed showcase an availability exercise and makes stevie own an outage he only has read access to fix."
+    :class="{
+      'is-current': currentId === 'ep-88',
+      'is-watched': isWatched('ep-88')
+    }"
+    x-show="matchesFilters('ep-88', `the access request`, `showcase follow-up`, `brain renames the failed showcase an availability exercise and makes stevie own an outage he only has read access to fix.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-88.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-88', true)"
+        aria-label="Play EP. 88: The Access Request (2:22)"
+      >
+        <img
+          src="posters/ep-88.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 88</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(88)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:22</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-88'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Showcase follow-up</span>
+        <span class="card-cat">Ops &amp; Outages</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-88.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-88', true)"
+        >The Access Request</button>
+      </h3>
+      <p class="card-tagline">Brain renames the failed showcase an availability exercise and makes Stevie own an outage he only has read access to fix.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-88')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-88')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-88') }"
+          :aria-pressed="isSaved('ep-88') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-88')"
+          :title="isSaved('ep-88') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-88') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-88') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-87"
@@ -6706,7 +7091,7 @@
   <article class="episode-card coming-soon-card" x-show="!searchQuery && !unwatchedOnly">
     <div class="coming-soon-inner">
       <div class="coming-soon-top">
-        <span class="card-ep-chip">EP. 88</span>
+        <span class="card-ep-chip">EP. 93</span>
         <span class="pending-pill">PENDING APPROVAL</span>
       </div>
       <div class="coming-soon-icon" aria-hidden="true">
@@ -6716,7 +7101,7 @@
       </div>
       <h3 class="coming-soon-title">Next Incident in Production</h3>
       <p class="coming-soon-copy">
-        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode 88.
+        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode 93.
       </p>
       <button
         type="button"
