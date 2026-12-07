@@ -56,6 +56,7 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "90": ["stevie-wonder", "jordan"],
     "91": ["stevie-wonder", "jordan"],
     "92": ["will", "valerie"],
+    "93": ["will", "valerie", "p-sizzle", "stevie-wonder"],
 }
 
 AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -621,6 +622,12 @@ CURATED = {
         "room": "Pilot link review",
         "tagline": "Brain takes over the hyperlink at midnight, Valerie verifies it without clicking, and Pinky is told to click better.",
         "status": "Verified (0 clicks)",
+    },
+    "93": {
+        "category": "releases",
+        "room": "Launch review",
+        "tagline": "Brain spends another ten thousand credits on a bookstore portal that Valerie verifies before anyone buys anything, and Will gets his book from the shop downstairs.",
+        "status": "Portal purchases: 0",
     },
     "pilot": {
         "category": "pilot",
