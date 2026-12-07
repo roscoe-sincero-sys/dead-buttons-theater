@@ -256,6 +256,21 @@
             <strong>EP. 91 · One Link</strong>
           </span>
         </button>
-    <div class="stage-nav-spacer"></div>
+    
+        <button
+          type="button"
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-93.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-93')"
+          title="Next: Pay Me (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 93 · Pay Me</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
   </div>
 </article>

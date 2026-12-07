@@ -58,9 +58,9 @@
       "title": "Self-Proclaimed Full-Stack Dev & Sole Admin",
       "blurb": "Supremely confident account owner and one-person Governance team who blames broken apps on clicking technique, burns 10,000 AI credits on prototypes nobody runs, ships four login buttons as 'redundancy,' then edits the outage ticket until nobody stopped the app pool.",
       "featuredEpisodes": [
-        { "id": "ep-83", "badge": "EP. 83", "title": "Ready to Finish" },
         { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" },
-        { "id": "ep-90", "badge": "EP. 90", "title": "Clean Ticket" }
+        { "id": "ep-90", "badge": "EP. 90", "title": "Clean Ticket" },
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
       ]
     },
     {
@@ -84,11 +84,11 @@
       "roleGroup": "supporting",
       "roleLabel": "Supporting",
       "title": "New Developer",
-      "blurb": "Handed a legacy Access 1.0 migration and forty-five unnecessary script revisions, he skips the theater, finishes the job in one click, and quietly ships the real production fixes. He would rather use Stevie's link than anything Brain builds.",
+      "blurb": "Handed a legacy Access 1.0 migration and forty-five unnecessary script revisions, he skips the theater, finishes the job in one click, and quietly ships the real production fixes. He would rather use Stevie's link, or the bookstore downstairs, than anything Brain builds.",
       "featuredEpisodes": [
         { "id": "ep-74", "badge": "EP. 74", "title": "Fuzzy by Design" },
-        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
-        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" }
+        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" },
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
       ]
     },
     {
@@ -112,11 +112,11 @@
       "roleGroup": "supporting",
       "roleLabel": "Supporting",
       "title": "Will & P-Sizzle's Supervisor",
-      "blurb": "Unconditionally enthusiastic about whatever Brain is about to announce—calling every credit-burning breakthrough 'brilliant' while still stepping in to review tests, save approvals, and verify a link fix without clicking it.",
+      "blurb": "Unconditionally enthusiastic about whatever Brain is about to announce—calling every credit-burning breakthrough 'brilliant' while still stepping in to review tests, save approvals, and verify a link fix or a purchase flow before anyone has clicked it.",
       "featuredEpisodes": [
-        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
         { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" },
-        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" }
+        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" },
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
       ]
     },
     {
@@ -129,8 +129,8 @@
       "blurb": "Out of the office the day a task was handed to Will, only to return and learn it was his all along—with a PEP impact. Pairs with Will to run both good and deliberately bad approval tests.",
       "featuredEpisodes": [
         { "id": "ep-75", "badge": "EP. 75", "title": "Assigned Yesterday" },
-        { "id": "ep-84", "badge": "EP. 84", "title": "The Help Has an Appendix" },
-        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" }
+        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
       ]
     },
     {

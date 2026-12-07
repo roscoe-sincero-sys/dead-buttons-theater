@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (all) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">All Incidents</h2>
-  <span class="shelf-count">92 widescreen sketches</span>
+  <span class="shelf-count">93 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="all">
+  <article
+    class="episode-card"
+    data-ep-id="ep-93"
+    data-ep-num="93"
+    data-title="pay me"
+    data-room="launch review"
+    data-tagline="brain spends another ten thousand credits on a bookstore portal that valerie verifies before anyone buys anything, and will gets his book from the shop downstairs."
+    :class="{
+      'is-current': currentId === 'ep-93',
+      'is-watched': isWatched('ep-93')
+    }"
+    x-show="matchesFilters('ep-93', `pay me`, `launch review`, `brain spends another ten thousand credits on a bookstore portal that valerie verifies before anyone buys anything, and will gets his book from the shop downstairs.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-93.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-93', true)"
+        aria-label="Play EP. 93: Pay Me (2:22)"
+      >
+        <img
+          src="posters/ep-93.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 93</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(93)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">2:22</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-93'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Launch review</span>
+        <span class="card-cat">Releases &amp; QA</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-93.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-93', true)"
+        >Pay Me</button>
+      </h3>
+      <p class="card-tagline">Brain spends another ten thousand credits on a bookstore portal that Valerie verifies before anyone buys anything, and Will gets his book from the shop downstairs.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-93')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-93')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-93') }"
+          :aria-pressed="isSaved('ep-93') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-93')"
+          :title="isSaved('ep-93') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-93') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-93') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-92"
@@ -7091,7 +7168,7 @@
   <article class="episode-card coming-soon-card" x-show="!searchQuery && !unwatchedOnly">
     <div class="coming-soon-inner">
       <div class="coming-soon-top">
-        <span class="card-ep-chip">EP. 93</span>
+        <span class="card-ep-chip">EP. 94</span>
         <span class="pending-pill">PENDING APPROVAL</span>
       </div>
       <div class="coming-soon-icon" aria-hidden="true">
@@ -7101,7 +7178,7 @@
       </div>
       <h3 class="coming-soon-title">Next Incident in Production</h3>
       <p class="coming-soon-copy">
-        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode 93.
+        Brain, Pinky, Harry &amp; Kumar are already on another call. Bookmark this theater and check back for Episode 94.
       </p>
       <button
         type="button"
