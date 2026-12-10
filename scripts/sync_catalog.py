@@ -57,6 +57,7 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "91": ["stevie-wonder", "jordan"],
     "92": ["will", "valerie"],
     "93": ["will", "valerie", "p-sizzle", "stevie-wonder"],
+    "94": ["ruchie", "will", "valerie", "p-sizzle", "stevie-wonder", "daisy"],
 }
 
 AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -628,6 +629,12 @@ CURATED = {
         "room": "Launch review",
         "tagline": "Brain spends another ten thousand credits on a bookstore portal that Valerie verifies before anyone buys anything, and Will gets his book from the shop downstairs.",
         "status": "Portal purchases: 0",
+    },
+    "94": {
+        "category": "meetings",
+        "room": "Daily stand-up",
+        "tagline": "Brain is out of office for the 8 A.M. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update.",
+        "status": "Meetings held: 2",
     },
     "pilot": {
         "category": "pilot",
