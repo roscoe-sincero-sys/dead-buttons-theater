@@ -45,6 +45,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **New Widescreen Episode (EP. 93 *Pay Me*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Releases & QA* (bringing the archive to 93 sketches, 115:21 total runtime).
 - **52-Language Closed Captions for EP. 93**: English WebVTT track (36 cues) checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
 - **Cast & Characters** in `README.md` and the Meeting Roster (`data/cast.json`) updated for EP. 93.
+- **New Widescreen Episode (EP. 94 *Out All Day*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Meetings & Politics* (bringing the archive to 94 sketches, 117:19 total runtime).
+- **52-Language Closed Captions for EP. 94**: English WebVTT track (30 cues) checked against the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
+- **Cast & Characters** in `README.md` and the Meeting Roster (`data/cast.json`) updated for EP. 94.
 
 ### Changed
 - **GitHub Pages Workflow on Node.js 24**: Bumped `actions/checkout` to v7, `actions/configure-pages` to v6, `actions/upload-pages-artifact` to v5, and `actions/deploy-pages` to v5 in `.github/workflows/deploy-pages.yml`, replacing the deprecated Node.js 20 action versions.
