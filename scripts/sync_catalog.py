@@ -57,6 +57,9 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "91": ["stevie-wonder", "jordan"],
     "92": ["will", "valerie"],
     "93": ["will", "valerie", "p-sizzle", "stevie-wonder"],
+    "94": ["will", "daisy", "valerie", "p-sizzle", "stevie-wonder"],
+    "95": ["will"],
+    "96": ["will", "p-sizzle", "stevie-wonder", "saas-vendor"],
 }
 
 AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -628,6 +631,24 @@ CURATED = {
         "room": "Launch review",
         "tagline": "Brain spends another ten thousand credits on a bookstore portal that Valerie verifies before anyone buys anything, and Will gets his book from the shop downstairs.",
         "status": "Portal purchases: 0",
+    },
+    "94": {
+        "category": "meetings",
+        "room": "Daily stand-up",
+        "tagline": "Brain misses the eight o'clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update.",
+        "status": "Present: the update",
+    },
+    "95": {
+        "category": "releases",
+        "room": "County update",
+        "tagline": "Brain unveils the County Modernization Initiative, Pinky spends four hours on two dead buttons, and Ruchie shows what they were supposed to do.",
+        "status": "Counties picked: 0",
+    },
+    "96": {
+        "category": "ops",
+        "room": "Server migration",
+        "tagline": "Brain brings in the Spreadsheet as a Service vendor to ask why four folders were never copied, while the copies sit on screen.",
+        "status": "Copied (84 of 84 files)",
     },
     "pilot": {
         "category": "pilot",

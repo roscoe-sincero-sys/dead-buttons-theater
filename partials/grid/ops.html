@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (ops) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Ops &amp; Outages</h2>
-  <span class="shelf-count">27 widescreen sketches</span>
+  <span class="shelf-count">28 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="ops">
+  <article
+    class="episode-card"
+    data-ep-id="ep-96"
+    data-ep-num="96"
+    data-title="thoroughly copied"
+    data-room="server migration"
+    data-tagline="brain brings in the spreadsheet as a service vendor to ask why four folders were never copied, while the copies sit on screen."
+    :class="{
+      'is-current': currentId === 'ep-96',
+      'is-watched': isWatched('ep-96')
+    }"
+    x-show="matchesFilters('ep-96', `thoroughly copied`, `server migration`, `brain brings in the spreadsheet as a service vendor to ask why four folders were never copied, while the copies sit on screen.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-96.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-96', true)"
+        aria-label="Play EP. 96: Thoroughly Copied (3:28)"
+      >
+        <img
+          src="posters/ep-96.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 96</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(96)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">3:28</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-96'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Server migration</span>
+        <span class="card-cat">Ops &amp; Outages</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-96.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-96', true)"
+        >Thoroughly Copied</button>
+      </h3>
+      <p class="card-tagline">Brain brings in the Spreadsheet as a Service vendor to ask why four folders were never copied, while the copies sit on screen.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-96')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-96')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-96') }"
+          :aria-pressed="isSaved('ep-96') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-96')"
+          :title="isSaved('ep-96') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-96') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-96') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-88"

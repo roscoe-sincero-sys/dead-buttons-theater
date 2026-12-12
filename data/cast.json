@@ -17,8 +17,8 @@
       "blurb": "The long-suffering, perpetually screen-sharing operator tasked with clicking greyed-out buttons and absorbing every rerouted call. Promoted to recovery lead and backup contact, he is now the escalation path for himself—and still the one told to click better.",
       "featuredEpisodes": [
         { "id": "ep-55", "badge": "EP. 55", "title": "Primary Contact" },
-        { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" },
-        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" }
+        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" },
+        { "id": "ep-95", "badge": "EP. 95", "title": "Four Hours In One County" }
       ]
     },
     {
@@ -30,9 +30,9 @@
       "title": "Meeting Scribe & Resident Realist",
       "blurb": "Dry, unflappable keeper of the minutes who logs every absurd proposed fix and parking-lot item in pencil while punctuating the chaos with understated one-liners.",
       "featuredEpisodes": [
-        { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" },
         { "id": "ep-87", "badge": "EP. 87", "title": "Holding the Bag Revised" },
-        { "id": "ep-90", "badge": "EP. 90", "title": "Clean Ticket" }
+        { "id": "ep-90", "badge": "EP. 90", "title": "Clean Ticket" },
+        { "id": "ep-96", "badge": "EP. 96", "title": "Thoroughly Copied" }
       ]
     },
     {
@@ -56,11 +56,11 @@
       "roleGroup": "antagonist",
       "roleLabel": "Antagonist",
       "title": "Self-Proclaimed Full-Stack Dev & Sole Admin",
-      "blurb": "Supremely confident account owner and one-person Governance team who blames broken apps on clicking technique, burns 10,000 AI credits on prototypes nobody runs, ships four login buttons as 'redundancy,' then edits the outage ticket until nobody stopped the app pool.",
+      "blurb": "Supremely confident account owner and one-person Governance team who blames broken apps on clicking technique, burns 10,000 AI credits on prototypes nobody runs, ships four login buttons as 'redundancy,' then edits the outage ticket until nobody stopped the app pool. Her update is usually that there is no update.",
       "featuredEpisodes": [
-        { "id": "ep-86", "badge": "EP. 86", "title": "The Free Credit Postmortem" },
         { "id": "ep-90", "badge": "EP. 90", "title": "Clean Ticket" },
-        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" },
+        { "id": "ep-94", "badge": "EP. 94", "title": "Out All Day" }
       ]
     },
     {
@@ -73,8 +73,8 @@
       "blurb": "Clear-eyed QA tester who writes test cases a five-year-old could follow, translates database logic into classroom cubbies and gold stars, and quietly fixes buttons so they do what they say—even when she is told she is 'not being clear.'",
       "featuredEpisodes": [
         { "id": "ep-68", "badge": "EP. 68", "title": "Two Buttons Two Jobs" },
-        { "id": "ep-70", "badge": "EP. 70", "title": "Simplest of Tasks" },
-        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" }
+        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" },
+        { "id": "ep-95", "badge": "EP. 95", "title": "Four Hours In One County" }
       ]
     },
     {
@@ -87,8 +87,8 @@
       "blurb": "Handed a legacy Access 1.0 migration and forty-five unnecessary script revisions, he skips the theater, finishes the job in one click, and quietly ships the real production fixes. He would rather use Stevie's link, or the bookstore downstairs, than anything Brain builds.",
       "featuredEpisodes": [
         { "id": "ep-74", "badge": "EP. 74", "title": "Fuzzy by Design" },
-        { "id": "ep-92", "badge": "EP. 92", "title": "Click Better" },
-        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" },
+        { "id": "ep-96", "badge": "EP. 96", "title": "Thoroughly Copied" }
       ]
     },
     {
@@ -126,11 +126,11 @@
       "roleGroup": "supporting",
       "roleLabel": "Supporting",
       "title": "Developer · Valerie's Team",
-      "blurb": "Out of the office the day a task was handed to Will, only to return and learn it was his all along—with a PEP impact. Pairs with Will to run both good and deliberately bad approval tests.",
+      "blurb": "Out of the office the day a task was handed to Will, only to return and learn it was his all along—with a PEP impact. Pairs with Will to run both good and deliberately bad approval tests, then copies four folders to a new server in front of nine witnesses.",
       "featuredEpisodes": [
         { "id": "ep-75", "badge": "EP. 75", "title": "Assigned Yesterday" },
-        { "id": "ep-85", "badge": "EP. 85", "title": "Ready After Testing" },
-        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" }
+        { "id": "ep-93", "badge": "EP. 93", "title": "Pay Me" },
+        { "id": "ep-96", "badge": "EP. 96", "title": "Thoroughly Copied" }
       ]
     },
     {
@@ -196,6 +196,18 @@
       "blurb": "One of the three new developers drafted into rewriting every stored procedure and view for the county-table 'modernization.'",
       "featuredEpisodes": [
         { "id": "ep-76", "badge": "EP. 76", "title": "Two More Characters" }
+      ]
+    },
+    {
+      "id": "saas-vendor",
+      "name": "SaaS Vendor",
+      "initials": "SV",
+      "roleGroup": "minor",
+      "roleLabel": "Minor & Recurring",
+      "title": "Spreadsheet as a Service Vendor (Camera Off)",
+      "blurb": "Invited to a recorded meeting to confirm what everyone can already see: four folders, copied to the new server. Has to explain that the product has no workspaces, only the little yellow things where you keep your files.",
+      "featuredEpisodes": [
+        { "id": "ep-96", "badge": "EP. 96", "title": "Thoroughly Copied" }
       ]
     },
     {

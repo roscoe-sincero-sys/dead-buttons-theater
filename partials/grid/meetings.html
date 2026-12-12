@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (meetings) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Meetings &amp; Politics</h2>
-  <span class="shelf-count">32 widescreen sketches</span>
+  <span class="shelf-count">33 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="meetings">
+  <article
+    class="episode-card"
+    data-ep-id="ep-94"
+    data-ep-num="94"
+    data-title="out all day"
+    data-room="daily stand-up"
+    data-tagline="brain misses the eight o&#x27;clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update."
+    :class="{
+      'is-current': currentId === 'ep-94',
+      'is-watched': isWatched('ep-94')
+    }"
+    x-show="matchesFilters('ep-94', `out all day`, `daily stand-up`, `brain misses the eight o&#x27;clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-94.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-94', true)"
+        aria-label="Play EP. 94: Out All Day (1:59)"
+      >
+        <img
+          src="posters/ep-94.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 94</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(94)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">1:59</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-94'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Daily stand-up</span>
+        <span class="card-cat">Meetings &amp; Politics</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-94.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-94', true)"
+        >Out All Day</button>
+      </h3>
+      <p class="card-tagline">Brain misses the eight o&#x27;clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-94')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-94')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-94') }"
+          :aria-pressed="isSaved('ep-94') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-94')"
+          :title="isSaved('ep-94') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-94') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-94') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-90"
