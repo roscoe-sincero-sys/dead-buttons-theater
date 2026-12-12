@@ -1,9 +1,86 @@
 <!-- HTMX Partial: Episode Grid (meetings) -->
 <div class="shelf-meta-bar">
   <h2 class="shelf-label">Meetings &amp; Politics</h2>
-  <span class="shelf-count">33 widescreen sketches</span>
+  <span class="shelf-count">34 widescreen sketches</span>
 </div>
 <div class="episode-grid" data-category="meetings">
+  <article
+    class="episode-card"
+    data-ep-id="ep-97"
+    data-ep-num="97"
+    data-title="it&#x27;s a wonderful management"
+    data-room="christmas eve meeting"
+    data-tagline="three ghosts show brain her team finishing land mimes the moment she leaves, and she wakes on christmas morning resolved to put everyone on a performance plan."
+    :class="{
+      'is-current': currentId === 'ep-97',
+      'is-watched': isWatched('ep-97')
+    }"
+    x-show="matchesFilters('ep-97', `it&#x27;s a wonderful management`, `christmas eve meeting`, `three ghosts show brain her team finishing land mimes the moment she leaves, and she wakes on christmas morning resolved to put everyone on a performance plan.`)"
+  >
+    <div class="poster-wrap">
+      <button
+        type="button"
+        class="card-poster-btn"
+        hx-get="partials/player/ep-97.html"
+        hx-target="#screening-stage"
+        hx-swap="innerHTML transition:true"
+        @click="selectEpisode('ep-97', true)"
+        aria-label="Play EP. 97: It&#x27;s a Wonderful Management (11:57)"
+      >
+        <img
+          src="posters/ep-97.jpg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          width="960"
+          height="540"
+        />
+        <span class="poster-scrim" aria-hidden="true"></span>
+        <span class="card-play-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+      </button>
+      <span class="card-ep-chip" aria-hidden="true">EP. 97</span>
+      <span class="card-new-chip" x-show="isNewSinceLastVisit(97)" x-cloak>NEW</span>
+      <span class="card-duration-chip" aria-hidden="true">11:57</span>
+      <span class="card-playing-chip" x-show="currentId === 'ep-97'" x-cloak>● NOW SCREENING</span>
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-row">
+        <span class="card-room">Christmas Eve meeting</span>
+        <span class="card-cat">Meetings &amp; Politics</span>
+      </div>
+      <h3 class="card-title">
+        <button
+          type="button"
+          class="card-title-btn"
+          hx-get="partials/player/ep-97.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-97', true)"
+        >It&#x27;s a Wonderful Management</button>
+      </h3>
+      <p class="card-tagline">Three ghosts show Brain her team finishing Land Mimes the moment she leaves, and she wakes on Christmas morning resolved to put everyone on a performance plan.</p>
+      <div class="card-footer">
+        <span class="watched-stamp" x-show="isWatched('ep-97')" x-cloak>✓ Screened</span>
+        <span class="unwatched-dot" x-show="!isWatched('ep-97')">Unscreened</span>
+        <button
+          type="button"
+          class="card-save-btn"
+          :class="{ 'is-saved': isSaved('ep-97') }"
+          :aria-pressed="isSaved('ep-97') ? 'true' : 'false'"
+          @click.stop="toggleSaved('ep-97')"
+          :title="isSaved('ep-97') ? 'Remove from Parking Lot' : 'Save to Parking Lot'"
+        >
+          <span aria-hidden="true" x-text="isSaved('ep-97') ? '★' : '☆'">☆</span>
+          <span x-text="isSaved('ep-97') ? 'Saved' : 'Save'">Save</span>
+        </button>
+      </div>
+    </div>
+  </article>
   <article
     class="episode-card"
     data-ep-id="ep-94"

@@ -52,6 +52,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - EP. 95 *Four Hours In One County* (Releases & QA) and EP. 96 *Thoroughly Copied* (Ops & Outages).
 - **52-Language Closed Captions for EP. 95 – EP. 96**: English WebVTT tracks (26 and 58 cues) read from the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks per episode.
 - **Cast & Characters** in `README.md` and the Meeting Roster (`data/cast.json`) updated for EP. 95 – EP. 96, with the SaaS Vendor (Spreadsheet as a Service) added to the minor characters.
+- **New Widescreen Episode (EP. 97 *It's a Wonderful Management*)** synced to `data/episodes.json`, `posters/`, and `partials/` under *Meetings & Politics* (bringing the archive to 97 sketches, 134:27 total runtime). The Dead Buttons holiday special: on Christmas Eve, Harry Marley and three ghosts (Kumar, Ruchie, and Stevie) show Brain the consequences of her actions.
+- **52-Language Closed Captions for EP. 97**: English WebVTT track (192 cues) read from the on-screen caption bar, with cue timings from the caption bar's on-screen changes, plus 51 localized tracks.
+- **Optional `title` override** in `scripts/sync_catalog.py` curated metadata, so EP. 97 can show the apostrophe in *It's* that the video filename leaves out.
+- **Cast & Characters** in `README.md` and the Meeting Roster (`data/cast.json`) updated for EP. 97.
 
 ### Changed
 - **GitHub Pages Workflow on Node.js 24**: Bumped `actions/checkout` to v7, `actions/configure-pages` to v6, `actions/upload-pages-artifact` to v5, and `actions/deploy-pages` to v5 in `.github/workflows/deploy-pages.yml`, replacing the deprecated Node.js 20 action versions.
