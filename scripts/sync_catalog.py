@@ -60,6 +60,7 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "94": ["ruchie", "will", "valerie", "p-sizzle", "stevie-wonder", "daisy"],
     "95": ["will"],
     "96": ["will", "p-sizzle", "stevie-wonder", "saas-vendor"],
+    "97": ["ruchie", "will", "stevie-wonder", "daisy", "valerie", "p-sizzle"],
 }
 
 AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -650,6 +651,13 @@ CURATED = {
         "tagline": "Brain brings in the Spreadsheet as a Service vendor to ask why four folders were never copied, while the copies sit on screen.",
         "status": "Copied (84 of 84 files)",
     },
+    "97": {
+        "title": "It's a Wonderful Management",
+        "category": "meetings",
+        "room": "Christmas Eve meeting",
+        "tagline": "Three ghosts show Brain her team finishing Land Mimes the moment she leaves, and she wakes on Christmas morning resolved to put everyone on a performance plan.",
+        "status": "Everyone on a PIP",
+    },
     "pilot": {
         "category": "pilot",
         "room": "License recovery",
@@ -943,7 +951,7 @@ def parse_episode(path: Path, cast_order: list[str], cast_by_id: dict[str, dict]
         "number": num,
         "isPilot": is_pilot,
         "badge": "ORIGIN" if is_pilot else f"EP. {code}",
-        "title": raw_title,
+        "title": meta.get("title", raw_title),
         "room": meta["room"],
         "tagline": meta["tagline"],
         "status": meta["status"],
