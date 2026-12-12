@@ -276,6 +276,21 @@
             <strong>EP. 93 · Pay Me</strong>
           </span>
         </button>
-    <div class="stage-nav-spacer"></div>
+    
+        <button
+          type="button"
+          class="stage-nav-btn stage-nav-next"
+          hx-get="partials/player/ep-95.html"
+          hx-target="#screening-stage"
+          hx-swap="innerHTML transition:true"
+          @click="selectEpisode('ep-95')"
+          title="Next: Four Hours In One County (Shortcut: ])"
+        >
+          <span class="nav-meta">
+            <small>Up Next</small>
+            <strong>EP. 95 · Four Hours In One County</strong>
+          </span>
+          <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
   </div>
 </article>

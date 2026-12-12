@@ -58,6 +58,8 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "92": ["will", "valerie"],
     "93": ["will", "valerie", "p-sizzle", "stevie-wonder"],
     "94": ["ruchie", "will", "valerie", "p-sizzle", "stevie-wonder", "daisy"],
+    "95": ["will"],
+    "96": ["will", "p-sizzle", "stevie-wonder", "saas-vendor"],
 }
 
 AUTO_CAST_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
@@ -635,6 +637,18 @@ CURATED = {
         "room": "Daily stand-up",
         "tagline": "Brain is out of office for the 8 A.M. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update.",
         "status": "Meetings held: 2",
+    },
+    "95": {
+        "category": "releases",
+        "room": "County update",
+        "tagline": "Brain unveils the County Modernization Initiative, Pinky spends four hours on two dead buttons, and Ruchie shows what they were supposed to do.",
+        "status": "Counties picked: 0",
+    },
+    "96": {
+        "category": "ops",
+        "room": "Server migration",
+        "tagline": "Brain brings in the Spreadsheet as a Service vendor to ask why four folders were never copied, while the copies sit on screen.",
+        "status": "Copied (84 of 84 files)",
     },
     "pilot": {
         "category": "pilot",
