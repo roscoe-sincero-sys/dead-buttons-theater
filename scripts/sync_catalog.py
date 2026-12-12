@@ -57,7 +57,7 @@ EPISODE_EXTRA_CAST: dict[str, list[str]] = {
     "91": ["stevie-wonder", "jordan"],
     "92": ["will", "valerie"],
     "93": ["will", "valerie", "p-sizzle", "stevie-wonder"],
-    "94": ["will", "daisy", "valerie", "p-sizzle", "stevie-wonder"],
+    "94": ["ruchie", "will", "valerie", "p-sizzle", "stevie-wonder", "daisy"],
     "95": ["will"],
     "96": ["will", "p-sizzle", "stevie-wonder", "saas-vendor"],
 }
@@ -635,8 +635,8 @@ CURATED = {
     "94": {
         "category": "meetings",
         "room": "Daily stand-up",
-        "tagline": "Brain misses the eight o'clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update.",
-        "status": "Present: the update",
+        "tagline": "Brain is out of office for the 8 A.M. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update.",
+        "status": "Meetings held: 2",
     },
     "95": {
         "category": "releases",

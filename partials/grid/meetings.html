@@ -10,12 +10,12 @@
     data-ep-num="94"
     data-title="out all day"
     data-room="daily stand-up"
-    data-tagline="brain misses the eight o&#x27;clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update."
+    data-tagline="brain is out of office for the 8 a.m. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update."
     :class="{
       'is-current': currentId === 'ep-94',
       'is-watched': isWatched('ep-94')
     }"
-    x-show="matchesFilters('ep-94', `out all day`, `daily stand-up`, `brain misses the eight o&#x27;clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update.`)"
+    x-show="matchesFilters('ep-94', `out all day`, `daily stand-up`, `brain is out of office for the 8 a.m. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update.`)"
   >
     <div class="poster-wrap">
       <button
@@ -63,7 +63,7 @@
           @click="selectEpisode('ep-94', true)"
         >Out All Day</button>
       </h3>
-      <p class="card-tagline">Brain misses the eight o&#x27;clock stand-up, calls everyone back at 3:52, and reports that her update is that there is no update.</p>
+      <p class="card-tagline">Brain is out of office for the 8 A.M. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update.</p>
       <div class="card-footer">
         <span class="watched-stamp" x-show="isWatched('ep-94')" x-cloak>✓ Screened</span>
         <span class="unwatched-dot" x-show="!isWatched('ep-94')">Unscreened</span>
